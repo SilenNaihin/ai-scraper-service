@@ -1,0 +1,1727 @@
+{
+  "collection_name": "startups_react_dev_later_stage_e2e",
+  "user_input": "Show me startups hiring remote React developers with 2+ years experience at Series A or later stage privately held companies.",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 8
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://www.careers-page.com/rxcloud/job/L58V8733",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/rxcloud/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_xcJqup5.png",
+            "name": "RxCloud",
+            "source_id": 28,
+            "twitter_handle": "therxcloud",
+            "website_url": "https://www.therxcloud.com/"
+          },
+          "cosine_dist": 0.3082113206508854,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Job Description:</strong></p>\n<p>We are looking for a skilled react.js developer to join our front-end development team. In this role, you will be responsible for developing and implementing user interface components using React.js concepts and workflows such as Redux, Flux, and Webpack. You will also be responsible for profiling and improving front-end performance and documenting our front-end codebase.</p>\n<p>To ensure success as a react.js developer, you should have in-depth knowledge of JavaScript and React concepts, excellent front-end coding skills, and a good understanding of progressive web applications. Ultimately, a top-class react.js developer should be able to design and build modern user interface components to enhance application performance.</p>\n<p><strong>React.js Developer Responsibilities:</strong></p>\n<ul>\n<li>Meeting with the development team to discuss user      interface ideas and applications.</li>\n<li>Reviewing application requirements and interface      designs.</li>\n<li>Identifying web-based user interactions.</li>\n<li>Developing and implementing highly responsive      user interface components using react concepts.</li>\n<li>Writing application interface codes using      JavaScript following react.js workflows.</li>\n<li>Troubleshooting interface software and debugging      application codes.</li>\n<li>Developing and implementing front-end      architecture to support user interface concepts.</li>\n<li>Monitoring and improving front-end performance.</li>\n<li>Documenting application changes and developing      updates.</li>\n</ul>\n<p><strong>React.js Developer Requirements:</strong></p>\n<ul>\n<li>Bachelors degree in computer science, information      technology, or a similar field.</li>\n<li>Previous experience working as a react.js      developer.</li>\n<li>In-depth knowledge of JavaScript, CSS, HTML, and      front-end languages.</li>\n<li>Knowledge of REACT tools including React.js,      Webpack, Enzyme, Redux, and Flux.</li>\n<li>Experience with user interface design.</li>\n<li>Knowledge of performance testing frameworks      including Mocha and Jest.</li>\n<li>Experience with browser-based debugging and      performance testing software.</li>\n<li>Excellent troubleshooting skills.</li>\n<li>Good project management skills.</li>\n</ul>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "1253755",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Remote, OR, United States",
+          "published": "2025-04-01T08:49:38Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Oregon",
+              "code": "OR",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5744337,
+              "name": "Oregon"
+            }
+          ],
+          "title": "React.js Developer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://spatial.zohorecruit.com/jobs/Careers/758428000000905001",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/spatial-systems/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_yfzCKOS.png",
+            "name": "Spatial",
+            "source_id": 44,
+            "twitter_handle": "Spatial_io",
+            "website_url": "https://www.spatial.io/"
+          },
+          "cosine_dist": 0.3636270379975107,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<span id=\"spandesc\">Spatial is looking for a skilled React UI Engineer to join our dynamic team. As a React UI Engineer, you will be responsible for designing, implementing, and optimizing our user interface to provide a seamless and efficient experience for our users.<br/><br/>## Responsibilities<br/><br/>- Develop and maintain responsive user interfaces using React.<br/>- Collaborate with designers and back-end developers to create a seamless user experience.<br/>- Optimize applications for maximum speed and scalability.<br/>- Write clean, maintainable, and well-documented code.<br/>- Conduct code reviews and provide constructive feedback.<br/>- Troubleshoot and debug applications to ensure optimal performance.<br/>- Stay up-to-date with the latest industry trends and technologies.<br/><br/></span><br/><span id=\"spanreq\"><h3>Requirements</h3>## Qualifications<br/><br/>- Proven experience as a React UI Engineer or similar role.<br/>- Proficiency in JavaScript, including DOM manipulation and the JavaScript object model.<br/>- Thorough understanding of React.js and its core principles.<br/>- Experience with popular React.js workflows (such as Flux or Redux).<br/>- Familiarity with RESTful APIs and modern front-end build pipelines and tools.<br/>- Strong problem-solving skills and attention to detail.<br/>- Excellent communication and teamwork skills.<br/>- BSc in Computer Science or relevant field (or equivalent work experience).<br/></span><br/><span id=\"spanben\"><h3>Benefits</h3><ul><li><span>Medical</span><br/></li><li><span>Dental</span><br/></li><li><span>Vision</span><br/></li><li><span>FSA</span><br/></li><li><span>401k</span><br/></li><li><span>Short-term Disability</span><br/></li><li><span>Long-term Disability</span><br/></li><li><span>Life &amp; ADD Insurance</span><br/></li><li><span>Commuter Benefits</span><br/></li><li>Wellness Benefits</li></ul><br/></span><br/>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "758428000000905001",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, San Francisco, or Remote, United States",
+          "published": "2025-03-27T12:20:18Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            },
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "React UI Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://datamaxis.breezy.hr/p/1f4a052f3a9b-ux-ui-with-node-full-stack-developer",
+          "cities": [
+            {
+              "asciiname": "Okemos",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5004359,
+              "latitude": "42.72226",
+              "longitude": "-84.42747",
+              "name": "Okemos",
+              "population": 21369,
+              "state": {
+                "asciiname": "Michigan",
+                "code": "MI",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5001836,
+                "name": "Michigan"
+              },
+              "timezone": "America/Detroit"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/datamaxis/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_XXkGmJA.png",
+            "name": "DATAMAXIS",
+            "source_id": 12,
+            "twitter_handle": null,
+            "website_url": "https://datamaxis.net/"
+          },
+          "cosine_dist": 0.3867358423714504,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We are looking for a Senior Application Developer. The ideal candidate should have at least 5 years of experience as a problem solver with excellent analytical reasoning and critical thinking skills. The candidate should also be a forward thinker with a solution-oriented mindset who can communicate thoughts and ideas clearly.</p><p><strong>Must have Skills:</strong></p>\n<p>\u2022\tStrong expertise in JavaScript / Angular / Typescript / Node development</p>\n<p>\u2022\tSolid understanding of UI/UX design principles, including knowledge of prototype design</p>\n<p>\u2022\tStrong knowledge of CSS, HTML, Bootstrap, and writing cross-browser compatible code</p>\n<p>Nice to have technical skills:</p>\n<p>\u2022\tGood knowledge of server-side programming languages, including Java</p>\n<p>\u2022\tFamiliarity with DBMS technology, including Oracle, MongoDB and caching mechanisms such as Memcache</p>\n<p>Experienced in CI/CD processes and DevOps methodologies</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "1f4a052f3a9b",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Okemos, MI-%LABEL POSITION TYPE REMOTE WITHIN ONE%",
+          "published": "2025-08-15T05:00:29Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Michigan",
+              "code": "MI",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5001836,
+              "name": "Michigan"
+            }
+          ],
+          "title": "UX/UI with Node Full stack Developer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            },
+            {
+              "id": "{{MASKED}}",
+              "name": "Contract"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.bright.cn/careers?department=rd__technical&position=B8E44#open_positions",
+          "cities": [],
+          "company": {
+            "github_url": "https://github.com/luminati-io",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bright-data/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/bright_data_logo.jpeg",
+            "name": "Bright Data",
+            "source_id": 50,
+            "twitter_handle": null,
+            "website_url": "https://brightdata.com/"
+          },
+          "cosine_dist": 0.39056822934339375,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>We're looking for experienced and exceptional <strong>full-stack JavaScript developers</strong>, with an expertise in Node.js. MongoDB, Express, Kubernetes, RabbitMQ, Cassandra, Snowflake (back-end), along with HTML, CSS, React (front-end).</p><p>In this role, you will take full ownership of product and feature development, using cutting-edge technologies, in a fast-paced and professional agile environment.\u00a0</p>\n<h3>Responsibilities</h3>\n<ul><li>End-to-end feature development, from conception to production.</li><li>Participate in system design and architecture planning, for optimal software performance.</li><li>Take on independent responsibilities, while contributing to the team's collective goals.</li><li>Actively learn, adapt and stay up-to-date with the evolving tech landscape, including best practices.</li></ul>\n<h3>Requirements</h3>\n<ul><li><strong>At least 3 years of hands-on experience in development / engineering, including 2+ years</strong> <strong>focused specifically on full-stack or back-end JavaScript development</strong>, along with expertise in HTML, CSS, and related frameworks as part of full-stack engineering.</li><li>In-depth understanding of network protocols and security, including TCP/IP, DNS, HTTP, HTTPS, CORS and WebSockets.</li><li>Proficient in system design and architecture to ensure product functionality, performance, scalability, and reliability.</li><li>Fast learner, able to work both independently and as a team player.</li><li><strong>Fluent in English and Chinese, with excellent communication skills.</strong></li></ul><p>*Fully remote position</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "B8.E44",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "REMOTE, US",
+          "published": "2025-04-29T11:16:47Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Experienced Full-Stack JavaScript Developer - US / Singapore",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.bright.cn/careers?department=rd__technical&position=B8E44#open_positions&ref=himalayas.app&source=himalayas.app",
+          "cities": [],
+          "company": {
+            "github_url": "https://github.com/luminati-io",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bright-data/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/bright_data_logo.jpeg",
+            "name": "Bright Data",
+            "source_id": 50,
+            "twitter_handle": null,
+            "website_url": "https://brightdata.com/"
+          },
+          "cosine_dist": 0.39056822934339375,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>We're looking for experienced and exceptional <strong>full-stack JavaScript developers</strong>, with an expertise in Node.js. MongoDB, Express, Kubernetes, RabbitMQ, Cassandra, Snowflake (back-end), along with HTML, CSS, React (front-end).</p><p>In this role, you will take full ownership of product and feature development, using cutting-edge technologies, in a fast-paced and professional agile environment.\u00a0</p>\n<h3>Responsibilities</h3>\n<ul><li>End-to-end feature development, from conception to production.</li><li>Participate in system design and architecture planning, for optimal software performance.</li><li>Take on independent responsibilities, while contributing to the team's collective goals.</li><li>Actively learn, adapt and stay up-to-date with the evolving tech landscape, including best practices.</li></ul>\n<h3>Requirements</h3>\n<ul><li><strong>At least 3 years of hands-on experience in development / engineering, including 2+ years</strong> <strong>focused specifically on full-stack or back-end JavaScript development</strong>, along with expertise in HTML, CSS, and related frameworks as part of full-stack engineering.</li><li>In-depth understanding of network protocols and security, including TCP/IP, DNS, HTTP, HTTPS, CORS and WebSockets.</li><li>Proficient in system design and architecture to ensure product functionality, performance, scalability, and reliability.</li><li>Fast learner, able to work both independently and as a team player.</li><li><strong>Fluent in English and Chinese, with excellent communication skills.</strong></li></ul><p>*Fully remote position</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "B8.E44",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "REMOTE, US",
+          "published": "2025-04-29T16:15:05Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Experienced Full-Stack JavaScript Developer - US / Singapore",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.bright.cn/careers?department=rd__technical&position=B8E44-6140B#open_positions",
+          "cities": [],
+          "company": {
+            "github_url": "https://github.com/luminati-io",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bright-data/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/bright_data_logo.jpeg",
+            "name": "Bright Data",
+            "source_id": 50,
+            "twitter_handle": null,
+            "website_url": "https://brightdata.com/"
+          },
+          "cosine_dist": 0.39056822934339375,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>We're looking for experienced and exceptional <strong>full-stack JavaScript developers</strong>, with an expertise in Node.js. MongoDB, Express, Kubernetes, RabbitMQ, Cassandra, Snowflake (back-end), along with HTML, CSS, React (front-end).</p><p>In this role, you will take full ownership of product and feature development, using cutting-edge technologies, in a fast-paced and professional agile environment.\u00a0</p>\n<h3>Responsibilities</h3>\n<ul><li>End-to-end feature development, from conception to production.</li><li>Participate in system design and architecture planning, for optimal software performance.</li><li>Take on independent responsibilities, while contributing to the team's collective goals.</li><li>Actively learn, adapt and stay up-to-date with the evolving tech landscape, including best practices.</li></ul>\n<h3>Requirements</h3>\n<ul><li><strong>At least 3 years of hands-on experience in development / engineering, including 2+ years</strong> <strong>focused specifically on full-stack or back-end JavaScript development</strong>, along with expertise in HTML, CSS, and related frameworks as part of full-stack engineering.</li><li>In-depth understanding of network protocols and security, including TCP/IP, DNS, HTTP, HTTPS, CORS and WebSockets.</li><li>Proficient in system design and architecture to ensure product functionality, performance, scalability, and reliability.</li><li>Fast learner, able to work both independently and as a team player.</li><li><strong>Fluent in English and Chinese, with excellent communication skills.</strong></li></ul><p>*Fully remote position</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "B8.E44",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "REMOTE, US",
+          "published": "2025-04-28T11:50:57Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Experienced Full-Stack JavaScript Developer - US / Singapore",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://brightdata.com/careers?department=rd__technical&position=B8E44#open_positions",
+          "cities": [],
+          "company": {
+            "github_url": "https://github.com/luminati-io",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bright-data/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/bright_data_logo.jpeg",
+            "name": "Bright Data",
+            "source_id": 50,
+            "twitter_handle": null,
+            "website_url": "https://brightdata.com/"
+          },
+          "cosine_dist": 0.39249092362313187,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>We're looking for exceptional and <strong>experienced full-stack JavaScript developers</strong>, with an expertise in Node.js. MongoDB, Express, Kubernetes, RabbitMQ, Cassandra, Snowflake (back-end), along with HTML, CSS, React (front-end).</p><p>In this role, you will take full ownership of product and feature development, using cutting-edge technologies, in a fast-paced and professional agile environment.\u00a0</p>\n<h3>Responsibilities</h3>\n<ul><li>End-to-end feature development, from conception to production.</li><li>Participate in system design and architecture planning, for optimal software performance.</li><li>Take on independent responsibilities, while contributing to the team's collective goals.</li><li>Actively learn, adapt and stay up-to-date with the evolving tech landscape, including best practices.</li></ul>\n<h3>Requirements</h3>\n<ul><li><strong>Proficiency in full-stack JavaScript development, with 5+ years of hands-on experience in back-end development</strong>, as stated on top, along with expertise in HTML, CSS, and related frameworks as part of full-stack engineering.</li><li>In-depth understanding of network protocols and security, including TCP/IP, DNS, HTTP, HTTPS, CORS and WebSockets.</li><li>Proficient in system design and architecture to ensure product functionality, performance, scalability, and reliability.</li><li>Fast learner, able to work both independently and as a team player.</li><li><strong>Fluent in English and Chinese, with excellent communication skills.</strong></li></ul><p>*Fully remote position</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "B8.E44",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "REMOTE, US",
+          "published": "2025-03-21T17:36:10Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Experienced Full-Stack JavaScript Developer - US / Singapore",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.lever.co/atmosera/d424a8ee-7895-479f-bd35-c61674c0eca3",
+          "cities": [
+            {
+              "asciiname": "Portland",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5746545,
+              "latitude": "45.52345",
+              "longitude": "-122.67621",
+              "name": "Portland",
+              "population": 652503,
+              "state": {
+                "asciiname": "Oregon",
+                "code": "OR",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5744337,
+                "name": "Oregon"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/atmosera/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_LQ3nMJF.png",
+            "name": "Atmosera",
+            "source_id": 6,
+            "twitter_handle": "Atmosera",
+            "website_url": "https://www.atmosera.com/"
+          },
+          "cosine_dist": 0.3953518549609417,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Atmosera empowers businesses to redefine what's possible with modern technology and human expertise. Our exceptional experience across Applications, Data &amp; AI, DevOps, Security, and the Microsoft Azure platform enables organizations to accelerate innovation, enhance security, and optimize operational agility. As a Microsoft Partner with nine specializations, GitHub AI Partner of the Year, a member of the GitHub Advisory Board, and a member of the prestigious Microsoft Intelligent Security Association (MISA), Atmosera expertly delivers cutting-edge, integrated solutions that deliver business value.\n<h3>Required Qualifications</h3>\n<ul>\n<li>3+ years using React + Typescript.</li><li>2+ years using AngularJS (&lt;2).</li><li>Strong knowledge on the use of State Management, Observables, Service Workers, Broadcast/Message Channels.</li><li>2+ years using .NET (Modern) to develop Web APIs.</li><li>2+ years debugging Enterprise-grade solutions.</li><li>2+ years using SignalR for Web Socket communication.</li><li>Strong communication skills.</li><li>Ability to work as part of a team or individually.</li><li>Must be able to estimate level of effort for tasks.</li></ul>\n<h3>Preferred Qualifications</h3>\n<ul>\n<li>1+ years working with a Message Bus based system such as RabbitMQ, MSMQ, etc.</li><li>1+ years using MS SQL, write queries and stored procedures.</li><li>Experience upgrading .NET Framework to .NET (8+).</li><li>Experience using ORM with .NET such as Entity Framework, etc.</li><li>Experience with the Dapr event-driven runtime.</li><li>Experience with Electron-based application development.</li><li>Experience with PL/SQL (Oracle).</li><li>Azure DevOps, CI/CD pipelines.</li><li>PowerShell scripting.</li><li>Docker and containerization.</li></ul><span>This is a contractor position in the United States with the ability to work from home but may require travel to a client site.</span><b>\u00a0</b><span>Atmosera is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. All employment is decided on the basis of qualifications, merit, and business need.</span>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "d424a8ee-7895-479f-bd35-c61674c0eca3",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Portland, OR",
+          "published": "2025-07-30T02:31:45Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Oregon",
+              "code": "OR",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5744337,
+              "name": "Oregon"
+            }
+          ],
+          "title": "Full Stack Engineer (React, AngularJS, .NET) (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            },
+            {
+              "id": "{{MASKED}}",
+              "name": "Contract"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.lever.co/atmosera/804a57ee-86a8-4f48-8590-5b0005e47062",
+          "cities": [
+            {
+              "asciiname": "Portland",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5746545,
+              "latitude": "45.52345",
+              "longitude": "-122.67621",
+              "name": "Portland",
+              "population": 652503,
+              "state": {
+                "asciiname": "Oregon",
+                "code": "OR",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5744337,
+                "name": "Oregon"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/atmosera/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_LQ3nMJF.png",
+            "name": "Atmosera",
+            "source_id": 6,
+            "twitter_handle": "Atmosera",
+            "website_url": "https://www.atmosera.com/"
+          },
+          "cosine_dist": 0.40083509990822663,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Atmosera empowers businesses to redefine what's possible with modern technology and human expertise. Our exceptional experience across Applications, Data &amp; AI, DevOps, Security, and the Microsoft Azure platform enables organizations to accelerate innovation, enhance security, and optimize operational agility. As a Microsoft Partner with nine specializations, GitHub AI Partner of the Year, a member of the GitHub Advisory Board, and a member of the prestigious Microsoft Intelligent Security Association (MISA), Atmosera expertly delivers cutting-edge, integrated solutions that deliver business value.\n<h3>Required Qualifications</h3>\n<ul>\n<li>5+ years using React + Typescript for front-end development.</li><li>Strong knowledge on the use of State Management, Observables, Service Workers, Broadcast/Message Channels.</li><li>5+ years using .NET (Modern) to develop Web APIs.</li><li>5+ years debugging Enterprise-grade solutions.</li><li>3+ years using MS SQL, write queries and stored procedures.</li><li>2+ years using SignalR for Web Socket communication.</li><li>2+ years working with a Message Bus based system such as RabbitMQ, MSMQ, etc.</li><li>Strong communication skills.</li><li>Ability to work as part of a team or individually.</li><li>Must be able to estimate level of effort for tasks.</li></ul>\n<h3>Preferred Qualifications</h3>\n<ul>\n<li>Experience upgrading .NET Framework to .NET (8+).</li><li>Experience using ORM with .NET such as Entity Framework, etc.</li><li>Experience with the Dapr event-driven runtime.</li><li>Experience with Electron-based application development.</li><li>Experience with PL/SQL (Oracle).</li><li>Azure DevOps, CI/CD pipelines.</li><li>PowerShell scripting.</li><li>Docker and containerization.</li></ul><span>This is a contractor position in the United States with the ability to work from home but may require travel to a client site.</span><b>\u00a0</b><span>Atmosera is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. All employment is decided on the basis of qualifications, merit, and business need.</span>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "804a57ee-86a8-4f48-8590-5b0005e47062",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Portland, OR",
+          "published": "2025-07-30T02:29:11Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Oregon",
+              "code": "OR",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5744337,
+              "name": "Oregon"
+            }
+          ],
+          "title": "Full Stack Engineer (React, .NET) (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            },
+            {
+              "id": "{{MASKED}}",
+              "name": "Contract"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/75835",
+          "cities": [
+            {
+              "asciiname": "Atlanta",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4180439,
+              "latitude": "33.74900",
+              "longitude": "-84.38798",
+              "name": "Atlanta",
+              "population": 463878,
+              "state": {
+                "asciiname": "Georgia",
+                "code": "GA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4197000,
+                "name": "Georgia"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/glucobit-inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_pBcIvCk.png",
+            "name": "Reframe",
+            "source_id": 52,
+            "twitter_handle": "wearereframe",
+            "website_url": "https://www.joinreframeapp.com/"
+          },
+          "cosine_dist": 0.4031154101359591,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>About Reframe</p>\n<p>Reframe is an app to help people cut back on drinking alcohol and discover the best version of themselves. We're currently the market leaders in the alcohol reduction space with over 150K paying customers &amp; growing fast (we 10X'ed in 12 months to over $13M in Annual Revenue). Our mission is to help people achieve what we call peak human condition (best version of themselves mentally, physically, emotionally) by helping people build great habits and manage their emotions (which is also how we help people cut back on drinking) through an end-to-end lifestyle management system.</p>\n<p>The Opportunity</p>\n<p>To take Reframe to the next level, we're looking for a full-time fully remote iOS and Full Stack Engineer who can help us rapidly build out new products &amp; features across different ecosystems and help us scale existing ones. You will be working directly with the founders &amp; the product team to build out an ambitious eco-system to provide personalized, engaging, and habit altering experiences at scale.</p>\n<p>Must-Have Qualifications</p>\n<ul>\n<li>3+ years professional experience in full-stack web development.</li>\n<li>Frontend: Strong React (or Next.js), modern TypeScript/JavaScript, CSS-in-JS or Tailwind, responsive &amp; semantic HTML.</li>\n<li>Backend: Proficiency with Node.js/Express (or similar), relational DBs (PostgreSQL/MySQL) plus hands-on with an ORM (Prisma, Sequelize, or TypeORM).</li>\n<li>Testing &amp; DevOps: Jest/Vitest, Cypress/Playwright, Docker, GitHub Actions (or similar), and cloud deployment on AWS/GCP/Azure.</li>\n<li>Data &amp; state management: REST and GraphQL API design, caching (Redis), and Web Sockets for real-time features.</li>\n<li>Soft skills: Clear written &amp; verbal communication, iterative mindset, and a track record of shipping consumer-facing products collaboratively.</li>\n</ul>\n<p>Technologies We Use</p>\n<ul>\n<li>AWS</li>\n<li>Postgres</li>\n<li>SQL</li>\n<li>DynamoDB Amplify</li>\n</ul>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "75835",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Atlanta, GA, US",
+          "published": "2025-04-29T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "140000",
+          "salary_min": "90000",
+          "states": [
+            {
+              "asciiname": "Georgia",
+              "code": "GA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4197000,
+              "name": "Georgia"
+            }
+          ],
+          "title": "Fullstack Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 8,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://www.careers-page.com/rxcloud/job/L58V8733",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/rxcloud/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_xcJqup5.png",
+            "name": "RxCloud",
+            "source_id": 28,
+            "twitter_handle": "therxcloud",
+            "website_url": "https://www.therxcloud.com/"
+          },
+          "cosine_dist": 0.3082113206508854,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Job Description:</strong></p>\n<p>We are looking for a skilled react.js developer to join our front-end development team. In this role, you will be responsible for developing and implementing user interface components using React.js concepts and workflows such as Redux, Flux, and Webpack. You will also be responsible for profiling and improving front-end performance and documenting our front-end codebase.</p>\n<p>To ensure success as a react.js developer, you should have in-depth knowledge of JavaScript and React concepts, excellent front-end coding skills, and a good understanding of progressive web applications. Ultimately, a top-class react.js developer should be able to design and build modern user interface components to enhance application performance.</p>\n<p><strong>React.js Developer Responsibilities:</strong></p>\n<ul>\n<li>Meeting with the development team to discuss user      interface ideas and applications.</li>\n<li>Reviewing application requirements and interface      designs.</li>\n<li>Identifying web-based user interactions.</li>\n<li>Developing and implementing highly responsive      user interface components using react concepts.</li>\n<li>Writing application interface codes using      JavaScript following react.js workflows.</li>\n<li>Troubleshooting interface software and debugging      application codes.</li>\n<li>Developing and implementing front-end      architecture to support user interface concepts.</li>\n<li>Monitoring and improving front-end performance.</li>\n<li>Documenting application changes and developing      updates.</li>\n</ul>\n<p><strong>React.js Developer Requirements:</strong></p>\n<ul>\n<li>Bachelors degree in computer science, information      technology, or a similar field.</li>\n<li>Previous experience working as a react.js      developer.</li>\n<li>In-depth knowledge of JavaScript, CSS, HTML, and      front-end languages.</li>\n<li>Knowledge of REACT tools including React.js,      Webpack, Enzyme, Redux, and Flux.</li>\n<li>Experience with user interface design.</li>\n<li>Knowledge of performance testing frameworks      including Mocha and Jest.</li>\n<li>Experience with browser-based debugging and      performance testing software.</li>\n<li>Excellent troubleshooting skills.</li>\n<li>Good project management skills.</li>\n</ul>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "1253755",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Remote, OR, United States",
+          "published": "2025-04-01T08:49:38Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Oregon",
+              "code": "OR",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5744337,
+              "name": "Oregon"
+            }
+          ],
+          "title": "React.js Developer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://spatial.zohorecruit.com/jobs/Careers/758428000000905001",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/spatial-systems/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_yfzCKOS.png",
+            "name": "Spatial",
+            "source_id": 44,
+            "twitter_handle": "Spatial_io",
+            "website_url": "https://www.spatial.io/"
+          },
+          "cosine_dist": 0.3636270379975107,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<span id=\"spandesc\">Spatial is looking for a skilled React UI Engineer to join our dynamic team. As a React UI Engineer, you will be responsible for designing, implementing, and optimizing our user interface to provide a seamless and efficient experience for our users.<br/><br/>## Responsibilities<br/><br/>- Develop and maintain responsive user interfaces using React.<br/>- Collaborate with designers and back-end developers to create a seamless user experience.<br/>- Optimize applications for maximum speed and scalability.<br/>- Write clean, maintainable, and well-documented code.<br/>- Conduct code reviews and provide constructive feedback.<br/>- Troubleshoot and debug applications to ensure optimal performance.<br/>- Stay up-to-date with the latest industry trends and technologies.<br/><br/></span><br/><span id=\"spanreq\"><h3>Requirements</h3>## Qualifications<br/><br/>- Proven experience as a React UI Engineer or similar role.<br/>- Proficiency in JavaScript, including DOM manipulation and the JavaScript object model.<br/>- Thorough understanding of React.js and its core principles.<br/>- Experience with popular React.js workflows (such as Flux or Redux).<br/>- Familiarity with RESTful APIs and modern front-end build pipelines and tools.<br/>- Strong problem-solving skills and attention to detail.<br/>- Excellent communication and teamwork skills.<br/>- BSc in Computer Science or relevant field (or equivalent work experience).<br/></span><br/><span id=\"spanben\"><h3>Benefits</h3><ul><li><span>Medical</span><br/></li><li><span>Dental</span><br/></li><li><span>Vision</span><br/></li><li><span>FSA</span><br/></li><li><span>401k</span><br/></li><li><span>Short-term Disability</span><br/></li><li><span>Long-term Disability</span><br/></li><li><span>Life &amp; ADD Insurance</span><br/></li><li><span>Commuter Benefits</span><br/></li><li>Wellness Benefits</li></ul><br/></span><br/>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "758428000000905001",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, San Francisco, or Remote, United States",
+          "published": "2025-03-27T12:20:18Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            },
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "React UI Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://datamaxis.breezy.hr/p/1f4a052f3a9b-ux-ui-with-node-full-stack-developer",
+          "cities": [
+            {
+              "asciiname": "Okemos",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5004359,
+              "latitude": "42.72226",
+              "longitude": "-84.42747",
+              "name": "Okemos",
+              "population": 21369,
+              "state": {
+                "asciiname": "Michigan",
+                "code": "MI",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5001836,
+                "name": "Michigan"
+              },
+              "timezone": "America/Detroit"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/datamaxis/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_XXkGmJA.png",
+            "name": "DATAMAXIS",
+            "source_id": 12,
+            "twitter_handle": null,
+            "website_url": "https://datamaxis.net/"
+          },
+          "cosine_dist": 0.3867358423714504,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We are looking for a Senior Application Developer. The ideal candidate should have at least 5 years of experience as a problem solver with excellent analytical reasoning and critical thinking skills. The candidate should also be a forward thinker with a solution-oriented mindset who can communicate thoughts and ideas clearly.</p><p><strong>Must have Skills:</strong></p>\n<p>\u2022\tStrong expertise in JavaScript / Angular / Typescript / Node development</p>\n<p>\u2022\tSolid understanding of UI/UX design principles, including knowledge of prototype design</p>\n<p>\u2022\tStrong knowledge of CSS, HTML, Bootstrap, and writing cross-browser compatible code</p>\n<p>Nice to have technical skills:</p>\n<p>\u2022\tGood knowledge of server-side programming languages, including Java</p>\n<p>\u2022\tFamiliarity with DBMS technology, including Oracle, MongoDB and caching mechanisms such as Memcache</p>\n<p>Experienced in CI/CD processes and DevOps methodologies</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "1f4a052f3a9b",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Okemos, MI-%LABEL POSITION TYPE REMOTE WITHIN ONE%",
+          "published": "2025-08-15T05:00:29Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Michigan",
+              "code": "MI",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5001836,
+              "name": "Michigan"
+            }
+          ],
+          "title": "UX/UI with Node Full stack Developer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            },
+            {
+              "id": "{{MASKED}}",
+              "name": "Contract"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.bright.cn/careers?department=rd__technical&position=B8E44#open_positions",
+          "cities": [],
+          "company": {
+            "github_url": "https://github.com/luminati-io",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bright-data/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/bright_data_logo.jpeg",
+            "name": "Bright Data",
+            "source_id": 50,
+            "twitter_handle": null,
+            "website_url": "https://brightdata.com/"
+          },
+          "cosine_dist": 0.39056822934339375,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>We're looking for experienced and exceptional <strong>full-stack JavaScript developers</strong>, with an expertise in Node.js. MongoDB, Express, Kubernetes, RabbitMQ, Cassandra, Snowflake (back-end), along with HTML, CSS, React (front-end).</p><p>In this role, you will take full ownership of product and feature development, using cutting-edge technologies, in a fast-paced and professional agile environment.\u00a0</p>\n<h3>Responsibilities</h3>\n<ul><li>End-to-end feature development, from conception to production.</li><li>Participate in system design and architecture planning, for optimal software performance.</li><li>Take on independent responsibilities, while contributing to the team's collective goals.</li><li>Actively learn, adapt and stay up-to-date with the evolving tech landscape, including best practices.</li></ul>\n<h3>Requirements</h3>\n<ul><li><strong>At least 3 years of hands-on experience in development / engineering, including 2+ years</strong> <strong>focused specifically on full-stack or back-end JavaScript development</strong>, along with expertise in HTML, CSS, and related frameworks as part of full-stack engineering.</li><li>In-depth understanding of network protocols and security, including TCP/IP, DNS, HTTP, HTTPS, CORS and WebSockets.</li><li>Proficient in system design and architecture to ensure product functionality, performance, scalability, and reliability.</li><li>Fast learner, able to work both independently and as a team player.</li><li><strong>Fluent in English and Chinese, with excellent communication skills.</strong></li></ul><p>*Fully remote position</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "B8.E44",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "REMOTE, US",
+          "published": "2025-04-29T11:16:47Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Experienced Full-Stack JavaScript Developer - US / Singapore",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.bright.cn/careers?department=rd__technical&position=B8E44#open_positions&ref=himalayas.app&source=himalayas.app",
+          "cities": [],
+          "company": {
+            "github_url": "https://github.com/luminati-io",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bright-data/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/bright_data_logo.jpeg",
+            "name": "Bright Data",
+            "source_id": 50,
+            "twitter_handle": null,
+            "website_url": "https://brightdata.com/"
+          },
+          "cosine_dist": 0.39056822934339375,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>We're looking for experienced and exceptional <strong>full-stack JavaScript developers</strong>, with an expertise in Node.js. MongoDB, Express, Kubernetes, RabbitMQ, Cassandra, Snowflake (back-end), along with HTML, CSS, React (front-end).</p><p>In this role, you will take full ownership of product and feature development, using cutting-edge technologies, in a fast-paced and professional agile environment.\u00a0</p>\n<h3>Responsibilities</h3>\n<ul><li>End-to-end feature development, from conception to production.</li><li>Participate in system design and architecture planning, for optimal software performance.</li><li>Take on independent responsibilities, while contributing to the team's collective goals.</li><li>Actively learn, adapt and stay up-to-date with the evolving tech landscape, including best practices.</li></ul>\n<h3>Requirements</h3>\n<ul><li><strong>At least 3 years of hands-on experience in development / engineering, including 2+ years</strong> <strong>focused specifically on full-stack or back-end JavaScript development</strong>, along with expertise in HTML, CSS, and related frameworks as part of full-stack engineering.</li><li>In-depth understanding of network protocols and security, including TCP/IP, DNS, HTTP, HTTPS, CORS and WebSockets.</li><li>Proficient in system design and architecture to ensure product functionality, performance, scalability, and reliability.</li><li>Fast learner, able to work both independently and as a team player.</li><li><strong>Fluent in English and Chinese, with excellent communication skills.</strong></li></ul><p>*Fully remote position</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "B8.E44",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "REMOTE, US",
+          "published": "2025-04-29T16:15:05Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Experienced Full-Stack JavaScript Developer - US / Singapore",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.bright.cn/careers?department=rd__technical&position=B8E44-6140B#open_positions",
+          "cities": [],
+          "company": {
+            "github_url": "https://github.com/luminati-io",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bright-data/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/bright_data_logo.jpeg",
+            "name": "Bright Data",
+            "source_id": 50,
+            "twitter_handle": null,
+            "website_url": "https://brightdata.com/"
+          },
+          "cosine_dist": 0.39056822934339375,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>We're looking for experienced and exceptional <strong>full-stack JavaScript developers</strong>, with an expertise in Node.js. MongoDB, Express, Kubernetes, RabbitMQ, Cassandra, Snowflake (back-end), along with HTML, CSS, React (front-end).</p><p>In this role, you will take full ownership of product and feature development, using cutting-edge technologies, in a fast-paced and professional agile environment.\u00a0</p>\n<h3>Responsibilities</h3>\n<ul><li>End-to-end feature development, from conception to production.</li><li>Participate in system design and architecture planning, for optimal software performance.</li><li>Take on independent responsibilities, while contributing to the team's collective goals.</li><li>Actively learn, adapt and stay up-to-date with the evolving tech landscape, including best practices.</li></ul>\n<h3>Requirements</h3>\n<ul><li><strong>At least 3 years of hands-on experience in development / engineering, including 2+ years</strong> <strong>focused specifically on full-stack or back-end JavaScript development</strong>, along with expertise in HTML, CSS, and related frameworks as part of full-stack engineering.</li><li>In-depth understanding of network protocols and security, including TCP/IP, DNS, HTTP, HTTPS, CORS and WebSockets.</li><li>Proficient in system design and architecture to ensure product functionality, performance, scalability, and reliability.</li><li>Fast learner, able to work both independently and as a team player.</li><li><strong>Fluent in English and Chinese, with excellent communication skills.</strong></li></ul><p>*Fully remote position</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "B8.E44",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "REMOTE, US",
+          "published": "2025-04-28T11:50:57Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Experienced Full-Stack JavaScript Developer - US / Singapore",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://brightdata.com/careers?department=rd__technical&position=B8E44#open_positions",
+          "cities": [],
+          "company": {
+            "github_url": "https://github.com/luminati-io",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bright-data/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/bright_data_logo.jpeg",
+            "name": "Bright Data",
+            "source_id": 50,
+            "twitter_handle": null,
+            "website_url": "https://brightdata.com/"
+          },
+          "cosine_dist": 0.39249092362313187,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>We're looking for exceptional and <strong>experienced full-stack JavaScript developers</strong>, with an expertise in Node.js. MongoDB, Express, Kubernetes, RabbitMQ, Cassandra, Snowflake (back-end), along with HTML, CSS, React (front-end).</p><p>In this role, you will take full ownership of product and feature development, using cutting-edge technologies, in a fast-paced and professional agile environment.\u00a0</p>\n<h3>Responsibilities</h3>\n<ul><li>End-to-end feature development, from conception to production.</li><li>Participate in system design and architecture planning, for optimal software performance.</li><li>Take on independent responsibilities, while contributing to the team's collective goals.</li><li>Actively learn, adapt and stay up-to-date with the evolving tech landscape, including best practices.</li></ul>\n<h3>Requirements</h3>\n<ul><li><strong>Proficiency in full-stack JavaScript development, with 5+ years of hands-on experience in back-end development</strong>, as stated on top, along with expertise in HTML, CSS, and related frameworks as part of full-stack engineering.</li><li>In-depth understanding of network protocols and security, including TCP/IP, DNS, HTTP, HTTPS, CORS and WebSockets.</li><li>Proficient in system design and architecture to ensure product functionality, performance, scalability, and reliability.</li><li>Fast learner, able to work both independently and as a team player.</li><li><strong>Fluent in English and Chinese, with excellent communication skills.</strong></li></ul><p>*Fully remote position</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "B8.E44",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "REMOTE, US",
+          "published": "2025-03-21T17:36:10Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Experienced Full-Stack JavaScript Developer - US / Singapore",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.lever.co/atmosera/d424a8ee-7895-479f-bd35-c61674c0eca3",
+          "cities": [
+            {
+              "asciiname": "Portland",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5746545,
+              "latitude": "45.52345",
+              "longitude": "-122.67621",
+              "name": "Portland",
+              "population": 652503,
+              "state": {
+                "asciiname": "Oregon",
+                "code": "OR",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5744337,
+                "name": "Oregon"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/atmosera/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_LQ3nMJF.png",
+            "name": "Atmosera",
+            "source_id": 6,
+            "twitter_handle": "Atmosera",
+            "website_url": "https://www.atmosera.com/"
+          },
+          "cosine_dist": 0.3953518549609417,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Atmosera empowers businesses to redefine what's possible with modern technology and human expertise. Our exceptional experience across Applications, Data &amp; AI, DevOps, Security, and the Microsoft Azure platform enables organizations to accelerate innovation, enhance security, and optimize operational agility. As a Microsoft Partner with nine specializations, GitHub AI Partner of the Year, a member of the GitHub Advisory Board, and a member of the prestigious Microsoft Intelligent Security Association (MISA), Atmosera expertly delivers cutting-edge, integrated solutions that deliver business value.\n<h3>Required Qualifications</h3>\n<ul>\n<li>3+ years using React + Typescript.</li><li>2+ years using AngularJS (&lt;2).</li><li>Strong knowledge on the use of State Management, Observables, Service Workers, Broadcast/Message Channels.</li><li>2+ years using .NET (Modern) to develop Web APIs.</li><li>2+ years debugging Enterprise-grade solutions.</li><li>2+ years using SignalR for Web Socket communication.</li><li>Strong communication skills.</li><li>Ability to work as part of a team or individually.</li><li>Must be able to estimate level of effort for tasks.</li></ul>\n<h3>Preferred Qualifications</h3>\n<ul>\n<li>1+ years working with a Message Bus based system such as RabbitMQ, MSMQ, etc.</li><li>1+ years using MS SQL, write queries and stored procedures.</li><li>Experience upgrading .NET Framework to .NET (8+).</li><li>Experience using ORM with .NET such as Entity Framework, etc.</li><li>Experience with the Dapr event-driven runtime.</li><li>Experience with Electron-based application development.</li><li>Experience with PL/SQL (Oracle).</li><li>Azure DevOps, CI/CD pipelines.</li><li>PowerShell scripting.</li><li>Docker and containerization.</li></ul><span>This is a contractor position in the United States with the ability to work from home but may require travel to a client site.</span><b>\u00a0</b><span>Atmosera is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. All employment is decided on the basis of qualifications, merit, and business need.</span>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "d424a8ee-7895-479f-bd35-c61674c0eca3",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Portland, OR",
+          "published": "2025-07-30T02:31:45Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Oregon",
+              "code": "OR",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5744337,
+              "name": "Oregon"
+            }
+          ],
+          "title": "Full Stack Engineer (React, AngularJS, .NET) (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            },
+            {
+              "id": "{{MASKED}}",
+              "name": "Contract"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.lever.co/atmosera/804a57ee-86a8-4f48-8590-5b0005e47062",
+          "cities": [
+            {
+              "asciiname": "Portland",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5746545,
+              "latitude": "45.52345",
+              "longitude": "-122.67621",
+              "name": "Portland",
+              "population": 652503,
+              "state": {
+                "asciiname": "Oregon",
+                "code": "OR",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5744337,
+                "name": "Oregon"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/atmosera/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_LQ3nMJF.png",
+            "name": "Atmosera",
+            "source_id": 6,
+            "twitter_handle": "Atmosera",
+            "website_url": "https://www.atmosera.com/"
+          },
+          "cosine_dist": 0.40083509990822663,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Atmosera empowers businesses to redefine what's possible with modern technology and human expertise. Our exceptional experience across Applications, Data &amp; AI, DevOps, Security, and the Microsoft Azure platform enables organizations to accelerate innovation, enhance security, and optimize operational agility. As a Microsoft Partner with nine specializations, GitHub AI Partner of the Year, a member of the GitHub Advisory Board, and a member of the prestigious Microsoft Intelligent Security Association (MISA), Atmosera expertly delivers cutting-edge, integrated solutions that deliver business value.\n<h3>Required Qualifications</h3>\n<ul>\n<li>5+ years using React + Typescript for front-end development.</li><li>Strong knowledge on the use of State Management, Observables, Service Workers, Broadcast/Message Channels.</li><li>5+ years using .NET (Modern) to develop Web APIs.</li><li>5+ years debugging Enterprise-grade solutions.</li><li>3+ years using MS SQL, write queries and stored procedures.</li><li>2+ years using SignalR for Web Socket communication.</li><li>2+ years working with a Message Bus based system such as RabbitMQ, MSMQ, etc.</li><li>Strong communication skills.</li><li>Ability to work as part of a team or individually.</li><li>Must be able to estimate level of effort for tasks.</li></ul>\n<h3>Preferred Qualifications</h3>\n<ul>\n<li>Experience upgrading .NET Framework to .NET (8+).</li><li>Experience using ORM with .NET such as Entity Framework, etc.</li><li>Experience with the Dapr event-driven runtime.</li><li>Experience with Electron-based application development.</li><li>Experience with PL/SQL (Oracle).</li><li>Azure DevOps, CI/CD pipelines.</li><li>PowerShell scripting.</li><li>Docker and containerization.</li></ul><span>This is a contractor position in the United States with the ability to work from home but may require travel to a client site.</span><b>\u00a0</b><span>Atmosera is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. All employment is decided on the basis of qualifications, merit, and business need.</span>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "804a57ee-86a8-4f48-8590-5b0005e47062",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Portland, OR",
+          "published": "2025-07-30T02:29:11Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Oregon",
+              "code": "OR",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5744337,
+              "name": "Oregon"
+            }
+          ],
+          "title": "Full Stack Engineer (React, .NET) (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            },
+            {
+              "id": "{{MASKED}}",
+              "name": "Contract"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/75835",
+          "cities": [
+            {
+              "asciiname": "Atlanta",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4180439,
+              "latitude": "33.74900",
+              "longitude": "-84.38798",
+              "name": "Atlanta",
+              "population": 463878,
+              "state": {
+                "asciiname": "Georgia",
+                "code": "GA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4197000,
+                "name": "Georgia"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/glucobit-inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_pBcIvCk.png",
+            "name": "Reframe",
+            "source_id": 52,
+            "twitter_handle": "wearereframe",
+            "website_url": "https://www.joinreframeapp.com/"
+          },
+          "cosine_dist": 0.4031154101359591,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>About Reframe</p>\n<p>Reframe is an app to help people cut back on drinking alcohol and discover the best version of themselves. We're currently the market leaders in the alcohol reduction space with over 150K paying customers &amp; growing fast (we 10X'ed in 12 months to over $13M in Annual Revenue). Our mission is to help people achieve what we call peak human condition (best version of themselves mentally, physically, emotionally) by helping people build great habits and manage their emotions (which is also how we help people cut back on drinking) through an end-to-end lifestyle management system.</p>\n<p>The Opportunity</p>\n<p>To take Reframe to the next level, we're looking for a full-time fully remote iOS and Full Stack Engineer who can help us rapidly build out new products &amp; features across different ecosystems and help us scale existing ones. You will be working directly with the founders &amp; the product team to build out an ambitious eco-system to provide personalized, engaging, and habit altering experiences at scale.</p>\n<p>Must-Have Qualifications</p>\n<ul>\n<li>3+ years professional experience in full-stack web development.</li>\n<li>Frontend: Strong React (or Next.js), modern TypeScript/JavaScript, CSS-in-JS or Tailwind, responsive &amp; semantic HTML.</li>\n<li>Backend: Proficiency with Node.js/Express (or similar), relational DBs (PostgreSQL/MySQL) plus hands-on with an ORM (Prisma, Sequelize, or TypeORM).</li>\n<li>Testing &amp; DevOps: Jest/Vitest, Cypress/Playwright, Docker, GitHub Actions (or similar), and cloud deployment on AWS/GCP/Azure.</li>\n<li>Data &amp; state management: REST and GraphQL API design, caching (Redis), and Web Sockets for real-time features.</li>\n<li>Soft skills: Clear written &amp; verbal communication, iterative mindset, and a track record of shipping consumer-facing products collaboratively.</li>\n</ul>\n<p>Technologies We Use</p>\n<ul>\n<li>AWS</li>\n<li>Postgres</li>\n<li>SQL</li>\n<li>DynamoDB Amplify</li>\n</ul>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "75835",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Atlanta, GA, US",
+          "published": "2025-04-29T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "140000",
+          "salary_min": "90000",
+          "states": [
+            {
+              "asciiname": "Georgia",
+              "code": "GA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4197000,
+              "name": "Georgia"
+            }
+          ],
+          "title": "Fullstack Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 5,
+  "has_assertions": true,
+  "filters_tested": [
+    "company_type_id",
+    "country_code",
+    "exclude_expired",
+    "experience_level",
+    "has_remote",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "quality_score": 2,
+  "reasoning": "The results include some relevant job postings for React developers, but they do not meet the specific funding stage criteria of Series A or later, indicating a major filter misclassification. Additionally, there are multiple duplicate job postings, which detracts from the overall quality of the results.",
+  "character_count": 125,
+  "processed_at": "2025-08-20T21:40:09.632220"
+}

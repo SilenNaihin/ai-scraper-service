@@ -1,0 +1,63 @@
+{
+  "collection_name": "ny_venture_e2e",
+  "user_input": "Create a list of job for Venture Capital Associates. The job should be listed in either new york or San francisco.\n",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "030_post_tasks__run_wait_result__define_enrichments.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/define-enrichments/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 6,
+  "has_assertions": true,
+  "filters_tested": [],
+  "enrichments_tested": [],
+  "character_count": 115,
+  "quality_score": null,
+  "reasoning": "No data output found to evaluate",
+  "error": "No data results in test flow",
+  "processed_at": "2025-08-20T21:40:23.735318"
+}

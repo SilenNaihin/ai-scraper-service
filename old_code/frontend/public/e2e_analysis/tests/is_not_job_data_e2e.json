@@ -1,0 +1,31 @@
+{
+  "collection_name": "is_not_job_data_e2e",
+  "user_input": "I want you to create a list of design and product leaders at leading AI startups and companies.",
+  "test_flow": [
+    {
+      "file": "015_post_tasks__route_request.json",
+      "method": "POST",
+      "url": "/tasks/route-request/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 2,
+  "has_assertions": true,
+  "filters_tested": [],
+  "enrichments_tested": [],
+  "character_count": 95,
+  "quality_score": null,
+  "reasoning": "No data output found to evaluate",
+  "error": "No data results in test flow",
+  "processed_at": "2025-08-20T21:40:04.769924"
+}

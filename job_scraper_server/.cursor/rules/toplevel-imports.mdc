@@ -1,0 +1,9 @@
+---
+globs: src/**/*.py
+alwaysApply: false
+---
+
+# Toplevel imports
+
+All Python imports must happen at the top of the file. Do not put imports inline
+inside functions, classes, or anything else. Only import at the top of the file.

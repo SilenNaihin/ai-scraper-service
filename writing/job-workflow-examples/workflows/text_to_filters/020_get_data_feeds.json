@@ -1,0 +1,12 @@
+{
+  "assertions": [
+    {
+      "name": "status_code_check",
+      "operator": "eq",
+      "selector": "{{status_code}}",
+      "value": 200
+    }
+  ],
+  "method": "GET",
+  "url": "/data-feeds/{{step_010.json_output.id}}/"
+}

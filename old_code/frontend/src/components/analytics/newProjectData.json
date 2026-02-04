@@ -1,0 +1,103 @@
+{
+  "uptime": {
+    "percentage": 100,
+    "period": "last 7 days",
+    "totalDowntime": "0m",
+    "incidents": [],
+    "startDate": "2024-01-15T00:00:00Z",
+    "status": "healthy"
+  },
+  "tokens": {
+    "totalUsed": 1247,
+    "totalCost": 0.12,
+    "period": "last 7 days",
+    "byModel": {
+      "gpt-4o": {
+        "tokens": 892,
+        "cost": 0.09,
+        "requests": 12
+      },
+      "claude-4-sonnet": {
+        "tokens": 355,
+        "cost": 0.03,
+        "requests": 5
+      }
+    },
+    "trend": "up",
+    "percentageChange": "+100%"
+  },
+  "errors": {
+    "total": 3,
+    "period": "last 7 days",
+    "byType": {
+      "validation_error": 2,
+      "timeout": 1,
+      "auth_error": 0,
+      "rate_limit": 0
+    },
+    "recent": [
+      {
+        "timestamp": "2024-01-14T15:30:00Z",
+        "type": "validation_error",
+        "message": "Invalid email format in lead data",
+        "resolved": true
+      },
+      {
+        "timestamp": "2024-01-13T09:15:00Z",
+        "type": "timeout",
+        "message": "Data fetch timeout after 30s",
+        "resolved": true
+      }
+    ],
+    "errorRate": 2.1
+  },
+  "load": {
+    "avgResponseTime": 245,
+    "peakResponseTime": 890,
+    "period": "last 7 days",
+    "requests": {
+      "total": 143,
+      "successful": 140,
+      "failed": 3,
+      "avgPerDay": 20.4
+    },
+    "performance": {
+      "status": "good",
+      "cpuUsage": 12,
+      "memoryUsage": 18,
+      "diskUsage": 3
+    }
+  },
+  "cardinality": {
+    "alerts": [
+      {
+        "id": "card_001",
+        "type": "info",
+        "title": "Welcome Setup",
+        "message": "Consider adding more data sources to improve analysis quality",
+        "priority": "low",
+        "timestamp": "2024-01-15T10:00:00Z",
+        "actionable": true,
+        "action": "Add integrations"
+      }
+    ],
+    "dataQuality": {
+      "score": 85,
+      "issues": [
+        {
+          "field": "company_size",
+          "issue": "Missing in 15% of records",
+          "impact": "low"
+        }
+      ]
+    },
+    "recommendations": [
+      {
+        "type": "data_enrichment",
+        "title": "Enrich company data",
+        "description": "Add company size and industry data to improve filtering accuracy",
+        "priority": "medium"
+      }
+    ]
+  }
+}

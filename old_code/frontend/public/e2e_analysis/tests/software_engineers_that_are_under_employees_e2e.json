@@ -1,0 +1,2214 @@
+{
+  "collection_name": "software_engineers_that_are_under_employees_e2e",
+  "user_input": "Find me companies hiring software engineers in SF that are under 50 employees in size with competitive salaries and equity packages.",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 7
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://apply.workable.com/j/D28EA700A2/apply",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/weekdayworks",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_IUXogFY.png",
+            "name": "Weekday",
+            "source_id": 4,
+            "twitter_handle": "weekdayworks",
+            "website_url": "https://www.weekday.works"
+          },
+          "cosine_dist": 0.40274617807652513,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>This role is for one of the Weekday's clients</strong></p><p><strong>Salary range:\u00a0</strong>$150K - $190K\u00a0/\u00a02.00% - 3.00%<strong><br/>Experience: 3+\u00a0</strong>YoE<br/><br/>We are seeking a highly skilled <strong>Founding Software Engineer (Full-Stack)</strong> to join our team in San Francisco, CA. This role focuses on solving the challenge of automating all the time-consuming tasks developers face outside their code editor \u2014 from deployments to performance, incidents, and bug resolution \u2014 using agentic workflows and AI.</p><p>You will work directly with two experienced co-founders: one who has led engineering efforts at scale for internal developer platforms used by thousands of engineers, and another who has successfully founded, scaled, and sold a developer-focused startup.</p><p><strong>Requirements</strong></p><h3><strong>Key Responsibilities</strong></h3><ul> <li> <strong>Event-Driven Backend Development:</strong> Architect a Node.js / Next.js / TypeScript and Supabase stack. Design schemas, event flows, and ingest dev tools webhooks to power a real-time personalized engineering portal. </li> <li> <strong>LLM Agentic Workflows:</strong> Build a system of AI agents, incorporating MCP, tool usage, memory, retry logic, context updates, and feedback loops. </li> <li> <strong>Agent Experience (AX):</strong> Design intuitive human-agent interaction interfaces, collaborating closely with engineers to refine productivity-focused digital co-pilots. </li> <li> <strong>System Design &amp; Technical Strategy:</strong> Partner with leadership to define scalable technical paths, balancing rapid delivery with integration flexibility for diverse developer tools and open-source community support. </li> </ul><p></p><h3><strong>Ideal Candidate Profile</strong></h3><ul> <li> <strong>Full-stack 0-to-1 builder</strong> with production deployment experience, particularly in rapidly shipping Next.js applications and event-driven, serverless architectures. </li> <li> Strong interest in <strong>agentic product experiences</strong> and the impact of AI on developer productivity. </li> <li> Prior experience as a <strong>founder or founding engineer</strong> who has built products from scratch that gained real users or paying customers. </li> <li> Problem-solver who thrives on tackling hard challenges with grit and persistence. </li> <li> Comfortable navigating ambiguity, prioritizing effectively, and adapting to changing circumstances. </li> <li> Excellent communication skills with a high degree of candor and openness. </li> <li> Deep commitment to supporting engineers in overcoming operational inefficiencies. </li> </ul><p></p><h3><strong>This Role is Not a Fit If You</strong></h3><ul> <li> Are not based in the Bay Area (team will be co-located in San Francisco). </li> <li> Are unwilling to work six days a week (Sundays off). </li> <li> Are not excited about leveraging modern code-generation tools (e.g., Cursor, Windsurf, Claude Code). </li> <li> Are uncomfortable with frequent deletion/refactoring of large portions of code. </li> <li> Prefer rigid structures over dynamic, fast-changing environments. </li> <li> Avoid direct and honest feedback exchanges. </li> </ul><p></p><h3><strong>The Opportunity</strong></h3><ul> <li> Work alongside <strong>two seasoned co-founders</strong> \u2014 one with deep experience scaling developer platforms, and another with proven success building and exiting a dev tools startup. </li> <li> Gain <strong>end-to-end startup exposure</strong>, from customer support and user interviews to events and core development. </li> <li> Become <strong>the first engineering hire</strong> at a company aiming to define the next category-leading developer platform used and paid for by leading tech companies.</li> </ul>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "D28EA700A2",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-08-08T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "190000",
+          "salary_min": "150000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Founding Software Engineer (Full-Stack)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/69071",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/aviator-co",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/aviator-co/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_lcGMcja.png",
+            "name": "Aviator",
+            "source_id": 52,
+            "twitter_handle": "Aviator_co_",
+            "website_url": "https://www.aviator.co/"
+          },
+          "cosine_dist": 0.4072622603005269,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>Skills:</b> Python, TypeScript\n<h2>About us</h2>\n<p>One of the largest trends that has happened in the last few decades is how people work. Although in software world remote work has been done for several years, never has the tooling been built from ground up for software engineers. We are building the engineering productivity <em>supertools</em> for the new world.</p>\n<p>We as strongly believe that we can provide developers with super powers to build faster and better by solving the challenges that they face everyday.</p>\n<p>We are an early stage YC-backed startup building developer tools for high growth companies. We are a team of ex-Googlers with background building engineering teams at several fast-growing silicon valley startups.</p>\n<p>Our customers include high growth companies such as Doordash, Square, Benchling, Figma.</p>\n<h2>About the role</h2>\n<p>We are looking for an early fullstack engineer to join our nimble team to build the initial product alongside the founders. This person will be an extension to us, the founders, and have the same voice on the table. We think of early engineers as having the ethos of being a founder themselves.</p>\n<p>An ideal candidate has a unique mix of software expertise, system designs and have proficiency in HCI.</p>\n<h2>What you will do</h2>\n<ul>\n<li>Work closely with the users to understand their development needs and use cases to guide our roadmap. Ensure customer needs are supported by broader engineering team through effective prioritization.</li>\n<li>Build prototypes all the way to final products. Solve complex issues for our users.</li>\n<li>Collaborate with our founders to gather requirements through detailed technical discussions and brainstorming sessions.</li>\n<li>Explore new product development areas driven by strategic understanding of users landscape.</li>\n<li>Take ownership and drive initiatives for segments within the product.</li>\n</ul>\n<h2>We\u2019re looking for someone who has:</h2>\n<ul>\n<li>Shipped full-stack products before - whether it was in your day job or projects outside of work.</li>\n<li>Experience working in low-structure environment, comfortable working with unknowns.</li>\n<li>Passion for building engineering tools, excited about solving problems for engineers.</li>\n<li>Strong communication skills.</li>\n<li>Previous experience building internal engineering tools a plus.</li>\n</ul>\n<h2>Why you should join us</h2>\n<ul>\n<li>Have an impact from day 1. You will be working very closely with the founders everyday.</li>\n<li>Solve your own problems, as a software engineer, you get to solve problems that you face everyday</li>\n<li>Own the product - drive the product vision, participate in building the early team and work closely with the users.</li>\n</ul>\n<h2>Benefits</h2>\n<ul>\n<li>Health/Dental/Vision</li>\n<li>Unlimited vacation policy</li>\n<li>Transparency - we overshare all investor and company updates with everyone</li>\n</ul><h4>Interview Process</h4><p>We are specifically looking for engineers who can see inefficiencies in today\u2019s developer workflows and want to improve developer experience for everyone. These engineers are self-motivated and opinionated about developer experience. We believe in the ethos of \"Strong opinions loosely held\".</p>\n<p>Our interview process is designed to find these kinds of engineers. Moreover, we try to ask questions that are relevant to the types of products we build. Below is what to expect in our interview process.</p>\n<h3>Intro call with founder</h3>\n<p>Get to know the product, vision and see if this will be a good fit</p>\n<h3>Technical interviews</h3>\n<p>We love to do all technical interviews in a similar fashion. Depending on your timeline and our teams availability, these may be scheduled back to back or spaced out. You should expect a total of 3-4 technical interviews with a mix of programming + system design questions. Each interview is 1 hour long, with 45mins for technical question and 15 mins for Q&amp;A.</p>\n<p>All interviews involve you doing a screenshare of your IDE. We would recommend using your preferred IDE and your preferred programming language. You may also use Google search if you want to look for a specific reference. The goal here is to see how would you solve such problems in a typical workday. </p>\n<h3>References</h3>\n<p>We strongly weigh on references and would ask for 2 references during or after the interviews. Please provide references of the folks you have directly worked with before - your former teammates, manager, etc.</p>\n<h3>Timeline</h3>\n<p>We typically work with your timeline, we have even extended offers to the right candidates in a couple of days.</p>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "69071",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-05-26T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "160000",
+          "salary_min": "120000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software engineer, Fullstack",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/bunkerhillhealth/a226b85b-a8ce-4f5d-ab54-12a27e36c3ea",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bunkerhill-health/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_9suLkus.png",
+            "name": "Bunkerhill Health",
+            "source_id": 13,
+            "twitter_handle": "joinbunkerhill",
+            "website_url": "https://www.bunkerhillhealth.com/"
+          },
+          "cosine_dist": 0.407720520110022,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>About the role</h2><p>We are seeking a talented and enthusiastic Backend Software Engineering generalist to join our team. As a Backend Software Engineer, you will work closely with our team to develop, test, and maintain software solutions that meet our clients' needs, and play a pivotal role in ensuring seamless integration and deployment of our cutting-edge solutions for our clients.</p><p></p><h1><strong>Responsibilities:</strong></h1><ul><li><p>Collaborate with team members to understand project requirements and translate them into technical specifications. </p></li><li><p>Develop high-quality, maintainable code following best practices and coding standards. </p></li><li><p>Participate in code reviews to ensure code quality and share knowledge with team members. </p></li><li><p>Assist in troubleshooting, debugging, and resolving software issues. </p></li><li><p>Stay updated on emerging technologies and contribute ideas to improve our software development processes.</p></li></ul><h1><strong>Requirements:</strong></h1><ul><li><p>2+ years of full-time experience in software engineering in a dynamic, fast-paced environment. </p></li><li><p>Bachelor's or post graduate degree in Computer Science, Software Engineering, or a related field. </p></li><li><p>Ability to learn new programming languages and frameworks quickly. </p></li><li><p>Familiarity with software infrastructure (k8s, helm, kustomize, terraform AWS/GCP cloud primitives) is a plus. </p></li><li><p>Proficiency in a backend language (Python, Rust, GoLang, Java). </p></li><li><p>Familiarity with common python frameworks (Django, celery) is a plus. </p></li><li><p>Familiarity with version control systems (e.g., Git). </p></li><li><p>Excellent problem-solving and analytical skills. </p></li><li><p>Good communication and teamwork abilities.</p></li></ul><h2>Benefits</h2><ul><li><p>Depending on your work location, the target annual salary for this position can range as detailed below. Full time offers from Bunkerhill Health also include + equity + benefits (including medical, dental, vision, commuter and 401(k)). </p><ul><li><p>Pay Range: $140,000\u2014$240,000 USD </p></li></ul></li><li><p>Hybrid work schedule (3 days in office) </p></li><li><p>Professional development opportunities</p></li></ul><p></p><p></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "a226b85b-a8ce-4f5d-ab54-12a27e36c3ea",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "SF Office",
+          "published": "2025-07-29T06:22:10Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "240000",
+          "salary_min": "140000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer - Backend",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/59772",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/aviator-co",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/aviator-co/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_lcGMcja.png",
+            "name": "Aviator",
+            "source_id": 52,
+            "twitter_handle": "Aviator_co_",
+            "website_url": "https://www.aviator.co/"
+          },
+          "cosine_dist": 0.4108274065191657,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>Skills:</b> Python, TypeScript\n<h2>About us</h2>\n<p>One of the largest trends that has happened in the last few decades is how people work. Although in software world remote work has been done for several years, never has the tooling been built from ground up for software engineers. We are building the engineering productivity <em>supertools</em> for the new world.</p>\n<p>We as strongly believe that we can provide developers with super powers to build faster and better by solving the challenges that they face everyday.</p>\n<p>We are an early stage YC-backed startup building developer tools for high growth companies. We are a team of ex-Googlers with background building engineering teams at several fast-growing silicon valley startups.</p>\n<p>Our customers include high growth companies such as Doordash, Square, Benchling, Figma.</p>\n<h2>About the role</h2>\n<p>We are looking for recent grad engineer to join our nimble team to build the initial product alongside the founders. This person will be an extension to us, the founders, and have the same voice on the table. We think of early engineers as having the ethos of being a founder themselves.</p>\n<p>An ideal candidate has a unique mix of software knowledge, system designs and have proficiency in HCI.</p>\n<h2>What you will do</h2>\n<ul>\n<li>Work closely with the users to understand their development needs and use cases to guide our roadmap. Ensure customer needs are supported by broader engineering team through effective prioritization.</li>\n<li>Build prototypes all the way to final products. Solve complex issues for our users.</li>\n<li>Collaborate with our founders to gather requirements through detailed technical discussions and brainstorming sessions.</li>\n<li>Explore new product development areas driven by strategic understanding of users landscape.</li>\n<li>Take ownership and drive initiatives for segments within the product.</li>\n</ul>\n<h2>We\u2019re looking for someone who has:</h2>\n<ul>\n<li>Shipped full-stack products before - whether it was in your prior internship or projects outside of work.</li>\n<li>Experience working in low-structure environment, comfortable working with unknowns.</li>\n<li>Passion for building engineering tools, excited about solving problems for engineers.</li>\n<li>Strong communication skills.</li>\n<li>Previous experience building internal engineering tools a plus.</li>\n</ul>\n<h2>Why you should join us</h2>\n<ul>\n<li>Have an impact from day 1. You will be working very closely with the founders everyday.</li>\n<li>Solve your own problems, as a software engineer, you get to solve problems that you face everyday</li>\n<li>Own the product - drive the product vision, participate in building the early team and work closely with the users.</li>\n</ul>\n<h2>Benefits</h2>\n<ul>\n<li>Health/Dental/Vision</li>\n<li>Unlimited vacation policy</li>\n<li>Transparency - we overshare all investor and company updates with everyone</li>\n</ul><h4>Interview Process</h4><p>We are specifically looking for engineers who can see inefficiencies in today\u2019s developer workflows and want to improve developer experience for everyone. These engineers are self-motivated and opinionated about developer experience. We believe in the ethos of \"Strong opinions loosely held\".</p>\n<p>Our interview process is designed to find these kinds of engineers. Moreover, we try to ask questions that are relevant to the types of products we build. Below is what to expect in our interview process.</p>\n<h3>Intro call with founder</h3>\n<p>Get to know the product, vision and see if this will be a good fit</p>\n<h3>Technical interviews</h3>\n<p>We love to do all technical interviews in a similar fashion. Depending on your timeline and our teams availability, these may be scheduled back to back or spaced out. You should expect a total of 3-4 technical interviews with a mix of programming + system design questions. Each interview is 1 hour long, with 45mins for technical question and 15 mins for Q&amp;A.</p>\n<p>All interviews involve you doing a screenshare of your IDE. We would recommend using your preferred IDE and your preferred programming language. You may also use Google search if you want to look for a specific reference. The goal here is to see how would you solve such problems in a typical workday. </p>\n<h3>References</h3>\n<p>We strongly weigh on references and would ask for 2 references during or after the interviews. Please provide references of the folks you have directly worked with before - your former teammates, manager, etc.</p>\n<h3>Timeline</h3>\n<p>We typically work with your timeline, we have even extended offers to the right candidates in a couple of days.</p>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "59772",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-05-26T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "120000",
+          "salary_min": "100000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software engineer, Recent grad",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/vooma/19e806f0-fca9-4e71-98aa-21d1b9751c37",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/vooma-inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_4kQ5rqa.png",
+            "name": "Vooma",
+            "source_id": 13,
+            "twitter_handle": null,
+            "website_url": "https://www.vooma.com/"
+          },
+          "cosine_dist": 0.4140234079373323,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3><strong>About the role</strong></h3><p>Your role, should you choose to join us, will be a <strong>Software Engineer</strong> in our founding team.</p><p>You\u2019re the right person for this role if you\u2019re excited to build not just a stunning product, but help shape the company\u2019s trajectory from the earliest days.</p><p>You\u2019re a good fit if you\u2019re the type of person that is known by your peers to move mountains and make progress, no matter the circumstances. The ambiguity of early stage company building is thrilling to you, and you\u2019re excited by the challenge of breathing life into things that didn\u2019t exist before.</p><p><strong>Your responsibilities will include:</strong></p><ul><li><p>Designing and implementing automation technology, along with the data and processing infrastructure to scale with our customers</p></li><li><p>Working with customers across logistics to understand their needs, and design the tools that enable the workflows of the future</p></li><li><p>Working closely with the founders to design, hire, and build the company from seed to success</p></li></ul><p><strong>You likely have:</strong></p><ul><li><p>Experience and / or appetite for working at a startup</p></li><li><p>Built and scaled a web-based product</p></li><li><p>Implemented and maintained technology stacks through stages of growth</p></li><li><p>Expertise in cloud infrastructure platforms like AWS, Azure, GCP</p></li><li><p>Eagerness to wear multiple hats, lead new initiatives, learn new technologies, and get it done; whatever it is</p></li></ul><h3><strong>Compensation</strong></h3><ul><li><p>The rare opportunity to join a formidable team to build an enduring company, in person, as a first 10 employee</p></li><li><p>Competitive compensation</p></li><li><p>Significant equity upside</p></li><li><p>Medical / dental / vision</p></li></ul><p>This role is based in person in San Francisco, CA (not remote).</p>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "19e806f0-fca9-4e71-98aa-21d1b9751c37",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco Office",
+          "published": "2025-02-21T13:56:08Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/F39F136047/apply",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/weekdayworks",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_IUXogFY.png",
+            "name": "Weekday",
+            "source_id": 4,
+            "twitter_handle": "weekdayworks",
+            "website_url": "https://www.weekday.works"
+          },
+          "cosine_dist": 0.4157523491721089,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>This role is for one of the Weekday's clients<br/><br/>Job Type:\u00a0</strong>Full-time</p><p><strong>Experience:\u00a0</strong>Any (new grads ok)</p><p><strong>Salary: $150K - $250K</strong></p><p><strong>Requirements</strong></p><p><strong>Who are we?</strong><br/> We\u2019re a team of builders who:</p><ul> <li> Love solving complex engineering challenges </li> <li> Learn quickly and adapt to deliver impactful results </li> <li> Work with intensity, urgency, and focus </li> <li> Take pride in shipping with speed and quality </li> </ul><p><strong>What technologies will you work with?</strong><br/> You should bring strong experience in:</p><ul> <li> <strong>JavaScript</strong> (TypeScript, React, Node.js, Next.js) </li> <li> <strong>Python</strong> (FastAPI, concurrency) </li> <li> <strong>Cloud / DevOps</strong> (Azure, Kubernetes, Docker) </li> <li> <strong>System Architecture</strong> </li> </ul><p>We\u2019d also value experience with:</p><ul> <li> Strong frontend/UI design skills (Figma) </li> <li> Machine Learning/Deep Learning (open-source tools, inference at scale) </li> </ul><p><strong>What will you work on?</strong><br/> We operate at the intersection of consumer and enterprise software, building platforms that serve candidates through interview experiences as well as employers through data aggregation and analytics. As a hands-on engineer, you\u2019ll have the opportunity to build both <strong>consumer-facing</strong> and <strong>enterprise-grade</strong> products with direct, large-scale impact.</p><p>Potential challenges you\u2019ll work on include:</p><p><em>Consumer Software:</em></p><ul> <li> Optimizing systems to reduce average response latency to ~200ms </li> <li> Fine-tuning ML models to minimize hallucination and maximize accuracy </li> <li> Scaling architecture to support thousands of concurrent users </li> </ul><p><em>Enterprise Software:</em></p><ul> <li> Seamlessly integrating with client hiring systems </li> <li> Designing and delivering fast, intuitive data visualization solutions </li> <li> Building and shipping new features to meet evolving customer needs </li> </ul><p><strong>What\u2019s in it for you?</strong></p><ul> <li> Own the opportunity to help build the next billion-dollar company </li> <li> Collaborate closely with a high-performing, tight-knit team </li> <li> Launch products that shape and improve people\u2019s careers </li> <li> Work directly with the founding team in San Francisco </li> <li> Competitive salary and equity package </li> <li> Comprehensive benefits: health insurance, unlimited PTO, and memorable team events </li> </ul>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "F39F136047",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-08-20T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "150000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Full Stack Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/xai/jobs/4799964007",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            },
+            {
+              "asciiname": "Palo Alto",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5380748,
+              "latitude": "37.44188",
+              "longitude": "-122.14302",
+              "name": "Palo Alto",
+              "population": 66853,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://linkedin.com/company/xai/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/xai_logo.jpeg",
+            "name": "xAI",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://x.ai/"
+          },
+          "cosine_dist": 0.41662391595716564,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3><span>About xAI</span></h3>\n<p><span>xAI\u2019s mission is to create AI systems that can accurately understand the universe and aid humanity in its pursuit of knowledge. </span><span>Our team is small, highly motivated, and focused on engineering excellence. This organization is for individuals who appreciate challenging themselves and thrive on curiosity. </span><span>We operate with a flat organizational structure. All employees are expected to be hands-on and to contribute directly to the company\u2019s mission. Leadership is given to those who show initiative and consistently deliver excellence. Work ethic and strong prioritization skills are important. </span><span>All engineers and researchers are expected to have strong communication skills. They should be able to concisely and accurately share knowledge with their teammates.</span></p><p><strong>About the Role</strong></p>\n<p>We are seeking talented engineers to join our team in developing cutting-edge continuous integration and delivery infrastructure for the X platform. Ideal candidates will have experience building complex systems or possess hands-on expertise with large monorepos and distributed build systems.</p>\n<p><strong>What You\u2019ll Do</strong></p>\n<ul>\n<li>Optimize Bazel build speed vertically and horizontally</li>\n<li>Optimize internal language compilers\u00a0</li>\n<li>Scale out CI for increasing engineering demands\u00a0</li>\n<li>Write custom IDE plugins</li>\n<li>Rewrite and modernize services and technologies\u00a0</li>\n</ul>\n<p><strong>Who You Are</strong></p>\n<ul>\n<li>3+ years of industry experience working on complex engineering problems.</li>\n<li>Experienced in designing scalable, reliable systems for internal use.</li>\n<li>Experienced in Bazel<br/><br/></li>\n</ul>\n<p><strong>Interview Process</strong></p>\n<p>After submitting your application, the team reviews your CV and statement of exceptional work. If your application passes this stage, you will be invited to a 15-minute phone screening with a member of the team. If you clear that interview, you will enter the main process, which consists of four steps:</p>\n<ol>\n<li>Coding assessment in a language of your choice.</li>\n<li>Coding assessment in a language of your choice.</li>\n<li>Project deep-dive: Present your past exceptional work to a small audience.</li>\n<li>Meet &amp; Greet with the wider team.<br/><br/></li>\n</ol>\n<p>Our goal is to finish the main process within one week. There will be at least one in-person interview.<br/><br/></p>\n<p><strong>Location</strong></p>\n<p>The role is based in Palo Alto. Candidates are expected to be located near the Bay Area or open to relocation.</p>\n<p><strong>Benefits</strong></p>\n<p>Base salary is just one part of our total rewards package at xAI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>\n<p><strong>Annual Salary Range</strong></p>\n<p>$180,000 - $440,000 USD</p><p><em>xAI is an equal opportunity employer.</em></p>\n<p><a href=\"https://drive.google.com/file/d/1FSvHtuPdDFCaIXqF_zzgez7x5WP3dC8g/view?usp=sharing\">California Consumer Privacy Act (CCPA) Notice</a></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4799964007",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco & Palo Alto, CA",
+          "published": "2025-07-25T17:39:52Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "440000",
+          "salary_min": "180000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer - Developer Experience",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/78100",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/aviator-co",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/aviator-co/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_lcGMcja.png",
+            "name": "Aviator",
+            "source_id": 52,
+            "twitter_handle": "Aviator_co_",
+            "website_url": "https://www.aviator.co/"
+          },
+          "cosine_dist": 0.42032112015929035,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>Skills:</b> Go, Python, TypeScript\n<h2>About us</h2>\n<p>One of the largest trends that has happened in the last few decades is how people work. Although in software world remote work has been done for several years, never has the tooling been built from ground up for software engineers. We are building the engineering productivity <em>supertools</em> for the new world.</p>\n<p>We as strongly believe that we can provide developers with super powers to build faster and better by solving the challenges that they face everyday.</p>\n<p>We are an early stage YC-backed startup building developer tools for high growth companies. We are a team of ex-Googlers with background building engineering teams at several fast-growing silicon valley startups.</p>\n<p>Our customers include high growth companies such as Slack, Square, Benchling, Figma.</p>\n<h2>About the role</h2>\n<p>We are looking for early engineers to join our nimble team to build the initial product alongside the founders. This person will be an extension to us, the founders, and have the same voice on the table. We think of early engineers as having the ethos of being a founder themselves.</p>\n<p>An ideal candidate has a unique mix of software expertise, domain knowledge, and execution driven mindset.</p>\n<h2>What you will do</h2>\n<ul>\n<li>Work closely with the users to understand their development needs and use cases to guide our roadmap. Ensure customer needs are supported by broader engineering team through effective prioritization.</li>\n<li>Build prototypes all the way to final products. Solve complex issues for our users.</li>\n<li>Collaborate with our founders to gather requirements through detailed technical discussions and brainstorming sessions.</li>\n<li>Explore new product development areas driven by strategic understanding of users landscape.</li>\n<li>Take ownership and drive initiatives for segments within the product.</li>\n</ul>\n<h2>We\u2019re looking for someone who has:</h2>\n<ul>\n<li>Shipped full-stack products before - whether it was in your day job or projects outside of work.</li>\n<li>Experience working in low-structure environment, comfortable working with unknowns.</li>\n<li>Passion for building engineering tools, excited about solving problems for engineers.</li>\n<li>Strong communication skills.</li>\n<li>Previous experience building internal engineering tools a plus.</li>\n<li>5+ years of professional experience</li>\n</ul>\n<h2>Why you should join us</h2>\n<ul>\n<li>Have an impact from day 1. You will be working very closely with the founders everyday.</li>\n<li>Solve your own problems, as a software engineer, you get to solve problems that you face everyday</li>\n<li>Own the product - drive the product vision, participate in building the early team and work closely with the users.</li>\n</ul>\n<h2>Benefits</h2>\n<ul>\n<li>Health/Dental/Vision</li>\n<li>Unlimited vacation policy</li>\n<li>Transparency - we overshare all investor and company updates with everyone</li>\n</ul><h4>Interview Process</h4><p>We are specifically looking for engineers who can see inefficiencies in today\u2019s developer workflows and want to improve developer experience for everyone. These engineers are self-motivated and opinionated about developer experience. We believe in the ethos of \"Strong opinions loosely held\".</p>\n<p>Our interview process is designed to find these kinds of engineers. Moreover, we try to ask questions that are relevant to the types of products we build. Below is what to expect in our interview process.</p>\n<h3>Intro call with founder</h3>\n<p>Get to know the product, vision and see if this will be a good fit</p>\n<h3>Technical interviews</h3>\n<p>We love to do all technical interviews in a similar fashion. Depending on your timeline and our teams availability, these may be scheduled back to back or spaced out. You should expect a total of 3-4 technical interviews with a mix of programming + system design questions. Each interview is 1 hour long, with 45mins for technical question and 15 mins for Q&amp;A.</p>\n<p>All interviews involve you doing a screenshare of your IDE. We would recommend using your preferred IDE and your preferred programming language. You may also use Google search if you want to look for a specific reference. The goal here is to see how would you solve such problems in a typical workday.</p>\n<h3>References</h3>\n<p>We strongly weigh on references and would ask for 2 references during or after the interviews. Please provide references of the folks you have directly worked with before - your former teammates, manager, etc.</p>\n<h3>Timeline</h3>\n<p>We typically work with your timeline, we have even extended offers to the right candidates in a couple of days.</p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "78100",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-06-30T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "200000",
+          "salary_min": "160000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Senior Software engineer, Founding team",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/atomicsemi/339ba08d-f7b2-4a4a-94f3-417550cdf7c6",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/atomic-semi/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_F1165nf.png",
+            "name": "Atomic Semi",
+            "source_id": 13,
+            "twitter_handle": "atomic_semi",
+            "website_url": "https://atomicsemi.com/"
+          },
+          "cosine_dist": 0.4216304825785455,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>About Atomic Semi</strong></p><p>Atomic Semi is building a small, fast semiconductor fab.</p><p></p><p>It\u2019s already possible to build this with today\u2019s technology and a few simplifications. We\u2019ll build the tools ourselves so we can quickly iterate and improve.</p><p></p><p>We\u2019re building a small team of exceptional, hands-on engineers to make this happen. Mechanical, electrical, hardware, computer, and process. We\u2019ll own the stack from atoms to architecture. Our team is optimistic about the future and we want to continue pushing the limits of technology.</p><p></p><p>Smaller is better. Faster is better. Building it ourselves is better.</p><p></p><p>We believe our team and lab can build anything. We\u2019ve set up 3D printers, a wide array of microscopes, e-beam writers, general fabrication equipment - and whatever is missing, we\u2019ll just invent along the way.</p><p></p><p>Atomic was founded by <a href=\"https://www.youtube.com/@SamZeloof\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Sam Zeloof</a> and <a href=\"https://en.wikipedia.org/wiki/Jim_Keller_(engineer)\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Jim Keller</a>. Sam is best known for making chips in his garage, and Jim has been a leader in the semiconductor industry for the past 40 years.</p><p></p><p><strong>About the role</strong></p><p>We are seeking a Senior Embedded Software Engineer to help build the next-generation of small and fast semiconductor fabrication tools. The ideal candidate will be skilled in microcontroller based systems with experience in real-time control systems. As a senior engineer, you\u2019ll take ownership of and lead high impact projects.</p><p>A portfolio or Github is generally required to apply: show us the things you\u2019ve built! For us, a good portfolio includes evidence of software engineering excellence.</p><p></p><p><strong>Responsibilities</strong></p><ul><li><p>Lead the development of embedded software for our in-house machines on critical projects</p></li><li><p>Develop generalizable frameworks for reuse across machines</p></li><li><p>Develop microcontroller firmware written in C/C++ and linux application software (written in Python/Rust)</p></li><li><p>Design and implement system behavior and control logic for semiconductor manufacturing equipment</p></li><li><p>Collaborate closely with mechanical and electrical engineering teams to define requirements and integrate hardware/software systems</p></li></ul><p></p><p><strong>Required Experience</strong></p><ul><li><p>BS in Computer Science, Physics, Computer Engineering, Electrical Engineering, proof of exceptional skills in related fields with practical software engineering experience, or equivalent</p></li><li><p>Minimum of 5 years of relevant experience in real-time embedded microcontroller-based software development</p></li><li><p>Experience going 0 -&gt; 1 on a scalable embedded system</p></li><li><p>Experience implementing real-time control systems</p></li><li><p>Proficiency in system programming including C/Rust, Python is a plus</p></li><li><p>Ability to read electrical schematics and understand circuit-level behavior</p></li><li><p>Knowledge of microcontroller peripherals such as ADC, GPIO, PWM, CAN, SPI and I2C</p></li><li><p>Experience working with actuators, sensors and digital signal processing</p></li></ul><p></p><p><strong>Nice-to-have</strong></p><ul><li><p>Experience influencing system and hardware architecture decisions</p></li><li><p>Experience scoping, planning, and managing projects</p></li></ul><p></p><p><strong>Working at Atomic Semi</strong></p><p>We\u2019re an early-stage hardware startup with solid funding, world-class advisors, and a lab/office in San Francisco, CA.\u00a0</p><p><strong>Compensation: </strong>Atomic Semi is committed to fair and equitable compensation practices. The annual salary range for this role is $140,000 \u2013 $190,000. Compensation is determined based on your qualifications and experience. Our total compensation package also includes generous equity in Atomic Semi.</p><p><strong>Benefits:</strong> Atomic Semi offers the following benefits, subject to applicable eligibility requirements:\u00a0</p><ul><li><p>Medical, Dental, and Vision insurance</p></li><li><p>Generous Paid Time Off inclusive of Holidays and Sick Time</p></li><li><p>Visa Sponsorship</p></li><li><p>Life and Disability Insurance</p></li><li><p>Paid Parental Leave</p></li><li><p>401(k) retirement plan</p></li><li><p>Weekly Learning &amp; Development opportunities</p></li><li><p>Commuter Benefits including Parking and Late Night Uber rides from the office</p></li><li><p>Lunches daily, Dinners 3x per week, Stocked Office Kitchen with Snacks and Spindrifts</p></li></ul><p>We are an equal-opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.</p><p><strong>Export Control Analysis:\u00a0</strong>This position involves access to technology that is subject to U.S. export controls. Any job offer made will be contingent upon the applicant\u2019s capacity to serve in compliance with U.S. export controls.</p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "339ba08d-f7b2-4a4a-94f3-417550cdf7c6",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco Office",
+          "published": "2025-06-16T23:11:06Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "190000",
+          "salary_min": "140000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Senior Embedded Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/gigaml/cbe0ddad-a47c-420b-bf77-73721959d4fa",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/gigaml/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_JWBtGhA.png",
+            "name": "GigaML",
+            "source_id": 13,
+            "twitter_handle": "gigaml",
+            "website_url": "https://gigaml.com/"
+          },
+          "cosine_dist": 0.4306596454561128,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Location:</strong> San Francisco (100% In-Office)<br/><strong>Experience:</strong> 1-3 years<br/><strong>Salary:</strong> $90K - $130K \u2022 Offers Equity<br/><br/><br/><strong>About the Role</strong></p><p>We're seeking a Solutions Engineer to join our San Francisco team. You'll serve as a technical interface between GigaML and our customers, building and deploying sophisticated solutions with our low-code platform.</p><p><br/><strong>What You\u2019ll Do:</strong></p><ul><li><p><strong>Assisting customer engagements from start to end</strong>: running discovery calls &amp; demos, align business/technical stakeholders on milestones, and serve as the primary PoC who drives meetings and removes blockers.</p></li><li><p><strong>Own the full agent development life cycle</strong>: build and prototype quickly, set up CI/CD, monitor live usage, iterate to targets, debug live issues, and document best practices to speed up future projects.</p></li><li><p><strong>Close the feedback loop with product &amp; platform</strong>: capture unmet needs, prototype new features, and collaborate with core teams to strengthen the platform for all customers.</p></li></ul><p><br/><strong>Who You Are / Must-Haves:</strong></p><ul><li><p><strong>Know the basics</strong>: Understanding of Python, tool calls, etc.</p></li><li><p><strong>Interpersonally Acumen:</strong> Able to solve problems in a people-centric manner and communicate effectively, with experience in customer-facing roles</p></li><li><p><strong>Entrepreneurial:</strong> Preference for candidates with aspirations who want to be founders</p></li><li><p><strong>Gritty:</strong> Capable of working long productive hours, and being customer focused</p></li><li><p><strong>Coachable:</strong> Be able to take in feedback and adapt at a quick pace</p></li><li><p><strong>Experienced:</strong> 1-3 years of experience</p></li></ul><p><br/><strong>Perks &amp; Benefits</strong></p><ul><li><p>Competitive total compensation</p></li><li><p>Equinox membership</p></li><li><p>Wellness allowance</p></li><li><p>Full health, dental, and vision coverage</p></li><li><p>On-demand snacks, meals, and coffee to keep you fueled</p></li></ul><p></p><p><strong>Interview Process</strong></p><ul><li><p>Screening call w/ recruiting lead (20 min)</p></li><li><p>Intro call w/ Founding Engineer (15 min)</p></li><li><p>Technical interview (1 hr)</p></li><li><p>In-office interview (full day)</p></li></ul>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "cbe0ddad-a47c-420b-bf77-73721959d4fa",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco",
+          "published": "2025-08-20T04:09:23Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "130000",
+          "salary_min": "90000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Solutions Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 7,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://apply.workable.com/j/D28EA700A2/apply",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/weekdayworks",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_IUXogFY.png",
+            "name": "Weekday",
+            "source_id": 4,
+            "twitter_handle": "weekdayworks",
+            "website_url": "https://www.weekday.works"
+          },
+          "cosine_dist": 0.40274617807652513,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>This role is for one of the Weekday's clients</strong></p><p><strong>Salary range:\u00a0</strong>$150K - $190K\u00a0/\u00a02.00% - 3.00%<strong><br/>Experience: 3+\u00a0</strong>YoE<br/><br/>We are seeking a highly skilled <strong>Founding Software Engineer (Full-Stack)</strong> to join our team in San Francisco, CA. This role focuses on solving the challenge of automating all the time-consuming tasks developers face outside their code editor \u2014 from deployments to performance, incidents, and bug resolution \u2014 using agentic workflows and AI.</p><p>You will work directly with two experienced co-founders: one who has led engineering efforts at scale for internal developer platforms used by thousands of engineers, and another who has successfully founded, scaled, and sold a developer-focused startup.</p><p><strong>Requirements</strong></p><h3><strong>Key Responsibilities</strong></h3><ul> <li> <strong>Event-Driven Backend Development:</strong> Architect a Node.js / Next.js / TypeScript and Supabase stack. Design schemas, event flows, and ingest dev tools webhooks to power a real-time personalized engineering portal. </li> <li> <strong>LLM Agentic Workflows:</strong> Build a system of AI agents, incorporating MCP, tool usage, memory, retry logic, context updates, and feedback loops. </li> <li> <strong>Agent Experience (AX):</strong> Design intuitive human-agent interaction interfaces, collaborating closely with engineers to refine productivity-focused digital co-pilots. </li> <li> <strong>System Design &amp; Technical Strategy:</strong> Partner with leadership to define scalable technical paths, balancing rapid delivery with integration flexibility for diverse developer tools and open-source community support. </li> </ul><p></p><h3><strong>Ideal Candidate Profile</strong></h3><ul> <li> <strong>Full-stack 0-to-1 builder</strong> with production deployment experience, particularly in rapidly shipping Next.js applications and event-driven, serverless architectures. </li> <li> Strong interest in <strong>agentic product experiences</strong> and the impact of AI on developer productivity. </li> <li> Prior experience as a <strong>founder or founding engineer</strong> who has built products from scratch that gained real users or paying customers. </li> <li> Problem-solver who thrives on tackling hard challenges with grit and persistence. </li> <li> Comfortable navigating ambiguity, prioritizing effectively, and adapting to changing circumstances. </li> <li> Excellent communication skills with a high degree of candor and openness. </li> <li> Deep commitment to supporting engineers in overcoming operational inefficiencies. </li> </ul><p></p><h3><strong>This Role is Not a Fit If You</strong></h3><ul> <li> Are not based in the Bay Area (team will be co-located in San Francisco). </li> <li> Are unwilling to work six days a week (Sundays off). </li> <li> Are not excited about leveraging modern code-generation tools (e.g., Cursor, Windsurf, Claude Code). </li> <li> Are uncomfortable with frequent deletion/refactoring of large portions of code. </li> <li> Prefer rigid structures over dynamic, fast-changing environments. </li> <li> Avoid direct and honest feedback exchanges. </li> </ul><p></p><h3><strong>The Opportunity</strong></h3><ul> <li> Work alongside <strong>two seasoned co-founders</strong> \u2014 one with deep experience scaling developer platforms, and another with proven success building and exiting a dev tools startup. </li> <li> Gain <strong>end-to-end startup exposure</strong>, from customer support and user interviews to events and core development. </li> <li> Become <strong>the first engineering hire</strong> at a company aiming to define the next category-leading developer platform used and paid for by leading tech companies.</li> </ul>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "D28EA700A2",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-08-08T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "190000",
+          "salary_min": "150000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Founding Software Engineer (Full-Stack)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/69071",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/aviator-co",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/aviator-co/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_lcGMcja.png",
+            "name": "Aviator",
+            "source_id": 52,
+            "twitter_handle": "Aviator_co_",
+            "website_url": "https://www.aviator.co/"
+          },
+          "cosine_dist": 0.4072622603005269,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>Skills:</b> Python, TypeScript\n<h2>About us</h2>\n<p>One of the largest trends that has happened in the last few decades is how people work. Although in software world remote work has been done for several years, never has the tooling been built from ground up for software engineers. We are building the engineering productivity <em>supertools</em> for the new world.</p>\n<p>We as strongly believe that we can provide developers with super powers to build faster and better by solving the challenges that they face everyday.</p>\n<p>We are an early stage YC-backed startup building developer tools for high growth companies. We are a team of ex-Googlers with background building engineering teams at several fast-growing silicon valley startups.</p>\n<p>Our customers include high growth companies such as Doordash, Square, Benchling, Figma.</p>\n<h2>About the role</h2>\n<p>We are looking for an early fullstack engineer to join our nimble team to build the initial product alongside the founders. This person will be an extension to us, the founders, and have the same voice on the table. We think of early engineers as having the ethos of being a founder themselves.</p>\n<p>An ideal candidate has a unique mix of software expertise, system designs and have proficiency in HCI.</p>\n<h2>What you will do</h2>\n<ul>\n<li>Work closely with the users to understand their development needs and use cases to guide our roadmap. Ensure customer needs are supported by broader engineering team through effective prioritization.</li>\n<li>Build prototypes all the way to final products. Solve complex issues for our users.</li>\n<li>Collaborate with our founders to gather requirements through detailed technical discussions and brainstorming sessions.</li>\n<li>Explore new product development areas driven by strategic understanding of users landscape.</li>\n<li>Take ownership and drive initiatives for segments within the product.</li>\n</ul>\n<h2>We\u2019re looking for someone who has:</h2>\n<ul>\n<li>Shipped full-stack products before - whether it was in your day job or projects outside of work.</li>\n<li>Experience working in low-structure environment, comfortable working with unknowns.</li>\n<li>Passion for building engineering tools, excited about solving problems for engineers.</li>\n<li>Strong communication skills.</li>\n<li>Previous experience building internal engineering tools a plus.</li>\n</ul>\n<h2>Why you should join us</h2>\n<ul>\n<li>Have an impact from day 1. You will be working very closely with the founders everyday.</li>\n<li>Solve your own problems, as a software engineer, you get to solve problems that you face everyday</li>\n<li>Own the product - drive the product vision, participate in building the early team and work closely with the users.</li>\n</ul>\n<h2>Benefits</h2>\n<ul>\n<li>Health/Dental/Vision</li>\n<li>Unlimited vacation policy</li>\n<li>Transparency - we overshare all investor and company updates with everyone</li>\n</ul><h4>Interview Process</h4><p>We are specifically looking for engineers who can see inefficiencies in today\u2019s developer workflows and want to improve developer experience for everyone. These engineers are self-motivated and opinionated about developer experience. We believe in the ethos of \"Strong opinions loosely held\".</p>\n<p>Our interview process is designed to find these kinds of engineers. Moreover, we try to ask questions that are relevant to the types of products we build. Below is what to expect in our interview process.</p>\n<h3>Intro call with founder</h3>\n<p>Get to know the product, vision and see if this will be a good fit</p>\n<h3>Technical interviews</h3>\n<p>We love to do all technical interviews in a similar fashion. Depending on your timeline and our teams availability, these may be scheduled back to back or spaced out. You should expect a total of 3-4 technical interviews with a mix of programming + system design questions. Each interview is 1 hour long, with 45mins for technical question and 15 mins for Q&amp;A.</p>\n<p>All interviews involve you doing a screenshare of your IDE. We would recommend using your preferred IDE and your preferred programming language. You may also use Google search if you want to look for a specific reference. The goal here is to see how would you solve such problems in a typical workday. </p>\n<h3>References</h3>\n<p>We strongly weigh on references and would ask for 2 references during or after the interviews. Please provide references of the folks you have directly worked with before - your former teammates, manager, etc.</p>\n<h3>Timeline</h3>\n<p>We typically work with your timeline, we have even extended offers to the right candidates in a couple of days.</p>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "69071",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-05-26T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "160000",
+          "salary_min": "120000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software engineer, Fullstack",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/bunkerhillhealth/a226b85b-a8ce-4f5d-ab54-12a27e36c3ea",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bunkerhill-health/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_9suLkus.png",
+            "name": "Bunkerhill Health",
+            "source_id": 13,
+            "twitter_handle": "joinbunkerhill",
+            "website_url": "https://www.bunkerhillhealth.com/"
+          },
+          "cosine_dist": 0.407720520110022,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>About the role</h2><p>We are seeking a talented and enthusiastic Backend Software Engineering generalist to join our team. As a Backend Software Engineer, you will work closely with our team to develop, test, and maintain software solutions that meet our clients' needs, and play a pivotal role in ensuring seamless integration and deployment of our cutting-edge solutions for our clients.</p><p></p><h1><strong>Responsibilities:</strong></h1><ul><li><p>Collaborate with team members to understand project requirements and translate them into technical specifications. </p></li><li><p>Develop high-quality, maintainable code following best practices and coding standards. </p></li><li><p>Participate in code reviews to ensure code quality and share knowledge with team members. </p></li><li><p>Assist in troubleshooting, debugging, and resolving software issues. </p></li><li><p>Stay updated on emerging technologies and contribute ideas to improve our software development processes.</p></li></ul><h1><strong>Requirements:</strong></h1><ul><li><p>2+ years of full-time experience in software engineering in a dynamic, fast-paced environment. </p></li><li><p>Bachelor's or post graduate degree in Computer Science, Software Engineering, or a related field. </p></li><li><p>Ability to learn new programming languages and frameworks quickly. </p></li><li><p>Familiarity with software infrastructure (k8s, helm, kustomize, terraform AWS/GCP cloud primitives) is a plus. </p></li><li><p>Proficiency in a backend language (Python, Rust, GoLang, Java). </p></li><li><p>Familiarity with common python frameworks (Django, celery) is a plus. </p></li><li><p>Familiarity with version control systems (e.g., Git). </p></li><li><p>Excellent problem-solving and analytical skills. </p></li><li><p>Good communication and teamwork abilities.</p></li></ul><h2>Benefits</h2><ul><li><p>Depending on your work location, the target annual salary for this position can range as detailed below. Full time offers from Bunkerhill Health also include + equity + benefits (including medical, dental, vision, commuter and 401(k)). </p><ul><li><p>Pay Range: $140,000\u2014$240,000 USD </p></li></ul></li><li><p>Hybrid work schedule (3 days in office) </p></li><li><p>Professional development opportunities</p></li></ul><p></p><p></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "a226b85b-a8ce-4f5d-ab54-12a27e36c3ea",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "SF Office",
+          "published": "2025-07-29T06:22:10Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "240000",
+          "salary_min": "140000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer - Backend",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/59772",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/aviator-co",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/aviator-co/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_lcGMcja.png",
+            "name": "Aviator",
+            "source_id": 52,
+            "twitter_handle": "Aviator_co_",
+            "website_url": "https://www.aviator.co/"
+          },
+          "cosine_dist": 0.4108274065191657,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>Skills:</b> Python, TypeScript\n<h2>About us</h2>\n<p>One of the largest trends that has happened in the last few decades is how people work. Although in software world remote work has been done for several years, never has the tooling been built from ground up for software engineers. We are building the engineering productivity <em>supertools</em> for the new world.</p>\n<p>We as strongly believe that we can provide developers with super powers to build faster and better by solving the challenges that they face everyday.</p>\n<p>We are an early stage YC-backed startup building developer tools for high growth companies. We are a team of ex-Googlers with background building engineering teams at several fast-growing silicon valley startups.</p>\n<p>Our customers include high growth companies such as Doordash, Square, Benchling, Figma.</p>\n<h2>About the role</h2>\n<p>We are looking for recent grad engineer to join our nimble team to build the initial product alongside the founders. This person will be an extension to us, the founders, and have the same voice on the table. We think of early engineers as having the ethos of being a founder themselves.</p>\n<p>An ideal candidate has a unique mix of software knowledge, system designs and have proficiency in HCI.</p>\n<h2>What you will do</h2>\n<ul>\n<li>Work closely with the users to understand their development needs and use cases to guide our roadmap. Ensure customer needs are supported by broader engineering team through effective prioritization.</li>\n<li>Build prototypes all the way to final products. Solve complex issues for our users.</li>\n<li>Collaborate with our founders to gather requirements through detailed technical discussions and brainstorming sessions.</li>\n<li>Explore new product development areas driven by strategic understanding of users landscape.</li>\n<li>Take ownership and drive initiatives for segments within the product.</li>\n</ul>\n<h2>We\u2019re looking for someone who has:</h2>\n<ul>\n<li>Shipped full-stack products before - whether it was in your prior internship or projects outside of work.</li>\n<li>Experience working in low-structure environment, comfortable working with unknowns.</li>\n<li>Passion for building engineering tools, excited about solving problems for engineers.</li>\n<li>Strong communication skills.</li>\n<li>Previous experience building internal engineering tools a plus.</li>\n</ul>\n<h2>Why you should join us</h2>\n<ul>\n<li>Have an impact from day 1. You will be working very closely with the founders everyday.</li>\n<li>Solve your own problems, as a software engineer, you get to solve problems that you face everyday</li>\n<li>Own the product - drive the product vision, participate in building the early team and work closely with the users.</li>\n</ul>\n<h2>Benefits</h2>\n<ul>\n<li>Health/Dental/Vision</li>\n<li>Unlimited vacation policy</li>\n<li>Transparency - we overshare all investor and company updates with everyone</li>\n</ul><h4>Interview Process</h4><p>We are specifically looking for engineers who can see inefficiencies in today\u2019s developer workflows and want to improve developer experience for everyone. These engineers are self-motivated and opinionated about developer experience. We believe in the ethos of \"Strong opinions loosely held\".</p>\n<p>Our interview process is designed to find these kinds of engineers. Moreover, we try to ask questions that are relevant to the types of products we build. Below is what to expect in our interview process.</p>\n<h3>Intro call with founder</h3>\n<p>Get to know the product, vision and see if this will be a good fit</p>\n<h3>Technical interviews</h3>\n<p>We love to do all technical interviews in a similar fashion. Depending on your timeline and our teams availability, these may be scheduled back to back or spaced out. You should expect a total of 3-4 technical interviews with a mix of programming + system design questions. Each interview is 1 hour long, with 45mins for technical question and 15 mins for Q&amp;A.</p>\n<p>All interviews involve you doing a screenshare of your IDE. We would recommend using your preferred IDE and your preferred programming language. You may also use Google search if you want to look for a specific reference. The goal here is to see how would you solve such problems in a typical workday. </p>\n<h3>References</h3>\n<p>We strongly weigh on references and would ask for 2 references during or after the interviews. Please provide references of the folks you have directly worked with before - your former teammates, manager, etc.</p>\n<h3>Timeline</h3>\n<p>We typically work with your timeline, we have even extended offers to the right candidates in a couple of days.</p>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "59772",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-05-26T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "120000",
+          "salary_min": "100000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software engineer, Recent grad",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/vooma/19e806f0-fca9-4e71-98aa-21d1b9751c37",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/vooma-inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_4kQ5rqa.png",
+            "name": "Vooma",
+            "source_id": 13,
+            "twitter_handle": null,
+            "website_url": "https://www.vooma.com/"
+          },
+          "cosine_dist": 0.4140234079373323,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3><strong>About the role</strong></h3><p>Your role, should you choose to join us, will be a <strong>Software Engineer</strong> in our founding team.</p><p>You\u2019re the right person for this role if you\u2019re excited to build not just a stunning product, but help shape the company\u2019s trajectory from the earliest days.</p><p>You\u2019re a good fit if you\u2019re the type of person that is known by your peers to move mountains and make progress, no matter the circumstances. The ambiguity of early stage company building is thrilling to you, and you\u2019re excited by the challenge of breathing life into things that didn\u2019t exist before.</p><p><strong>Your responsibilities will include:</strong></p><ul><li><p>Designing and implementing automation technology, along with the data and processing infrastructure to scale with our customers</p></li><li><p>Working with customers across logistics to understand their needs, and design the tools that enable the workflows of the future</p></li><li><p>Working closely with the founders to design, hire, and build the company from seed to success</p></li></ul><p><strong>You likely have:</strong></p><ul><li><p>Experience and / or appetite for working at a startup</p></li><li><p>Built and scaled a web-based product</p></li><li><p>Implemented and maintained technology stacks through stages of growth</p></li><li><p>Expertise in cloud infrastructure platforms like AWS, Azure, GCP</p></li><li><p>Eagerness to wear multiple hats, lead new initiatives, learn new technologies, and get it done; whatever it is</p></li></ul><h3><strong>Compensation</strong></h3><ul><li><p>The rare opportunity to join a formidable team to build an enduring company, in person, as a first 10 employee</p></li><li><p>Competitive compensation</p></li><li><p>Significant equity upside</p></li><li><p>Medical / dental / vision</p></li></ul><p>This role is based in person in San Francisco, CA (not remote).</p>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "19e806f0-fca9-4e71-98aa-21d1b9751c37",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco Office",
+          "published": "2025-02-21T13:56:08Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/F39F136047/apply",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/weekdayworks",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_IUXogFY.png",
+            "name": "Weekday",
+            "source_id": 4,
+            "twitter_handle": "weekdayworks",
+            "website_url": "https://www.weekday.works"
+          },
+          "cosine_dist": 0.4157523491721089,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>This role is for one of the Weekday's clients<br/><br/>Job Type:\u00a0</strong>Full-time</p><p><strong>Experience:\u00a0</strong>Any (new grads ok)</p><p><strong>Salary: $150K - $250K</strong></p><p><strong>Requirements</strong></p><p><strong>Who are we?</strong><br/> We\u2019re a team of builders who:</p><ul> <li> Love solving complex engineering challenges </li> <li> Learn quickly and adapt to deliver impactful results </li> <li> Work with intensity, urgency, and focus </li> <li> Take pride in shipping with speed and quality </li> </ul><p><strong>What technologies will you work with?</strong><br/> You should bring strong experience in:</p><ul> <li> <strong>JavaScript</strong> (TypeScript, React, Node.js, Next.js) </li> <li> <strong>Python</strong> (FastAPI, concurrency) </li> <li> <strong>Cloud / DevOps</strong> (Azure, Kubernetes, Docker) </li> <li> <strong>System Architecture</strong> </li> </ul><p>We\u2019d also value experience with:</p><ul> <li> Strong frontend/UI design skills (Figma) </li> <li> Machine Learning/Deep Learning (open-source tools, inference at scale) </li> </ul><p><strong>What will you work on?</strong><br/> We operate at the intersection of consumer and enterprise software, building platforms that serve candidates through interview experiences as well as employers through data aggregation and analytics. As a hands-on engineer, you\u2019ll have the opportunity to build both <strong>consumer-facing</strong> and <strong>enterprise-grade</strong> products with direct, large-scale impact.</p><p>Potential challenges you\u2019ll work on include:</p><p><em>Consumer Software:</em></p><ul> <li> Optimizing systems to reduce average response latency to ~200ms </li> <li> Fine-tuning ML models to minimize hallucination and maximize accuracy </li> <li> Scaling architecture to support thousands of concurrent users </li> </ul><p><em>Enterprise Software:</em></p><ul> <li> Seamlessly integrating with client hiring systems </li> <li> Designing and delivering fast, intuitive data visualization solutions </li> <li> Building and shipping new features to meet evolving customer needs </li> </ul><p><strong>What\u2019s in it for you?</strong></p><ul> <li> Own the opportunity to help build the next billion-dollar company </li> <li> Collaborate closely with a high-performing, tight-knit team </li> <li> Launch products that shape and improve people\u2019s careers </li> <li> Work directly with the founding team in San Francisco </li> <li> Competitive salary and equity package </li> <li> Comprehensive benefits: health insurance, unlimited PTO, and memorable team events </li> </ul>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "F39F136047",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-08-20T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "150000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Full Stack Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/xai/jobs/4799964007",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            },
+            {
+              "asciiname": "Palo Alto",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5380748,
+              "latitude": "37.44188",
+              "longitude": "-122.14302",
+              "name": "Palo Alto",
+              "population": 66853,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://linkedin.com/company/xai/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/xai_logo.jpeg",
+            "name": "xAI",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://x.ai/"
+          },
+          "cosine_dist": 0.41662391595716564,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3><span>About xAI</span></h3>\n<p><span>xAI\u2019s mission is to create AI systems that can accurately understand the universe and aid humanity in its pursuit of knowledge. </span><span>Our team is small, highly motivated, and focused on engineering excellence. This organization is for individuals who appreciate challenging themselves and thrive on curiosity. </span><span>We operate with a flat organizational structure. All employees are expected to be hands-on and to contribute directly to the company\u2019s mission. Leadership is given to those who show initiative and consistently deliver excellence. Work ethic and strong prioritization skills are important. </span><span>All engineers and researchers are expected to have strong communication skills. They should be able to concisely and accurately share knowledge with their teammates.</span></p><p><strong>About the Role</strong></p>\n<p>We are seeking talented engineers to join our team in developing cutting-edge continuous integration and delivery infrastructure for the X platform. Ideal candidates will have experience building complex systems or possess hands-on expertise with large monorepos and distributed build systems.</p>\n<p><strong>What You\u2019ll Do</strong></p>\n<ul>\n<li>Optimize Bazel build speed vertically and horizontally</li>\n<li>Optimize internal language compilers\u00a0</li>\n<li>Scale out CI for increasing engineering demands\u00a0</li>\n<li>Write custom IDE plugins</li>\n<li>Rewrite and modernize services and technologies\u00a0</li>\n</ul>\n<p><strong>Who You Are</strong></p>\n<ul>\n<li>3+ years of industry experience working on complex engineering problems.</li>\n<li>Experienced in designing scalable, reliable systems for internal use.</li>\n<li>Experienced in Bazel<br/><br/></li>\n</ul>\n<p><strong>Interview Process</strong></p>\n<p>After submitting your application, the team reviews your CV and statement of exceptional work. If your application passes this stage, you will be invited to a 15-minute phone screening with a member of the team. If you clear that interview, you will enter the main process, which consists of four steps:</p>\n<ol>\n<li>Coding assessment in a language of your choice.</li>\n<li>Coding assessment in a language of your choice.</li>\n<li>Project deep-dive: Present your past exceptional work to a small audience.</li>\n<li>Meet &amp; Greet with the wider team.<br/><br/></li>\n</ol>\n<p>Our goal is to finish the main process within one week. There will be at least one in-person interview.<br/><br/></p>\n<p><strong>Location</strong></p>\n<p>The role is based in Palo Alto. Candidates are expected to be located near the Bay Area or open to relocation.</p>\n<p><strong>Benefits</strong></p>\n<p>Base salary is just one part of our total rewards package at xAI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>\n<p><strong>Annual Salary Range</strong></p>\n<p>$180,000 - $440,000 USD</p><p><em>xAI is an equal opportunity employer.</em></p>\n<p><a href=\"https://drive.google.com/file/d/1FSvHtuPdDFCaIXqF_zzgez7x5WP3dC8g/view?usp=sharing\">California Consumer Privacy Act (CCPA) Notice</a></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4799964007",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco & Palo Alto, CA",
+          "published": "2025-07-25T17:39:52Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "440000",
+          "salary_min": "180000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer - Developer Experience",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/78100",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/aviator-co",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/aviator-co/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_lcGMcja.png",
+            "name": "Aviator",
+            "source_id": 52,
+            "twitter_handle": "Aviator_co_",
+            "website_url": "https://www.aviator.co/"
+          },
+          "cosine_dist": 0.42032112015929035,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>Skills:</b> Go, Python, TypeScript\n<h2>About us</h2>\n<p>One of the largest trends that has happened in the last few decades is how people work. Although in software world remote work has been done for several years, never has the tooling been built from ground up for software engineers. We are building the engineering productivity <em>supertools</em> for the new world.</p>\n<p>We as strongly believe that we can provide developers with super powers to build faster and better by solving the challenges that they face everyday.</p>\n<p>We are an early stage YC-backed startup building developer tools for high growth companies. We are a team of ex-Googlers with background building engineering teams at several fast-growing silicon valley startups.</p>\n<p>Our customers include high growth companies such as Slack, Square, Benchling, Figma.</p>\n<h2>About the role</h2>\n<p>We are looking for early engineers to join our nimble team to build the initial product alongside the founders. This person will be an extension to us, the founders, and have the same voice on the table. We think of early engineers as having the ethos of being a founder themselves.</p>\n<p>An ideal candidate has a unique mix of software expertise, domain knowledge, and execution driven mindset.</p>\n<h2>What you will do</h2>\n<ul>\n<li>Work closely with the users to understand their development needs and use cases to guide our roadmap. Ensure customer needs are supported by broader engineering team through effective prioritization.</li>\n<li>Build prototypes all the way to final products. Solve complex issues for our users.</li>\n<li>Collaborate with our founders to gather requirements through detailed technical discussions and brainstorming sessions.</li>\n<li>Explore new product development areas driven by strategic understanding of users landscape.</li>\n<li>Take ownership and drive initiatives for segments within the product.</li>\n</ul>\n<h2>We\u2019re looking for someone who has:</h2>\n<ul>\n<li>Shipped full-stack products before - whether it was in your day job or projects outside of work.</li>\n<li>Experience working in low-structure environment, comfortable working with unknowns.</li>\n<li>Passion for building engineering tools, excited about solving problems for engineers.</li>\n<li>Strong communication skills.</li>\n<li>Previous experience building internal engineering tools a plus.</li>\n<li>5+ years of professional experience</li>\n</ul>\n<h2>Why you should join us</h2>\n<ul>\n<li>Have an impact from day 1. You will be working very closely with the founders everyday.</li>\n<li>Solve your own problems, as a software engineer, you get to solve problems that you face everyday</li>\n<li>Own the product - drive the product vision, participate in building the early team and work closely with the users.</li>\n</ul>\n<h2>Benefits</h2>\n<ul>\n<li>Health/Dental/Vision</li>\n<li>Unlimited vacation policy</li>\n<li>Transparency - we overshare all investor and company updates with everyone</li>\n</ul><h4>Interview Process</h4><p>We are specifically looking for engineers who can see inefficiencies in today\u2019s developer workflows and want to improve developer experience for everyone. These engineers are self-motivated and opinionated about developer experience. We believe in the ethos of \"Strong opinions loosely held\".</p>\n<p>Our interview process is designed to find these kinds of engineers. Moreover, we try to ask questions that are relevant to the types of products we build. Below is what to expect in our interview process.</p>\n<h3>Intro call with founder</h3>\n<p>Get to know the product, vision and see if this will be a good fit</p>\n<h3>Technical interviews</h3>\n<p>We love to do all technical interviews in a similar fashion. Depending on your timeline and our teams availability, these may be scheduled back to back or spaced out. You should expect a total of 3-4 technical interviews with a mix of programming + system design questions. Each interview is 1 hour long, with 45mins for technical question and 15 mins for Q&amp;A.</p>\n<p>All interviews involve you doing a screenshare of your IDE. We would recommend using your preferred IDE and your preferred programming language. You may also use Google search if you want to look for a specific reference. The goal here is to see how would you solve such problems in a typical workday.</p>\n<h3>References</h3>\n<p>We strongly weigh on references and would ask for 2 references during or after the interviews. Please provide references of the folks you have directly worked with before - your former teammates, manager, etc.</p>\n<h3>Timeline</h3>\n<p>We typically work with your timeline, we have even extended offers to the right candidates in a couple of days.</p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "78100",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-06-30T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "200000",
+          "salary_min": "160000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Senior Software engineer, Founding team",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/atomicsemi/339ba08d-f7b2-4a4a-94f3-417550cdf7c6",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/atomic-semi/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_F1165nf.png",
+            "name": "Atomic Semi",
+            "source_id": 13,
+            "twitter_handle": "atomic_semi",
+            "website_url": "https://atomicsemi.com/"
+          },
+          "cosine_dist": 0.4216304825785455,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>About Atomic Semi</strong></p><p>Atomic Semi is building a small, fast semiconductor fab.</p><p></p><p>It\u2019s already possible to build this with today\u2019s technology and a few simplifications. We\u2019ll build the tools ourselves so we can quickly iterate and improve.</p><p></p><p>We\u2019re building a small team of exceptional, hands-on engineers to make this happen. Mechanical, electrical, hardware, computer, and process. We\u2019ll own the stack from atoms to architecture. Our team is optimistic about the future and we want to continue pushing the limits of technology.</p><p></p><p>Smaller is better. Faster is better. Building it ourselves is better.</p><p></p><p>We believe our team and lab can build anything. We\u2019ve set up 3D printers, a wide array of microscopes, e-beam writers, general fabrication equipment - and whatever is missing, we\u2019ll just invent along the way.</p><p></p><p>Atomic was founded by <a href=\"https://www.youtube.com/@SamZeloof\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Sam Zeloof</a> and <a href=\"https://en.wikipedia.org/wiki/Jim_Keller_(engineer)\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Jim Keller</a>. Sam is best known for making chips in his garage, and Jim has been a leader in the semiconductor industry for the past 40 years.</p><p></p><p><strong>About the role</strong></p><p>We are seeking a Senior Embedded Software Engineer to help build the next-generation of small and fast semiconductor fabrication tools. The ideal candidate will be skilled in microcontroller based systems with experience in real-time control systems. As a senior engineer, you\u2019ll take ownership of and lead high impact projects.</p><p>A portfolio or Github is generally required to apply: show us the things you\u2019ve built! For us, a good portfolio includes evidence of software engineering excellence.</p><p></p><p><strong>Responsibilities</strong></p><ul><li><p>Lead the development of embedded software for our in-house machines on critical projects</p></li><li><p>Develop generalizable frameworks for reuse across machines</p></li><li><p>Develop microcontroller firmware written in C/C++ and linux application software (written in Python/Rust)</p></li><li><p>Design and implement system behavior and control logic for semiconductor manufacturing equipment</p></li><li><p>Collaborate closely with mechanical and electrical engineering teams to define requirements and integrate hardware/software systems</p></li></ul><p></p><p><strong>Required Experience</strong></p><ul><li><p>BS in Computer Science, Physics, Computer Engineering, Electrical Engineering, proof of exceptional skills in related fields with practical software engineering experience, or equivalent</p></li><li><p>Minimum of 5 years of relevant experience in real-time embedded microcontroller-based software development</p></li><li><p>Experience going 0 -&gt; 1 on a scalable embedded system</p></li><li><p>Experience implementing real-time control systems</p></li><li><p>Proficiency in system programming including C/Rust, Python is a plus</p></li><li><p>Ability to read electrical schematics and understand circuit-level behavior</p></li><li><p>Knowledge of microcontroller peripherals such as ADC, GPIO, PWM, CAN, SPI and I2C</p></li><li><p>Experience working with actuators, sensors and digital signal processing</p></li></ul><p></p><p><strong>Nice-to-have</strong></p><ul><li><p>Experience influencing system and hardware architecture decisions</p></li><li><p>Experience scoping, planning, and managing projects</p></li></ul><p></p><p><strong>Working at Atomic Semi</strong></p><p>We\u2019re an early-stage hardware startup with solid funding, world-class advisors, and a lab/office in San Francisco, CA.\u00a0</p><p><strong>Compensation: </strong>Atomic Semi is committed to fair and equitable compensation practices. The annual salary range for this role is $140,000 \u2013 $190,000. Compensation is determined based on your qualifications and experience. Our total compensation package also includes generous equity in Atomic Semi.</p><p><strong>Benefits:</strong> Atomic Semi offers the following benefits, subject to applicable eligibility requirements:\u00a0</p><ul><li><p>Medical, Dental, and Vision insurance</p></li><li><p>Generous Paid Time Off inclusive of Holidays and Sick Time</p></li><li><p>Visa Sponsorship</p></li><li><p>Life and Disability Insurance</p></li><li><p>Paid Parental Leave</p></li><li><p>401(k) retirement plan</p></li><li><p>Weekly Learning &amp; Development opportunities</p></li><li><p>Commuter Benefits including Parking and Late Night Uber rides from the office</p></li><li><p>Lunches daily, Dinners 3x per week, Stocked Office Kitchen with Snacks and Spindrifts</p></li></ul><p>We are an equal-opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.</p><p><strong>Export Control Analysis:\u00a0</strong>This position involves access to technology that is subject to U.S. export controls. Any job offer made will be contingent upon the applicant\u2019s capacity to serve in compliance with U.S. export controls.</p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "339ba08d-f7b2-4a4a-94f3-417550cdf7c6",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco Office",
+          "published": "2025-06-16T23:11:06Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "190000",
+          "salary_min": "140000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Senior Embedded Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/gigaml/cbe0ddad-a47c-420b-bf77-73721959d4fa",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/gigaml/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_JWBtGhA.png",
+            "name": "GigaML",
+            "source_id": 13,
+            "twitter_handle": "gigaml",
+            "website_url": "https://gigaml.com/"
+          },
+          "cosine_dist": 0.4306596454561128,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Location:</strong> San Francisco (100% In-Office)<br/><strong>Experience:</strong> 1-3 years<br/><strong>Salary:</strong> $90K - $130K \u2022 Offers Equity<br/><br/><br/><strong>About the Role</strong></p><p>We're seeking a Solutions Engineer to join our San Francisco team. You'll serve as a technical interface between GigaML and our customers, building and deploying sophisticated solutions with our low-code platform.</p><p><br/><strong>What You\u2019ll Do:</strong></p><ul><li><p><strong>Assisting customer engagements from start to end</strong>: running discovery calls &amp; demos, align business/technical stakeholders on milestones, and serve as the primary PoC who drives meetings and removes blockers.</p></li><li><p><strong>Own the full agent development life cycle</strong>: build and prototype quickly, set up CI/CD, monitor live usage, iterate to targets, debug live issues, and document best practices to speed up future projects.</p></li><li><p><strong>Close the feedback loop with product &amp; platform</strong>: capture unmet needs, prototype new features, and collaborate with core teams to strengthen the platform for all customers.</p></li></ul><p><br/><strong>Who You Are / Must-Haves:</strong></p><ul><li><p><strong>Know the basics</strong>: Understanding of Python, tool calls, etc.</p></li><li><p><strong>Interpersonally Acumen:</strong> Able to solve problems in a people-centric manner and communicate effectively, with experience in customer-facing roles</p></li><li><p><strong>Entrepreneurial:</strong> Preference for candidates with aspirations who want to be founders</p></li><li><p><strong>Gritty:</strong> Capable of working long productive hours, and being customer focused</p></li><li><p><strong>Coachable:</strong> Be able to take in feedback and adapt at a quick pace</p></li><li><p><strong>Experienced:</strong> 1-3 years of experience</p></li></ul><p><br/><strong>Perks &amp; Benefits</strong></p><ul><li><p>Competitive total compensation</p></li><li><p>Equinox membership</p></li><li><p>Wellness allowance</p></li><li><p>Full health, dental, and vision coverage</p></li><li><p>On-demand snacks, meals, and coffee to keep you fueled</p></li></ul><p></p><p><strong>Interview Process</strong></p><ul><li><p>Screening call w/ recruiting lead (20 min)</p></li><li><p>Intro call w/ Founding Engineer (15 min)</p></li><li><p>Technical interview (1 hr)</p></li><li><p>In-office interview (full day)</p></li></ul>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "cbe0ddad-a47c-420b-bf77-73721959d4fa",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco",
+          "published": "2025-08-20T04:09:23Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "130000",
+          "salary_min": "90000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Solutions Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "030_post_tasks__run_wait_result__define_enrichments.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/define-enrichments/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 6,
+  "has_assertions": true,
+  "filters_tested": [
+    "city_name",
+    "company_max_size",
+    "country_code",
+    "exclude_expired",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "quality_score": 3,
+  "reasoning": "The results include relevant job postings for software engineers in San Francisco, but there is no indication of company size or salary details, which are critical to the user's query. Additionally, there are no enrichments applied to assess funding stages or salary, leading to moderate relevance.",
+  "character_count": 132,
+  "processed_at": "2025-08-20T21:39:55.813576"
+}

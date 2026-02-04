@@ -1,0 +1,43 @@
+data/
+node_modules/
+.env
+failed_pages/
+
+# Build output
+build/
+dist/
+
+# Debug output (captures crawl data for debugging)
+debug/
+
+# Results output
+results/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

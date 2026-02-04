@@ -1,0 +1,1465 @@
+{
+  "collection_name": "dev_contracts_remote_last_month_e2e",
+  "user_input": "Find remote software developer contract jobs posted in the last month by staffing firms and then find the end client.",
+  "test_flow": [
+    {
+      "file": "005_post_tasks__route_request.json",
+      "method": "POST",
+      "url": "/tasks/route-request/",
+      "status_code": 200,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 7
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://apply.workable.com/j/FC49744290/apply",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/jobgether/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zQp2L5t.png",
+            "name": "Jobgether",
+            "source_id": 4,
+            "twitter_handle": "jobgether",
+            "website_url": "https://jobgether.com"
+          },
+          "cosine_dist": 0.39214298415241444,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>This position is posted by Jobgether on behalf of Intellisoft Technologies. We are currently looking for a Java Developer in the United States.</p><p>This fully remote role offers an exciting opportunity to contribute to an automation-focused team working on complex integration projects. You will play a key role in automating business workflows by connecting various internal tools, ensuring seamless data flow and process efficiency. The ideal candidate thrives on autonomy, demonstrates strong initiative, and communicates effectively across teams. Working primarily within Eastern or Central Time zones, you will translate requirements into actionable development tasks, driving projects forward without constant supervision in a dynamic, fast-paced environment.</p><p> </p><p><strong>Accountabilities</strong></p><ul> <li>Develop and maintain Java-based automation solutions that integrate multiple internal systems.</li> <li>Collaborate closely with team leads to understand requirements and proactively execute tasks.</li> <li>Design, implement, and test APIs to ensure seamless data transfer between tools like intake forms and configuration systems.</li> <li>Utilize SQL Server and API testing tools such as Postman to verify and troubleshoot workflows.</li> <li>Demonstrate strong problem-solving skills by independently overcoming technical challenges.</li> <li>Communicate effectively with stakeholders to ensure alignment on project goals and progress.</li> <li>Support continuous improvement initiatives within the automation team to enhance process efficiency.</li> </ul><p><strong>Requirements</strong></p><ul> <li>Proven experience as a Java Developer or JavaScript Developer with solid backend development skills.</li> <li>Strong knowledge of SQL Server and experience writing and optimizing queries.</li> <li>Hands-on experience working with APIs and API testing tools, including Postman.</li> <li>Excellent communication skills and the ability to work independently with minimal supervision.</li> <li>Proactive, self-motivated, and able to take ownership of tasks from requirement gathering to delivery.</li> <li>Comfortable working remotely while adhering to Eastern or Central Time Zone working hours.</li> </ul><p>Experience in automation or integration projects is a plus.</p><p><strong>Benefits</strong></p><ul> <li>100% remote work with flexible schedule within Eastern or Central Time Zones.</li> <li>Competitive salary aligned with experience and skills.</li> <li>Collaborative and supportive team environment.</li> <li>Opportunities for professional growth and skill development.</li> <li>Access to modern tools and technologies to support your work.</li> </ul><p> </p><p><br/> Jobgether is a Talent Matching Platform that partners with companies worldwide to efficiently connect top talent with the right opportunities through AI-driven job matching.<br/> When you apply, your profile goes through our AI-powered screening process designed to identify top talent efficiently and fairly.<br/> \ud83d\udd0d Our AI evaluates your CV and LinkedIn profile thoroughly, analyzing your skills, experience, and achievements.<br/> \ud83d\udcca It compares your profile to the job\u2019s core requirements and past success factors to determine your match score.<br/> \ud83c\udfaf Based on this analysis, we automatically shortlist the 3 candidates with the highest match to the role.<br/> \ud83e\udde0 When necessary, our human team may perform an additional manual review to ensure no strong profile is missed.<br/> The process is transparent, skills-based, and free of bias \u2014 focusing solely on your fit for the role.<br/> Once the shortlist is completed, we share it directly with the company that owns the job opening. The final decision and next steps (such as interviews or additional assessments) are then made by their internal hiring team.</p><p><br/> Thank you for your interest!</p><p></p><p>#LI-CL1</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "FC49744290",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States - Remote",
+          "published": "2025-08-12T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Java Developer (Remote - US)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/13DAD59C0F/apply",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/jobgether/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zQp2L5t.png",
+            "name": "Jobgether",
+            "source_id": 4,
+            "twitter_handle": "jobgether",
+            "website_url": "https://jobgether.com"
+          },
+          "cosine_dist": 0.40503245030791146,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>This position is posted by Jobgether on behalf of JMA Resources, Inc. We are currently looking for a Software Developer in Pennsylvania (USA).</p><p>As a Software Developer, you will play a key role in designing, developing, testing, and maintaining innovative software solutions that support critical business and client needs. Working in collaboration with senior developers, project managers, and cross-functional teams, you will transform requirements into robust technical implementations. This role is ideal for someone who thrives in a collaborative environment, is eager to contribute to architectural discussions, and enjoys staying current with emerging tools and best practices. The position is full-time, remote, and offers flexibility while occasionally requiring travel for project collaboration or client engagement.</p><h3>Accountabilities:</h3><p>In this role, you will be responsible for driving software development initiatives, ensuring high-quality deliverables, and contributing to both new features and ongoing improvements. Key accountabilities include:</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Developing, testing, and maintaining application code to meet performance and reliability standards.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Collaborating with project managers and teammates to define, design, and implement new features.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Conducting code reviews, incorporating feedback, and maintaining technical documentation.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Troubleshooting and resolving software defects, bugs, and performance issues.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Actively participating in architectural discussions to influence technical decision-making.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Staying current with industry tools, frameworks, and best practices to continuously improve processes.</p><p><strong>Requirements</strong></p><p>We are seeking a professional with strong technical expertise and the ability to collaborate effectively across teams. The ideal candidate will bring:</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 3\u20136 years of professional software development experience.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Proficiency in one or more modern programming languages such as JavaScript, Python, Java, or C#.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Experience with front-end or back-end frameworks like React, Vue, Node.js, or .NET.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Solid understanding of relational and/or NoSQL databases (PostgreSQL, MongoDB, SQL Server).</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Familiarity with software design principles, patterns, and Agile methodologies.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Strong communication and teamwork skills, with a growth mindset.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Preferred: experience with GIS platforms (Esri ArcGIS, Leaflet, Mapbox, OpenLayers) and geospatial data formats.</p><p><strong>Benefits</strong></p><p>This role offers a comprehensive compensation and benefits package, including:</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Competitive salary with discretionary performance-based bonuses.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Full health benefits (medical, dental, and vision insurance).</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Flexible Paid Time Off (PTO) and holidays for work-life balance.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Remote work arrangement with flexible scheduling.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 401(k) retirement plan with company match.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Ongoing professional development and learning opportunities.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Employee recognition programs and company events.</p><p> </p><p>Jobgether is a Talent Matching Platform that partners with companies worldwide to efficiently connect top talent with the right opportunities through AI-driven job matching.</p><p>When you apply, your profile goes through our AI-powered screening process designed to identify top talent efficiently and fairly.<br/> \ud83d\udd0d Our AI evaluates your CV and LinkedIn profile thoroughly, analyzing your skills, experience, and achievements.<br/> \ud83d\udcca It compares your profile to the job\u2019s core requirements and past success factors to determine your match score.<br/> \ud83c\udfaf Based on this analysis, we automatically shortlist the 3 candidates with the highest match to the role.<br/> \ud83e\udde0 When necessary, our human team may perform an additional manual review to ensure no strong profile is missed.</p><p>The process is transparent, skills-based, and free of bias \u2014 focusing solely on your fit for the role. Once the shortlist is completed, we share it directly with the company that owns the job opening. The final decision and next steps (such as interviews or additional assessments) are then made by their internal hiring team.</p><p>Thank you for your interest!</p><p>\u00a0</p><p></p><p>#LI-CL1</p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "13DAD59C0F",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Pennsylvania, United States - Remote",
+          "published": "2025-08-19T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Pennsylvania",
+              "code": "PA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254927,
+              "name": "Pennsylvania"
+            }
+          ],
+          "title": "Software Developer (Remote - Pennsylvania)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Remote/Application-Developer-III_R9709-1",
+          "cities": [
+            {
+              "asciiname": "Dayton",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4509884,
+              "latitude": "39.75895",
+              "longitude": "-84.19161",
+              "name": "Dayton",
+              "population": 137644,
+              "state": {
+                "asciiname": "Ohio",
+                "code": "OH",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5165418,
+                "name": "Ohio"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/caresource",
+            "logo": "https://jobdataapi.com/media/company/logo/25/01/cs_McsXy01.jpeg",
+            "name": "CareSource",
+            "source_id": 14,
+            "twitter_handle": "caresource",
+            "website_url": "https://www.caresource.com/"
+          },
+          "cosine_dist": 0.41839429919692106,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><b>Job Summary:</b></p><p>The Application Developer III is responsible for the designing, coding, testing, and analyzing software programs and applications including research, design, documenting and modifying throughout the production lifecycle.</p><p><b>Essential Functions:</b></p><ul><li>Analyze, Design, code and test software through the production lifecycle according to functional/technical specifications that meet business requirements</li><li>Run and monitor software performance tests on new and existing software for the purposes of correcting errors, isolating areas for improvement, and general debugging</li><li>Administer critical analysis of test results and deliver solutions to problem areas</li><li>Assist in software deployment as required based on build specification</li><li>Liaise with network administrators, systems analysts, and software engineers to assist in resolving problems with software products or company software systems</li><li>Perform technical code reviews of peers to ensure that proper coding methodology is being adhered to</li><li>Work within an iterative approach methodology</li><li>Triage and work incident management requests</li><li>Maintain an understanding of software development life cycle (SDLC), continuous <span>integration/continuous</span> delivery (CI/CD), and configuration management</li><li>Sets objectives for own job with the understanding of how output would affect and impact other job areas related to own job. Contributes and provides input to the development of operational area goals within the context of own job area.\u00a0 Work consists of tasks that are typically not routine, works independently and applies discretion within established operational boundaries and procedures. Work direction is only provided for new areas of work or unique assignments.</li><li>Applies specialized job knowledge of own job area within a department; may have working knowledge of other related job areas</li><li>Perform any other job duties as requested</li></ul><p><b>Education and Experience:</b></p><ul><li>Bachelor of Science in the field of computer science or software engineering or equivalent years of relevant work experience required</li><li>Minimum of five (5) years of advanced OOP principles and design experience required</li><li>Experience leading a development team is preferred</li><li>Experience developing and maintaining enterprise level APIs</li><li>Experience developing and designing n-tier applications with multi-tier architectures is preferred</li></ul><p></p><p><b>Competencies, Knowledge and Skills:</b></p><ul><li>Hands on experience working in integrated development environments</li><li>Mastery level C# and SQL</li><li>Building effective unit tests</li><li>Familiarity with ServiceStack, Web API, Apache SOLR or Elasticsearch preferred, but not required.</li><li>Experience with specific phases of the software development life cycle, especially Agile, Test Driven Development, and Waterfall</li><li>Strong interpersonal skills including excellent written and verbal communication skills</li><li>Knowledge of configuration management tools, scripting, programming and automated testing tool sets</li><li>Work independently to perform exploratory debugging, follow existing code patterns and identify/recommend improvements.</li><li>Flexible and adaptable in regards to learning and understanding new technologies</li><li>Highly self-motivated and directed, technically proficient, highly logical with strong attention to detail</li><li>Proven analytical and problem-solving abilities</li><li>Ability to effectively prioritize and execute tasks while working both independently and in a team-oriented, collaborative environment</li><li>Innovative and pioneering spirit\u00a0</li></ul><p><b>Licensure and Certification:</b></p><ul><li>Certifications in technical tools and/or programming languages preferred (Azure, .NET/C#)</li></ul><p><b>Working Conditions:</b></p><ul><li>General office environment; may be required to sit or stand for extended periods of time</li></ul><p></p><p></p><p><b>Compensation Range:</b></p>$81,400.00 - $130,200.00<p>CareSource takes into consideration a combination of a candidate\u2019s education, training, and experience as well as the position\u2019s scope and complexity, the discretion and latitude required for the role, and other external and internal data when establishing a salary level. <span>In addition to base compensation, you may qualify for a bonus tied to company and individual performance. </span>We are highly invested in every employee\u2019s total well-being and offer a substantial and comprehensive total rewards package.<span> </span></p><p></p><p><b>Compensation Type (hourly/salary):</b></p>Salary<p></p><p><b>Organization Level Competencies </b></p><ul><li><p>Create an Inclusive Environment</p></li><li><p>Cultivate Partnerships</p></li><li><p>Develop Self and Others</p></li><li><p>Drive Execution</p></li><li><p>Influence Others</p></li><li><p>Pursue Personal Excellence</p></li><li><p>Understand the Business</p></li></ul><p><br/>\u00a0</p><h2><b>This job description is not all inclusive. CareSource reserves the right to amend this job description at any time. CareSource is an Equal Opportunity Employer. We are dedicated to fostering an inclusive environment that welcomes and supports individuals of all backgrounds.</b></h2>#LI-GM1",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "R9709",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Dayton WFH, United States",
+          "published": "2025-08-19T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "130200",
+          "salary_min": "81400",
+          "states": [
+            {
+              "asciiname": "Ohio",
+              "code": "OH",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5165418,
+              "name": "Ohio"
+            }
+          ],
+          "title": "Application Developer III",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-sev1tech.icims.com/jobs/9086/application-developer/job?in_iframe=1",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/sev1tech",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_cRTM4k8.png",
+            "name": "Sev1Tech",
+            "source_id": 16,
+            "twitter_handle": null,
+            "website_url": "https://www.sev1tech.com"
+          },
+          "cosine_dist": 0.4209868497932361,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Overview/ Job Responsibilities</h2>\n<p>Sev1Tech is seeking an Application Developer to support the Shipyard's modernization effort,\u00a0this is a key funded position as part of a strong Agile/DevSecOps team supporting requirements remotely.</p>\n<p>\u00a0</p>\n<p><strong>*** 100% remote, full-time position***</strong></p>\n<p>\u00a0</p>\n<p><strong>SUMMARY DESCRIPTION:\u00a0</strong>The Cloud/Software Developer, Journeyman will accomplish the following action items on an Agile team:</p>\n<ul>\n<li>Decompose legacy applications into containerized solutions</li>\n<li>Work closely with other team members (including the customer) to demo and deliver solutions via short sprint cycles</li>\n<li>Must be able to work with minimal supervision and possess excellent written and verbal communication skills</li>\n<li>Other Duties: Duties, responsibilities, and activities may change at any time with or without notice and other duties may be assigned by the lead</li>\n</ul>\n<h2>Minimum Qualifications</h2>\n<p><strong>Minimum Qualifications</strong></p>\n<ul>\n<li>Bachelor\u2019s degree in a STEM field (Engineering, Computer Science, Mathematics, Physics) or equivalent industry experience in Software Development</li>\n<li>Minimum 3 years demonstrated federal or commercial cloud development experience in AWS</li>\n<li>Programming languages: Java, Python, NodeJS</li>\n<li>Applications/Frameworks/Tools: Springboot, GitLab, Docker, Jira, Confluence, Maven, Junit, Selenium, React/Angular, JBoss, Oracle Database, Postgres</li>\n<li>Self-starter, able to work independently</li>\n<li>Ability to learn quickly and adapt to a rapidly changing environment</li>\n</ul>\n<p><strong>Clearance:</strong> Active Secret Clearance</p>\n<h2>Desired Qualifications</h2>\n<ul>\n<li>Security Plus certification and Operating System Certification</li>\n</ul>\n<h2>About Sev1Tech LLC</h2>\n<p>Welcome to Sev1Tech! Founded in 2010, we are proud to be a leading provider of IT modernization, engineering, and program management solutions. Our commitment is to deliver exceptional program and IT support services that empower critical missions for both Federal and Commercial clients.</p>\n<p>\u00a0</p>\n<p>At Sev1Tech, our mission is clear: Build better companies. Enable better government. Protect our nation. Build better humans across the country. We believe that through innovation and dedication, we can make a significant impact on the communities we serve.</p>\n<p>\u00a0</p>\n<p>Join the Sev1Tech family, where your potential for greatness is limitless! Here, you will not only achieve remarkable accomplishments but also enjoy a fulfilling and rewarding career progression. We invite you to explore opportunities with us and become part of a team that values your contributions and growth.</p>\n<p>\u00a0</p>\n<p>Ready to take the next step? Apply directly through our website:\u00a0Sev1Tech Careers\u00a0and use the hashtag\u00a0<strong>#joinSev1Tech</strong>\u00a0to connect with us on social media!</p>\n<p>\u00a0</p>\n<p>For any additional questions or to submit referrals, feel free to reach out to\u00a0recruiting@sev1tech.com.</p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": null,
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-08-08T08:09:30Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Application Developer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/CA9FC54F9E/apply",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/jobgether/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zQp2L5t.png",
+            "name": "Jobgether",
+            "source_id": 4,
+            "twitter_handle": "jobgether",
+            "website_url": "https://jobgether.com"
+          },
+          "cosine_dist": 0.3674162226319553,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>This position is posted by Jobgether on behalf of Coder. We are currently looking for a Software Engineer (VS Code Contractor) in United States, Ireland, Poland, Canada, United Kingdom.</p><p>This is a contract-based opportunity for a skilled software engineer passionate about enhancing developer tools and experiences. In this fully remote role, you'll work closely with product and engineering teams to evolve and maintain a high-impact open-source VS Code extension. You\u2019ll focus on front-end feature development, technical documentation, and integration improvements that support both internal users and enterprise clients. If you're a TypeScript expert with a collaborative mindset and interest in open-source, this role offers both flexibility and influence.</p><p><strong>Accountabilities:</strong></p><ul> <li>Contribute to the design and development of an open-source VS Code extension, writing clean and scalable TypeScript code.</li> <li>Improve extension architecture, usability, and integration with the core development platform.</li> <li>Write clear and accessible documentation for internal teams and external users.</li> <li>Collaborate with Customer Success teams to resolve issues and support enterprise users.</li> <li>Participate in shaping technical decisions and repository structure to optimize developer experience.</li> </ul><p><strong>Requirements</strong></p><ul> <li>Based in the United States, Canada, United Kingdom, Ireland, or Poland.</li> <li>3+ years of professional full-stack development experience, with strong TypeScript proficiency.</li> <li>Familiarity with Go and shell scripting.</li> <li>Active presence on open-source platforms (e.g., GitHub or GitLab).</li> <li>Experience working across operating systems and understanding of basic networking protocols (IP, TCP, TLS, SSH, HTTP).</li> <li>Background in maintaining open-source libraries or plugins is a strong plus.</li> </ul><p><strong>Benefits</strong></p><ul> <li>Remote work with flexible hours (initially up to 40 hours/week, expected to taper down over time).</li> <li>Flat monthly rate of $10K USD (converted to local currency where applicable).</li> <li>Opportunity to contribute to open-source and influence developer tooling at scale.</li> <li>Collaborative and inclusive work culture with transparent communication.</li> <li>Involvement in a cutting-edge development environment focused on AI and developer productivity.</li> </ul><p> </p><p><strong>Jobgether is a Talent Matching Platform that partners with companies worldwide to efficiently connect top talent with the right opportunities through AI-driven job matching.</strong></p><p>When you apply, your profile goes through our AI-powered screening process designed to identify top talent efficiently and fairly.<br/> \ud83d\udd0d Our AI evaluates your CV and LinkedIn profile thoroughly, analyzing your skills, experience, and achievements.<br/> \ud83d\udcca It compares your profile to the job\u2019s core requirements and past success factors to determine your match score.<br/> \ud83c\udfaf Based on this analysis, we automatically shortlist the 3 candidates with the highest match to the role.<br/> \ud83e\udde0 When necessary, our human team may perform an additional manual review to ensure no strong profile is missed.</p><p>The process is transparent, skills-based, and free of bias \u2014 focusing solely on your fit for the role. Once the shortlist is completed, we share it directly with the company that owns the job opening. The final decision and next steps (such as interviews or additional assessments) are then made by their internal hiring team.</p><p>Thank you for your interest!</p><p></p><p>#LI-CL1</p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "CA9FC54F9E",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States - Remote",
+          "published": "2025-07-30T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Software Engineer (VS Code Contractor)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Contract"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/A51F7A84CD/apply",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/jobgether/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zQp2L5t.png",
+            "name": "Jobgether",
+            "source_id": 4,
+            "twitter_handle": "jobgether",
+            "website_url": "https://jobgether.com"
+          },
+          "cosine_dist": 0.4230983989531871,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>This position is posted by Jobgether on behalf of Shee Atika, Inc. We are currently looking for an Application Engineer in United States.</p><p>As an Application Engineer, you will be responsible for designing, developing, and maintaining secure, accessible, and user-friendly application environments in cloud infrastructure for federal clients. You will collaborate closely with cross-functional teams including security, DevOps, and UI/UX specialists to deliver high-quality web-based solutions that meet mission requirements and accessibility standards. The role involves translating complex requirements into functional applications, ensuring compliance with Section 508 and other federal guidelines, and supporting technical documentation and deployment processes. This is an opportunity to contribute to mission-critical systems while advancing your expertise in cloud technologies, accessibility, and federal application development.</p><p><strong>Accountabilities:</strong></p><ul> <li>Design, develop, and deploy responsive, user-centric applications in cloud environments, focusing on federal client needs.</li> <li>Integrate accessibility requirements (Section 508, WCAG, ADA) throughout the software development lifecycle and validate compliance using automated tools and manual reviews.</li> <li>Collaborate with multidisciplinary teams, including UI/UX designers, cybersecurity specialists, database administrators, and cloud engineers.</li> <li>Maintain and optimize application components, including Oracle Forms and modern web frameworks such as Angular, React, or Vue.</li> <li>Implement DevSecOps practices, CI/CD pipelines, and infrastructure-as-code to ensure secure, efficient, and repeatable deployments.</li> <li>Produce and maintain accessible technical documentation, user manuals, and training materials.</li> <li>Support Authority to Operate (ATO), FISMA, and other compliance processes with proper documentation, remediation plans, and reporting.</li> <li>Troubleshoot performance, usability, and accessibility issues, implementing timely corrective actions as needed.</li> </ul><p><strong>Requirements</strong></p><ul> <li>U.S. Citizenship and active DoD Secret Clearance required.</li> <li>Active Security+ CE (or equivalent) certification.</li> <li>Minimum 4 years of experience in federal application development or engineering, including cloud environments.</li> <li>Hands-on experience with Oracle Cloud Infrastructure and Oracle Forms preferred.</li> <li>Knowledge of Section 508, WCAG 2.1+, ADA, and accessibility integration into SDLC.</li> <li>Proficiency with modern web technologies (HTML5, CSS, JavaScript/TypeScript) and backend development (Node.js, Python, Java, or similar).</li> <li>Experience with accessibility validation tools (Axe, JAWS, NVDA, Wave) and remediation processes.</li> <li>Strong oral and written communication skills and ability to collaborate with diverse, multidisciplinary teams.</li> <li>Bachelor\u2019s degree preferred; industry accessibility certifications (IAAP CPACC or WAS) a plus.</li> <li>Familiarity with Agile, DevSecOps, CI/CD in government or regulated environments is desirable.</li> </ul><p><strong>Benefits</strong></p><ul> <li>Competitive salary range: $125,000 \u2013 $155,000.</li> <li>Full-time, contract position with long-term project engagement.</li> <li>Remote work flexibility with supportive home office requirements.</li> <li>Opportunities for professional growth and certifications in accessibility and cloud technologies.</li> <li>Engagement in meaningful, mission-critical projects for federal clients.</li> </ul><p> </p><p><br/> Jobgether is a Talent Matching Platform that partners with companies worldwide to efficiently connect top talent with the right opportunities through AI-driven job matching.</p><p>When you apply, your profile goes through our AI-powered screening process designed to identify top talent efficiently and fairly.<br/> \ud83d\udd0d Our AI evaluates your CV and LinkedIn profile thoroughly, analyzing your skills, experience, and achievements.<br/> \ud83d\udcca It compares your profile to the job\u2019s core requirements and past success factors to determine your match score.<br/> \ud83c\udfaf Based on this analysis, we automatically shortlist the 3 candidates with the highest match to the role.<br/> \ud83e\udde0 When necessary, our human team may perform an additional manual review to ensure no strong profile is missed.</p><p>The process is transparent, skills-based, and free of bias \u2014 focusing solely on your fit for the role.<br/> Once the shortlist is completed, we share it directly with the company that owns the job opening. The final decision and next steps (such as interviews or additional assessments) are then made by their internal hiring team.</p><p>Thank you for your interest!</p><p></p><p>#LI-CL1</p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "A51F7A84CD",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States - Remote",
+          "published": "2025-08-18T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "155000",
+          "salary_min": "125000",
+          "states": [],
+          "title": "Application Engineer (Remote - US)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/9E322A16F8/apply",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/jobgether/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zQp2L5t.png",
+            "name": "Jobgether",
+            "source_id": 4,
+            "twitter_handle": "jobgether",
+            "website_url": "https://jobgether.com"
+          },
+          "cosine_dist": 0.4237877912393776,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>This position is posted by Jobgether on behalf of <strong>SIERTEK LTD</strong>. We are currently looking for a <strong>Full Stack Developer - Associate</strong> in the <strong>United States</strong>.</p><p>This role offers an exciting opportunity to contribute to the development of robust software solutions by working across both front-end and back-end technologies. The position supports a fully remote, dynamic environment where you will help create seamless user experiences through diverse technical skills. As part of a collaborative team, you will work on various aspects of application development, including databases, server configuration, and user interfaces, enhancing your expertise while delivering high-quality solutions. This position suits professionals with up to five years of experience eager to grow and make a significant impact in technology-driven projects.</p><p> </p><p><strong>Accountabilities:</strong></p><ul> <li>Develop and maintain front-end and back-end components of software applications to ensure seamless user experience.</li> <li>Collaborate with cross-functional teams to design, build, and deploy scalable software solutions.</li> <li>Work with databases, server setups, and APIs to support application functionality.</li> <li>Troubleshoot, debug, and optimize code for performance and reliability.</li> <li>Participate in code reviews, testing, and documentation to maintain high-quality standards.</li> <li>Stay updated on industry trends and emerging technologies to contribute innovative ideas.</li> </ul><p><strong>Requirements</strong></p><ul> <li>Up to 5 years of experience in software development, preferably as a Full Stack Developer or similar role.</li> <li>Bachelor\u2019s degree in Computer Science, Information Technology, or related field.</li> <li>Experience working with databases, server configurations, user interface development, and application lifecycle management.</li> <li>Proficiency in front-end technologies (e.g., HTML, CSS, JavaScript) and back-end languages/frameworks.</li> <li>Strong problem-solving skills and attention to detail.</li> <li>Ability to work effectively both independently and within a team.</li> </ul><p>Commitment to maintaining high standards of code quality and security.</p><p><strong>Benefits</strong></p><ul> <li>Competitive salary and comprehensive benefits package.</li> <li>Fully remote work setup with flexible scheduling options.</li> <li>Opportunities for professional growth and skill development.</li> <li>Supportive, inclusive work culture that values diversity and equal opportunity.</li> <li>Access to cutting-edge technology and tools.</li> <li>Assistance and accommodations available for candidates with disabilities.</li> </ul><p> </p><p>Jobgether is a Talent Matching Platform that partners with companies worldwide to efficiently connect top talent with the right opportunities through AI-driven job matching.</p><p>When you apply, your profile goes through our AI-powered screening process designed to identify top talent efficiently and fairly.<br/> \ud83d\udd0d Our AI evaluates your CV and LinkedIn profile thoroughly, analyzing your skills, experience, and achievements.<br/> \ud83d\udcca It compares your profile to the job\u2019s core requirements and past success factors to determine your match score.<br/> \ud83c\udfaf Based on this analysis, we automatically shortlist the 3 candidates with the highest match to the role.<br/> \ud83e\udde0 When necessary, our human team may perform an additional manual review to ensure no strong profile is missed.</p><p>The process is transparent, skills-based, and free of bias \u2014 focusing solely on your fit for the role.<br/> Once the shortlist is completed, we share it directly with the company that owns the job opening. The final decision and next steps (such as interviews or additional assessments) are then made by their internal hiring team.</p><p><strong>Thank you for your interest!</strong></p><p></p><p>#LI-CL1</p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "9E322A16F8",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States - Remote",
+          "published": "2025-08-06T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Full Stack Developer - Associate",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/871D0029AD/apply",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/jobgether/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zQp2L5t.png",
+            "name": "Jobgether",
+            "source_id": 4,
+            "twitter_handle": "jobgether",
+            "website_url": "https://jobgether.com"
+          },
+          "cosine_dist": 0.42494132875885304,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>This position is posted by Jobgether on behalf of Allstate Identity Protection. We are currently looking for a Software Engineer Consultant II (ASP.NET/C#) in Ohio (USA).</strong></p><p>This role offers an opportunity to contribute to enterprise-scale software solutions in a collaborative, Agile environment. As a Software Engineer Consultant II, you will develop and maintain web and backend applications, leveraging modern frameworks and best practices. You will work closely with a cross-functional team to deliver high-quality, responsive, and secure software while actively participating in the software development lifecycle. This position emphasizes hands-on development, continuous learning, and the ability to influence technical decisions. Ideal candidates thrive in a fast-paced, iterative environment and are passionate about building scalable and maintainable applications that meet user needs.</p><h3>Accountabilities</h3><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Develop and implement ASP.NET/C# applications using test-driven development principles.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Participate in paired programming, code reviews, and collaborative design sessions.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Build and maintain responsive web applications using modern front-end technologies and frameworks.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Contribute to continuous integration, continuous delivery, and deployment pipelines.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Support and troubleshoot software in user environments and provide technical guidance to team members.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Engage in iteration planning, daily standups, and retrospectives to improve product quality and team performance.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Share knowledge and best practices to foster collective team growth.</p><p><strong>Requirements</strong></p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 1\u20132 years of experience in ASP.NET and C# backend development for enterprise or business applications.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Familiarity with MVC architecture and RESTful API development or consumption.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Solid understanding of modern JavaScript, HTML5, CSS3, and responsive design principles.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Exposure to front-end frameworks such as Knockout.js, Vue.js, or Angular is a plus.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Experience with Microsoft SQL Server and ability to write and optimize T-SQL queries.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Familiarity with version control systems such as Git and basic experience with CI/CD pipelines.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Strong problem-solving and debugging skills in both front-end and back-end environments.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Ability to work collaboratively in Agile or Scrum-based teams.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Bachelor\u2019s degree preferred or equivalent professional experience.</p><p><strong>Benefits</strong></p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Competitive base salary: $66,800 \u2013 $95,000 annually, plus potential incentive pay.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Flexible work environment with opportunities for career development.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Comprehensive medical, dental, and vision insurance.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Paid time off, including holidays and parental leave.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Recognition for professional contributions and inclusive company culture.</p><p> </p><p><br/> Jobgether is a Talent Matching Platform that partners with companies worldwide to efficiently connect top talent with the right opportunities through AI-driven job matching.</p><p>When you apply, your profile goes through our AI-powered screening process designed to identify top talent efficiently and fairly.<br/> \ud83d\udd0d Our AI evaluates your CV and LinkedIn profile thoroughly, analyzing your skills, experience, and achievements.<br/> \ud83d\udcca It compares your profile to the job\u2019s core requirements and past success factors to determine your match score.<br/> \ud83c\udfaf Based on this analysis, we automatically shortlist the 3 candidates with the highest match to the role.<br/> \ud83e\udde0 When necessary, our human team may perform an additional manual review to ensure no strong profile is missed.</p><p>The process is transparent, skills-based, and free of bias\u2014focusing solely on your fit for the role. Once the shortlist is completed, we share it directly with the company managing the job opening. The final decision and next steps (such as interviews or additional assessments) are then made by their internal hiring team.</p><p>Thank you for your interest!</p><p></p><p>#LI-CL1</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "871D0029AD",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Ohio, United States - Remote",
+          "published": "2025-08-19T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "95000",
+          "salary_min": "66800",
+          "states": [
+            {
+              "asciiname": "Ohio",
+              "code": "OH",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5165418,
+              "name": "Ohio"
+            }
+          ],
+          "title": "Software Engineer Consultant II (ASP.NET/C#)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.lever.co/idmworks/1d2d4880-f166-4431-9042-627d2930912d",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/idmworks/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_cFOq6PR.png",
+            "name": "IDMWORKS",
+            "source_id": 6,
+            "twitter_handle": "idmworks",
+            "website_url": "https://www.idmworks.com/"
+          },
+          "cosine_dist": 0.43169468543950906,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<span>IDMWORKS is an award-winning identity and access management (IAM) solutions firm that has been serving a wide range of sectors since its inception in 2004. As a firm that\u2019s purely focused on IAM, IDMWORKS offers a comprehensive range of services designed to enable enterprises to effectively manage, secure and scale employee and customer access to systems, data, and software applications. This specialized service empowers organizations across key industries, including banking and finance, commercial and retail, healthcare, higher education, and government, to ensure secure and efficient access management.</span><br/><span>IDMWORKS has been a pioneer in remote-work for more than 20 years with teams operating across the US, Canada and India. This approach has helped establish themselves as a leader in the field of IAM with their commitment to securing businesses and facilitating seamless interactions between companies, their customers, partners, and employees. This dedication has driven transformative growth in the organizations they serve.</span><br/><span>Ready to become an integral member of a tight-knit team of IAM pros with a relentless commitment to delivering amazing customer experiences that create an environment where long-term business partnerships flourish? We anticipate what our customers need, chart a course for their success, and walk alongside them every step of the way.\u00a0</span><br/>A Mobile Developer will design, develop, and implement mobile applications. They are responsible for the development of these software applications in line with the appropriate mobile platforms.\n<h3>Primary Responsibilities</h3>\n<ul>\n<li>Own and drive the development of native mobile application related initiatives and tasks</li><li>Develop open-sourced software development kits and mobile applications for Android and iOS platforms</li><li>Write public developer documentation and guide to help developers to integrate SDKs you wrote</li><li>Take part in brainstorming sessions to discuss potential ideas to include in an application's design</li><li>Assure that all components adhere to a high level of security and validation</li><li>Optimize and improve products for easy development, integration and accessibility</li><li>Fix bugs and performance problems</li><li>Collaborating with team members to deliver well-architected and high-quality solutions</li><li>All other duties as assigned</li></ul>\n<h3>Experience and Qualifications</h3>\n<ul>\n<li>Familiarity with the Strivacity Mobile SDK and integrating with Mobile Apps</li><li>Multi-year experience in developing native mobile applications using Java or Swift</li><li>Strong expertise working with REST APIs</li><li>Experience in mobile CI/CD pipelines</li><li>Ability to quickly understand new concepts and solve complex problems</li><li>Possess strong written, verbal and presentation skills</li><li>Expertise in React Native</li><li>Craft, test, and modify advanced mobile applications\u00a0(iOS, Android)</li></ul><span>IDMWORKS is a forward-thinking company dedicated to providing top-tier identity and access management solutions. Their comprehensive offerings, coupled with their unmatched industry expertise and proven outcomes make them a valuable partner for enterprises needing to enhance their IAM program.</span><br/><i>IDMWORKS provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state or local law. In addition, IDMWORKS will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at care@idmworks.com</i>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "1d2d4880-f166-4431-9042-627d2930912d",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Remote USA",
+          "published": "2025-08-05T21:37:41Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Mobile Developer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/BB4268D989/apply",
+          "cities": [
+            {
+              "asciiname": "Wilmington",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4145381,
+              "latitude": "39.74595",
+              "longitude": "-75.54659",
+              "name": "Wilmington",
+              "population": 71948,
+              "state": {
+                "asciiname": "Delaware",
+                "code": "DE",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4142224,
+                "name": "Delaware"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/kanopi",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/kanopistudios",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_BNw97wg.png",
+            "name": "Kanopi Studios",
+            "source_id": 4,
+            "twitter_handle": "kanopi_studios",
+            "website_url": "https://kanopi.com/"
+          },
+          "cosine_dist": 0.4333020520353026,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>This position is open to applicants in the US and Canada<br/> </h3><p><br/></p><p><strong>NOTE - This posting is intended to gather applications from interested contractors who would like to be included in our bench of possible contractors for future use. </strong></p><p><br/></p><p>ABOUT OUR COMPANY</p><p>Kanopi Studios is a Design, Development &amp; Support Agency with a fully distributed team of people who are experts in Drupal &amp; WordPress.</p><p>Our clients have a mission; we design, build and support websites that help their mission thrive.</p><h3><br/></h3><h3>ABOUT THE JOB</h3><p>As a Contract Developer, your day-to-day includes spending your time hands-on developing and collaborating on sites while staying accountable to schedules, estimates, project requirements, and high standards of quality. </p><p><strong>Requirements</strong></p><p>Your typical work week might include:</p><ul> <li>Site building and configuration.</li> <li>Custom front end and theme layer development. (Drupal)</li> <li>Custom module development, and the maintenance of existing custom code. (Drupal)</li> <li>Writing custom plugins and themes. (WordPress)</li> <li>Documenting code and processes, and participating in peer reviews.</li> <li>Participating in client meetings and workshops.</li> <li>Actively contributing to the continual improvement of our processes and product.</li> <li>Most importantly, having fun working with an incredible team!</li> </ul><h3><br/></h3><h3>ABOUT THE COMPENSATION &amp; WORK REQUIREMENTS</h3><p>This is a contract position. Hourly rate is commensurate with experience. Not to worry, the pay is competitive and what you'd expect for this role. This is a 100% remote role, but you must live and be able to work in the United States or Canada.</p><p></p><h3>NOW... LET'S TALK ABOUT YOU!</h3><p>We are looking for candidates who\u2026</p><ul> <li>Have 4+ years of related Drupal or WordPress experience.</li> <li>Are experienced working in support (and are willing to do it).</li> <li>Have worked in an agency environment, preferably in multiple time zones.</li> <li>Show strong problem solving abilities, intelligence, and initiative.</li> <li>Know the ins and outs of modern development workflows, including use of the command line, gitflow, containers, and dev/stage/prod environments.</li> <li>Experience with pattern libraries or similar tools, like Storybook.</li> <li>Deeply understand modern web standards and technologies.</li> <li>Exhibit thoughtful, inclusive, and articulate communication skills, both in writing and in person.</li> <li>Have a BS or MS in Computer Science, or equivalent work experience.</li> <li>Have some React.js experience (this would be an awesome plus).</li> </ul><p></p><p><strong>At Kanopi, we believe a variety of backgrounds, experiences, and voices make for a better workplace. We strongly and enthusiastically encourage people of color, individuals who identify within and beyond the LGBTQ+ spectrum, women, and people with disabilities to apply.</strong></p><h3><br/></h3><h3>NOW, WHAT?</h3><p>If you think this post was written just for you, here\u2019s what to do next:</p><ol> <li>Submit your resume.</li> <li>Answer the questions you see here on this page.</li> <li>Send us a cover letter, including your answer to the question below.</li> </ol><p>Now\u2026 About that cover letter\u2026 This is VERY important!</p><p>Please include all of the typical reasons why you\u2019d be an outstanding candidate for this position, plus answer this question: <em>What is your favorite piece of technology?</em></p><p>Our screening process takes a bit of time because we like to ensure that you are the perfect fit for us, and we are the perfect fit for you! After we\u2019ve taken a look at your application, we will send you a series of questions that will help us get to know you better. From there, you will engage in several interviews with members of our team. Some candidates may even do a paid mini-project, depending on the role you are interviewing for. We\u2019ll be happy to explain a bit more once we\u2019re in the interview stage.</p><p>Please note - we try to make an effort to contact every applicant to let you know the status of your application, but we are human, so if you don\u2019t hear from us, drop us a line!</p><p></p><p><em>Disclaimer Regarding the Use of AI: In the interest of fostering a fair and unbiased recruitment process, we utilize AI technology to assist in reviewing job applications. This includes anonymizing applications to mitigate potential bias and ensure a more equitable assessment of qualifications. We are committed to the continuous review and revision of our processes to ensure alignment with the fair treatment of applicants in addition to state, provincial, and federal law.</em><br/></p><p><em>Disclaimer Regarding the Use of AI: In the interest of fostering a fair and unbiased recruitment process, we utilize AI technology to assist in reviewing job applications. This includes anonymizing applications to mitigate potential bias and ensure a more equitable assessment of qualifications. We are committed to the continuous review and revision of our processes to ensure alignment with the fair treatment of applicants in addition to state, provincial, and federal law.</em></p><p><strong>Benefits</strong></p><p><strong>Fully Remote: </strong>Work where and when you do your best. It's about feeling connected to others, having a flexible schedule and staying healthy.<br/></p><p><strong>Top Talent: </strong>Since we are not limited by walls, our ability to hire the best is limitless. Collaborate, learn and surround yourself with a strongly skilled and diverse team.</p><p><em>This job description is intended to describe the general nature and level of work performed by those assigned to this classification. This job description in no way states or implies that these are the only duties to be performed by those occupying this position. The job description and job functions described herein are subject to possible modification by Kanopi Studios in accordance with applicable federal, state and local laws.</em></p><p><strong>No agencies, recruiters or overseas applicants.</strong></p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "BB4268D989",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Wilmington, Delaware, United States - Remote",
+          "published": "2025-08-03T09:15:58Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Delaware",
+              "code": "DE",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4142224,
+              "name": "Delaware"
+            }
+          ],
+          "title": "Contract Website Developer (Drupal or WordPress)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Contract"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 7,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://apply.workable.com/j/FC49744290/apply",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/jobgether/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zQp2L5t.png",
+            "name": "Jobgether",
+            "source_id": 4,
+            "twitter_handle": "jobgether",
+            "website_url": "https://jobgether.com"
+          },
+          "cosine_dist": 0.39214298415241444,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>This position is posted by Jobgether on behalf of Intellisoft Technologies. We are currently looking for a Java Developer in the United States.</p><p>This fully remote role offers an exciting opportunity to contribute to an automation-focused team working on complex integration projects. You will play a key role in automating business workflows by connecting various internal tools, ensuring seamless data flow and process efficiency. The ideal candidate thrives on autonomy, demonstrates strong initiative, and communicates effectively across teams. Working primarily within Eastern or Central Time zones, you will translate requirements into actionable development tasks, driving projects forward without constant supervision in a dynamic, fast-paced environment.</p><p> </p><p><strong>Accountabilities</strong></p><ul> <li>Develop and maintain Java-based automation solutions that integrate multiple internal systems.</li> <li>Collaborate closely with team leads to understand requirements and proactively execute tasks.</li> <li>Design, implement, and test APIs to ensure seamless data transfer between tools like intake forms and configuration systems.</li> <li>Utilize SQL Server and API testing tools such as Postman to verify and troubleshoot workflows.</li> <li>Demonstrate strong problem-solving skills by independently overcoming technical challenges.</li> <li>Communicate effectively with stakeholders to ensure alignment on project goals and progress.</li> <li>Support continuous improvement initiatives within the automation team to enhance process efficiency.</li> </ul><p><strong>Requirements</strong></p><ul> <li>Proven experience as a Java Developer or JavaScript Developer with solid backend development skills.</li> <li>Strong knowledge of SQL Server and experience writing and optimizing queries.</li> <li>Hands-on experience working with APIs and API testing tools, including Postman.</li> <li>Excellent communication skills and the ability to work independently with minimal supervision.</li> <li>Proactive, self-motivated, and able to take ownership of tasks from requirement gathering to delivery.</li> <li>Comfortable working remotely while adhering to Eastern or Central Time Zone working hours.</li> </ul><p>Experience in automation or integration projects is a plus.</p><p><strong>Benefits</strong></p><ul> <li>100% remote work with flexible schedule within Eastern or Central Time Zones.</li> <li>Competitive salary aligned with experience and skills.</li> <li>Collaborative and supportive team environment.</li> <li>Opportunities for professional growth and skill development.</li> <li>Access to modern tools and technologies to support your work.</li> </ul><p> </p><p><br/> Jobgether is a Talent Matching Platform that partners with companies worldwide to efficiently connect top talent with the right opportunities through AI-driven job matching.<br/> When you apply, your profile goes through our AI-powered screening process designed to identify top talent efficiently and fairly.<br/> \ud83d\udd0d Our AI evaluates your CV and LinkedIn profile thoroughly, analyzing your skills, experience, and achievements.<br/> \ud83d\udcca It compares your profile to the job\u2019s core requirements and past success factors to determine your match score.<br/> \ud83c\udfaf Based on this analysis, we automatically shortlist the 3 candidates with the highest match to the role.<br/> \ud83e\udde0 When necessary, our human team may perform an additional manual review to ensure no strong profile is missed.<br/> The process is transparent, skills-based, and free of bias \u2014 focusing solely on your fit for the role.<br/> Once the shortlist is completed, we share it directly with the company that owns the job opening. The final decision and next steps (such as interviews or additional assessments) are then made by their internal hiring team.</p><p><br/> Thank you for your interest!</p><p></p><p>#LI-CL1</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "FC49744290",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States - Remote",
+          "published": "2025-08-12T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Java Developer (Remote - US)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/13DAD59C0F/apply",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/jobgether/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zQp2L5t.png",
+            "name": "Jobgether",
+            "source_id": 4,
+            "twitter_handle": "jobgether",
+            "website_url": "https://jobgether.com"
+          },
+          "cosine_dist": 0.40503245030791146,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>This position is posted by Jobgether on behalf of JMA Resources, Inc. We are currently looking for a Software Developer in Pennsylvania (USA).</p><p>As a Software Developer, you will play a key role in designing, developing, testing, and maintaining innovative software solutions that support critical business and client needs. Working in collaboration with senior developers, project managers, and cross-functional teams, you will transform requirements into robust technical implementations. This role is ideal for someone who thrives in a collaborative environment, is eager to contribute to architectural discussions, and enjoys staying current with emerging tools and best practices. The position is full-time, remote, and offers flexibility while occasionally requiring travel for project collaboration or client engagement.</p><h3>Accountabilities:</h3><p>In this role, you will be responsible for driving software development initiatives, ensuring high-quality deliverables, and contributing to both new features and ongoing improvements. Key accountabilities include:</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Developing, testing, and maintaining application code to meet performance and reliability standards.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Collaborating with project managers and teammates to define, design, and implement new features.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Conducting code reviews, incorporating feedback, and maintaining technical documentation.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Troubleshooting and resolving software defects, bugs, and performance issues.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Actively participating in architectural discussions to influence technical decision-making.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Staying current with industry tools, frameworks, and best practices to continuously improve processes.</p><p><strong>Requirements</strong></p><p>We are seeking a professional with strong technical expertise and the ability to collaborate effectively across teams. The ideal candidate will bring:</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 3\u20136 years of professional software development experience.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Proficiency in one or more modern programming languages such as JavaScript, Python, Java, or C#.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Experience with front-end or back-end frameworks like React, Vue, Node.js, or .NET.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Solid understanding of relational and/or NoSQL databases (PostgreSQL, MongoDB, SQL Server).</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Familiarity with software design principles, patterns, and Agile methodologies.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Strong communication and teamwork skills, with a growth mindset.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Preferred: experience with GIS platforms (Esri ArcGIS, Leaflet, Mapbox, OpenLayers) and geospatial data formats.</p><p><strong>Benefits</strong></p><p>This role offers a comprehensive compensation and benefits package, including:</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Competitive salary with discretionary performance-based bonuses.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Full health benefits (medical, dental, and vision insurance).</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Flexible Paid Time Off (PTO) and holidays for work-life balance.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Remote work arrangement with flexible scheduling.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 401(k) retirement plan with company match.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Ongoing professional development and learning opportunities.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Employee recognition programs and company events.</p><p> </p><p>Jobgether is a Talent Matching Platform that partners with companies worldwide to efficiently connect top talent with the right opportunities through AI-driven job matching.</p><p>When you apply, your profile goes through our AI-powered screening process designed to identify top talent efficiently and fairly.<br/> \ud83d\udd0d Our AI evaluates your CV and LinkedIn profile thoroughly, analyzing your skills, experience, and achievements.<br/> \ud83d\udcca It compares your profile to the job\u2019s core requirements and past success factors to determine your match score.<br/> \ud83c\udfaf Based on this analysis, we automatically shortlist the 3 candidates with the highest match to the role.<br/> \ud83e\udde0 When necessary, our human team may perform an additional manual review to ensure no strong profile is missed.</p><p>The process is transparent, skills-based, and free of bias \u2014 focusing solely on your fit for the role. Once the shortlist is completed, we share it directly with the company that owns the job opening. The final decision and next steps (such as interviews or additional assessments) are then made by their internal hiring team.</p><p>Thank you for your interest!</p><p>\u00a0</p><p></p><p>#LI-CL1</p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "13DAD59C0F",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Pennsylvania, United States - Remote",
+          "published": "2025-08-19T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Pennsylvania",
+              "code": "PA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254927,
+              "name": "Pennsylvania"
+            }
+          ],
+          "title": "Software Developer (Remote - Pennsylvania)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Remote/Application-Developer-III_R9709-1",
+          "cities": [
+            {
+              "asciiname": "Dayton",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4509884,
+              "latitude": "39.75895",
+              "longitude": "-84.19161",
+              "name": "Dayton",
+              "population": 137644,
+              "state": {
+                "asciiname": "Ohio",
+                "code": "OH",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5165418,
+                "name": "Ohio"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/caresource",
+            "logo": "https://jobdataapi.com/media/company/logo/25/01/cs_McsXy01.jpeg",
+            "name": "CareSource",
+            "source_id": 14,
+            "twitter_handle": "caresource",
+            "website_url": "https://www.caresource.com/"
+          },
+          "cosine_dist": 0.41839429919692106,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><b>Job Summary:</b></p><p>The Application Developer III is responsible for the designing, coding, testing, and analyzing software programs and applications including research, design, documenting and modifying throughout the production lifecycle.</p><p><b>Essential Functions:</b></p><ul><li>Analyze, Design, code and test software through the production lifecycle according to functional/technical specifications that meet business requirements</li><li>Run and monitor software performance tests on new and existing software for the purposes of correcting errors, isolating areas for improvement, and general debugging</li><li>Administer critical analysis of test results and deliver solutions to problem areas</li><li>Assist in software deployment as required based on build specification</li><li>Liaise with network administrators, systems analysts, and software engineers to assist in resolving problems with software products or company software systems</li><li>Perform technical code reviews of peers to ensure that proper coding methodology is being adhered to</li><li>Work within an iterative approach methodology</li><li>Triage and work incident management requests</li><li>Maintain an understanding of software development life cycle (SDLC), continuous <span>integration/continuous</span> delivery (CI/CD), and configuration management</li><li>Sets objectives for own job with the understanding of how output would affect and impact other job areas related to own job. Contributes and provides input to the development of operational area goals within the context of own job area.\u00a0 Work consists of tasks that are typically not routine, works independently and applies discretion within established operational boundaries and procedures. Work direction is only provided for new areas of work or unique assignments.</li><li>Applies specialized job knowledge of own job area within a department; may have working knowledge of other related job areas</li><li>Perform any other job duties as requested</li></ul><p><b>Education and Experience:</b></p><ul><li>Bachelor of Science in the field of computer science or software engineering or equivalent years of relevant work experience required</li><li>Minimum of five (5) years of advanced OOP principles and design experience required</li><li>Experience leading a development team is preferred</li><li>Experience developing and maintaining enterprise level APIs</li><li>Experience developing and designing n-tier applications with multi-tier architectures is preferred</li></ul><p></p><p><b>Competencies, Knowledge and Skills:</b></p><ul><li>Hands on experience working in integrated development environments</li><li>Mastery level C# and SQL</li><li>Building effective unit tests</li><li>Familiarity with ServiceStack, Web API, Apache SOLR or Elasticsearch preferred, but not required.</li><li>Experience with specific phases of the software development life cycle, especially Agile, Test Driven Development, and Waterfall</li><li>Strong interpersonal skills including excellent written and verbal communication skills</li><li>Knowledge of configuration management tools, scripting, programming and automated testing tool sets</li><li>Work independently to perform exploratory debugging, follow existing code patterns and identify/recommend improvements.</li><li>Flexible and adaptable in regards to learning and understanding new technologies</li><li>Highly self-motivated and directed, technically proficient, highly logical with strong attention to detail</li><li>Proven analytical and problem-solving abilities</li><li>Ability to effectively prioritize and execute tasks while working both independently and in a team-oriented, collaborative environment</li><li>Innovative and pioneering spirit\u00a0</li></ul><p><b>Licensure and Certification:</b></p><ul><li>Certifications in technical tools and/or programming languages preferred (Azure, .NET/C#)</li></ul><p><b>Working Conditions:</b></p><ul><li>General office environment; may be required to sit or stand for extended periods of time</li></ul><p></p><p></p><p><b>Compensation Range:</b></p>$81,400.00 - $130,200.00<p>CareSource takes into consideration a combination of a candidate\u2019s education, training, and experience as well as the position\u2019s scope and complexity, the discretion and latitude required for the role, and other external and internal data when establishing a salary level. <span>In addition to base compensation, you may qualify for a bonus tied to company and individual performance. </span>We are highly invested in every employee\u2019s total well-being and offer a substantial and comprehensive total rewards package.<span> </span></p><p></p><p><b>Compensation Type (hourly/salary):</b></p>Salary<p></p><p><b>Organization Level Competencies </b></p><ul><li><p>Create an Inclusive Environment</p></li><li><p>Cultivate Partnerships</p></li><li><p>Develop Self and Others</p></li><li><p>Drive Execution</p></li><li><p>Influence Others</p></li><li><p>Pursue Personal Excellence</p></li><li><p>Understand the Business</p></li></ul><p><br/>\u00a0</p><h2><b>This job description is not all inclusive. CareSource reserves the right to amend this job description at any time. CareSource is an Equal Opportunity Employer. We are dedicated to fostering an inclusive environment that welcomes and supports individuals of all backgrounds.</b></h2>#LI-GM1",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "R9709",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Dayton WFH, United States",
+          "published": "2025-08-19T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "130200",
+          "salary_min": "81400",
+          "states": [
+            {
+              "asciiname": "Ohio",
+              "code": "OH",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5165418,
+              "name": "Ohio"
+            }
+          ],
+          "title": "Application Developer III",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-sev1tech.icims.com/jobs/9086/application-developer/job?in_iframe=1",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/sev1tech",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_cRTM4k8.png",
+            "name": "Sev1Tech",
+            "source_id": 16,
+            "twitter_handle": null,
+            "website_url": "https://www.sev1tech.com"
+          },
+          "cosine_dist": 0.4209868497932361,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Overview/ Job Responsibilities</h2>\n<p>Sev1Tech is seeking an Application Developer to support the Shipyard's modernization effort,\u00a0this is a key funded position as part of a strong Agile/DevSecOps team supporting requirements remotely.</p>\n<p>\u00a0</p>\n<p><strong>*** 100% remote, full-time position***</strong></p>\n<p>\u00a0</p>\n<p><strong>SUMMARY DESCRIPTION:\u00a0</strong>The Cloud/Software Developer, Journeyman will accomplish the following action items on an Agile team:</p>\n<ul>\n<li>Decompose legacy applications into containerized solutions</li>\n<li>Work closely with other team members (including the customer) to demo and deliver solutions via short sprint cycles</li>\n<li>Must be able to work with minimal supervision and possess excellent written and verbal communication skills</li>\n<li>Other Duties: Duties, responsibilities, and activities may change at any time with or without notice and other duties may be assigned by the lead</li>\n</ul>\n<h2>Minimum Qualifications</h2>\n<p><strong>Minimum Qualifications</strong></p>\n<ul>\n<li>Bachelor\u2019s degree in a STEM field (Engineering, Computer Science, Mathematics, Physics) or equivalent industry experience in Software Development</li>\n<li>Minimum 3 years demonstrated federal or commercial cloud development experience in AWS</li>\n<li>Programming languages: Java, Python, NodeJS</li>\n<li>Applications/Frameworks/Tools: Springboot, GitLab, Docker, Jira, Confluence, Maven, Junit, Selenium, React/Angular, JBoss, Oracle Database, Postgres</li>\n<li>Self-starter, able to work independently</li>\n<li>Ability to learn quickly and adapt to a rapidly changing environment</li>\n</ul>\n<p><strong>Clearance:</strong> Active Secret Clearance</p>\n<h2>Desired Qualifications</h2>\n<ul>\n<li>Security Plus certification and Operating System Certification</li>\n</ul>\n<h2>About Sev1Tech LLC</h2>\n<p>Welcome to Sev1Tech! Founded in 2010, we are proud to be a leading provider of IT modernization, engineering, and program management solutions. Our commitment is to deliver exceptional program and IT support services that empower critical missions for both Federal and Commercial clients.</p>\n<p>\u00a0</p>\n<p>At Sev1Tech, our mission is clear: Build better companies. Enable better government. Protect our nation. Build better humans across the country. We believe that through innovation and dedication, we can make a significant impact on the communities we serve.</p>\n<p>\u00a0</p>\n<p>Join the Sev1Tech family, where your potential for greatness is limitless! Here, you will not only achieve remarkable accomplishments but also enjoy a fulfilling and rewarding career progression. We invite you to explore opportunities with us and become part of a team that values your contributions and growth.</p>\n<p>\u00a0</p>\n<p>Ready to take the next step? Apply directly through our website:\u00a0Sev1Tech Careers\u00a0and use the hashtag\u00a0<strong>#joinSev1Tech</strong>\u00a0to connect with us on social media!</p>\n<p>\u00a0</p>\n<p>For any additional questions or to submit referrals, feel free to reach out to\u00a0recruiting@sev1tech.com.</p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": null,
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-08-08T08:09:30Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Application Developer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/CA9FC54F9E/apply",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/jobgether/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zQp2L5t.png",
+            "name": "Jobgether",
+            "source_id": 4,
+            "twitter_handle": "jobgether",
+            "website_url": "https://jobgether.com"
+          },
+          "cosine_dist": 0.3674162226319553,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>This position is posted by Jobgether on behalf of Coder. We are currently looking for a Software Engineer (VS Code Contractor) in United States, Ireland, Poland, Canada, United Kingdom.</p><p>This is a contract-based opportunity for a skilled software engineer passionate about enhancing developer tools and experiences. In this fully remote role, you'll work closely with product and engineering teams to evolve and maintain a high-impact open-source VS Code extension. You\u2019ll focus on front-end feature development, technical documentation, and integration improvements that support both internal users and enterprise clients. If you're a TypeScript expert with a collaborative mindset and interest in open-source, this role offers both flexibility and influence.</p><p><strong>Accountabilities:</strong></p><ul> <li>Contribute to the design and development of an open-source VS Code extension, writing clean and scalable TypeScript code.</li> <li>Improve extension architecture, usability, and integration with the core development platform.</li> <li>Write clear and accessible documentation for internal teams and external users.</li> <li>Collaborate with Customer Success teams to resolve issues and support enterprise users.</li> <li>Participate in shaping technical decisions and repository structure to optimize developer experience.</li> </ul><p><strong>Requirements</strong></p><ul> <li>Based in the United States, Canada, United Kingdom, Ireland, or Poland.</li> <li>3+ years of professional full-stack development experience, with strong TypeScript proficiency.</li> <li>Familiarity with Go and shell scripting.</li> <li>Active presence on open-source platforms (e.g., GitHub or GitLab).</li> <li>Experience working across operating systems and understanding of basic networking protocols (IP, TCP, TLS, SSH, HTTP).</li> <li>Background in maintaining open-source libraries or plugins is a strong plus.</li> </ul><p><strong>Benefits</strong></p><ul> <li>Remote work with flexible hours (initially up to 40 hours/week, expected to taper down over time).</li> <li>Flat monthly rate of $10K USD (converted to local currency where applicable).</li> <li>Opportunity to contribute to open-source and influence developer tooling at scale.</li> <li>Collaborative and inclusive work culture with transparent communication.</li> <li>Involvement in a cutting-edge development environment focused on AI and developer productivity.</li> </ul><p> </p><p><strong>Jobgether is a Talent Matching Platform that partners with companies worldwide to efficiently connect top talent with the right opportunities through AI-driven job matching.</strong></p><p>When you apply, your profile goes through our AI-powered screening process designed to identify top talent efficiently and fairly.<br/> \ud83d\udd0d Our AI evaluates your CV and LinkedIn profile thoroughly, analyzing your skills, experience, and achievements.<br/> \ud83d\udcca It compares your profile to the job\u2019s core requirements and past success factors to determine your match score.<br/> \ud83c\udfaf Based on this analysis, we automatically shortlist the 3 candidates with the highest match to the role.<br/> \ud83e\udde0 When necessary, our human team may perform an additional manual review to ensure no strong profile is missed.</p><p>The process is transparent, skills-based, and free of bias \u2014 focusing solely on your fit for the role. Once the shortlist is completed, we share it directly with the company that owns the job opening. The final decision and next steps (such as interviews or additional assessments) are then made by their internal hiring team.</p><p>Thank you for your interest!</p><p></p><p>#LI-CL1</p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "CA9FC54F9E",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States - Remote",
+          "published": "2025-07-30T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Software Engineer (VS Code Contractor)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Contract"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/A51F7A84CD/apply",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/jobgether/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zQp2L5t.png",
+            "name": "Jobgether",
+            "source_id": 4,
+            "twitter_handle": "jobgether",
+            "website_url": "https://jobgether.com"
+          },
+          "cosine_dist": 0.4230983989531871,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>This position is posted by Jobgether on behalf of Shee Atika, Inc. We are currently looking for an Application Engineer in United States.</p><p>As an Application Engineer, you will be responsible for designing, developing, and maintaining secure, accessible, and user-friendly application environments in cloud infrastructure for federal clients. You will collaborate closely with cross-functional teams including security, DevOps, and UI/UX specialists to deliver high-quality web-based solutions that meet mission requirements and accessibility standards. The role involves translating complex requirements into functional applications, ensuring compliance with Section 508 and other federal guidelines, and supporting technical documentation and deployment processes. This is an opportunity to contribute to mission-critical systems while advancing your expertise in cloud technologies, accessibility, and federal application development.</p><p><strong>Accountabilities:</strong></p><ul> <li>Design, develop, and deploy responsive, user-centric applications in cloud environments, focusing on federal client needs.</li> <li>Integrate accessibility requirements (Section 508, WCAG, ADA) throughout the software development lifecycle and validate compliance using automated tools and manual reviews.</li> <li>Collaborate with multidisciplinary teams, including UI/UX designers, cybersecurity specialists, database administrators, and cloud engineers.</li> <li>Maintain and optimize application components, including Oracle Forms and modern web frameworks such as Angular, React, or Vue.</li> <li>Implement DevSecOps practices, CI/CD pipelines, and infrastructure-as-code to ensure secure, efficient, and repeatable deployments.</li> <li>Produce and maintain accessible technical documentation, user manuals, and training materials.</li> <li>Support Authority to Operate (ATO), FISMA, and other compliance processes with proper documentation, remediation plans, and reporting.</li> <li>Troubleshoot performance, usability, and accessibility issues, implementing timely corrective actions as needed.</li> </ul><p><strong>Requirements</strong></p><ul> <li>U.S. Citizenship and active DoD Secret Clearance required.</li> <li>Active Security+ CE (or equivalent) certification.</li> <li>Minimum 4 years of experience in federal application development or engineering, including cloud environments.</li> <li>Hands-on experience with Oracle Cloud Infrastructure and Oracle Forms preferred.</li> <li>Knowledge of Section 508, WCAG 2.1+, ADA, and accessibility integration into SDLC.</li> <li>Proficiency with modern web technologies (HTML5, CSS, JavaScript/TypeScript) and backend development (Node.js, Python, Java, or similar).</li> <li>Experience with accessibility validation tools (Axe, JAWS, NVDA, Wave) and remediation processes.</li> <li>Strong oral and written communication skills and ability to collaborate with diverse, multidisciplinary teams.</li> <li>Bachelor\u2019s degree preferred; industry accessibility certifications (IAAP CPACC or WAS) a plus.</li> <li>Familiarity with Agile, DevSecOps, CI/CD in government or regulated environments is desirable.</li> </ul><p><strong>Benefits</strong></p><ul> <li>Competitive salary range: $125,000 \u2013 $155,000.</li> <li>Full-time, contract position with long-term project engagement.</li> <li>Remote work flexibility with supportive home office requirements.</li> <li>Opportunities for professional growth and certifications in accessibility and cloud technologies.</li> <li>Engagement in meaningful, mission-critical projects for federal clients.</li> </ul><p> </p><p><br/> Jobgether is a Talent Matching Platform that partners with companies worldwide to efficiently connect top talent with the right opportunities through AI-driven job matching.</p><p>When you apply, your profile goes through our AI-powered screening process designed to identify top talent efficiently and fairly.<br/> \ud83d\udd0d Our AI evaluates your CV and LinkedIn profile thoroughly, analyzing your skills, experience, and achievements.<br/> \ud83d\udcca It compares your profile to the job\u2019s core requirements and past success factors to determine your match score.<br/> \ud83c\udfaf Based on this analysis, we automatically shortlist the 3 candidates with the highest match to the role.<br/> \ud83e\udde0 When necessary, our human team may perform an additional manual review to ensure no strong profile is missed.</p><p>The process is transparent, skills-based, and free of bias \u2014 focusing solely on your fit for the role.<br/> Once the shortlist is completed, we share it directly with the company that owns the job opening. The final decision and next steps (such as interviews or additional assessments) are then made by their internal hiring team.</p><p>Thank you for your interest!</p><p></p><p>#LI-CL1</p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "A51F7A84CD",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States - Remote",
+          "published": "2025-08-18T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "155000",
+          "salary_min": "125000",
+          "states": [],
+          "title": "Application Engineer (Remote - US)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/9E322A16F8/apply",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/jobgether/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zQp2L5t.png",
+            "name": "Jobgether",
+            "source_id": 4,
+            "twitter_handle": "jobgether",
+            "website_url": "https://jobgether.com"
+          },
+          "cosine_dist": 0.4237877912393776,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>This position is posted by Jobgether on behalf of <strong>SIERTEK LTD</strong>. We are currently looking for a <strong>Full Stack Developer - Associate</strong> in the <strong>United States</strong>.</p><p>This role offers an exciting opportunity to contribute to the development of robust software solutions by working across both front-end and back-end technologies. The position supports a fully remote, dynamic environment where you will help create seamless user experiences through diverse technical skills. As part of a collaborative team, you will work on various aspects of application development, including databases, server configuration, and user interfaces, enhancing your expertise while delivering high-quality solutions. This position suits professionals with up to five years of experience eager to grow and make a significant impact in technology-driven projects.</p><p> </p><p><strong>Accountabilities:</strong></p><ul> <li>Develop and maintain front-end and back-end components of software applications to ensure seamless user experience.</li> <li>Collaborate with cross-functional teams to design, build, and deploy scalable software solutions.</li> <li>Work with databases, server setups, and APIs to support application functionality.</li> <li>Troubleshoot, debug, and optimize code for performance and reliability.</li> <li>Participate in code reviews, testing, and documentation to maintain high-quality standards.</li> <li>Stay updated on industry trends and emerging technologies to contribute innovative ideas.</li> </ul><p><strong>Requirements</strong></p><ul> <li>Up to 5 years of experience in software development, preferably as a Full Stack Developer or similar role.</li> <li>Bachelor\u2019s degree in Computer Science, Information Technology, or related field.</li> <li>Experience working with databases, server configurations, user interface development, and application lifecycle management.</li> <li>Proficiency in front-end technologies (e.g., HTML, CSS, JavaScript) and back-end languages/frameworks.</li> <li>Strong problem-solving skills and attention to detail.</li> <li>Ability to work effectively both independently and within a team.</li> </ul><p>Commitment to maintaining high standards of code quality and security.</p><p><strong>Benefits</strong></p><ul> <li>Competitive salary and comprehensive benefits package.</li> <li>Fully remote work setup with flexible scheduling options.</li> <li>Opportunities for professional growth and skill development.</li> <li>Supportive, inclusive work culture that values diversity and equal opportunity.</li> <li>Access to cutting-edge technology and tools.</li> <li>Assistance and accommodations available for candidates with disabilities.</li> </ul><p> </p><p>Jobgether is a Talent Matching Platform that partners with companies worldwide to efficiently connect top talent with the right opportunities through AI-driven job matching.</p><p>When you apply, your profile goes through our AI-powered screening process designed to identify top talent efficiently and fairly.<br/> \ud83d\udd0d Our AI evaluates your CV and LinkedIn profile thoroughly, analyzing your skills, experience, and achievements.<br/> \ud83d\udcca It compares your profile to the job\u2019s core requirements and past success factors to determine your match score.<br/> \ud83c\udfaf Based on this analysis, we automatically shortlist the 3 candidates with the highest match to the role.<br/> \ud83e\udde0 When necessary, our human team may perform an additional manual review to ensure no strong profile is missed.</p><p>The process is transparent, skills-based, and free of bias \u2014 focusing solely on your fit for the role.<br/> Once the shortlist is completed, we share it directly with the company that owns the job opening. The final decision and next steps (such as interviews or additional assessments) are then made by their internal hiring team.</p><p><strong>Thank you for your interest!</strong></p><p></p><p>#LI-CL1</p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "9E322A16F8",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States - Remote",
+          "published": "2025-08-06T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Full Stack Developer - Associate",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/871D0029AD/apply",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/jobgether/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zQp2L5t.png",
+            "name": "Jobgether",
+            "source_id": 4,
+            "twitter_handle": "jobgether",
+            "website_url": "https://jobgether.com"
+          },
+          "cosine_dist": 0.42494132875885304,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>This position is posted by Jobgether on behalf of Allstate Identity Protection. We are currently looking for a Software Engineer Consultant II (ASP.NET/C#) in Ohio (USA).</strong></p><p>This role offers an opportunity to contribute to enterprise-scale software solutions in a collaborative, Agile environment. As a Software Engineer Consultant II, you will develop and maintain web and backend applications, leveraging modern frameworks and best practices. You will work closely with a cross-functional team to deliver high-quality, responsive, and secure software while actively participating in the software development lifecycle. This position emphasizes hands-on development, continuous learning, and the ability to influence technical decisions. Ideal candidates thrive in a fast-paced, iterative environment and are passionate about building scalable and maintainable applications that meet user needs.</p><h3>Accountabilities</h3><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Develop and implement ASP.NET/C# applications using test-driven development principles.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Participate in paired programming, code reviews, and collaborative design sessions.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Build and maintain responsive web applications using modern front-end technologies and frameworks.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Contribute to continuous integration, continuous delivery, and deployment pipelines.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Support and troubleshoot software in user environments and provide technical guidance to team members.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Engage in iteration planning, daily standups, and retrospectives to improve product quality and team performance.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Share knowledge and best practices to foster collective team growth.</p><p><strong>Requirements</strong></p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 1\u20132 years of experience in ASP.NET and C# backend development for enterprise or business applications.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Familiarity with MVC architecture and RESTful API development or consumption.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Solid understanding of modern JavaScript, HTML5, CSS3, and responsive design principles.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Exposure to front-end frameworks such as Knockout.js, Vue.js, or Angular is a plus.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Experience with Microsoft SQL Server and ability to write and optimize T-SQL queries.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Familiarity with version control systems such as Git and basic experience with CI/CD pipelines.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Strong problem-solving and debugging skills in both front-end and back-end environments.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Ability to work collaboratively in Agile or Scrum-based teams.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Bachelor\u2019s degree preferred or equivalent professional experience.</p><p><strong>Benefits</strong></p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Competitive base salary: $66,800 \u2013 $95,000 annually, plus potential incentive pay.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Flexible work environment with opportunities for career development.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Comprehensive medical, dental, and vision insurance.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Paid time off, including holidays and parental leave.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Recognition for professional contributions and inclusive company culture.</p><p> </p><p><br/> Jobgether is a Talent Matching Platform that partners with companies worldwide to efficiently connect top talent with the right opportunities through AI-driven job matching.</p><p>When you apply, your profile goes through our AI-powered screening process designed to identify top talent efficiently and fairly.<br/> \ud83d\udd0d Our AI evaluates your CV and LinkedIn profile thoroughly, analyzing your skills, experience, and achievements.<br/> \ud83d\udcca It compares your profile to the job\u2019s core requirements and past success factors to determine your match score.<br/> \ud83c\udfaf Based on this analysis, we automatically shortlist the 3 candidates with the highest match to the role.<br/> \ud83e\udde0 When necessary, our human team may perform an additional manual review to ensure no strong profile is missed.</p><p>The process is transparent, skills-based, and free of bias\u2014focusing solely on your fit for the role. Once the shortlist is completed, we share it directly with the company managing the job opening. The final decision and next steps (such as interviews or additional assessments) are then made by their internal hiring team.</p><p>Thank you for your interest!</p><p></p><p>#LI-CL1</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "871D0029AD",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Ohio, United States - Remote",
+          "published": "2025-08-19T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "95000",
+          "salary_min": "66800",
+          "states": [
+            {
+              "asciiname": "Ohio",
+              "code": "OH",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5165418,
+              "name": "Ohio"
+            }
+          ],
+          "title": "Software Engineer Consultant II (ASP.NET/C#)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.lever.co/idmworks/1d2d4880-f166-4431-9042-627d2930912d",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/idmworks/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_cFOq6PR.png",
+            "name": "IDMWORKS",
+            "source_id": 6,
+            "twitter_handle": "idmworks",
+            "website_url": "https://www.idmworks.com/"
+          },
+          "cosine_dist": 0.43169468543950906,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<span>IDMWORKS is an award-winning identity and access management (IAM) solutions firm that has been serving a wide range of sectors since its inception in 2004. As a firm that\u2019s purely focused on IAM, IDMWORKS offers a comprehensive range of services designed to enable enterprises to effectively manage, secure and scale employee and customer access to systems, data, and software applications. This specialized service empowers organizations across key industries, including banking and finance, commercial and retail, healthcare, higher education, and government, to ensure secure and efficient access management.</span><br/><span>IDMWORKS has been a pioneer in remote-work for more than 20 years with teams operating across the US, Canada and India. This approach has helped establish themselves as a leader in the field of IAM with their commitment to securing businesses and facilitating seamless interactions between companies, their customers, partners, and employees. This dedication has driven transformative growth in the organizations they serve.</span><br/><span>Ready to become an integral member of a tight-knit team of IAM pros with a relentless commitment to delivering amazing customer experiences that create an environment where long-term business partnerships flourish? We anticipate what our customers need, chart a course for their success, and walk alongside them every step of the way.\u00a0</span><br/>A Mobile Developer will design, develop, and implement mobile applications. They are responsible for the development of these software applications in line with the appropriate mobile platforms.\n<h3>Primary Responsibilities</h3>\n<ul>\n<li>Own and drive the development of native mobile application related initiatives and tasks</li><li>Develop open-sourced software development kits and mobile applications for Android and iOS platforms</li><li>Write public developer documentation and guide to help developers to integrate SDKs you wrote</li><li>Take part in brainstorming sessions to discuss potential ideas to include in an application's design</li><li>Assure that all components adhere to a high level of security and validation</li><li>Optimize and improve products for easy development, integration and accessibility</li><li>Fix bugs and performance problems</li><li>Collaborating with team members to deliver well-architected and high-quality solutions</li><li>All other duties as assigned</li></ul>\n<h3>Experience and Qualifications</h3>\n<ul>\n<li>Familiarity with the Strivacity Mobile SDK and integrating with Mobile Apps</li><li>Multi-year experience in developing native mobile applications using Java or Swift</li><li>Strong expertise working with REST APIs</li><li>Experience in mobile CI/CD pipelines</li><li>Ability to quickly understand new concepts and solve complex problems</li><li>Possess strong written, verbal and presentation skills</li><li>Expertise in React Native</li><li>Craft, test, and modify advanced mobile applications\u00a0(iOS, Android)</li></ul><span>IDMWORKS is a forward-thinking company dedicated to providing top-tier identity and access management solutions. Their comprehensive offerings, coupled with their unmatched industry expertise and proven outcomes make them a valuable partner for enterprises needing to enhance their IAM program.</span><br/><i>IDMWORKS provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state or local law. In addition, IDMWORKS will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at care@idmworks.com</i>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "1d2d4880-f166-4431-9042-627d2930912d",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Remote USA",
+          "published": "2025-08-05T21:37:41Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Mobile Developer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/BB4268D989/apply",
+          "cities": [
+            {
+              "asciiname": "Wilmington",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4145381,
+              "latitude": "39.74595",
+              "longitude": "-75.54659",
+              "name": "Wilmington",
+              "population": 71948,
+              "state": {
+                "asciiname": "Delaware",
+                "code": "DE",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4142224,
+                "name": "Delaware"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/kanopi",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/kanopistudios",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_BNw97wg.png",
+            "name": "Kanopi Studios",
+            "source_id": 4,
+            "twitter_handle": "kanopi_studios",
+            "website_url": "https://kanopi.com/"
+          },
+          "cosine_dist": 0.4333020520353026,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>This position is open to applicants in the US and Canada<br/> </h3><p><br/></p><p><strong>NOTE - This posting is intended to gather applications from interested contractors who would like to be included in our bench of possible contractors for future use. </strong></p><p><br/></p><p>ABOUT OUR COMPANY</p><p>Kanopi Studios is a Design, Development &amp; Support Agency with a fully distributed team of people who are experts in Drupal &amp; WordPress.</p><p>Our clients have a mission; we design, build and support websites that help their mission thrive.</p><h3><br/></h3><h3>ABOUT THE JOB</h3><p>As a Contract Developer, your day-to-day includes spending your time hands-on developing and collaborating on sites while staying accountable to schedules, estimates, project requirements, and high standards of quality. </p><p><strong>Requirements</strong></p><p>Your typical work week might include:</p><ul> <li>Site building and configuration.</li> <li>Custom front end and theme layer development. (Drupal)</li> <li>Custom module development, and the maintenance of existing custom code. (Drupal)</li> <li>Writing custom plugins and themes. (WordPress)</li> <li>Documenting code and processes, and participating in peer reviews.</li> <li>Participating in client meetings and workshops.</li> <li>Actively contributing to the continual improvement of our processes and product.</li> <li>Most importantly, having fun working with an incredible team!</li> </ul><h3><br/></h3><h3>ABOUT THE COMPENSATION &amp; WORK REQUIREMENTS</h3><p>This is a contract position. Hourly rate is commensurate with experience. Not to worry, the pay is competitive and what you'd expect for this role. This is a 100% remote role, but you must live and be able to work in the United States or Canada.</p><p></p><h3>NOW... LET'S TALK ABOUT YOU!</h3><p>We are looking for candidates who\u2026</p><ul> <li>Have 4+ years of related Drupal or WordPress experience.</li> <li>Are experienced working in support (and are willing to do it).</li> <li>Have worked in an agency environment, preferably in multiple time zones.</li> <li>Show strong problem solving abilities, intelligence, and initiative.</li> <li>Know the ins and outs of modern development workflows, including use of the command line, gitflow, containers, and dev/stage/prod environments.</li> <li>Experience with pattern libraries or similar tools, like Storybook.</li> <li>Deeply understand modern web standards and technologies.</li> <li>Exhibit thoughtful, inclusive, and articulate communication skills, both in writing and in person.</li> <li>Have a BS or MS in Computer Science, or equivalent work experience.</li> <li>Have some React.js experience (this would be an awesome plus).</li> </ul><p></p><p><strong>At Kanopi, we believe a variety of backgrounds, experiences, and voices make for a better workplace. We strongly and enthusiastically encourage people of color, individuals who identify within and beyond the LGBTQ+ spectrum, women, and people with disabilities to apply.</strong></p><h3><br/></h3><h3>NOW, WHAT?</h3><p>If you think this post was written just for you, here\u2019s what to do next:</p><ol> <li>Submit your resume.</li> <li>Answer the questions you see here on this page.</li> <li>Send us a cover letter, including your answer to the question below.</li> </ol><p>Now\u2026 About that cover letter\u2026 This is VERY important!</p><p>Please include all of the typical reasons why you\u2019d be an outstanding candidate for this position, plus answer this question: <em>What is your favorite piece of technology?</em></p><p>Our screening process takes a bit of time because we like to ensure that you are the perfect fit for us, and we are the perfect fit for you! After we\u2019ve taken a look at your application, we will send you a series of questions that will help us get to know you better. From there, you will engage in several interviews with members of our team. Some candidates may even do a paid mini-project, depending on the role you are interviewing for. We\u2019ll be happy to explain a bit more once we\u2019re in the interview stage.</p><p>Please note - we try to make an effort to contact every applicant to let you know the status of your application, but we are human, so if you don\u2019t hear from us, drop us a line!</p><p></p><p><em>Disclaimer Regarding the Use of AI: In the interest of fostering a fair and unbiased recruitment process, we utilize AI technology to assist in reviewing job applications. This includes anonymizing applications to mitigate potential bias and ensure a more equitable assessment of qualifications. We are committed to the continuous review and revision of our processes to ensure alignment with the fair treatment of applicants in addition to state, provincial, and federal law.</em><br/></p><p><em>Disclaimer Regarding the Use of AI: In the interest of fostering a fair and unbiased recruitment process, we utilize AI technology to assist in reviewing job applications. This includes anonymizing applications to mitigate potential bias and ensure a more equitable assessment of qualifications. We are committed to the continuous review and revision of our processes to ensure alignment with the fair treatment of applicants in addition to state, provincial, and federal law.</em></p><p><strong>Benefits</strong></p><p><strong>Fully Remote: </strong>Work where and when you do your best. It's about feeling connected to others, having a flexible schedule and staying healthy.<br/></p><p><strong>Top Talent: </strong>Since we are not limited by walls, our ability to hire the best is limitless. Collaborate, learn and surround yourself with a strongly skilled and diverse team.</p><p><em>This job description is intended to describe the general nature and level of work performed by those assigned to this classification. This job description in no way states or implies that these are the only duties to be performed by those occupying this position. The job description and job functions described herein are subject to possible modification by Kanopi Studios in accordance with applicable federal, state and local laws.</em></p><p><strong>No agencies, recruiters or overseas applicants.</strong></p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "BB4268D989",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Wilmington, Delaware, United States - Remote",
+          "published": "2025-08-03T09:15:58Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Delaware",
+              "code": "DE",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4142224,
+              "name": "Delaware"
+            }
+          ],
+          "title": "Contract Website Developer (Drupal or WordPress)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Contract"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "030_post_tasks__run_wait_result__define_enrichments.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/define-enrichments/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 8,
+  "has_assertions": true,
+  "filters_tested": [
+    "country_code",
+    "exclude_expired",
+    "has_remote",
+    "include_agencies",
+    "max_age",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "filters_json": [
+    {
+      "name": "country_code",
+      "operator": "eq",
+      "value": "US"
+    },
+    {
+      "name": "exclude_expired",
+      "operator": "",
+      "value": true
+    },
+    {
+      "name": "has_remote",
+      "operator": "eq",
+      "value": true
+    },
+    {
+      "name": "include_agencies",
+      "operator": "eq",
+      "value": true
+    },
+    {
+      "name": "max_age",
+      "operator": "",
+      "value": 30
+    },
+    {
+      "name": "page_size",
+      "operator": "",
+      "value": 2
+    },
+    {
+      "name": "vec_text",
+      "operator": "contains",
+      "value": "Software Developer Position AND contract Job"
+    }
+  ],
+  "quality_score": 3,
+  "reasoning": "The results are moderately relevant as they include remote software developer positions, but they lack specificity regarding contract jobs and staffing firms. Additionally, there are no enrichments applied to further refine the results, which impacts overall quality.",
+  "character_count": 117,
+  "processed_at": "2025-08-24T04:06:52.110445"
+}

@@ -1,0 +1,2475 @@
+{
+  "collection_name": "sales_sf_e2e",
+  "user_input": "Find a list of jobs for Sales devoloptment reps in san francisco",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 6
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://job-boards.greenhouse.io/pumpcareers/jobs/4677167008",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/pumpcloud",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_5ENAY2F.png",
+            "name": "Pump",
+            "source_id": 1,
+            "twitter_handle": "pumpbilling",
+            "website_url": "https://pump.co/"
+          },
+          "cosine_dist": 0.29906703706706295,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>As a Business Development Representative, you'll be a key player in helping our company grow. Your role involves building relationships and explaining how our tech solutions can make a real difference. It's a chance to be part of a fast-growing team and contribute to both our product and company values.</p>\n<h3>Responsibilities -</h3>\n<ul>\n<li>Work closely with our tech, design, and leadership teams to create solutions that match what our customers need.</li>\n<li>Chat with potential customers, understand their business challenges, and explain how Pump can make their lives easier and save them money.</li>\n<li>Outbound through various channels including email, cold call, LinkedIn, etc.</li>\n<li>Show why our tech is valuable, whether you're talking to tech experts or those new to it all.</li>\n<li>Understand our product roadmap and make sure our solutions align with what our clients are looking for.</li>\n<li>Keep strong ties with key customers. Be the bridge between customers and our teams to ensure everything runs smoothly.</li>\n</ul>\n<h3>Qualifications -</h3>\n<ul>\n<li>Educational and early career success.</li>\n<li>Clear communication skills: Speak and write clearly.</li>\n<li>This would be a fast-paced job. Things might change, and tech is always evolving.</li>\n<li>Work well with different teams. Communicate with engineering, product, and others to ensure customers are happy.</li>\n<li>Athlete mentality, a chip on the shoulder, and the desire to change your life through the startup.</li>\n</ul>\n<h3>Benefits -</h3>\n<ul>\n<li>Competitive salary and equity as an early member of our GTM team.</li>\n<li>Lunch and dinner at the office</li>\n<li>Full benefits package, including premium healthcare coverage for you and unlimited PTO.</li>\n<li>Continuous learning and professional development reimbursements.</li>\n<li>Quarterly company-paid team retreats.</li>\n</ul>Compensation<span>$65,000</span><span>\u2014</span><span>$80,000 USD</span>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "4677167008",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA",
+          "published": "2025-05-07T22:20:54Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "65000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Development Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/hightouch/jobs/5206751004",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            },
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            },
+            {
+              "asciiname": "Denver",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5419384,
+              "latitude": "39.73915",
+              "longitude": "-104.98470",
+              "name": "Denver",
+              "population": 715522,
+              "state": {
+                "asciiname": "Colorado",
+                "code": "CO",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5417618,
+                "name": "Colorado"
+              },
+              "timezone": "America/Denver"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/hightouchio",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_90pGBgq.png",
+            "name": "Hightouch",
+            "source_id": 1,
+            "twitter_handle": "hightouchdata",
+            "website_url": "https://hightouch.com/"
+          },
+          "cosine_dist": 0.316079485967911,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>About Hightouch</h2>\n<p>Hightouch\u2019s mission is to empower everyone to take action on their data. Hundreds of companies, including Autotrader, Calendly, Cars.com, Monday.com, and PetSmart, trust Hightouch to power their growth.</p>\n<p>We pioneered the Composable Customer Data Platform (CDP), which lets companies use their own data warehouse to collect, prepare, and activate customer data for marketing personalization and business operations. Our new AI Decisioning platform goes a step further,\u00a0 allowing marketers to set goals and guardrails that AI agents can then use to personalize 1:1 customer interactions. Traditionally, only technical teams had the skills to access and use customer data. With Hightouch, every business user can deliver personalized customer experiences, optimize performance marketing, and move faster by leveraging data and AI across their organization.</p>\n<p>Our team focuses on making a meaningful impact for our customers. We approach challenges with a first-principles mindset, move quickly and efficiently, and treat each other with compassion and kindness. We look for team members who are strong communicators, have a growth mindset, and are motivated and persistent in achieving our goals.\u00a0</p>\n<p>What else? We\u2019re based in San Francisco but have team members all over the world. Our Series C put us at a $1.2B valuation, and we are backed by leading investors such as Sapphire Ventures, Amplify Partners, ICONIQ Growth, Bain Capital Ventures, Y-Combinator, and Afore Capital.</p>\n<h2>About The Role\u00a0</h2>\n<p>Hightouch is looking for a Sales Development Representative (SDR) to join our rapidly growing team. In this role, you will be responsible for generating top of the funnel leads in addition to building foundational processes and strategies to the commercial sales team. You will be outbounding to engineers, marketers, and operation teams so we are looking for someone who is highly intelligent and also has the ability to connect with multiple audiences.</p>\n<h2>What You\u2019ll Do\u00a0</h2>\n<ul>\n<li>Outreach directly into prospective agents that fit our ideal persona via cold-calls, text, emails, integrated marketing campaigns, LinkedIn campaigns and other methods</li>\n<li>You work with the growth team to\u00a0 research and craft personalized outreach to target accounts</li>\n<li>Find creative methods, channels, and strategies to help guide prospects to our free trial</li>\n<li>As part of our growing SDR team, help define and improve sales processes, strategies, tactics, and more</li>\n<li>You will be tasked with a goal and expected to execute against it on a monthly basis</li>\n<li>You will live in slack and monitor for new signups, engaging them directly in order to schedule meetings with them. Those meetings will be scheduled for with the sales org and the customer</li>\n</ul>\n<h2>What We're Looking For</h2>\n<ul>\n<li>Bachelor's degree</li>\n<li>Be a Self-starter, ability to self-motivate in a high-growth start-up</li>\n<li>Effective communication skills, both written and verbal</li>\n<li>Prior experience engaging customers and prospects</li>\n<li>Interest in tech and more specifically data</li>\n<li>Ability to multitask, organize, and prioritize work</li>\n</ul>\n<p>Even if your experience does not line up perfectly, we are still excited to have you apply. The best hires do not always check off every box of a job description.</p>\n<p>The salary range for this is role 70,000 annual salary with a 30,000 annual commission opportunity which is location independent. We also offer meaningful equity compensation in the form of ISO options, and offer early exercise and a 10 year post-termination exercise window.\u00a0</p>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "5206751004",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY / Denver, CO / San Francisco, CA",
+          "published": "2025-07-25T13:39:36Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            },
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            },
+            {
+              "asciiname": "Colorado",
+              "code": "CO",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5417618,
+              "name": "Colorado"
+            }
+          ],
+          "title": "Sales Development Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/teambridge/fbdcf8fc-12c8-4832-bc7b-03a9e9ad0e9c",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/team-bridge/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_pV158Sy.png",
+            "name": "TeamBridge",
+            "source_id": 13,
+            "twitter_handle": null,
+            "website_url": "https://teambridge.com/"
+          },
+          "cosine_dist": 0.3168940942684366,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>About Teambridge:</strong></p><p>More than 60% of workers in the US (and 70% of workers in the world) are paid hourly, and the businesses that employ them each have their own unique processes and workflows when it comes to managing their workforce. Unfortunately, the workforce management tools that have historically been available to them are some combination of rigid, outdated, or not built for an on-the-go workforce.</p><p>Teambridge is the world\u2019s first flexible workforce management platform\u2013it\u2019s fully composable and built mobile-first, making it easy for companies to mold Teambridge to the unique shape of their business. Teambridge is powered by modular, no-code blocks that can be combined to automate any task or process that comes with managing a large workforce, such as hiring and onboarding, or time tracking and scheduling.</p><p>With a $28M Series B raised in 2024, Teambridge is funded by General Catalyst, Mayfield and industry leading angel investors as we build flexible, efficient, and intuitive solutions for complex workforce challenges. Based in San Francisco, Teambridge is committed to redefining the industries we partner with.</p><p><strong>About the Candidate:</strong></p><p>We are seeking a dynamic and motivated Sales Development Representative (SDR) to join our growing sales team. The primary focus of this role is to drive pipeline growth through personalized and intentional outreach to prospective customers. The ideal candidate will be proactive, results-driven, and passionate about connecting with potential clients to uncover new business opportunities.</p><p></p><p><strong>Responsibilities:</strong></p><ul><li><p>Conduct outbound prospecting activities, including cold calling, email outreach, and social selling, to generate qualified leads and opportunities.</p></li><li><p>Develop and implement personalized outreach strategies to engage with target accounts and decision-makers.</p></li><li><p>Research and identify key stakeholders within target organizations and tailor messaging to address their specific pain points and challenges.</p></li><li><p>Maintain accurate and up-to-date records of all prospecting activities and lead interactions in the CRM system.</p></li><li><p>Continuously learn and refine outreach strategies based on feedback and performance metrics.</p></li></ul><p><strong>Basic Requirements:</strong></p><ul><li><p>Degree: To be honest, we don\u2019t care. We value the quality of your work and the thoughtfulness of your efforts.</p></li><li><p>1-2 years of experience in sales development or a similar role, preferably in HRIS, PEO, On-Demand Staffing, or WFM space.</p></li><li><p>Proven track record of success in outbound prospecting and lead generation.</p></li><li><p>Strong communication and interpersonal skills, with the ability to build rapport and establish relationships with prospects.</p></li><li><p>Demonstrated ability to conduct thorough research and tailor messaging to specific audiences.</p></li><li><p>Familiarity with sales engagement platforms, CRM systems, and sales automation tools.</p></li><li><p>Ability to thrive in dynamic environments and embrace innovative solutions.</p></li><li><p>Collaborative mindset with a knack for problem-solving in ambiguous situations.</p></li></ul>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "fbdcf8fc-12c8-4832-bc7b-03a9e9ad0e9c",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California",
+          "published": "2025-07-09T19:11:48Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Development Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/assembledhq/962f0fec-348c-454a-9071-afe98f1370cf",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            },
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/assembledhq",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_MDr5UJx.png",
+            "name": "Assembled",
+            "source_id": 13,
+            "twitter_handle": "assembledhq",
+            "website_url": "https://www.assembled.com/"
+          },
+          "cosine_dist": 0.32196855817003245,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>About Assembled</h3><p><a href=\"https://www.assembled.com/customers\" rel=\"noopener noreferrer\" target=\"_blank\">Assembled</a> builds the infrastructure that underpins exceptional customer support, empowering companies like CashApp, Etsy, and Robinhood to deliver faster, better service at scale. With solutions for workforce management, BPO collaboration, and AI-powered issue resolution, Assembled simplifies the complexities of modern support operations by uniting in-house, outsourced, and AI-powered agents in a single operating system. Backed by $70M in funding from NEA, Emergence Capital, and Stripe, and driven by a team of experts passionate about problem-solving, we\u2019re at the forefront of support operations technology.</p><p></p><h3>The Role</h3><p>As a Sales Development Representative (SDR), your primary role will be to enhance our outbound sales strategy and generate high-quality sales leads. You'll develop expertise in our product offerings and use that knowledge to provide valuable insights to potential clients. Generating Pipeline will be your core responsibility.</p><p>Joining as a founding team member, we are seeking an individual who embodies an entrepreneurial spirit and is enthusiastic about contributing to our company's growth. You will report to our SDR Manager.</p><p></p><p>This is a hybrid role, expected to be in our San Francisco office on Mondays and Thursdays.</p><p></p><h3>Responsibilities</h3><ul><li><p>Increase pipeline through booking meetings with outbound leads</p></li><li><p>Hit daily and monthly outbound goals for cold calls and email outreach, balancing personalization at scale</p></li><li><p>Develop and execute strategies to penetrate target accounts, including identifying key stakeholders and crafting outbound campaigns</p></li><li><p>Be the first point of contact for new business prospects and determine the next steps for each lead</p></li><li><p>Conduct market research to identify new leads</p></li><li><p>Partner with Account Executives, Marketing and other stakeholders on outbound strategies and lead generating efforts</p></li></ul><p></p><h3>About You</h3><ul><li><p>Strong communication skills, both written and oral</p></li><li><p>An interest in technology and a desire to kick-off a career in tech sales</p></li><li><p>A team player, who is also a self-starter (we\u2019re on a hybrid schedule in-office)</p></li><li><p>A strong work ethic, competitive spirit, and eagerness to grow</p></li><li><p>Demonstrated ability working with ambiguous problems</p></li><li><p>0-2+ years' experience working in a customer facing role - we\u2019re open to candidates new to the workforce!</p></li></ul><p></p><h3>Our U.S. benefits</h3><ul><li><p>Generous medical, dental, and vision benefits\u00a0</p></li><li><p>Paid company holidays, sick time, and unlimited time off</p></li><li><p>Monthly credits to spend on each: professional development, general wellness, Assembled customers, and commuting</p></li><li><p>Paid parental leave\u00a0</p></li><li><p>Hybrid work model with catered lunches everyday (M-F), snacks, and beverages in our SF &amp; NY offices</p></li><li><p>401(k) plan enrollment</p></li></ul>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "962f0fec-348c-454a-9071-afe98f1370cf",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA or New York City, NY",
+          "published": "2025-04-04T17:47:48Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "95000",
+          "salary_min": "60000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            },
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Development Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://simera-talent.freshteam.com/jobs/Let5WumKP8aH/sdr-sales-development-representative-remote",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/simera-talent/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_nNMDiT3.png",
+            "name": "Simera",
+            "source_id": 49,
+            "twitter_handle": null,
+            "website_url": "https://simera.io/"
+          },
+          "cosine_dist": 0.3276890719983321,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "A <strong>Sales Development Representative (SDR)</strong> plays a critical role in <strong>driving revenue growth</strong> by identifying, engaging, and qualifying potential customers for the company\u2019s products or services. As the first point of contact in the sales process, SDRs are responsible for creating a <strong>strong pipeline of opportunities</strong> that fuels the success of the sales team.<br/>This role involves <strong>researching and segmenting target markets</strong>, identifying decision-makers within organizations, and using multiple outreach channels\u2014such as <strong>cold calls, personalized emails, LinkedIn messaging, and social media engagement</strong>\u2014to connect with prospects. SDRs must understand each prospect\u2019s industry, challenges, and goals to effectively tailor their pitch and communicate the value proposition of the company\u2019s offerings.<br/>Beyond initiating contact, SDRs <strong>qualify leads</strong> based on specific criteria, ensuring that account executives receive prospects who are ready and able to engage in meaningful sales conversations. They also <strong>schedule discovery calls, product demos, or meetings</strong>, and document all interactions in the company\u2019s CRM system to maintain an organized and up-to-date pipeline.<br/>An effective SDR is <strong>goal-driven, resilient, and curious</strong>, able to handle rejection while staying motivated to meet or exceed key performance metrics such as outreach volume, response rates, and conversion rates. Collaboration with the marketing team is also essential, as SDRs often provide feedback on campaign performance and prospect insights to improve lead generation efforts.<br/>Success in this role requires <strong>exceptional communication skills</strong>, both written and verbal, strong active listening abilities, and the capacity to quickly learn and articulate the benefits of complex products or services. SDRs who excel not only open doors for new business but also <strong>build lasting relationships</strong> that can lead to long-term customers and sustainable company growth.",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "Let5WumKP8aH",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, United States of America",
+          "published": "2025-08-13T22:28:09Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "SDR (Sales Development Representative) (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.upwind.io/careers/co/us-remote/C0.356/sales-development-representative/all",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/upwindsecurity/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_89GLdxu.png",
+            "name": "Upwind Security",
+            "source_id": 50,
+            "twitter_handle": "upwindsecurity",
+            "website_url": "https://www.upwind.io"
+          },
+          "cosine_dist": 0.3294467682526846,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights and efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwind ensures end-to-end, cost-effective cloud infrastructure protection. At Upwind, you\u2019ll have the opportunity to think creatively, explore new ideas, and use your skills to make a meaningful impact on our growth.</p><p><br/></p><p>We are looking for a Sales Development Representative and play a crucial role in the growth and success of a company by generating leads and creating opportunities for the sales team</p><p><br/></p><p><strong>\ufeffResponsibilities\u00a0</strong></p><ul><li>Manage a large volume of inbound marketing leads, including researching and qualifying potential customers and\u00a0</li><li>Conduct proactive lead follow-up including email campaigns, targeted calls and social engagement to drive engagement and convert MQLs to SQLs</li><li>Navigate complex business environments and uncover and translate needs into business opportunities</li><li>Build pipeline by initiating conversations and building relationships with marketing qualified leads through a mix of phone calls (cold calling), emails, LinkedIn messages, and In-person events.</li><li>Work in coordination with marketing and sales teams to identify potential ICP companies and individuals and conduct dedicated outreach to secure sales meetings.</li></ul><p><br/></p>\n<h3>Requirements</h3>\n<ul><li>Excellent communicator and listener</li><li>Can-do attitude, highly organized, and strong work ethic</li><li>Business-level English written and spoken (additional languages are a plus)</li><li>Process and detail-oriented\u200b</li><li>Display self-discipline and focus to effectively manage an intense and high-volume business; strong time management skills</li><li>Strong ability to work with cross-functional teams including marketing and sales\u00a0</li><li>Achieve or exceed daily, weekly, monthly, and quarterly goals and production levels as defined by marketing management</li></ul>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "C0.356",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-03-12T03:38:22Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Development Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.upwind.io/careers/co/us-remote/C0.356/sales-development-representative/all#jobs",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/upwindsecurity/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_89GLdxu.png",
+            "name": "Upwind Security",
+            "source_id": 50,
+            "twitter_handle": "upwindsecurity",
+            "website_url": "https://www.upwind.io"
+          },
+          "cosine_dist": 0.32953402586597647,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights and efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwind ensures end-to-end, cost-effective cloud infrastructure protection. At Upwind, you\u2019ll have the opportunity to think creatively, explore new ideas, and use your skills to make a meaningful impact on our growth.</p><p><br/></p><p>We are looking for a Sales Development Representative and play a crucial role in the growth and success of a company by generating leads and creating opportunities for the sales team</p><p><br/></p><p><strong>\ufeffResponsibilities\u00a0</strong></p><ul><li>Manage a large volume of inbound marketing leads, including researching and qualifying potential customers and\u00a0</li><li>Conduct proactive lead follow-up including email campaigns, targeted calls and social engagement to drive engagement and convert MQLs to SQLs</li><li>Navigate complex business environments and uncover and translate needs into business opportunities</li><li>Build pipeline by initiating conversations and building relationships with marketing qualified leads through a mix of phone calls (cold calling), emails, LinkedIn messages, and In-person events.</li><li>Work in coordination with marketing and sales teams to identify potential ICP companies and individuals and conduct dedicated outreach to secure sales meetings.</li></ul><p><br/></p>\n<h3>Requirements</h3>\n<ul><li>Excellent communicator and listener</li><li>Can-do attitude, highly organized, and strong work ethic</li><li>Business-level English written and spoken (additional languages are a plus)</li><li>Process and detail-oriented\u200b</li><li>Display self-discipline and focus to effectively manage an intense and high-volume business; strong time management skills</li><li>Strong ability to work with cross-functional teams including marketing and sales\u00a0</li><li>Achieve or exceed daily, weekly, monthly, and quarterly goals and production levels as defined by marketing management</li></ul>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "C0.356",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-03-10T02:54:56Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Development Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://brightdata.com/careers/sales-director-manager-west-usa",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/luminati-io",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bright-data/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/bright_data_logo.jpeg",
+            "name": "Bright Data",
+            "source_id": 50,
+            "twitter_handle": null,
+            "website_url": "https://brightdata.com/"
+          },
+          "cosine_dist": 0.3303619308505239,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>To support our continued growth, we are seeking an experienced and results-driven Sales Leader with a hunter\u2019s mindset to expand our presence in the western United States.</p><p><br/></p><p>In this role, you will lead a remote sales team and take full ownership of developing and executing strategic plans to meet revenue targets while driving growth across our SMB, SME, and Enterprise customer segments.</p>\n<h3>Responsibilities</h3>\n<ul><li>Provide hands-on support and strategic guidance to AEs by actively participating in client and prospect meetings, and by leveraging internal resources as needed.</li><li>Build and nurture a high-performing sales team through effective recruiting, hiring, onboarding, and training initiatives.</li><li>Coach and mentor AEs on sales strategies and best practices to drive consistent wins and revenue growth.</li><li>Deliver accurate and timely reporting on sales activities, pipeline health, and forecasts to senior sales leadership.</li><li>Monitor team performance through regular analysis of sales activities and results, ensuring alignment with targets and KPIs.</li><li>Lead and oversee demand generation efforts to drive pipeline growth and market expansion.</li><li>Champion initiatives that enhance customer awareness, engagement, and brand visibility.</li><li>Design and execute high-impact sales campaigns that align with business objectives and market opportunities.</li><li>Effectively manage and resolve major client escalations, ensuring customer satisfaction and long-term retention.</li><li>Cultivate key internal relationships and executive-level engagement to support sales success and cross-functional collaboration.</li></ul>\n<h3>Requirements</h3>\n<ul><li>Over 3 years of experience in sales leadership, with deep expertise in enterprise sales processes and strategy.</li><li>More than 5 years of success as an individual contributor in enterprise sales, with a strong grasp of complex sales cycles and stakeholder management.</li><li>3+ years of experience in SMB and mid-market sales roles, with a solid understanding of the unique dynamics and sales approaches for these segments.</li><li>Experience in selling to independent Software Vendors, Digital First and AI companies.</li><li>Proven background in the Infrastructure, and Platform consumption based SaaS space (SaaS, IaaS, PaaS), with a strong understanding of industry trends and customer needs.</li><li>Skilled in developing and executing comprehensive territory and marketing plans to drive pipeline growth and revenue.</li><li>Capable of leading both in-person and remote sales engagements with equal effectiveness.</li><li>Consistent track record of meeting or exceeding annual sales targets and performance goals.</li><li>Demonstrated ability to work independently in a fast-paced, rapidly changing, and remote environment, effectively managing responsibilities outside of a central office or HQ.</li><li>Excellent interpersonal, verbal, and written communication skills, with a talent for building and maintaining strong professional relationships.</li></ul>",
+          "experience_level": "EX",
+          "expired": null,
+          "ext_id": "C8.85F",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-06-29T23:37:18Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Director (Manager) - West, USA",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/mintlify/65fa9486-cc4b-4457-94ca-61ca40293224",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/mintlify",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/mintlify/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_GYc0dH4.png",
+            "name": "Mintlify",
+            "source_id": 13,
+            "twitter_handle": "mintlify",
+            "website_url": "https://mintlify.com/"
+          },
+          "cosine_dist": 0.34241142046193296,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h1>Mintlify empowers builders worldwide. </h1><p>We're on a mission to empower builders. We\u2019re looking for self starters to join our fast moving founding team. Our customers include the fastest growing AI companies such as X, Anthropic, Cursor, Perplexity, Scale AI, alongside 6000+ other companies.</p><p></p><p>We raised our Series A last summer backed by a16z and BCV. We're reaching 30m+ developers every year. And we\u2019re proud of our history, being one of the most popular products used by YC companies.</p><p></p><p>We grew in value faster than headcount and we\u2019re looking to align the two in the coming year.</p><p></p><h1>Who is an employee at Mintlify?</h1><p>People that are excited to grow as humans alongside us as a company. </p><p>We always <a href=\"https://mattrickard.com/hire-slope-not-intercept\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><u>hire for slope over y-intercept</u></a>. We believe in high learning velocity and grit.</p><p></p><p>People who think beyond their work scope. </p><p><em>\u201cWhere else can I be impactful?\u201d \u201cOh, I know how to do that! How can I help?\u201d </em></p><p>Not uncommon to hear in our office.</p><p></p><p>People who appreciate diversity. Our company collectively speaks 12 languages. We\u2019re full of introverted extroverts. </p><p>Characters are welcome here - be unapologetically you!</p><h1>Sales Development Representative (SDR)</h1><p>We're looking for a highly motivated Sales Development Representative to join our fast-growing sales team. In this role, you'll be the critical first point of contact for potential customers and play a vital role in our company's growth trajectory.</p><p>As an SDR, you'll focus on building our sales pipeline through a combination of targeted outbound prospecting and managing inbound lead flow. You'll work closely with our Account Executives to identify and qualify potential customers, ensuring a steady stream of high-quality meetings that convert to revenue.</p><p>This position is ideal for someone who is hungry to learn, thrives in a fast-paced environment, and is excited to build their career in tech sales.</p><p></p><h2>Key Responsibilities:</h2><ul><li><p>Execute outbound prospecting campaigns to our ideal customer profile (ICP), leveraging email, phone, and social selling techniques</p></li><li><p>Qualify and manage inbound leads efficiently to maximize conversion opportunities</p></li><li><p>Schedule and coordinate product demonstrations and discovery calls for Account Executives</p></li><li><p>Research and identify key decision-makers within target organizations</p></li><li><p>Maintain accurate records and activity tracking in our CRM system</p></li><li><p>Meet or exceed monthly quota for qualified meetings set</p></li><li><p>Collaborate with marketing and product teams to refine messaging and targeting</p></li></ul><h1>Company Benefits:</h1><p>Competitive compensation and equity <strong>|</strong> Flexible work culture</p><p>20 days paid time off every year <strong>|</strong> Health, dental, vision</p><p>401k or RRSP <strong>|</strong> Free lunch and dinners</p><p>$420/mo. wellness stipend <strong>|</strong> Annual team offsite</p>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "65fa9486-cc4b-4457-94ca-61ca40293224",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco",
+          "published": "2025-03-13T18:25:11Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "90000",
+          "salary_min": "75000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Development Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.upwind.io/careers/co/us-remote/C0.356/sales-development-representative-remote/all",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/upwindsecurity/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_89GLdxu.png",
+            "name": "Upwind Security",
+            "source_id": 50,
+            "twitter_handle": "upwindsecurity",
+            "website_url": "https://www.upwind.io"
+          },
+          "cosine_dist": 0.3443437420875083,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights and efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwind ensures end-to-end, cost-effective cloud infrastructure protection. At Upwind, you\u2019ll have the opportunity to think creatively, explore new ideas, and use your skills to make a meaningful impact on our growth.</p><p><br/></p><p>We are looking for a Sales Development Representative and play a crucial role in the growth and success of a company by generating leads and creating opportunities for the sales team</p><p><br/></p><p><strong>\ufeffResponsibilities\u00a0</strong></p><ul><li>Manage a large volume of inbound marketing leads, including researching and qualifying potential customers and\u00a0</li><li>Conduct proactive lead follow-up including email campaigns, targeted calls and social engagement to drive engagement and convert MQLs to SQLs</li><li>Navigate complex business environments and uncover and translate needs into business opportunities</li><li>Build pipeline by initiating conversations and building relationships with marketing qualified leads through a mix of phone calls (cold calling), emails, LinkedIn messages, and In-person events.</li><li>Work in coordination with marketing and sales teams to identify potential ICP companies and individuals and conduct dedicated outreach to secure sales meetings.</li></ul><p><br/></p>\n<h3>Requirements</h3>\n<ul><li>Excellent communicator and listener</li><li>Can-do attitude, highly organized, and strong work ethic</li><li>Business-level English written and spoken (additional languages are a plus)</li><li>Process and detail-oriented\u200b</li><li>Display self-discipline and focus to effectively manage an intense and high-volume business; strong time management skills</li><li>Strong ability to work with cross-functional teams including marketing and sales\u00a0</li><li>Achieve or exceed daily, weekly, monthly, and quarterly goals and production levels as defined by marketing management</li></ul>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "C0.356",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-05-09T09:19:54Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Development Representative (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 6,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://job-boards.greenhouse.io/pumpcareers/jobs/4677167008",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/pumpcloud",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_5ENAY2F.png",
+            "name": "Pump",
+            "source_id": 1,
+            "twitter_handle": "pumpbilling",
+            "website_url": "https://pump.co/"
+          },
+          "cosine_dist": 0.29906703706706295,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>As a Business Development Representative, you'll be a key player in helping our company grow. Your role involves building relationships and explaining how our tech solutions can make a real difference. It's a chance to be part of a fast-growing team and contribute to both our product and company values.</p>\n<h3>Responsibilities -</h3>\n<ul>\n<li>Work closely with our tech, design, and leadership teams to create solutions that match what our customers need.</li>\n<li>Chat with potential customers, understand their business challenges, and explain how Pump can make their lives easier and save them money.</li>\n<li>Outbound through various channels including email, cold call, LinkedIn, etc.</li>\n<li>Show why our tech is valuable, whether you're talking to tech experts or those new to it all.</li>\n<li>Understand our product roadmap and make sure our solutions align with what our clients are looking for.</li>\n<li>Keep strong ties with key customers. Be the bridge between customers and our teams to ensure everything runs smoothly.</li>\n</ul>\n<h3>Qualifications -</h3>\n<ul>\n<li>Educational and early career success.</li>\n<li>Clear communication skills: Speak and write clearly.</li>\n<li>This would be a fast-paced job. Things might change, and tech is always evolving.</li>\n<li>Work well with different teams. Communicate with engineering, product, and others to ensure customers are happy.</li>\n<li>Athlete mentality, a chip on the shoulder, and the desire to change your life through the startup.</li>\n</ul>\n<h3>Benefits -</h3>\n<ul>\n<li>Competitive salary and equity as an early member of our GTM team.</li>\n<li>Lunch and dinner at the office</li>\n<li>Full benefits package, including premium healthcare coverage for you and unlimited PTO.</li>\n<li>Continuous learning and professional development reimbursements.</li>\n<li>Quarterly company-paid team retreats.</li>\n</ul>Compensation<span>$65,000</span><span>\u2014</span><span>$80,000 USD</span>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "4677167008",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA",
+          "published": "2025-05-07T22:20:54Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "65000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Development Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/hightouch/jobs/5206751004",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            },
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            },
+            {
+              "asciiname": "Denver",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5419384,
+              "latitude": "39.73915",
+              "longitude": "-104.98470",
+              "name": "Denver",
+              "population": 715522,
+              "state": {
+                "asciiname": "Colorado",
+                "code": "CO",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5417618,
+                "name": "Colorado"
+              },
+              "timezone": "America/Denver"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/hightouchio",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_90pGBgq.png",
+            "name": "Hightouch",
+            "source_id": 1,
+            "twitter_handle": "hightouchdata",
+            "website_url": "https://hightouch.com/"
+          },
+          "cosine_dist": 0.316079485967911,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>About Hightouch</h2>\n<p>Hightouch\u2019s mission is to empower everyone to take action on their data. Hundreds of companies, including Autotrader, Calendly, Cars.com, Monday.com, and PetSmart, trust Hightouch to power their growth.</p>\n<p>We pioneered the Composable Customer Data Platform (CDP), which lets companies use their own data warehouse to collect, prepare, and activate customer data for marketing personalization and business operations. Our new AI Decisioning platform goes a step further,\u00a0 allowing marketers to set goals and guardrails that AI agents can then use to personalize 1:1 customer interactions. Traditionally, only technical teams had the skills to access and use customer data. With Hightouch, every business user can deliver personalized customer experiences, optimize performance marketing, and move faster by leveraging data and AI across their organization.</p>\n<p>Our team focuses on making a meaningful impact for our customers. We approach challenges with a first-principles mindset, move quickly and efficiently, and treat each other with compassion and kindness. We look for team members who are strong communicators, have a growth mindset, and are motivated and persistent in achieving our goals.\u00a0</p>\n<p>What else? We\u2019re based in San Francisco but have team members all over the world. Our Series C put us at a $1.2B valuation, and we are backed by leading investors such as Sapphire Ventures, Amplify Partners, ICONIQ Growth, Bain Capital Ventures, Y-Combinator, and Afore Capital.</p>\n<h2>About The Role\u00a0</h2>\n<p>Hightouch is looking for a Sales Development Representative (SDR) to join our rapidly growing team. In this role, you will be responsible for generating top of the funnel leads in addition to building foundational processes and strategies to the commercial sales team. You will be outbounding to engineers, marketers, and operation teams so we are looking for someone who is highly intelligent and also has the ability to connect with multiple audiences.</p>\n<h2>What You\u2019ll Do\u00a0</h2>\n<ul>\n<li>Outreach directly into prospective agents that fit our ideal persona via cold-calls, text, emails, integrated marketing campaigns, LinkedIn campaigns and other methods</li>\n<li>You work with the growth team to\u00a0 research and craft personalized outreach to target accounts</li>\n<li>Find creative methods, channels, and strategies to help guide prospects to our free trial</li>\n<li>As part of our growing SDR team, help define and improve sales processes, strategies, tactics, and more</li>\n<li>You will be tasked with a goal and expected to execute against it on a monthly basis</li>\n<li>You will live in slack and monitor for new signups, engaging them directly in order to schedule meetings with them. Those meetings will be scheduled for with the sales org and the customer</li>\n</ul>\n<h2>What We're Looking For</h2>\n<ul>\n<li>Bachelor's degree</li>\n<li>Be a Self-starter, ability to self-motivate in a high-growth start-up</li>\n<li>Effective communication skills, both written and verbal</li>\n<li>Prior experience engaging customers and prospects</li>\n<li>Interest in tech and more specifically data</li>\n<li>Ability to multitask, organize, and prioritize work</li>\n</ul>\n<p>Even if your experience does not line up perfectly, we are still excited to have you apply. The best hires do not always check off every box of a job description.</p>\n<p>The salary range for this is role 70,000 annual salary with a 30,000 annual commission opportunity which is location independent. We also offer meaningful equity compensation in the form of ISO options, and offer early exercise and a 10 year post-termination exercise window.\u00a0</p>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "5206751004",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY / Denver, CO / San Francisco, CA",
+          "published": "2025-07-25T13:39:36Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            },
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            },
+            {
+              "asciiname": "Colorado",
+              "code": "CO",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5417618,
+              "name": "Colorado"
+            }
+          ],
+          "title": "Sales Development Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/teambridge/fbdcf8fc-12c8-4832-bc7b-03a9e9ad0e9c",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/team-bridge/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_pV158Sy.png",
+            "name": "TeamBridge",
+            "source_id": 13,
+            "twitter_handle": null,
+            "website_url": "https://teambridge.com/"
+          },
+          "cosine_dist": 0.3168940942684366,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>About Teambridge:</strong></p><p>More than 60% of workers in the US (and 70% of workers in the world) are paid hourly, and the businesses that employ them each have their own unique processes and workflows when it comes to managing their workforce. Unfortunately, the workforce management tools that have historically been available to them are some combination of rigid, outdated, or not built for an on-the-go workforce.</p><p>Teambridge is the world\u2019s first flexible workforce management platform\u2013it\u2019s fully composable and built mobile-first, making it easy for companies to mold Teambridge to the unique shape of their business. Teambridge is powered by modular, no-code blocks that can be combined to automate any task or process that comes with managing a large workforce, such as hiring and onboarding, or time tracking and scheduling.</p><p>With a $28M Series B raised in 2024, Teambridge is funded by General Catalyst, Mayfield and industry leading angel investors as we build flexible, efficient, and intuitive solutions for complex workforce challenges. Based in San Francisco, Teambridge is committed to redefining the industries we partner with.</p><p><strong>About the Candidate:</strong></p><p>We are seeking a dynamic and motivated Sales Development Representative (SDR) to join our growing sales team. The primary focus of this role is to drive pipeline growth through personalized and intentional outreach to prospective customers. The ideal candidate will be proactive, results-driven, and passionate about connecting with potential clients to uncover new business opportunities.</p><p></p><p><strong>Responsibilities:</strong></p><ul><li><p>Conduct outbound prospecting activities, including cold calling, email outreach, and social selling, to generate qualified leads and opportunities.</p></li><li><p>Develop and implement personalized outreach strategies to engage with target accounts and decision-makers.</p></li><li><p>Research and identify key stakeholders within target organizations and tailor messaging to address their specific pain points and challenges.</p></li><li><p>Maintain accurate and up-to-date records of all prospecting activities and lead interactions in the CRM system.</p></li><li><p>Continuously learn and refine outreach strategies based on feedback and performance metrics.</p></li></ul><p><strong>Basic Requirements:</strong></p><ul><li><p>Degree: To be honest, we don\u2019t care. We value the quality of your work and the thoughtfulness of your efforts.</p></li><li><p>1-2 years of experience in sales development or a similar role, preferably in HRIS, PEO, On-Demand Staffing, or WFM space.</p></li><li><p>Proven track record of success in outbound prospecting and lead generation.</p></li><li><p>Strong communication and interpersonal skills, with the ability to build rapport and establish relationships with prospects.</p></li><li><p>Demonstrated ability to conduct thorough research and tailor messaging to specific audiences.</p></li><li><p>Familiarity with sales engagement platforms, CRM systems, and sales automation tools.</p></li><li><p>Ability to thrive in dynamic environments and embrace innovative solutions.</p></li><li><p>Collaborative mindset with a knack for problem-solving in ambiguous situations.</p></li></ul>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "fbdcf8fc-12c8-4832-bc7b-03a9e9ad0e9c",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California",
+          "published": "2025-07-09T19:11:48Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Development Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/assembledhq/962f0fec-348c-454a-9071-afe98f1370cf",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            },
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/assembledhq",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_MDr5UJx.png",
+            "name": "Assembled",
+            "source_id": 13,
+            "twitter_handle": "assembledhq",
+            "website_url": "https://www.assembled.com/"
+          },
+          "cosine_dist": 0.32196855817003245,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>About Assembled</h3><p><a href=\"https://www.assembled.com/customers\" rel=\"noopener noreferrer\" target=\"_blank\">Assembled</a> builds the infrastructure that underpins exceptional customer support, empowering companies like CashApp, Etsy, and Robinhood to deliver faster, better service at scale. With solutions for workforce management, BPO collaboration, and AI-powered issue resolution, Assembled simplifies the complexities of modern support operations by uniting in-house, outsourced, and AI-powered agents in a single operating system. Backed by $70M in funding from NEA, Emergence Capital, and Stripe, and driven by a team of experts passionate about problem-solving, we\u2019re at the forefront of support operations technology.</p><p></p><h3>The Role</h3><p>As a Sales Development Representative (SDR), your primary role will be to enhance our outbound sales strategy and generate high-quality sales leads. You'll develop expertise in our product offerings and use that knowledge to provide valuable insights to potential clients. Generating Pipeline will be your core responsibility.</p><p>Joining as a founding team member, we are seeking an individual who embodies an entrepreneurial spirit and is enthusiastic about contributing to our company's growth. You will report to our SDR Manager.</p><p></p><p>This is a hybrid role, expected to be in our San Francisco office on Mondays and Thursdays.</p><p></p><h3>Responsibilities</h3><ul><li><p>Increase pipeline through booking meetings with outbound leads</p></li><li><p>Hit daily and monthly outbound goals for cold calls and email outreach, balancing personalization at scale</p></li><li><p>Develop and execute strategies to penetrate target accounts, including identifying key stakeholders and crafting outbound campaigns</p></li><li><p>Be the first point of contact for new business prospects and determine the next steps for each lead</p></li><li><p>Conduct market research to identify new leads</p></li><li><p>Partner with Account Executives, Marketing and other stakeholders on outbound strategies and lead generating efforts</p></li></ul><p></p><h3>About You</h3><ul><li><p>Strong communication skills, both written and oral</p></li><li><p>An interest in technology and a desire to kick-off a career in tech sales</p></li><li><p>A team player, who is also a self-starter (we\u2019re on a hybrid schedule in-office)</p></li><li><p>A strong work ethic, competitive spirit, and eagerness to grow</p></li><li><p>Demonstrated ability working with ambiguous problems</p></li><li><p>0-2+ years' experience working in a customer facing role - we\u2019re open to candidates new to the workforce!</p></li></ul><p></p><h3>Our U.S. benefits</h3><ul><li><p>Generous medical, dental, and vision benefits\u00a0</p></li><li><p>Paid company holidays, sick time, and unlimited time off</p></li><li><p>Monthly credits to spend on each: professional development, general wellness, Assembled customers, and commuting</p></li><li><p>Paid parental leave\u00a0</p></li><li><p>Hybrid work model with catered lunches everyday (M-F), snacks, and beverages in our SF &amp; NY offices</p></li><li><p>401(k) plan enrollment</p></li></ul>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "962f0fec-348c-454a-9071-afe98f1370cf",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA or New York City, NY",
+          "published": "2025-04-04T17:47:48Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "95000",
+          "salary_min": "60000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            },
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Development Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://simera-talent.freshteam.com/jobs/Let5WumKP8aH/sdr-sales-development-representative-remote",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/simera-talent/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_nNMDiT3.png",
+            "name": "Simera",
+            "source_id": 49,
+            "twitter_handle": null,
+            "website_url": "https://simera.io/"
+          },
+          "cosine_dist": 0.3276890719983321,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "A <strong>Sales Development Representative (SDR)</strong> plays a critical role in <strong>driving revenue growth</strong> by identifying, engaging, and qualifying potential customers for the company\u2019s products or services. As the first point of contact in the sales process, SDRs are responsible for creating a <strong>strong pipeline of opportunities</strong> that fuels the success of the sales team.<br/>This role involves <strong>researching and segmenting target markets</strong>, identifying decision-makers within organizations, and using multiple outreach channels\u2014such as <strong>cold calls, personalized emails, LinkedIn messaging, and social media engagement</strong>\u2014to connect with prospects. SDRs must understand each prospect\u2019s industry, challenges, and goals to effectively tailor their pitch and communicate the value proposition of the company\u2019s offerings.<br/>Beyond initiating contact, SDRs <strong>qualify leads</strong> based on specific criteria, ensuring that account executives receive prospects who are ready and able to engage in meaningful sales conversations. They also <strong>schedule discovery calls, product demos, or meetings</strong>, and document all interactions in the company\u2019s CRM system to maintain an organized and up-to-date pipeline.<br/>An effective SDR is <strong>goal-driven, resilient, and curious</strong>, able to handle rejection while staying motivated to meet or exceed key performance metrics such as outreach volume, response rates, and conversion rates. Collaboration with the marketing team is also essential, as SDRs often provide feedback on campaign performance and prospect insights to improve lead generation efforts.<br/>Success in this role requires <strong>exceptional communication skills</strong>, both written and verbal, strong active listening abilities, and the capacity to quickly learn and articulate the benefits of complex products or services. SDRs who excel not only open doors for new business but also <strong>build lasting relationships</strong> that can lead to long-term customers and sustainable company growth.",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "Let5WumKP8aH",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, United States of America",
+          "published": "2025-08-13T22:28:09Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "SDR (Sales Development Representative) (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.upwind.io/careers/co/us-remote/C0.356/sales-development-representative/all",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/upwindsecurity/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_89GLdxu.png",
+            "name": "Upwind Security",
+            "source_id": 50,
+            "twitter_handle": "upwindsecurity",
+            "website_url": "https://www.upwind.io"
+          },
+          "cosine_dist": 0.3294467682526846,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights and efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwind ensures end-to-end, cost-effective cloud infrastructure protection. At Upwind, you\u2019ll have the opportunity to think creatively, explore new ideas, and use your skills to make a meaningful impact on our growth.</p><p><br/></p><p>We are looking for a Sales Development Representative and play a crucial role in the growth and success of a company by generating leads and creating opportunities for the sales team</p><p><br/></p><p><strong>\ufeffResponsibilities\u00a0</strong></p><ul><li>Manage a large volume of inbound marketing leads, including researching and qualifying potential customers and\u00a0</li><li>Conduct proactive lead follow-up including email campaigns, targeted calls and social engagement to drive engagement and convert MQLs to SQLs</li><li>Navigate complex business environments and uncover and translate needs into business opportunities</li><li>Build pipeline by initiating conversations and building relationships with marketing qualified leads through a mix of phone calls (cold calling), emails, LinkedIn messages, and In-person events.</li><li>Work in coordination with marketing and sales teams to identify potential ICP companies and individuals and conduct dedicated outreach to secure sales meetings.</li></ul><p><br/></p>\n<h3>Requirements</h3>\n<ul><li>Excellent communicator and listener</li><li>Can-do attitude, highly organized, and strong work ethic</li><li>Business-level English written and spoken (additional languages are a plus)</li><li>Process and detail-oriented\u200b</li><li>Display self-discipline and focus to effectively manage an intense and high-volume business; strong time management skills</li><li>Strong ability to work with cross-functional teams including marketing and sales\u00a0</li><li>Achieve or exceed daily, weekly, monthly, and quarterly goals and production levels as defined by marketing management</li></ul>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "C0.356",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-03-12T03:38:22Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Development Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.upwind.io/careers/co/us-remote/C0.356/sales-development-representative/all#jobs",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/upwindsecurity/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_89GLdxu.png",
+            "name": "Upwind Security",
+            "source_id": 50,
+            "twitter_handle": "upwindsecurity",
+            "website_url": "https://www.upwind.io"
+          },
+          "cosine_dist": 0.32953402586597647,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights and efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwind ensures end-to-end, cost-effective cloud infrastructure protection. At Upwind, you\u2019ll have the opportunity to think creatively, explore new ideas, and use your skills to make a meaningful impact on our growth.</p><p><br/></p><p>We are looking for a Sales Development Representative and play a crucial role in the growth and success of a company by generating leads and creating opportunities for the sales team</p><p><br/></p><p><strong>\ufeffResponsibilities\u00a0</strong></p><ul><li>Manage a large volume of inbound marketing leads, including researching and qualifying potential customers and\u00a0</li><li>Conduct proactive lead follow-up including email campaigns, targeted calls and social engagement to drive engagement and convert MQLs to SQLs</li><li>Navigate complex business environments and uncover and translate needs into business opportunities</li><li>Build pipeline by initiating conversations and building relationships with marketing qualified leads through a mix of phone calls (cold calling), emails, LinkedIn messages, and In-person events.</li><li>Work in coordination with marketing and sales teams to identify potential ICP companies and individuals and conduct dedicated outreach to secure sales meetings.</li></ul><p><br/></p>\n<h3>Requirements</h3>\n<ul><li>Excellent communicator and listener</li><li>Can-do attitude, highly organized, and strong work ethic</li><li>Business-level English written and spoken (additional languages are a plus)</li><li>Process and detail-oriented\u200b</li><li>Display self-discipline and focus to effectively manage an intense and high-volume business; strong time management skills</li><li>Strong ability to work with cross-functional teams including marketing and sales\u00a0</li><li>Achieve or exceed daily, weekly, monthly, and quarterly goals and production levels as defined by marketing management</li></ul>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "C0.356",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-03-10T02:54:56Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Development Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://brightdata.com/careers/sales-director-manager-west-usa",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/luminati-io",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bright-data/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/bright_data_logo.jpeg",
+            "name": "Bright Data",
+            "source_id": 50,
+            "twitter_handle": null,
+            "website_url": "https://brightdata.com/"
+          },
+          "cosine_dist": 0.3303619308505239,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>To support our continued growth, we are seeking an experienced and results-driven Sales Leader with a hunter\u2019s mindset to expand our presence in the western United States.</p><p><br/></p><p>In this role, you will lead a remote sales team and take full ownership of developing and executing strategic plans to meet revenue targets while driving growth across our SMB, SME, and Enterprise customer segments.</p>\n<h3>Responsibilities</h3>\n<ul><li>Provide hands-on support and strategic guidance to AEs by actively participating in client and prospect meetings, and by leveraging internal resources as needed.</li><li>Build and nurture a high-performing sales team through effective recruiting, hiring, onboarding, and training initiatives.</li><li>Coach and mentor AEs on sales strategies and best practices to drive consistent wins and revenue growth.</li><li>Deliver accurate and timely reporting on sales activities, pipeline health, and forecasts to senior sales leadership.</li><li>Monitor team performance through regular analysis of sales activities and results, ensuring alignment with targets and KPIs.</li><li>Lead and oversee demand generation efforts to drive pipeline growth and market expansion.</li><li>Champion initiatives that enhance customer awareness, engagement, and brand visibility.</li><li>Design and execute high-impact sales campaigns that align with business objectives and market opportunities.</li><li>Effectively manage and resolve major client escalations, ensuring customer satisfaction and long-term retention.</li><li>Cultivate key internal relationships and executive-level engagement to support sales success and cross-functional collaboration.</li></ul>\n<h3>Requirements</h3>\n<ul><li>Over 3 years of experience in sales leadership, with deep expertise in enterprise sales processes and strategy.</li><li>More than 5 years of success as an individual contributor in enterprise sales, with a strong grasp of complex sales cycles and stakeholder management.</li><li>3+ years of experience in SMB and mid-market sales roles, with a solid understanding of the unique dynamics and sales approaches for these segments.</li><li>Experience in selling to independent Software Vendors, Digital First and AI companies.</li><li>Proven background in the Infrastructure, and Platform consumption based SaaS space (SaaS, IaaS, PaaS), with a strong understanding of industry trends and customer needs.</li><li>Skilled in developing and executing comprehensive territory and marketing plans to drive pipeline growth and revenue.</li><li>Capable of leading both in-person and remote sales engagements with equal effectiveness.</li><li>Consistent track record of meeting or exceeding annual sales targets and performance goals.</li><li>Demonstrated ability to work independently in a fast-paced, rapidly changing, and remote environment, effectively managing responsibilities outside of a central office or HQ.</li><li>Excellent interpersonal, verbal, and written communication skills, with a talent for building and maintaining strong professional relationships.</li></ul>",
+          "enrichments": {},
+          "experience_level": "EX",
+          "expired": null,
+          "ext_id": "C8.85F",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-06-29T23:37:18Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Director (Manager) - West, USA",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/mintlify/65fa9486-cc4b-4457-94ca-61ca40293224",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/mintlify",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/mintlify/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_GYc0dH4.png",
+            "name": "Mintlify",
+            "source_id": 13,
+            "twitter_handle": "mintlify",
+            "website_url": "https://mintlify.com/"
+          },
+          "cosine_dist": 0.34241142046193296,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h1>Mintlify empowers builders worldwide. </h1><p>We're on a mission to empower builders. We\u2019re looking for self starters to join our fast moving founding team. Our customers include the fastest growing AI companies such as X, Anthropic, Cursor, Perplexity, Scale AI, alongside 6000+ other companies.</p><p></p><p>We raised our Series A last summer backed by a16z and BCV. We're reaching 30m+ developers every year. And we\u2019re proud of our history, being one of the most popular products used by YC companies.</p><p></p><p>We grew in value faster than headcount and we\u2019re looking to align the two in the coming year.</p><p></p><h1>Who is an employee at Mintlify?</h1><p>People that are excited to grow as humans alongside us as a company. </p><p>We always <a href=\"https://mattrickard.com/hire-slope-not-intercept\" rel=\"noopener noreferrer nofollow\" target=\"_blank\"><u>hire for slope over y-intercept</u></a>. We believe in high learning velocity and grit.</p><p></p><p>People who think beyond their work scope. </p><p><em>\u201cWhere else can I be impactful?\u201d \u201cOh, I know how to do that! How can I help?\u201d </em></p><p>Not uncommon to hear in our office.</p><p></p><p>People who appreciate diversity. Our company collectively speaks 12 languages. We\u2019re full of introverted extroverts. </p><p>Characters are welcome here - be unapologetically you!</p><h1>Sales Development Representative (SDR)</h1><p>We're looking for a highly motivated Sales Development Representative to join our fast-growing sales team. In this role, you'll be the critical first point of contact for potential customers and play a vital role in our company's growth trajectory.</p><p>As an SDR, you'll focus on building our sales pipeline through a combination of targeted outbound prospecting and managing inbound lead flow. You'll work closely with our Account Executives to identify and qualify potential customers, ensuring a steady stream of high-quality meetings that convert to revenue.</p><p>This position is ideal for someone who is hungry to learn, thrives in a fast-paced environment, and is excited to build their career in tech sales.</p><p></p><h2>Key Responsibilities:</h2><ul><li><p>Execute outbound prospecting campaigns to our ideal customer profile (ICP), leveraging email, phone, and social selling techniques</p></li><li><p>Qualify and manage inbound leads efficiently to maximize conversion opportunities</p></li><li><p>Schedule and coordinate product demonstrations and discovery calls for Account Executives</p></li><li><p>Research and identify key decision-makers within target organizations</p></li><li><p>Maintain accurate records and activity tracking in our CRM system</p></li><li><p>Meet or exceed monthly quota for qualified meetings set</p></li><li><p>Collaborate with marketing and product teams to refine messaging and targeting</p></li></ul><h1>Company Benefits:</h1><p>Competitive compensation and equity <strong>|</strong> Flexible work culture</p><p>20 days paid time off every year <strong>|</strong> Health, dental, vision</p><p>401k or RRSP <strong>|</strong> Free lunch and dinners</p><p>$420/mo. wellness stipend <strong>|</strong> Annual team offsite</p>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "65fa9486-cc4b-4457-94ca-61ca40293224",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco",
+          "published": "2025-03-13T18:25:11Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "90000",
+          "salary_min": "75000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Development Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.upwind.io/careers/co/us-remote/C0.356/sales-development-representative-remote/all",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/upwindsecurity/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_89GLdxu.png",
+            "name": "Upwind Security",
+            "source_id": 50,
+            "twitter_handle": "upwindsecurity",
+            "website_url": "https://www.upwind.io"
+          },
+          "cosine_dist": 0.3443437420875083,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Description</h3>\n<p>Upwind is a next-generation Cloud Security Platform that leverages runtime context to identify and prioritize critical risks, providing precise insights and efficient cloud security management. Unlike traditional tools, Upwind uses runtime data proactively for risk prioritization and posture insights, ensuring teams focus on what truly matters. With industry-leading efficiency and eBPF-powered sensors, Upwind delivers comprehensive capabilities, including agentless cloud posture discovery, real-time threat protection, and integrated API security. From misconfigurations to malware defense, Upwind ensures end-to-end, cost-effective cloud infrastructure protection. At Upwind, you\u2019ll have the opportunity to think creatively, explore new ideas, and use your skills to make a meaningful impact on our growth.</p><p><br/></p><p>We are looking for a Sales Development Representative and play a crucial role in the growth and success of a company by generating leads and creating opportunities for the sales team</p><p><br/></p><p><strong>\ufeffResponsibilities\u00a0</strong></p><ul><li>Manage a large volume of inbound marketing leads, including researching and qualifying potential customers and\u00a0</li><li>Conduct proactive lead follow-up including email campaigns, targeted calls and social engagement to drive engagement and convert MQLs to SQLs</li><li>Navigate complex business environments and uncover and translate needs into business opportunities</li><li>Build pipeline by initiating conversations and building relationships with marketing qualified leads through a mix of phone calls (cold calling), emails, LinkedIn messages, and In-person events.</li><li>Work in coordination with marketing and sales teams to identify potential ICP companies and individuals and conduct dedicated outreach to secure sales meetings.</li></ul><p><br/></p>\n<h3>Requirements</h3>\n<ul><li>Excellent communicator and listener</li><li>Can-do attitude, highly organized, and strong work ethic</li><li>Business-level English written and spoken (additional languages are a plus)</li><li>Process and detail-oriented\u200b</li><li>Display self-discipline and focus to effectively manage an intense and high-volume business; strong time management skills</li><li>Strong ability to work with cross-functional teams including marketing and sales\u00a0</li><li>Achieve or exceed daily, weekly, monthly, and quarterly goals and production levels as defined by marketing management</li></ul>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "C0.356",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-05-09T09:19:54Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Development Representative (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "030_post_tasks__run_wait_result__define_enrichments.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/define-enrichments/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 7,
+  "has_assertions": true,
+  "filters_tested": [
+    "city_name",
+    "country_code",
+    "exclude_expired",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "filters_json": [
+    {
+      "name": "city_name",
+      "operator": "eq",
+      "value": "San Francisco"
+    },
+    {
+      "name": "country_code",
+      "operator": "eq",
+      "value": "US"
+    },
+    {
+      "name": "exclude_expired",
+      "operator": "",
+      "value": true
+    },
+    {
+      "name": "include_agencies",
+      "operator": "eq",
+      "value": false
+    },
+    {
+      "name": "page_size",
+      "operator": "",
+      "value": 2
+    },
+    {
+      "name": "vec_text",
+      "operator": "contains",
+      "value": "Sales Development Position"
+    }
+  ],
+  "quality_score": 4,
+  "reasoning": "The results are mostly relevant to the user's query for Sales Development Representatives in San Francisco, with only one job being remote. However, there is a minor issue with the inclusion of jobs from other cities, which slightly detracts from the overall relevance.",
+  "character_count": 64,
+  "processed_at": "2025-08-24T04:06:50.766105"
+}

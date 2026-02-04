@@ -1,0 +1,15 @@
+{
+  "assertions": [
+    {
+      "name": "status_code_check",
+      "operator": "eq",
+      "selector": "{{status_code}}",
+      "value": 200
+    }
+  ],
+  "json_input": {
+    "user_input": "{{step_010.json_input.user_input}}"
+  },
+  "method": "POST",
+  "url": "/tasks/route-request/"
+}

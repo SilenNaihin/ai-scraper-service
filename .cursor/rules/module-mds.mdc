@@ -1,0 +1,110 @@
+---
+alwaysApply: false
+---
+
+# Documentation Architecture Rules
+
+## Documentation Hierarchy
+
+This project uses a structured 4-tier documentation approach across all modules:
+
+### 1. **Root README.md** - System Overview
+
+**Purpose**: High-level project introduction and integration guide
+**Audience**: First-time users and integrators
+**Content**:
+
+- Complete system pipeline overview with code examples
+- How all modules connect and work together
+- Quick start instructions for the entire system
+- API reference for main endpoints
+- Service interface abstractions
+
+**Keep it**: Concise, integration-focused, shows the big picture
+
+### 2. **Module README.md** (`{module}/README.md`) - Implementation Guide
+
+**Purpose**: Technical "how to run this module" documentation
+**Audience**: Developers implementing or maintaining the specific module
+**Content**:
+
+- Prerequisites and dependencies
+- Step-by-step setup instructions (including automated setup scripts)
+- Configuration details with examples
+- Architecture & execution flow with code references
+- Key design decisions with technical rationale
+- Running instructions and troubleshooting
+
+**Keep it**: Technical, practical, code-heavy, comprehensive
+
+### 3. **Writing Article** (`writing/{module}.md`) - Strategic Narrative
+
+**Purpose**: Medium-style article explaining why the module exists and design philosophy
+**Audience**: Technical decision-makers, architects, and curious developers
+**Content**:
+
+- Problem statement and motivation
+- Design decisions and trade-offs (with honest current limitations)
+- Architecture choices with real-world examples
+- Current constraints and future directions
+- Natural, conversational tone - avoid academic language
+
+**Keep it**: Story-driven, honest about current state, engaging narrative
+
+### 4. **Deep-Dive Articles** (`{module}/{topic}-explained.md`) - Technical Details
+
+**Purpose**: Detailed technical explanations of specific concepts
+**Audience**: Developers who need deep understanding of particular aspects
+**Content**:
+
+- Complex technical concepts that would clutter the main article
+- Layer-by-layer breakdowns (like the 9-layer proxy stack)
+- Implementation alternatives and when to use them
+- Technical trade-offs with specific examples
+
+**Keep it**: Thorough, technical, well-structured with clear examples
+
+## Cross-Document Linking Rules
+
+1. **Root README** → Module READMEs for implementation details
+2. **Writing articles** → Module READMEs for "how to get started"
+3. **Writing articles** → Deep-dive articles for technical details ("see our [Proxy Stack Guide]")
+4. **Module READMEs** → Deep-dive articles for advanced topics
+5. **All docs** → Root README for context of how pieces fit together
+
+## Content Guidelines
+
+### Module READMEs
+
+- Start with what you'll see when you run it (console output, startup sequence)
+- Include architecture sections with code references to specific files/line numbers
+- Provide concrete examples with actual file paths
+- Explain startup and execution stacks step-by-step
+- Each of these should have a quick start that the overall quick start uses
+
+### Writing Articles
+
+- Use natural, conversational language ("We default to..." not "Here's the honest truth...")
+- Be honest about current limitations vs future plans
+- Include concrete code examples from the actual codebase
+- Provide specific implementation details, not vague concepts
+- Structure as a problem-solving narrative, not information dump
+
+### Deep-Dive Articles
+
+- Focus on one complex topic that deserves detailed treatment
+- Use clear section headers and progressive disclosure
+- Include practical implementation examples
+- Reference the main writing article for context
+
+## Module-Specific Applications
+
+Current modules following this pattern:
+
+- **job_scraper_server/**: Web scraping with browser automation
+- **text-to-filters/**: LLM-powered query parsing
+- **job-workflows/**: Job processing and enrichment
+- **ai-web-crawler/**: Intelligent web crawling
+- **webhooks/**: Asynchronous delivery system
+
+Each module should maintain this 4-tier structure for consistency and discoverability.

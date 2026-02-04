@@ -1,0 +1,3003 @@
+{
+  "collection_name": "generated_software_engineers_sf_small_companies_e2e",
+  "user_input": "Find me companies hiring software engineers in SF that are under 50 employees in size with competitive salaries and equity packages.",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "012_post_tasks__route_request.json",
+      "method": "POST",
+      "url": "/tasks/route-request/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 2,
+      "filters_applied": 8
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://jobs.ashbyhq.com/bunkerhillhealth/a226b85b-a8ce-4f5d-ab54-12a27e36c3ea",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bunkerhill-health/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_9suLkus.png",
+            "name": "Bunkerhill Health",
+            "source_id": 13,
+            "twitter_handle": "joinbunkerhill",
+            "website_url": "https://www.bunkerhillhealth.com/"
+          },
+          "cosine_dist": 0.36274786174459395,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>About the role</h2><p>We are seeking a talented and enthusiastic Backend Software Engineering generalist to join our team. As a Backend Software Engineer, you will work closely with our team to develop, test, and maintain software solutions that meet our clients' needs, and play a pivotal role in ensuring seamless integration and deployment of our cutting-edge solutions for our clients.</p><p></p><h1><strong>Responsibilities:</strong></h1><ul><li><p>Collaborate with team members to understand project requirements and translate them into technical specifications. </p></li><li><p>Develop high-quality, maintainable code following best practices and coding standards. </p></li><li><p>Participate in code reviews to ensure code quality and share knowledge with team members. </p></li><li><p>Assist in troubleshooting, debugging, and resolving software issues. </p></li><li><p>Stay updated on emerging technologies and contribute ideas to improve our software development processes.</p></li></ul><h1><strong>Requirements:</strong></h1><ul><li><p>2+ years of full-time experience in software engineering in a dynamic, fast-paced environment. </p></li><li><p>Bachelor's or post graduate degree in Computer Science, Software Engineering, or a related field. </p></li><li><p>Ability to learn new programming languages and frameworks quickly. </p></li><li><p>Familiarity with software infrastructure (k8s, helm, kustomize, terraform AWS/GCP cloud primitives) is a plus. </p></li><li><p>Proficiency in a backend language (Python, Rust, GoLang, Java). </p></li><li><p>Familiarity with common python frameworks (Django, celery) is a plus. </p></li><li><p>Familiarity with version control systems (e.g., Git). </p></li><li><p>Excellent problem-solving and analytical skills. </p></li><li><p>Good communication and teamwork abilities.</p></li></ul><h2>Benefits</h2><ul><li><p>Depending on your work location, the target annual salary for this position can range as detailed below. Full time offers from Bunkerhill Health also include + equity + benefits (including medical, dental, vision, commuter and 401(k)). </p><ul><li><p>Pay Range: $140,000\u2014$240,000 USD </p></li></ul></li><li><p>Hybrid work schedule (3 days in office) </p></li><li><p>Professional development opportunities</p></li></ul><p></p><p></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "a226b85b-a8ce-4f5d-ab54-12a27e36c3ea",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "SF Office",
+          "published": "2025-07-29T06:22:10Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "240000",
+          "salary_min": "140000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer - Backend",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/xai/jobs/4799964007",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            },
+            {
+              "asciiname": "Palo Alto",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5380748,
+              "latitude": "37.44188",
+              "longitude": "-122.14302",
+              "name": "Palo Alto",
+              "population": 66853,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://linkedin.com/company/xai/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/xai_logo.jpeg",
+            "name": "xAI",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://x.ai/"
+          },
+          "cosine_dist": 0.4124944377744272,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3><span>About xAI</span></h3>\n<p><span>xAI\u2019s mission is to create AI systems that can accurately understand the universe and aid humanity in its pursuit of knowledge. </span><span>Our team is small, highly motivated, and focused on engineering excellence. This organization is for individuals who appreciate challenging themselves and thrive on curiosity. </span><span>We operate with a flat organizational structure. All employees are expected to be hands-on and to contribute directly to the company\u2019s mission. Leadership is given to those who show initiative and consistently deliver excellence. Work ethic and strong prioritization skills are important. </span><span>All engineers and researchers are expected to have strong communication skills. They should be able to concisely and accurately share knowledge with their teammates.</span></p><p><strong>About the Role</strong></p>\n<p>We are seeking talented engineers to join our team in developing cutting-edge continuous integration and delivery infrastructure for the X platform. Ideal candidates will have experience building complex systems or possess hands-on expertise with large monorepos and distributed build systems.</p>\n<p><strong>What You\u2019ll Do</strong></p>\n<ul>\n<li>Optimize Bazel build speed vertically and horizontally</li>\n<li>Optimize internal language compilers\u00a0</li>\n<li>Scale out CI for increasing engineering demands\u00a0</li>\n<li>Write custom IDE plugins</li>\n<li>Rewrite and modernize services and technologies\u00a0</li>\n</ul>\n<p><strong>Who You Are</strong></p>\n<ul>\n<li>3+ years of industry experience working on complex engineering problems.</li>\n<li>Experienced in designing scalable, reliable systems for internal use.</li>\n<li>Experienced in Bazel<br/><br/></li>\n</ul>\n<p><strong>Interview Process</strong></p>\n<p>After submitting your application, the team reviews your CV and statement of exceptional work. If your application passes this stage, you will be invited to a 15-minute phone screening with a member of the team. If you clear that interview, you will enter the main process, which consists of four steps:</p>\n<ol>\n<li>Coding assessment in a language of your choice.</li>\n<li>Coding assessment in a language of your choice.</li>\n<li>Project deep-dive: Present your past exceptional work to a small audience.</li>\n<li>Meet &amp; Greet with the wider team.<br/><br/></li>\n</ol>\n<p>Our goal is to finish the main process within one week. There will be at least one in-person interview.<br/><br/></p>\n<p><strong>Location</strong></p>\n<p>The role is based in Palo Alto. Candidates are expected to be located near the Bay Area or open to relocation.</p>\n<p><strong>Benefits</strong></p>\n<p>Base salary is just one part of our total rewards package at xAI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>\n<p><strong>Annual Salary Range</strong></p>\n<p>$180,000 - $440,000 USD</p><p><em>xAI is an equal opportunity employer.</em></p>\n<p><a href=\"https://drive.google.com/file/d/1FSvHtuPdDFCaIXqF_zzgez7x5WP3dC8g/view?usp=sharing\">California Consumer Privacy Act (CCPA) Notice</a></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4799964007",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco & Palo Alto, CA",
+          "published": "2025-07-25T17:39:52Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "440000",
+          "salary_min": "180000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer - Developer Experience",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/F39F136047/apply",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/weekdayworks",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_IUXogFY.png",
+            "name": "Weekday",
+            "source_id": 4,
+            "twitter_handle": "weekdayworks",
+            "website_url": "https://www.weekday.works"
+          },
+          "cosine_dist": 0.4205994065539801,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>This role is for one of the Weekday's clients<br/><br/>Job Type:\u00a0</strong>Full-time</p><p><strong>Experience:\u00a0</strong>Any (new grads ok)</p><p><strong>Salary: $150K - $250K</strong></p><p><strong>Requirements</strong></p><p><strong>Who are we?</strong><br/> We\u2019re a team of builders who:</p><ul> <li> Love solving complex engineering challenges </li> <li> Learn quickly and adapt to deliver impactful results </li> <li> Work with intensity, urgency, and focus </li> <li> Take pride in shipping with speed and quality </li> </ul><p><strong>What technologies will you work with?</strong><br/> You should bring strong experience in:</p><ul> <li> <strong>JavaScript</strong> (TypeScript, React, Node.js, Next.js) </li> <li> <strong>Python</strong> (FastAPI, concurrency) </li> <li> <strong>Cloud / DevOps</strong> (Azure, Kubernetes, Docker) </li> <li> <strong>System Architecture</strong> </li> </ul><p>We\u2019d also value experience with:</p><ul> <li> Strong frontend/UI design skills (Figma) </li> <li> Machine Learning/Deep Learning (open-source tools, inference at scale) </li> </ul><p><strong>What will you work on?</strong><br/> We operate at the intersection of consumer and enterprise software, building platforms that serve candidates through interview experiences as well as employers through data aggregation and analytics. As a hands-on engineer, you\u2019ll have the opportunity to build both <strong>consumer-facing</strong> and <strong>enterprise-grade</strong> products with direct, large-scale impact.</p><p>Potential challenges you\u2019ll work on include:</p><p><em>Consumer Software:</em></p><ul> <li> Optimizing systems to reduce average response latency to ~200ms </li> <li> Fine-tuning ML models to minimize hallucination and maximize accuracy </li> <li> Scaling architecture to support thousands of concurrent users </li> </ul><p><em>Enterprise Software:</em></p><ul> <li> Seamlessly integrating with client hiring systems </li> <li> Designing and delivering fast, intuitive data visualization solutions </li> <li> Building and shipping new features to meet evolving customer needs </li> </ul><p><strong>What\u2019s in it for you?</strong></p><ul> <li> Own the opportunity to help build the next billion-dollar company </li> <li> Collaborate closely with a high-performing, tight-knit team </li> <li> Launch products that shape and improve people\u2019s careers </li> <li> Work directly with the founding team in San Francisco </li> <li> Competitive salary and equity package </li> <li> Comprehensive benefits: health insurance, unlimited PTO, and memorable team events </li> </ul>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "F39F136047",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-08-20T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "150000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Full Stack Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/vooma/19e806f0-fca9-4e71-98aa-21d1b9751c37",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/vooma-inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_4kQ5rqa.png",
+            "name": "Vooma",
+            "source_id": 13,
+            "twitter_handle": null,
+            "website_url": "https://www.vooma.com/"
+          },
+          "cosine_dist": 0.4218183930991922,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3><strong>About the role</strong></h3><p>Your role, should you choose to join us, will be a <strong>Software Engineer</strong> in our founding team.</p><p>You\u2019re the right person for this role if you\u2019re excited to build not just a stunning product, but help shape the company\u2019s trajectory from the earliest days.</p><p>You\u2019re a good fit if you\u2019re the type of person that is known by your peers to move mountains and make progress, no matter the circumstances. The ambiguity of early stage company building is thrilling to you, and you\u2019re excited by the challenge of breathing life into things that didn\u2019t exist before.</p><p><strong>Your responsibilities will include:</strong></p><ul><li><p>Designing and implementing automation technology, along with the data and processing infrastructure to scale with our customers</p></li><li><p>Working with customers across logistics to understand their needs, and design the tools that enable the workflows of the future</p></li><li><p>Working closely with the founders to design, hire, and build the company from seed to success</p></li></ul><p><strong>You likely have:</strong></p><ul><li><p>Experience and / or appetite for working at a startup</p></li><li><p>Built and scaled a web-based product</p></li><li><p>Implemented and maintained technology stacks through stages of growth</p></li><li><p>Expertise in cloud infrastructure platforms like AWS, Azure, GCP</p></li><li><p>Eagerness to wear multiple hats, lead new initiatives, learn new technologies, and get it done; whatever it is</p></li></ul><h3><strong>Compensation</strong></h3><ul><li><p>The rare opportunity to join a formidable team to build an enduring company, in person, as a first 20 employee</p></li><li><p>Competitive compensation</p></li><li><p>Significant equity upside</p></li><li><p>Medical / dental / vision</p></li></ul><p>This role is based in person in San Francisco, CA (not remote).</p>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "19e806f0-fca9-4e71-98aa-21d1b9751c37",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco Office",
+          "published": "2025-08-20T06:16:14Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/inspiren/jobs/4777085007",
+          "cities": [
+            {
+              "asciiname": "Los Angeles",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5368361,
+              "latitude": "34.05223",
+              "longitude": "-118.24368",
+              "name": "Los Angeles",
+              "population": 3898747,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            },
+            {
+              "asciiname": "Chicago",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4887398,
+              "latitude": "41.85003",
+              "longitude": "-87.65005",
+              "name": "Chicago",
+              "population": 2696555,
+              "state": {
+                "asciiname": "Illinois",
+                "code": "IL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4896861,
+                "name": "Illinois"
+              },
+              "timezone": "America/Chicago"
+            },
+            {
+              "asciiname": "Philadelphia",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4560349,
+              "latitude": "39.95238",
+              "longitude": "-75.16362",
+              "name": "Philadelphia",
+              "population": 1576251,
+              "state": {
+                "asciiname": "Pennsylvania",
+                "code": "PA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254927,
+                "name": "Pennsylvania"
+              },
+              "timezone": "America/New_York"
+            },
+            {
+              "asciiname": "Dallas",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4684888,
+              "latitude": "32.78306",
+              "longitude": "-96.80667",
+              "name": "Dallas",
+              "population": 1300092,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            },
+            {
+              "asciiname": "Austin",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4671654,
+              "latitude": "30.26715",
+              "longitude": "-97.74306",
+              "name": "Austin",
+              "population": 931830,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            },
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            },
+            {
+              "asciiname": "Seattle",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5809844,
+              "latitude": "47.60621",
+              "longitude": "-122.33207",
+              "name": "Seattle",
+              "population": 737015,
+              "state": {
+                "asciiname": "Washington",
+                "code": "WA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5815135,
+                "name": "Washington"
+              },
+              "timezone": "America/Los_Angeles"
+            },
+            {
+              "asciiname": "Boston",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4930956,
+              "latitude": "42.35843",
+              "longitude": "-71.05977",
+              "name": "Boston",
+              "population": 675647,
+              "state": {
+                "asciiname": "Massachusetts",
+                "code": "MA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254926,
+                "name": "Massachusetts"
+              },
+              "timezone": "America/New_York"
+            },
+            {
+              "asciiname": "Atlanta",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4180439,
+              "latitude": "33.74900",
+              "longitude": "-84.38798",
+              "name": "Atlanta",
+              "population": 463878,
+              "state": {
+                "asciiname": "Georgia",
+                "code": "GA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4197000,
+                "name": "Georgia"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/inspirenhealth/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_Gbyhkef.png",
+            "name": "Inspiren",
+            "source_id": 1,
+            "twitter_handle": "inspirenhealth",
+            "website_url": "https://inspiren.com/"
+          },
+          "cosine_dist": 0.42956250008156793,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>About Inspiren\u00a0</strong></p>\n<p>Inspiren offers the most complete and connected ecosystem in senior living. Founded by Michael Wang, a former Green Beret turned cardiothoracic nurse, Inspiren proves that compassionate care and technology can coexist - bringing peace of mind to residents, families, and staff.</p>\n<p>Our integrated solutions seamlessly fit into existing workflows, capturing everything happening within a community. Backed by nurse specialists and powerful analytics, we provide the data operators need to make informed clinical and operational decisions - driving efficiency, profitability, and better care outcomes.</p>\n<p><strong>About the Role</strong></p>\n<p>We are seeking a visionary and highly experienced Embedded Systems Architect to play a pivotal role in designing and defining robust, scalable, and efficient embedded system architectures for new products and features. This crucial position will ensure our solutions interoperate to form a cohesive platform, enabling faster development as our ecosystem expands. You will directly influence product innovation and architecture, contributing to a green-field platform in a high-growth company through cross-functional collaboration.\u00a0</p>\n<p><strong>What you'll do</strong></p>\n<ul>\n<li><strong>System Architecture Design and Definition:</strong> Design and define robust, scalable, and efficient embedded system architectures for new products and features. This includes high-level design and integration of all system components.</li>\n<li><strong>Technical Roadmap and Strategy Contribution:</strong> Contribute to defining and driving the embedded systems technical roadmap, ensuring alignment with overall company goals and product vision.</li>\n<li><strong>Hardware-Software Integration:</strong> Oversee and guide the seamless integration of hardware and software components, ensuring optimal performance and functionality. This includes board bring-up and system-level debugging.</li>\n<li><strong>Technology Selection and Evaluation:</strong> Evaluate and select appropriate microcontrollers, processors, development tools, operating systems (RTOS, embedded Linux), and wireless protocols (Bluetooth, Zigbee, Wi-Fi, LoRa, etc.) to meet system requirements.</li>\n<li><strong>Performance and Optimization:</strong> Drive continuous improvement in system performance, power efficiency, scalability, and product stability through architectural decisions and optimization strategies.</li>\n<li><strong>Defining Best Practices and Standards:</strong> Establish and promote best practices for embedded software development, including coding standards, code reviews, testing strategies, and documentation.</li>\n<li><strong>Requirements Analysis and Translation:</strong> Translate complex product requirements into detailed technical specifications and architectural designs.</li>\n<li><strong>Risk Assessment and Mitigation:</strong> Identify potential technical risks and challenges within the embedded system design and propose effective mitigation strategies.</li>\n<li><strong>Documentation and Specification:</strong> Develop and maintain comprehensive system-level documentation, specifications, and architectural diagrams.</li>\n<li><strong>Industry Trends and Compliance:</strong> Stay abreast of industry trends, emerging technologies, and relevant regulatory standards (e.g., ISO, IEC, safety-critical systems) to ensure architectural compliance and innovation.</li>\n<li><strong>Troubleshooting and Debugging Guidance:</strong> Provide expert guidance and support for complex system-level debugging and troubleshooting.</li>\n</ul>\n<p><strong>Qualifications</strong></p>\n<ul>\n<li>Bachelor\u2019s or Master\u2019s degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field.</li>\n<li>10+ years of experience in embedded systems development, demonstrating deep expertise in embedded systems architecture &amp; design patterns.</li>\n<li>Proficiency in Python and C/C++.</li>\n<li>Familiarity with embedded Linux, RTOS, microcontrollers (ARM, RISC-V, etc.) including associated build systems.</li>\n<li>Experience with wireless protocols &amp; connectivity architectures (Bluetooth, Zigbee, Wi-Fi, LoRa, etc.).</li>\n<li>Proven experience with end-to-end system architecture.</li>\n<li>Experience with scaled systems that have hit the edge cases and complexities of the real world.</li>\n<li>Extensive experience with diverse embedded operating environments (bare-metal, RTOS, embedded Linux).</li>\n<li>Experience with system-level debugging, board bring-up, and hardware/software integration.</li>\n<li>Knowledge of cybersecurity practices in embedded devices.</li>\n<li>Strong understanding of firmware development for IoT, industrial, automotive, or consumer electronics.</li>\n<li>Excellent interpersonal and communication skills, with the ability to interface with both technical and non-technical stakeholders.</li>\n</ul>\n<p><strong>Preferred Experience</strong></p>\n<ul>\n<li>Experience with Agile development methodologies.</li>\n<li>Background in safety-critical or medical device software development.</li>\n<li>Experience with Bluetooth Low Energy and Wi-Fi.</li>\n<li>Experience with edge computing.</li>\n<li>Experience with pub-sub protocols (e.g., MQTT).</li>\n</ul>\n<p><strong>Details</strong></p>\n<ul>\n<li>The annual salary for this role is $200,000 - $230,000 + equity + benefits (including medical, dental, and vision)\u00a0</li>\n<li>Flexible PTO</li>\n<li>Location: Remote, US</li>\n<li>Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender perception or identity, national origin, age, marital status, protected veteran status, or disability status.</li>\n</ul>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "4777085007",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Remote - New York, Boston, San Francisco, Los Angeles, Austin, Chicago, Atlanta, Philadelphia, Dallas, Seattle, US",
+          "published": "2025-06-30T19:42:49Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "230000",
+          "salary_min": "200000",
+          "states": [
+            {
+              "asciiname": "Georgia",
+              "code": "GA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4197000,
+              "name": "Georgia"
+            },
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            },
+            {
+              "asciiname": "Illinois",
+              "code": "IL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4896861,
+              "name": "Illinois"
+            },
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            },
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            },
+            {
+              "asciiname": "Washington",
+              "code": "WA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5815135,
+              "name": "Washington"
+            },
+            {
+              "asciiname": "Massachusetts",
+              "code": "MA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254926,
+              "name": "Massachusetts"
+            },
+            {
+              "asciiname": "Pennsylvania",
+              "code": "PA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254927,
+              "name": "Pennsylvania"
+            }
+          ],
+          "title": "Embedded Systems Architect",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/27988",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/buildbuddy-io",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/buildbuddy/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_3fuenFr.png",
+            "name": "BuildBuddy",
+            "source_id": 52,
+            "twitter_handle": "buildbuddy_io",
+            "website_url": "https://buildbuddy.io"
+          },
+          "cosine_dist": 0.4354856993781069,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>Skills:</b> Go, Kubernetes, React, TypeScript\n<p>BuildBuddy was founded to make developers more productive. Today we're solving a small piece of this problem with an open-core remote build execution platform for Bazel - but our ambitions are much larger. Our mission is to take the world class engineering tools that are only available to employees of large companies and make them available to everyone.</p>\n<p>We're looking for generalist software engineers to help us fulfill this mission. You'll work across our stack (Golang, Typescript, React, Bazel, Protobuf) to build the next generation of engineering tools. From driving large technical projects to understanding the nitty gritty details of the Bazel build event protocol - you'll have your fingerprints all over our open-source and internal codebases.</p>\n<p>This is a unique opportunity to shape the future of how engineers build and test software.</p>\n<h3>You will:</h3>\n<ul>\n<li>Design, build, test, deploy, and maintain reliable software</li>\n<li>Debug complex production issues across the stack</li>\n<li>Plan for the growth of our platform and infrastructure</li>\n<li>Build a great customer experience for our users (other engineers!)</li>\n</ul>\n<h3>We're looking for someone who:</h3>\n<ul>\n<li>Is comfortable with ambiguity and working outside of their comfort zone</li>\n<li>Can manage priorities well when there's a lot to be done</li>\n<li>Holds yourself and others to a high bar when working with production</li>\n<li>Is able to write high quality code in a programming language (e.g. Golang, Typescript).</li>\n</ul>\n<p>We don't expect that you're an expert in all areas. Above all, we're looking for people who are passionate and fun to work with. You're encouraged to apply even if your experience doesn't exactly match the job description. We welcome diverse perspectives and people who aren't afraid to challenge the status quo.</p>\n<h3>Who you'll work with</h3>\n<ul>\n<li>Tyler Williams - Github: @tylerwilliams, Twitter: @tylerbw</li>\n<li>Siggi Simonarson - Github: @siggisim, Twitter: @siggi</li>\n</ul>\n<h3>What's it like to work at BuildBuddy?</h3>\n<ul>\n<li>We're a small team of builders that value getting things done over busywork</li>\n<li>We value curiosity and encourage employees to contribute to open source projects</li>\n<li>We aim to create a warm &amp; welcoming work environment</li>\n<li>We treat our coworkers well, and offer platinum health benefits at no cost to employees</li>\n<li>We offer generous equity &amp; comp packages, and reward those that help the company grow</li>\n<li>We work remotely, but are loosely based out of the San Francisco Bay Area</li>\n</ul>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "27988",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco",
+          "published": "2025-05-22T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/52671",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/buildbuddy-io",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/buildbuddy/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_3fuenFr.png",
+            "name": "BuildBuddy",
+            "source_id": 52,
+            "twitter_handle": "buildbuddy_io",
+            "website_url": "https://buildbuddy.io"
+          },
+          "cosine_dist": 0.44138375741550684,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>Skills:</b> Go, Kubernetes, React, TypeScript\n<p>BuildBuddy was founded to make developers more productive. Today we're solving a small piece of this problem with an open-core remote build execution platform for Bazel - but our ambitions are much larger. Our mission is to take the world class engineering tools that are only available to employees of large companies and make them available to everyone.</p>\n<p>We're looking for generalist software engineers to help us fulfill this mission. You'll work across our stack (Golang, Typescript, React, Bazel, Protobuf) to build the next generation of engineering tools. From driving large technical projects to understanding the nitty gritty details of the Bazel build event protocol - you'll have your fingerprints all over our open-source and internal codebases.</p>\n<p>This is a unique opportunity to shape the future of how engineers build and test software.</p>\n<p>You will\n- Design, build, test, deploy, and maintain reliable software\n- Debug complex production issues across the stack\n- Plan for the growth of our platform and infrastructure\n- Build a great customer experience for our users (other engineers!)</p>\n<p>We're looking for someone who\n- Is comfortable with ambiguity and working outside of their comfort zone\n- Can manage priorities well when there's a lot to be done\n- Holds yourself and others to a high bar when working with production\n- Is able to write high quality code in a programming language (e.g. Golang, Typescript).</p>\n<p>Who you'll work with\n- Tyler Williams - GitHub: @tylerwilliams, Twitter: @tylerbw\n- Siggi Simonarson - GitHub: @siggisim, Twitter: @siggi\n- Brandon Duffany - GitHub: @bduffany, Twitter: @brandon_duffany\n- Vadim Berezniker - GitHub: @vadimberezniker</p>\n<p>What's it like to work at BuildBuddy?\n- We're a small team of builders that value getting things done over busywork\n- We value curiosity and encourage employees to contribute to open source projects\n- We aim to create a warm &amp; welcoming work environment\n- We treat our coworkers well, and offer platinum health benefits at no cost to employees\n- We offer generous equity &amp; comp packages, and reward those that help the company grow\n- We work remotely, but are loosely based out of the San Francisco Bay Area</p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "52671",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco",
+          "published": "2025-05-26T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Senior Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/braintrust/57487086-68ae-4c81-8c62-c6157c20e4ac",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/braintrustdata/",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/braintrust-data/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_tYGBELh.png",
+            "name": "Braintrust",
+            "source_id": 13,
+            "twitter_handle": "braintrustdata",
+            "website_url": "https://www.braintrust.dev/"
+          },
+          "cosine_dist": 0.44165388496967406,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>About the company</h2><p>Braintrust is building the modern platform for evaluating and deploying AI systems. Our mission is to help enterprises build trust in their AI by making it easy to test, monitor, and improve models using real-world evaluation frameworks. We work with cutting-edge customers in finance, healthcare, and tech who are building production-grade AI systems.</p><h2>About the role</h2><p>We're looking for a design engineer who loves working on complex problems and designing products that power-users love to use on a daily basis. Our primary users are engineers and PMs at innovative tech companies who spend multiple hours a day using our product to run experiments, analyze user behavior, and try out new ideas, seamlessly shifting between their code and our UI.</p><p>In this role, you will:</p><ul><li><p><strong>Play a significant role in developing the core user experience of our product.</strong> You will work across UI, API, and SDK, ensuring that Braintrust is a seamless tool in every AI engineer\u2019s work day.</p></li><li><p><strong>Work closely with our users to deeply understand their needs and contribute to the product roadmap.</strong> You are comfortable owning the entire product lifecycle from gathering requirements to ideating, designing, and implementing.</p></li><li><p><strong>Partner closely with our product and engineering teams.</strong> You\u2019ll work to establish and implement a design system that enables rapid product iteration.</p></li></ul><h2>Ideal candidate credentials</h2><ul><li><p>You have experience designing zero to one B2B products with complex requirements.</p></li><li><p>You enjoy building things and are familiar with modern devtools (send us a link to your Github!).</p></li><li><p>You have owned problems end-to-end, and are willing to pick up whatever knowledge you\u2019re missing to get the job done.</p></li><li><p>You have thrived in environments where things are sometimes loosely defined and may have competing priorities or deadlines.</p></li></ul><h2>Benefits include</h2><ul><li><p>Medical, dental, and vision insurance</p></li><li><p>401k plan</p></li><li><p>Daily lunch, snacks, and beverages</p></li><li><p>Flexible time off</p></li><li><p>Competitive salary and equity</p></li><li><p>AI Stipend </p></li></ul><h2>Equal opportunity</h2><p>Braintrust is an equal opportunity employer. All applicants will be considered for employment without attention to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status.</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "57487086-68ae-4c81-8c62-c6157c20e4ac",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco",
+          "published": "2025-04-07T03:46:50Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Design Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/CFA0D8689C/apply",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/rainesdev/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/rainesdev_logo.jpeg",
+            "name": "RainesDev",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://www.rainesdev.com"
+          },
+          "cosine_dist": 0.4424632946053312,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We are looking for a highly skilled <strong>Senior Software Engineer</strong> to join our team and take a leading role in building scalable, reliable, and efficient systems. As a key contributor, you will leverage your expertise in <strong>TypeScript</strong>, <strong>Node.js</strong>, <strong>PostgreSQL</strong>, <strong>Redis</strong>, and cloud services (<strong>GCP</strong> or equivalent) to design and optimize backend systems that power our SaaS platform. This is an exciting opportunity for an experienced engineer with a strong foundation in cloud-native architectures, database technologies, and SaaS development.</p><p><strong>Requirements</strong></p><h3><strong>Key Responsibilities</strong></h3><ul> <li> <strong>Backend Development:</strong> Build and maintain robust, high-performance backend services using <strong>TypeScript</strong> and <strong>Node.js</strong>.</li> <li> <strong>Cloud-Native Systems:</strong> Design and implement scalable, cloud-native architectures on <strong>Google Cloud Platform (GCP)</strong> or other cloud providers.</li> <li> <strong>Database Design and Optimization:</strong> Develop and optimize database schemas, queries, and indexing strategies for <strong>PostgreSQL</strong> and <strong>Redis</strong> to ensure efficient data management.</li> <li> <strong>SaaS Development:</strong> Leverage your experience in SaaS environments to build scalable and reliable multi-tenant solutions.</li> <li> <strong>Dockerized Workflows:</strong> Use <strong>Docker</strong> to containerize applications, ensuring seamless deployment and scalability.</li> <li> <strong>Collaboration:</strong> Work closely with product managers, frontend developers, and other team members to deliver high-quality solutions.</li> <li> <strong>Technical Leadership:</strong> Mentor junior engineers and contribute to architectural decisions that impact the platform\u2019s scalability and performance.</li> </ul><p></p><h3><strong>Qualifications</strong></h3><ul> <li><strong>Experience:</strong></li> <ul> <li>5+ years of professional software engineering experience, with a focus on backend systems.</li> <li>Proven experience working at a SaaS company or on SaaS products.</li> </ul> <li><strong>Technical Expertise:</strong></li> <ul> <li>Expert-level proficiency in <strong>TypeScript</strong> and <strong>Node.js</strong>.</li> <li>Strong understanding of database technologies, with hands-on experience in <strong>PostgreSQL</strong> and <strong>Redis</strong>.</li> <li>Experience designing, optimizing, and managing database schemas and queries.</li> <li>Proficiency with <strong>Docker</strong> for containerized workflows.</li> <li>Hands-on experience with at least one cloud service provider (<strong>GCP</strong>, AWS, Azure).</li> <li>Strong understanding of <strong>cloud-native architectures</strong>, including microservices, distributed systems, and serverless technologies.</li> </ul> <li><strong>Soft Skills:</strong></li> <ul> <li>Excellent problem-solving and debugging skills.</li> <li>Strong communication and collaboration skills.</li> <li>Ability to take ownership of complex projects and deliver solutions with minimal supervision.</li> </ul> </ul><p></p><h3><strong>Preferred Qualifications</strong></h3><ul> <li>Experience designing multi-tenant SaaS platforms.</li> <li>Knowledge of observability tools (e.g., Prometheus, Grafana) and performance monitoring.</li> <li>Familiarity with CI/CD pipelines and infrastructure as code tools like Terraform.</li> </ul><p></p><h3><strong>What We Offer</strong></h3><ul> <li>Competitive salary and benefits, including equity options.</li> <li>Opportunities to work on cutting-edge SaaS technologies in a collaborative and innovative environment.</li> <li>Flexible work environment with remote-friendly policies.</li> <li>A chance to take ownership of impactful projects and influence the technical direction of the company.</li> </ul><p></p><h3></h3>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "CFA0D8689C",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-06-15T10:45:46Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Senior Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/browserbase/8809a19f-0f8f-4479-9a1b-f74c8efdfb32",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/browserbase",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/browserbasehq/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_3oa0vbD.png",
+            "name": "Browserbase",
+            "source_id": 13,
+            "twitter_handle": "browserbasehq",
+            "website_url": "https://www.browserbase.com/"
+          },
+          "cosine_dist": 0.44343660210876856,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>More about Browserbase</h2><p>Browserbase powers web browsing capabilities for AI agents and applications. We manage headless browser infrastructure for automations that interact with websites, fill out forms, and replicate user actions.</p><p>We reached $1M+ ARR in less than 10 months last year and are continuing to grow, fast. Backed by Kleiner Perkins and CRV, our scrappy, fast-moving team is building on our CEO's <a href=\"https://memos.hawkhill.ventures/p/an-internet-browser-for-ai\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">founding vision</a> to power the world's best AI tools and help everyone automate the web.</p><p></p><h2>About the Role</h2><p>Browserbase is seeking a motivated Engineer or Sales Engineer to join our growing technical sales team. As our second Sales Engineer, you'll work closely with our Growth, Support, and Eng teams to drive technical adoption of our platform.</p><p>At Browserbase, we don\u2019t have Account Executives. As a Sales Engineer, you'll be responsible for nurturing, demo-ing, and closing our sales pipeline. This includes conducting compelling product demonstrations, developing custom solutions, and following up with &amp; managing our full sales pipeline.</p><p>Since our product is so technical, we\u2019re looking for outgoing engineers who are interested in Sales and talking to and helping customers.</p><p></p><h2>Key Responsibilities</h2><ul><li><p><strong>Close</strong> <strong>Deals</strong>: You\u2019ll serve as the technical expert articulating Browserbase\u2019s technical value proposition &amp; competitive differentiation. You\u2019ll also serve as the main point of contact to get customers over the finish line.</p></li><li><p><strong>Build</strong> <strong>POCs</strong>: Build proof-of-concepts and sample implementations that showcase Browserbase's capabilities in customer-specific environments.</p></li><li><p><strong>Sales &lt;&gt; Product</strong>: Identify and document customer requirements, collaborating with the product team to ensure alignment with our roadmap and customer communication around new features.</p></li><li><p><strong>Resources</strong>: Create technical content including demo environments, guides, and reference architectures to support the sales process.</p></li><li><p><strong>Onboarding</strong>: Provide technical guidance to all customers, helping onboard and demo Browserbase\u2019s capabilities to drive retention for our self serve function and successful implementation for our Enterprise customers.</p></li><li><p><strong>Technical</strong> <strong>Team</strong> <strong>Member</strong>: Stay current on industry trends, competitive offerings, and emerging technologies in our space and help to train and enable the broader team on our product.</p><p></p></li></ul><h2>Qualifications</h2><ul><li><p>2+ years of Sales Engineering, Solutions Architecture, or similar customer-facing technical role.</p></li><li><p>Strong technical background with experience in web development, databases, or developer tools</p></li><li><p>Excellent communication skills with ability to explain complex technical concepts to diverse audiences. Lots of zoom calls in this role.</p></li><li><p>Experience conducting effective product demonstrations and technical presentations</p></li><li><p>Problem-solving mindset with the ability to quickly understand customer challenges</p></li><li><p>Comfort with a fast-paced startup environment and ability to work with ambiguity</p></li><li><p>Customer-centric approach with a focus on building long-term relationships</p></li></ul><p></p><h2>Why you should join us</h2><p>We\u2019ll make sure you\u2019re fully covered with health insurance, tech setup, flexible time off, and office snacks. We offer competitive salary and equity packages, and take careful consideration of each hire on our small team.</p><p>We are <strong>fully in office 5 days a week in downtown San Francisco</strong>. We have a hard working, collaborative culture, and we\u2019re energized by the prospect of Browserbase powering the largest AI applications.</p><p>Working here means having flexibility and ownership over every piece of the product. This is a place to learn a ton, build your brand, and make an impact.</p>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "8809a19f-0f8f-4479-9a1b-f74c8efdfb32",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco",
+          "published": "2025-07-22T22:36:24Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 2,
+      "filters_applied": 8,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://jobs.ashbyhq.com/bunkerhillhealth/a226b85b-a8ce-4f5d-ab54-12a27e36c3ea",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bunkerhill-health/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_9suLkus.png",
+            "name": "Bunkerhill Health",
+            "source_id": 13,
+            "twitter_handle": "joinbunkerhill",
+            "website_url": "https://www.bunkerhillhealth.com/"
+          },
+          "cosine_dist": 0.36274786174459395,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>About the role</h2><p>We are seeking a talented and enthusiastic Backend Software Engineering generalist to join our team. As a Backend Software Engineer, you will work closely with our team to develop, test, and maintain software solutions that meet our clients' needs, and play a pivotal role in ensuring seamless integration and deployment of our cutting-edge solutions for our clients.</p><p></p><h1><strong>Responsibilities:</strong></h1><ul><li><p>Collaborate with team members to understand project requirements and translate them into technical specifications. </p></li><li><p>Develop high-quality, maintainable code following best practices and coding standards. </p></li><li><p>Participate in code reviews to ensure code quality and share knowledge with team members. </p></li><li><p>Assist in troubleshooting, debugging, and resolving software issues. </p></li><li><p>Stay updated on emerging technologies and contribute ideas to improve our software development processes.</p></li></ul><h1><strong>Requirements:</strong></h1><ul><li><p>2+ years of full-time experience in software engineering in a dynamic, fast-paced environment. </p></li><li><p>Bachelor's or post graduate degree in Computer Science, Software Engineering, or a related field. </p></li><li><p>Ability to learn new programming languages and frameworks quickly. </p></li><li><p>Familiarity with software infrastructure (k8s, helm, kustomize, terraform AWS/GCP cloud primitives) is a plus. </p></li><li><p>Proficiency in a backend language (Python, Rust, GoLang, Java). </p></li><li><p>Familiarity with common python frameworks (Django, celery) is a plus. </p></li><li><p>Familiarity with version control systems (e.g., Git). </p></li><li><p>Excellent problem-solving and analytical skills. </p></li><li><p>Good communication and teamwork abilities.</p></li></ul><h2>Benefits</h2><ul><li><p>Depending on your work location, the target annual salary for this position can range as detailed below. Full time offers from Bunkerhill Health also include + equity + benefits (including medical, dental, vision, commuter and 401(k)). </p><ul><li><p>Pay Range: $140,000\u2014$240,000 USD </p></li></ul></li><li><p>Hybrid work schedule (3 days in office) </p></li><li><p>Professional development opportunities</p></li></ul><p></p><p></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "a226b85b-a8ce-4f5d-ab54-12a27e36c3ea",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "SF Office",
+          "published": "2025-07-29T06:22:10Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "240000",
+          "salary_min": "140000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer - Backend",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/xai/jobs/4799964007",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            },
+            {
+              "asciiname": "Palo Alto",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5380748,
+              "latitude": "37.44188",
+              "longitude": "-122.14302",
+              "name": "Palo Alto",
+              "population": 66853,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://linkedin.com/company/xai/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/xai_logo.jpeg",
+            "name": "xAI",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://x.ai/"
+          },
+          "cosine_dist": 0.4124944377744272,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3><span>About xAI</span></h3>\n<p><span>xAI\u2019s mission is to create AI systems that can accurately understand the universe and aid humanity in its pursuit of knowledge. </span><span>Our team is small, highly motivated, and focused on engineering excellence. This organization is for individuals who appreciate challenging themselves and thrive on curiosity. </span><span>We operate with a flat organizational structure. All employees are expected to be hands-on and to contribute directly to the company\u2019s mission. Leadership is given to those who show initiative and consistently deliver excellence. Work ethic and strong prioritization skills are important. </span><span>All engineers and researchers are expected to have strong communication skills. They should be able to concisely and accurately share knowledge with their teammates.</span></p><p><strong>About the Role</strong></p>\n<p>We are seeking talented engineers to join our team in developing cutting-edge continuous integration and delivery infrastructure for the X platform. Ideal candidates will have experience building complex systems or possess hands-on expertise with large monorepos and distributed build systems.</p>\n<p><strong>What You\u2019ll Do</strong></p>\n<ul>\n<li>Optimize Bazel build speed vertically and horizontally</li>\n<li>Optimize internal language compilers\u00a0</li>\n<li>Scale out CI for increasing engineering demands\u00a0</li>\n<li>Write custom IDE plugins</li>\n<li>Rewrite and modernize services and technologies\u00a0</li>\n</ul>\n<p><strong>Who You Are</strong></p>\n<ul>\n<li>3+ years of industry experience working on complex engineering problems.</li>\n<li>Experienced in designing scalable, reliable systems for internal use.</li>\n<li>Experienced in Bazel<br/><br/></li>\n</ul>\n<p><strong>Interview Process</strong></p>\n<p>After submitting your application, the team reviews your CV and statement of exceptional work. If your application passes this stage, you will be invited to a 15-minute phone screening with a member of the team. If you clear that interview, you will enter the main process, which consists of four steps:</p>\n<ol>\n<li>Coding assessment in a language of your choice.</li>\n<li>Coding assessment in a language of your choice.</li>\n<li>Project deep-dive: Present your past exceptional work to a small audience.</li>\n<li>Meet &amp; Greet with the wider team.<br/><br/></li>\n</ol>\n<p>Our goal is to finish the main process within one week. There will be at least one in-person interview.<br/><br/></p>\n<p><strong>Location</strong></p>\n<p>The role is based in Palo Alto. Candidates are expected to be located near the Bay Area or open to relocation.</p>\n<p><strong>Benefits</strong></p>\n<p>Base salary is just one part of our total rewards package at xAI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short &amp; long-term disability insurance, life insurance, and various other discounts and perks.</p>\n<p><strong>Annual Salary Range</strong></p>\n<p>$180,000 - $440,000 USD</p><p><em>xAI is an equal opportunity employer.</em></p>\n<p><a href=\"https://drive.google.com/file/d/1FSvHtuPdDFCaIXqF_zzgez7x5WP3dC8g/view?usp=sharing\">California Consumer Privacy Act (CCPA) Notice</a></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4799964007",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco & Palo Alto, CA",
+          "published": "2025-07-25T17:39:52Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "440000",
+          "salary_min": "180000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer - Developer Experience",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/F39F136047/apply",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/weekdayworks",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_IUXogFY.png",
+            "name": "Weekday",
+            "source_id": 4,
+            "twitter_handle": "weekdayworks",
+            "website_url": "https://www.weekday.works"
+          },
+          "cosine_dist": 0.4205994065539801,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>This role is for one of the Weekday's clients<br/><br/>Job Type:\u00a0</strong>Full-time</p><p><strong>Experience:\u00a0</strong>Any (new grads ok)</p><p><strong>Salary: $150K - $250K</strong></p><p><strong>Requirements</strong></p><p><strong>Who are we?</strong><br/> We\u2019re a team of builders who:</p><ul> <li> Love solving complex engineering challenges </li> <li> Learn quickly and adapt to deliver impactful results </li> <li> Work with intensity, urgency, and focus </li> <li> Take pride in shipping with speed and quality </li> </ul><p><strong>What technologies will you work with?</strong><br/> You should bring strong experience in:</p><ul> <li> <strong>JavaScript</strong> (TypeScript, React, Node.js, Next.js) </li> <li> <strong>Python</strong> (FastAPI, concurrency) </li> <li> <strong>Cloud / DevOps</strong> (Azure, Kubernetes, Docker) </li> <li> <strong>System Architecture</strong> </li> </ul><p>We\u2019d also value experience with:</p><ul> <li> Strong frontend/UI design skills (Figma) </li> <li> Machine Learning/Deep Learning (open-source tools, inference at scale) </li> </ul><p><strong>What will you work on?</strong><br/> We operate at the intersection of consumer and enterprise software, building platforms that serve candidates through interview experiences as well as employers through data aggregation and analytics. As a hands-on engineer, you\u2019ll have the opportunity to build both <strong>consumer-facing</strong> and <strong>enterprise-grade</strong> products with direct, large-scale impact.</p><p>Potential challenges you\u2019ll work on include:</p><p><em>Consumer Software:</em></p><ul> <li> Optimizing systems to reduce average response latency to ~200ms </li> <li> Fine-tuning ML models to minimize hallucination and maximize accuracy </li> <li> Scaling architecture to support thousands of concurrent users </li> </ul><p><em>Enterprise Software:</em></p><ul> <li> Seamlessly integrating with client hiring systems </li> <li> Designing and delivering fast, intuitive data visualization solutions </li> <li> Building and shipping new features to meet evolving customer needs </li> </ul><p><strong>What\u2019s in it for you?</strong></p><ul> <li> Own the opportunity to help build the next billion-dollar company </li> <li> Collaborate closely with a high-performing, tight-knit team </li> <li> Launch products that shape and improve people\u2019s careers </li> <li> Work directly with the founding team in San Francisco </li> <li> Competitive salary and equity package </li> <li> Comprehensive benefits: health insurance, unlimited PTO, and memorable team events </li> </ul>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "F39F136047",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-08-20T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "150000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Full Stack Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/vooma/19e806f0-fca9-4e71-98aa-21d1b9751c37",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/vooma-inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_4kQ5rqa.png",
+            "name": "Vooma",
+            "source_id": 13,
+            "twitter_handle": null,
+            "website_url": "https://www.vooma.com/"
+          },
+          "cosine_dist": 0.4218183930991922,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3><strong>About the role</strong></h3><p>Your role, should you choose to join us, will be a <strong>Software Engineer</strong> in our founding team.</p><p>You\u2019re the right person for this role if you\u2019re excited to build not just a stunning product, but help shape the company\u2019s trajectory from the earliest days.</p><p>You\u2019re a good fit if you\u2019re the type of person that is known by your peers to move mountains and make progress, no matter the circumstances. The ambiguity of early stage company building is thrilling to you, and you\u2019re excited by the challenge of breathing life into things that didn\u2019t exist before.</p><p><strong>Your responsibilities will include:</strong></p><ul><li><p>Designing and implementing automation technology, along with the data and processing infrastructure to scale with our customers</p></li><li><p>Working with customers across logistics to understand their needs, and design the tools that enable the workflows of the future</p></li><li><p>Working closely with the founders to design, hire, and build the company from seed to success</p></li></ul><p><strong>You likely have:</strong></p><ul><li><p>Experience and / or appetite for working at a startup</p></li><li><p>Built and scaled a web-based product</p></li><li><p>Implemented and maintained technology stacks through stages of growth</p></li><li><p>Expertise in cloud infrastructure platforms like AWS, Azure, GCP</p></li><li><p>Eagerness to wear multiple hats, lead new initiatives, learn new technologies, and get it done; whatever it is</p></li></ul><h3><strong>Compensation</strong></h3><ul><li><p>The rare opportunity to join a formidable team to build an enduring company, in person, as a first 20 employee</p></li><li><p>Competitive compensation</p></li><li><p>Significant equity upside</p></li><li><p>Medical / dental / vision</p></li></ul><p>This role is based in person in San Francisco, CA (not remote).</p>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "19e806f0-fca9-4e71-98aa-21d1b9751c37",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco Office",
+          "published": "2025-08-20T06:16:14Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/inspiren/jobs/4777085007",
+          "cities": [
+            {
+              "asciiname": "Los Angeles",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5368361,
+              "latitude": "34.05223",
+              "longitude": "-118.24368",
+              "name": "Los Angeles",
+              "population": 3898747,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            },
+            {
+              "asciiname": "Chicago",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4887398,
+              "latitude": "41.85003",
+              "longitude": "-87.65005",
+              "name": "Chicago",
+              "population": 2696555,
+              "state": {
+                "asciiname": "Illinois",
+                "code": "IL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4896861,
+                "name": "Illinois"
+              },
+              "timezone": "America/Chicago"
+            },
+            {
+              "asciiname": "Philadelphia",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4560349,
+              "latitude": "39.95238",
+              "longitude": "-75.16362",
+              "name": "Philadelphia",
+              "population": 1576251,
+              "state": {
+                "asciiname": "Pennsylvania",
+                "code": "PA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254927,
+                "name": "Pennsylvania"
+              },
+              "timezone": "America/New_York"
+            },
+            {
+              "asciiname": "Dallas",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4684888,
+              "latitude": "32.78306",
+              "longitude": "-96.80667",
+              "name": "Dallas",
+              "population": 1300092,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            },
+            {
+              "asciiname": "Austin",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4671654,
+              "latitude": "30.26715",
+              "longitude": "-97.74306",
+              "name": "Austin",
+              "population": 931830,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            },
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            },
+            {
+              "asciiname": "Seattle",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5809844,
+              "latitude": "47.60621",
+              "longitude": "-122.33207",
+              "name": "Seattle",
+              "population": 737015,
+              "state": {
+                "asciiname": "Washington",
+                "code": "WA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5815135,
+                "name": "Washington"
+              },
+              "timezone": "America/Los_Angeles"
+            },
+            {
+              "asciiname": "Boston",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4930956,
+              "latitude": "42.35843",
+              "longitude": "-71.05977",
+              "name": "Boston",
+              "population": 675647,
+              "state": {
+                "asciiname": "Massachusetts",
+                "code": "MA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254926,
+                "name": "Massachusetts"
+              },
+              "timezone": "America/New_York"
+            },
+            {
+              "asciiname": "Atlanta",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4180439,
+              "latitude": "33.74900",
+              "longitude": "-84.38798",
+              "name": "Atlanta",
+              "population": 463878,
+              "state": {
+                "asciiname": "Georgia",
+                "code": "GA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4197000,
+                "name": "Georgia"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/inspirenhealth/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_Gbyhkef.png",
+            "name": "Inspiren",
+            "source_id": 1,
+            "twitter_handle": "inspirenhealth",
+            "website_url": "https://inspiren.com/"
+          },
+          "cosine_dist": 0.42956250008156793,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>About Inspiren\u00a0</strong></p>\n<p>Inspiren offers the most complete and connected ecosystem in senior living. Founded by Michael Wang, a former Green Beret turned cardiothoracic nurse, Inspiren proves that compassionate care and technology can coexist - bringing peace of mind to residents, families, and staff.</p>\n<p>Our integrated solutions seamlessly fit into existing workflows, capturing everything happening within a community. Backed by nurse specialists and powerful analytics, we provide the data operators need to make informed clinical and operational decisions - driving efficiency, profitability, and better care outcomes.</p>\n<p><strong>About the Role</strong></p>\n<p>We are seeking a visionary and highly experienced Embedded Systems Architect to play a pivotal role in designing and defining robust, scalable, and efficient embedded system architectures for new products and features. This crucial position will ensure our solutions interoperate to form a cohesive platform, enabling faster development as our ecosystem expands. You will directly influence product innovation and architecture, contributing to a green-field platform in a high-growth company through cross-functional collaboration.\u00a0</p>\n<p><strong>What you'll do</strong></p>\n<ul>\n<li><strong>System Architecture Design and Definition:</strong> Design and define robust, scalable, and efficient embedded system architectures for new products and features. This includes high-level design and integration of all system components.</li>\n<li><strong>Technical Roadmap and Strategy Contribution:</strong> Contribute to defining and driving the embedded systems technical roadmap, ensuring alignment with overall company goals and product vision.</li>\n<li><strong>Hardware-Software Integration:</strong> Oversee and guide the seamless integration of hardware and software components, ensuring optimal performance and functionality. This includes board bring-up and system-level debugging.</li>\n<li><strong>Technology Selection and Evaluation:</strong> Evaluate and select appropriate microcontrollers, processors, development tools, operating systems (RTOS, embedded Linux), and wireless protocols (Bluetooth, Zigbee, Wi-Fi, LoRa, etc.) to meet system requirements.</li>\n<li><strong>Performance and Optimization:</strong> Drive continuous improvement in system performance, power efficiency, scalability, and product stability through architectural decisions and optimization strategies.</li>\n<li><strong>Defining Best Practices and Standards:</strong> Establish and promote best practices for embedded software development, including coding standards, code reviews, testing strategies, and documentation.</li>\n<li><strong>Requirements Analysis and Translation:</strong> Translate complex product requirements into detailed technical specifications and architectural designs.</li>\n<li><strong>Risk Assessment and Mitigation:</strong> Identify potential technical risks and challenges within the embedded system design and propose effective mitigation strategies.</li>\n<li><strong>Documentation and Specification:</strong> Develop and maintain comprehensive system-level documentation, specifications, and architectural diagrams.</li>\n<li><strong>Industry Trends and Compliance:</strong> Stay abreast of industry trends, emerging technologies, and relevant regulatory standards (e.g., ISO, IEC, safety-critical systems) to ensure architectural compliance and innovation.</li>\n<li><strong>Troubleshooting and Debugging Guidance:</strong> Provide expert guidance and support for complex system-level debugging and troubleshooting.</li>\n</ul>\n<p><strong>Qualifications</strong></p>\n<ul>\n<li>Bachelor\u2019s or Master\u2019s degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field.</li>\n<li>10+ years of experience in embedded systems development, demonstrating deep expertise in embedded systems architecture &amp; design patterns.</li>\n<li>Proficiency in Python and C/C++.</li>\n<li>Familiarity with embedded Linux, RTOS, microcontrollers (ARM, RISC-V, etc.) including associated build systems.</li>\n<li>Experience with wireless protocols &amp; connectivity architectures (Bluetooth, Zigbee, Wi-Fi, LoRa, etc.).</li>\n<li>Proven experience with end-to-end system architecture.</li>\n<li>Experience with scaled systems that have hit the edge cases and complexities of the real world.</li>\n<li>Extensive experience with diverse embedded operating environments (bare-metal, RTOS, embedded Linux).</li>\n<li>Experience with system-level debugging, board bring-up, and hardware/software integration.</li>\n<li>Knowledge of cybersecurity practices in embedded devices.</li>\n<li>Strong understanding of firmware development for IoT, industrial, automotive, or consumer electronics.</li>\n<li>Excellent interpersonal and communication skills, with the ability to interface with both technical and non-technical stakeholders.</li>\n</ul>\n<p><strong>Preferred Experience</strong></p>\n<ul>\n<li>Experience with Agile development methodologies.</li>\n<li>Background in safety-critical or medical device software development.</li>\n<li>Experience with Bluetooth Low Energy and Wi-Fi.</li>\n<li>Experience with edge computing.</li>\n<li>Experience with pub-sub protocols (e.g., MQTT).</li>\n</ul>\n<p><strong>Details</strong></p>\n<ul>\n<li>The annual salary for this role is $200,000 - $230,000 + equity + benefits (including medical, dental, and vision)\u00a0</li>\n<li>Flexible PTO</li>\n<li>Location: Remote, US</li>\n<li>Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender perception or identity, national origin, age, marital status, protected veteran status, or disability status.</li>\n</ul>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "4777085007",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Remote - New York, Boston, San Francisco, Los Angeles, Austin, Chicago, Atlanta, Philadelphia, Dallas, Seattle, US",
+          "published": "2025-06-30T19:42:49Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "230000",
+          "salary_min": "200000",
+          "states": [
+            {
+              "asciiname": "Georgia",
+              "code": "GA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4197000,
+              "name": "Georgia"
+            },
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            },
+            {
+              "asciiname": "Illinois",
+              "code": "IL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4896861,
+              "name": "Illinois"
+            },
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            },
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            },
+            {
+              "asciiname": "Washington",
+              "code": "WA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5815135,
+              "name": "Washington"
+            },
+            {
+              "asciiname": "Massachusetts",
+              "code": "MA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254926,
+              "name": "Massachusetts"
+            },
+            {
+              "asciiname": "Pennsylvania",
+              "code": "PA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254927,
+              "name": "Pennsylvania"
+            }
+          ],
+          "title": "Embedded Systems Architect",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/27988",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/buildbuddy-io",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/buildbuddy/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_3fuenFr.png",
+            "name": "BuildBuddy",
+            "source_id": 52,
+            "twitter_handle": "buildbuddy_io",
+            "website_url": "https://buildbuddy.io"
+          },
+          "cosine_dist": 0.4354856993781069,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>Skills:</b> Go, Kubernetes, React, TypeScript\n<p>BuildBuddy was founded to make developers more productive. Today we're solving a small piece of this problem with an open-core remote build execution platform for Bazel - but our ambitions are much larger. Our mission is to take the world class engineering tools that are only available to employees of large companies and make them available to everyone.</p>\n<p>We're looking for generalist software engineers to help us fulfill this mission. You'll work across our stack (Golang, Typescript, React, Bazel, Protobuf) to build the next generation of engineering tools. From driving large technical projects to understanding the nitty gritty details of the Bazel build event protocol - you'll have your fingerprints all over our open-source and internal codebases.</p>\n<p>This is a unique opportunity to shape the future of how engineers build and test software.</p>\n<h3>You will:</h3>\n<ul>\n<li>Design, build, test, deploy, and maintain reliable software</li>\n<li>Debug complex production issues across the stack</li>\n<li>Plan for the growth of our platform and infrastructure</li>\n<li>Build a great customer experience for our users (other engineers!)</li>\n</ul>\n<h3>We're looking for someone who:</h3>\n<ul>\n<li>Is comfortable with ambiguity and working outside of their comfort zone</li>\n<li>Can manage priorities well when there's a lot to be done</li>\n<li>Holds yourself and others to a high bar when working with production</li>\n<li>Is able to write high quality code in a programming language (e.g. Golang, Typescript).</li>\n</ul>\n<p>We don't expect that you're an expert in all areas. Above all, we're looking for people who are passionate and fun to work with. You're encouraged to apply even if your experience doesn't exactly match the job description. We welcome diverse perspectives and people who aren't afraid to challenge the status quo.</p>\n<h3>Who you'll work with</h3>\n<ul>\n<li>Tyler Williams - Github: @tylerwilliams, Twitter: @tylerbw</li>\n<li>Siggi Simonarson - Github: @siggisim, Twitter: @siggi</li>\n</ul>\n<h3>What's it like to work at BuildBuddy?</h3>\n<ul>\n<li>We're a small team of builders that value getting things done over busywork</li>\n<li>We value curiosity and encourage employees to contribute to open source projects</li>\n<li>We aim to create a warm &amp; welcoming work environment</li>\n<li>We treat our coworkers well, and offer platinum health benefits at no cost to employees</li>\n<li>We offer generous equity &amp; comp packages, and reward those that help the company grow</li>\n<li>We work remotely, but are loosely based out of the San Francisco Bay Area</li>\n</ul>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "27988",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco",
+          "published": "2025-05-22T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/52671",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/buildbuddy-io",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/buildbuddy/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_3fuenFr.png",
+            "name": "BuildBuddy",
+            "source_id": 52,
+            "twitter_handle": "buildbuddy_io",
+            "website_url": "https://buildbuddy.io"
+          },
+          "cosine_dist": 0.44138375741550684,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>Skills:</b> Go, Kubernetes, React, TypeScript\n<p>BuildBuddy was founded to make developers more productive. Today we're solving a small piece of this problem with an open-core remote build execution platform for Bazel - but our ambitions are much larger. Our mission is to take the world class engineering tools that are only available to employees of large companies and make them available to everyone.</p>\n<p>We're looking for generalist software engineers to help us fulfill this mission. You'll work across our stack (Golang, Typescript, React, Bazel, Protobuf) to build the next generation of engineering tools. From driving large technical projects to understanding the nitty gritty details of the Bazel build event protocol - you'll have your fingerprints all over our open-source and internal codebases.</p>\n<p>This is a unique opportunity to shape the future of how engineers build and test software.</p>\n<p>You will\n- Design, build, test, deploy, and maintain reliable software\n- Debug complex production issues across the stack\n- Plan for the growth of our platform and infrastructure\n- Build a great customer experience for our users (other engineers!)</p>\n<p>We're looking for someone who\n- Is comfortable with ambiguity and working outside of their comfort zone\n- Can manage priorities well when there's a lot to be done\n- Holds yourself and others to a high bar when working with production\n- Is able to write high quality code in a programming language (e.g. Golang, Typescript).</p>\n<p>Who you'll work with\n- Tyler Williams - GitHub: @tylerwilliams, Twitter: @tylerbw\n- Siggi Simonarson - GitHub: @siggisim, Twitter: @siggi\n- Brandon Duffany - GitHub: @bduffany, Twitter: @brandon_duffany\n- Vadim Berezniker - GitHub: @vadimberezniker</p>\n<p>What's it like to work at BuildBuddy?\n- We're a small team of builders that value getting things done over busywork\n- We value curiosity and encourage employees to contribute to open source projects\n- We aim to create a warm &amp; welcoming work environment\n- We treat our coworkers well, and offer platinum health benefits at no cost to employees\n- We offer generous equity &amp; comp packages, and reward those that help the company grow\n- We work remotely, but are loosely based out of the San Francisco Bay Area</p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "52671",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco",
+          "published": "2025-05-26T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Senior Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/braintrust/57487086-68ae-4c81-8c62-c6157c20e4ac",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/braintrustdata/",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/braintrust-data/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_tYGBELh.png",
+            "name": "Braintrust",
+            "source_id": 13,
+            "twitter_handle": "braintrustdata",
+            "website_url": "https://www.braintrust.dev/"
+          },
+          "cosine_dist": 0.44165388496967406,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>About the company</h2><p>Braintrust is building the modern platform for evaluating and deploying AI systems. Our mission is to help enterprises build trust in their AI by making it easy to test, monitor, and improve models using real-world evaluation frameworks. We work with cutting-edge customers in finance, healthcare, and tech who are building production-grade AI systems.</p><h2>About the role</h2><p>We're looking for a design engineer who loves working on complex problems and designing products that power-users love to use on a daily basis. Our primary users are engineers and PMs at innovative tech companies who spend multiple hours a day using our product to run experiments, analyze user behavior, and try out new ideas, seamlessly shifting between their code and our UI.</p><p>In this role, you will:</p><ul><li><p><strong>Play a significant role in developing the core user experience of our product.</strong> You will work across UI, API, and SDK, ensuring that Braintrust is a seamless tool in every AI engineer\u2019s work day.</p></li><li><p><strong>Work closely with our users to deeply understand their needs and contribute to the product roadmap.</strong> You are comfortable owning the entire product lifecycle from gathering requirements to ideating, designing, and implementing.</p></li><li><p><strong>Partner closely with our product and engineering teams.</strong> You\u2019ll work to establish and implement a design system that enables rapid product iteration.</p></li></ul><h2>Ideal candidate credentials</h2><ul><li><p>You have experience designing zero to one B2B products with complex requirements.</p></li><li><p>You enjoy building things and are familiar with modern devtools (send us a link to your Github!).</p></li><li><p>You have owned problems end-to-end, and are willing to pick up whatever knowledge you\u2019re missing to get the job done.</p></li><li><p>You have thrived in environments where things are sometimes loosely defined and may have competing priorities or deadlines.</p></li></ul><h2>Benefits include</h2><ul><li><p>Medical, dental, and vision insurance</p></li><li><p>401k plan</p></li><li><p>Daily lunch, snacks, and beverages</p></li><li><p>Flexible time off</p></li><li><p>Competitive salary and equity</p></li><li><p>AI Stipend </p></li></ul><h2>Equal opportunity</h2><p>Braintrust is an equal opportunity employer. All applicants will be considered for employment without attention to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status.</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "57487086-68ae-4c81-8c62-c6157c20e4ac",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco",
+          "published": "2025-04-07T03:46:50Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Design Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/CFA0D8689C/apply",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/rainesdev/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/rainesdev_logo.jpeg",
+            "name": "RainesDev",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://www.rainesdev.com"
+          },
+          "cosine_dist": 0.4424632946053312,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We are looking for a highly skilled <strong>Senior Software Engineer</strong> to join our team and take a leading role in building scalable, reliable, and efficient systems. As a key contributor, you will leverage your expertise in <strong>TypeScript</strong>, <strong>Node.js</strong>, <strong>PostgreSQL</strong>, <strong>Redis</strong>, and cloud services (<strong>GCP</strong> or equivalent) to design and optimize backend systems that power our SaaS platform. This is an exciting opportunity for an experienced engineer with a strong foundation in cloud-native architectures, database technologies, and SaaS development.</p><p><strong>Requirements</strong></p><h3><strong>Key Responsibilities</strong></h3><ul> <li> <strong>Backend Development:</strong> Build and maintain robust, high-performance backend services using <strong>TypeScript</strong> and <strong>Node.js</strong>.</li> <li> <strong>Cloud-Native Systems:</strong> Design and implement scalable, cloud-native architectures on <strong>Google Cloud Platform (GCP)</strong> or other cloud providers.</li> <li> <strong>Database Design and Optimization:</strong> Develop and optimize database schemas, queries, and indexing strategies for <strong>PostgreSQL</strong> and <strong>Redis</strong> to ensure efficient data management.</li> <li> <strong>SaaS Development:</strong> Leverage your experience in SaaS environments to build scalable and reliable multi-tenant solutions.</li> <li> <strong>Dockerized Workflows:</strong> Use <strong>Docker</strong> to containerize applications, ensuring seamless deployment and scalability.</li> <li> <strong>Collaboration:</strong> Work closely with product managers, frontend developers, and other team members to deliver high-quality solutions.</li> <li> <strong>Technical Leadership:</strong> Mentor junior engineers and contribute to architectural decisions that impact the platform\u2019s scalability and performance.</li> </ul><p></p><h3><strong>Qualifications</strong></h3><ul> <li><strong>Experience:</strong></li> <ul> <li>5+ years of professional software engineering experience, with a focus on backend systems.</li> <li>Proven experience working at a SaaS company or on SaaS products.</li> </ul> <li><strong>Technical Expertise:</strong></li> <ul> <li>Expert-level proficiency in <strong>TypeScript</strong> and <strong>Node.js</strong>.</li> <li>Strong understanding of database technologies, with hands-on experience in <strong>PostgreSQL</strong> and <strong>Redis</strong>.</li> <li>Experience designing, optimizing, and managing database schemas and queries.</li> <li>Proficiency with <strong>Docker</strong> for containerized workflows.</li> <li>Hands-on experience with at least one cloud service provider (<strong>GCP</strong>, AWS, Azure).</li> <li>Strong understanding of <strong>cloud-native architectures</strong>, including microservices, distributed systems, and serverless technologies.</li> </ul> <li><strong>Soft Skills:</strong></li> <ul> <li>Excellent problem-solving and debugging skills.</li> <li>Strong communication and collaboration skills.</li> <li>Ability to take ownership of complex projects and deliver solutions with minimal supervision.</li> </ul> </ul><p></p><h3><strong>Preferred Qualifications</strong></h3><ul> <li>Experience designing multi-tenant SaaS platforms.</li> <li>Knowledge of observability tools (e.g., Prometheus, Grafana) and performance monitoring.</li> <li>Familiarity with CI/CD pipelines and infrastructure as code tools like Terraform.</li> </ul><p></p><h3><strong>What We Offer</strong></h3><ul> <li>Competitive salary and benefits, including equity options.</li> <li>Opportunities to work on cutting-edge SaaS technologies in a collaborative and innovative environment.</li> <li>Flexible work environment with remote-friendly policies.</li> <li>A chance to take ownership of impactful projects and influence the technical direction of the company.</li> </ul><p></p><h3></h3>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "CFA0D8689C",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-06-15T10:45:46Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Senior Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/browserbase/8809a19f-0f8f-4479-9a1b-f74c8efdfb32",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/browserbase",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/browserbasehq/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_3oa0vbD.png",
+            "name": "Browserbase",
+            "source_id": 13,
+            "twitter_handle": "browserbasehq",
+            "website_url": "https://www.browserbase.com/"
+          },
+          "cosine_dist": 0.44343660210876856,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>More about Browserbase</h2><p>Browserbase powers web browsing capabilities for AI agents and applications. We manage headless browser infrastructure for automations that interact with websites, fill out forms, and replicate user actions.</p><p>We reached $1M+ ARR in less than 10 months last year and are continuing to grow, fast. Backed by Kleiner Perkins and CRV, our scrappy, fast-moving team is building on our CEO's <a href=\"https://memos.hawkhill.ventures/p/an-internet-browser-for-ai\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">founding vision</a> to power the world's best AI tools and help everyone automate the web.</p><p></p><h2>About the Role</h2><p>Browserbase is seeking a motivated Engineer or Sales Engineer to join our growing technical sales team. As our second Sales Engineer, you'll work closely with our Growth, Support, and Eng teams to drive technical adoption of our platform.</p><p>At Browserbase, we don\u2019t have Account Executives. As a Sales Engineer, you'll be responsible for nurturing, demo-ing, and closing our sales pipeline. This includes conducting compelling product demonstrations, developing custom solutions, and following up with &amp; managing our full sales pipeline.</p><p>Since our product is so technical, we\u2019re looking for outgoing engineers who are interested in Sales and talking to and helping customers.</p><p></p><h2>Key Responsibilities</h2><ul><li><p><strong>Close</strong> <strong>Deals</strong>: You\u2019ll serve as the technical expert articulating Browserbase\u2019s technical value proposition &amp; competitive differentiation. You\u2019ll also serve as the main point of contact to get customers over the finish line.</p></li><li><p><strong>Build</strong> <strong>POCs</strong>: Build proof-of-concepts and sample implementations that showcase Browserbase's capabilities in customer-specific environments.</p></li><li><p><strong>Sales &lt;&gt; Product</strong>: Identify and document customer requirements, collaborating with the product team to ensure alignment with our roadmap and customer communication around new features.</p></li><li><p><strong>Resources</strong>: Create technical content including demo environments, guides, and reference architectures to support the sales process.</p></li><li><p><strong>Onboarding</strong>: Provide technical guidance to all customers, helping onboard and demo Browserbase\u2019s capabilities to drive retention for our self serve function and successful implementation for our Enterprise customers.</p></li><li><p><strong>Technical</strong> <strong>Team</strong> <strong>Member</strong>: Stay current on industry trends, competitive offerings, and emerging technologies in our space and help to train and enable the broader team on our product.</p><p></p></li></ul><h2>Qualifications</h2><ul><li><p>2+ years of Sales Engineering, Solutions Architecture, or similar customer-facing technical role.</p></li><li><p>Strong technical background with experience in web development, databases, or developer tools</p></li><li><p>Excellent communication skills with ability to explain complex technical concepts to diverse audiences. Lots of zoom calls in this role.</p></li><li><p>Experience conducting effective product demonstrations and technical presentations</p></li><li><p>Problem-solving mindset with the ability to quickly understand customer challenges</p></li><li><p>Comfort with a fast-paced startup environment and ability to work with ambiguity</p></li><li><p>Customer-centric approach with a focus on building long-term relationships</p></li></ul><p></p><h2>Why you should join us</h2><p>We\u2019ll make sure you\u2019re fully covered with health insurance, tech setup, flexible time off, and office snacks. We offer competitive salary and equity packages, and take careful consideration of each hire on our small team.</p><p>We are <strong>fully in office 5 days a week in downtown San Francisco</strong>. We have a hard working, collaborative culture, and we\u2019re energized by the prospect of Browserbase powering the largest AI applications.</p><p>Working here means having flexibility and ownership over every piece of the product. This is a place to learn a ton, build your brand, and make an impact.</p>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "8809a19f-0f8f-4479-9a1b-f74c8efdfb32",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco",
+          "published": "2025-07-22T22:36:24Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Sales Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 7,
+  "has_assertions": true,
+  "filters_tested": [
+    "city_name",
+    "company_max_size",
+    "country_code",
+    "description",
+    "exclude_expired",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "filters_json": [
+    {
+      "name": "city_name",
+      "operator": "eq",
+      "value": "San Francisco"
+    },
+    {
+      "name": "company_max_size",
+      "operator": "lte",
+      "value": 50
+    },
+    {
+      "name": "country_code",
+      "operator": "eq",
+      "value": "US"
+    },
+    {
+      "name": "description",
+      "operator": "contains",
+      "value": "equity"
+    },
+    {
+      "name": "exclude_expired",
+      "operator": "",
+      "value": true
+    },
+    {
+      "name": "include_agencies",
+      "operator": "eq",
+      "value": false
+    },
+    {
+      "name": "page_size",
+      "operator": "",
+      "value": 2
+    },
+    {
+      "name": "vec_text",
+      "operator": "contains",
+      "value": "Software Engineer Position"
+    }
+  ],
+  "quality_score": 3,
+  "reasoning": "The results include relevant job postings for software engineering positions in San Francisco, but there is a significant issue with the company size filter, as one job is from a company that is likely over the specified size limit. Additionally, there are no salary or equity details provided, which affects the relevance of the results.",
+  "character_count": 132,
+  "processed_at": "2025-08-24T04:07:09.277155"
+}

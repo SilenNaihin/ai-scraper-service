@@ -1,0 +1,1983 @@
+{
+  "collection_name": "microsoft_se_us",
+  "user_input": "Find software engineering jobs at Microsoft in the United States.",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "012_post_tasks__route_request.json",
+      "method": "POST",
+      "url": "/tasks/route-request/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 2,
+      "filters_applied": 6
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://avtc.catsone.com/careers/102881-General/jobs/16239438-Software-Engineer",
+          "cities": [
+            {
+              "asciiname": "Dallas",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4684888,
+              "latitude": "32.78306",
+              "longitude": "-96.80667",
+              "name": "Dallas",
+              "population": 1300092,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/avenue-technologies-and-commodities-inc-/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/08/avenue_technologies_and_commodities_inc__logo.jpeg",
+            "name": "Avenue Technologies and Commodities Inc.",
+            "source_id": 65,
+            "twitter_handle": null,
+            "website_url": "https://www.avtcgroup.com/"
+          },
+          "cosine_dist": 0.2882298139078847,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "As a candidate for this opportunity, you should have a good foundation in Java and extensive experience working in a Linux or UNIX environment. The candidate should have a demonstrable understanding of software principles, theories, and concepts related to software engineering (including software development lifecycle and software development process), design patterns and Object-Oriented analysis, design, and programming.&lt;br /&gt;\nResponsibilities:&lt;br /&gt;\n\u2022 Work as a software developer and integrator as part of a development team which utilizes a diverse dynamic workforce, including many experts in their fields. Specific duties include:&lt;br /&gt;\n\u2022 Responsible for performing design, development, integration, test and documentation duties to ensure proper operation of software platforms and applications&lt;br /&gt;\n\u2022 Integrate a wide variety of applications from various sources, while ensuring they meet performance standards for stability and resource utilization&lt;br /&gt;\n\u2022 Develop software tools to assist in creating new capabilities, to facilitate testing, and increase efficiency of yourself and the team&lt;br /&gt;\n\u2022 Adhere to accepted standards for development, including writing unit tests which provide a high percentage of code overage, participating in code peer reviews, conducting design reviews, and generating test plans to ensure maximum stability and quality of code&lt;br /&gt;\n\u2022 Participate in automation activities to establish Continuous Integration, Continuous Deployment and DevOps&lt;br /&gt;\nClearance Requirements:&lt;br /&gt;\nAn active and in-scope Top Secret/Sensitive Compartmented Information (TS/SCI) U.S. security clearance.&lt;br /&gt;\nRequired Experience:&lt;br /&gt;\n\u2022 Experience developing software using Java&lt;br /&gt;\n\u2022 A solid foundation in Linux or UNIX&lt;br /&gt;\n\u2022 Experience with AWS&lt;br /&gt;\nDesired Experience:&lt;br /&gt;\n\u2022 Security+ Certification&lt;br /&gt;\n\u2022 Experience with scripting languages such as JavaScript, Ruby or Python and familiarity with a JavaScript framework such as AngularJS, jQuery, or Backbone.js&lt;br /&gt;\n\u2022 Experience with C++ language&lt;br /&gt;\n\u2022 Experience with Containers such as Docker and/or Kubernetes&lt;br /&gt;\n\u2022 Experience with version control software such as ClearCase or GIT&lt;br /&gt;\n\u2022 Experience with continuous integration tools such as Hudson/Jenkins or Cruise Control&lt;br /&gt;\n\u2022 Experience utilizing relational databases such as Oracle, MarkLogic, Postgres&lt;br /&gt;\n\u2022 Experience utilizing non-relational databases such as MongoDB, Hadoop&lt;br /&gt;\nPreferred Education and Experience:&lt;br /&gt;\nTypically requires a degree in Science, Technology, Engineering or Mathematics (STEM) and a minimum of 5 years of prior relevant experience unless prohibited by local laws/regulations",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "16239438",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Dallas, TX",
+          "published": "2025-05-14T17:05:44Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/1335245",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/fuse-engineering/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_44GVG9M.png",
+            "name": "Fuse Engineering",
+            "source_id": 30,
+            "twitter_handle": null,
+            "website_url": "https://www.fuseeng.com/"
+          },
+          "cosine_dist": 0.3051575347474603,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Description\n<p>\u00a0\u00a0</p><p><strong>Position Description</strong></p><p>The Software Engineer shall be responsible for developing, sustaining, and troubleshooting team\u2019s software suite of web based mission applications in a Linux environment. Software Engineering activities include requirements analysis, design, implementation, testing, and integration with other COTS and FOSS products, packages, and libraries. The Software Engineer must have a demonstrated understanding of the software development lifecycle.</p><p><br/></p>\nRequirements\n<p>\u00a0<strong>Position Required Skills</strong></p><p>\u00a7 Experience using the Linux CLI</p><p>\u00a7 Experience developing with Java in a Linux computing environment</p><p>\u00a7 Experience developing with the Spring Framework including Spring Boot and Spring Integration</p><p>\u00a7 Experience developing web based UI applications using Javascript/Typescript, HTML and CSS</p><p>\u00a7 Experience developing with the React Javascript Framework\u00a0</p><p>\u00a7 Experience developing with NoSQL MongoDB (CRUD, Advanced Queries, Indexing, Sharding)\u00a0</p><p>\u00a7 Experience developing with FOSS Messaging Frameworks such as Kafka and RabbitMQ</p><p>\u00a7 Experience with CI/CD principles, methodologies, and tools such as GitLab CI and Jenkins</p><p>\u00a7 Experience with containerization technologies such as Docker</p><p>\u00a7 Experience using Git Version Control System</p><p><strong>Position Desired Skills</strong></p><p>\u00a7 Experience using the Atlassian Tool Suite (JIRA, Confluence)</p><p>\u00a7 Experience with UX graphic design and visualization techniques</p><p>\u00a7 Experience with container orchestration techniques such as Kubernetes</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "1335245",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Annapolis Junction, MD",
+          "published": "2025-05-18T10:43:45Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Maryland",
+              "code": "MD",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4361885,
+              "name": "Maryland"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.careers-page.com/key/job/4RXXX4W7",
+          "cities": [
+            {
+              "asciiname": "Palo Alto",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5380748,
+              "latitude": "37.44188",
+              "longitude": "-122.14302",
+              "name": "Palo Alto",
+              "population": 66853,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/key-ai/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_gahDxo8.png",
+            "name": "Key",
+            "source_id": 28,
+            "twitter_handle": null,
+            "website_url": "https://key.ai/"
+          },
+          "cosine_dist": 0.30743343650276345,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Job brief</h3>\n<p>We are seeking a Software Engineer to execute the full lifecycle of the product development, by programming well-designed, efficient, and testable code that meets specifications.</p>\n<h3>Responsibilities</h3>\n<ul><li>Develop new capabilities and re-architect parts of an existing system.</li><li>Take part in test-driven, iterative development, prototyping, and reviews with a team of developers.</li><li>Design and code middle and back-end in a clean and efficient way.</li><li>Implement scalable and robust services.</li><li>Develop external and internal APIs.</li><li>Develop and run unit and performance tests to ensure scalability and reliability.</li><li>Review and debug code.</li><li>Develops documentation, flowcharts, layouts, diagrams, charts, code comments, and clean code to explain and show solutions.</li><li>Determines and designs system specifications, standards, and programming to prepare and install solutions.</li></ul>\n<h3>Requirements</h3>\n<ul><li>Bachelor\u2019s degree in Software Engineering, Information Technology or related field</li><li>Between 1 and 3 years of experience in software engineering</li><li>Experience developing server-side web applications in Java</li><li>Experience developing Java Web Services with public API (e.g. REST, SOAP)</li><li>Experience with relational (e.g. MySQL, PostgreSQL) and NoSQL databases (e.g. MongoDB)</li><li>Proficient in object-oriented development</li><li>Able to effectively and quickly adopt new technology</li><li>Knowledge of Java frameworks, architecture, and design patterns</li><li>Good communication skills</li></ul>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "2986818",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Palo Alto, California, United States",
+          "published": "2025-07-31T08:53:18Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.careers-page.com/glint-tech-solutions-llc/job/QVR67948",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/glint-tech-solutions/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_5IZdRuL.png",
+            "name": "Glint Tech Solutions LLC",
+            "source_id": 28,
+            "twitter_handle": null,
+            "website_url": "https://www.glinttechsolutions.com/"
+          },
+          "cosine_dist": 0.32058392455667084,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Job brief</h3>\n<p>We are seeking a Software Engineer to execute the full lifecycle of the product development, by programming well-designed, efficient, and testable code that meets specifications.</p>\n<h3>Responsibilities</h3>\n<ul><li>Develop new capabilities and re-architect parts of an existing system.</li><li>Take part in test-driven, iterative development, prototyping, and reviews with a team of developers.</li><li>Design and code middle and back-end in a clean and efficient way.</li><li>Implement scalable and robust services.</li><li>Develop external and internal APIs.</li><li>Develop and run unit and performance tests to ensure scalability and reliability.</li><li>Review and debug code.</li><li>Develops documentation, flowcharts, layouts, diagrams, charts, code comments, and clean code to explain and show solutions.</li><li>Determines and designs system specifications, standards, and programming to prepare and install solutions.</li></ul>\n<h3>Requirements</h3>\n<ul><li>Bachelor\u2019s degree in Software Engineering, Information Technology or related field</li><li>Between 0 and 3 years of experience in software engineering</li><li>Experience developing server-side web applications in Java</li><li>Experience developing Java Web Services with public API (e.g. REST, SOAP)</li><li>Experience with relational (e.g. MySQL, PostgreSQL) and NoSQL databases (e.g. MongoDB)</li><li>Proficient in object-oriented development</li><li>Able to effectively and quickly adopt new technology</li><li>Knowledge of Java frameworks, architecture, and design patterns</li><li>Good communication skills</li></ul>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "2271797",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Texas, Texas, United States",
+          "published": "2025-04-01T11:56:22Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Software Engineer (Entry Level)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=ead7c127-8b17-40c2-9544-8de7935cd9dd",
+          "cities": [
+            {
+              "asciiname": "Clearwater",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4151316,
+              "latitude": "27.96585",
+              "longitude": "-82.80010",
+              "name": "Clearwater",
+              "population": 113003,
+              "state": {
+                "asciiname": "Florida",
+                "code": "FL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4155751,
+                "name": "Florida"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/storage-mobility-llc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_dZ8LgIw.png",
+            "name": "PODS",
+            "source_id": 17,
+            "twitter_handle": null,
+            "website_url": "https://www.pods.com/"
+          },
+          "cosine_dist": 0.3225073322284041,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Responsible for design and development of new applications or enhancements to current applications.\u00a0 Perform as technical lead on projects of moderate to high complexity that impact multiple departments, systems, or work flows.\u00a0 In addition, function as mentor to those on the team who need assistance in growing their skills.</p>\n<p>ESSENTIAL DUTIES AND RESPONSIBILITIES</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Perform technical design and lead technical design teams for new applications or enhancements to current applications</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Perform development of new applications or enhancements to current applications</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Lead technical teams through development efforts, including assigning tasks, monitoring development efforts, and performing code reviews</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Provide ongoing support and maintenance of existing applications</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 May perform other duties and responsibilities as assigned</p>\n<p>MANAGEMENT &amp; SUPERVISORY RESPONSIBILTIES</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Typically reports to Management.\u00a0 Direct supervisor job title(s) typically include: Sr Manager - \u00a0Software Engineering</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Job is NOT directly responsible for managing other employees (e.g., hiring/termination and/or pay decisions, performance management)</p>\n<p>JOB QUALIFICATIONS: Education &amp; Experience Requirements</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 B.S. in MIS, Computer Science or related field desired. Microsoft Certified Professional certification preferred</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 4 - 7 years in a development role</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Minimum of 5 years using object-oriented analysis and design principles</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Minimum of 5 years using Microsoft\u2019s .NET development platform or Java</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Minimum of 5 years using Enterprise database tools such as SQL Server or Oracle</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Minimum of 4 years performing application integration</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Minimum of 2 years in team leadership roles</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Or an equivalent combination of education, training or experience</p>\n<p>\u00a0</p>\n<p><strong>Unsolicited Resumes from Third-Party Recruiters \u00a0</strong></p>\n<p>Please note that as per PODS policy, we do not accept unsolicited resumes from third-party recruiters unless such recruiters are engaged to provide candidates for a specified opening and in alignment with our Inclusive Diversity values.\u00a0Any employment agency, person or entity that submits an unsolicited resume does so with the understanding that PODS will have the right to hire that applicant at its discretion without any fee owed to the submitting employment agency, person, or entity.\u00a0</p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "SOFTW003839",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Clearwater, Florida, United States",
+          "published": "2025-03-12T17:38:26Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Florida",
+              "code": "FL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155751,
+              "name": "Florida"
+            }
+          ],
+          "title": "Software Development Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.paycomonline.net/v4/ats/web.php/jobs/ViewJobDetails?job=233090&clientkey=85529F39BD144EE63FF1C7C94A5EDECD",
+          "cities": [
+            {
+              "asciiname": "Irondale",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4069243,
+              "latitude": "33.53816",
+              "longitude": "-86.70721",
+              "name": "Irondale",
+              "population": 12423,
+              "state": {
+                "asciiname": "Alabama",
+                "code": "AL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4829764,
+                "name": "Alabama"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/hc3-io/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_1RrTCiY.png",
+            "name": "HC3, Inc.",
+            "source_id": 66,
+            "twitter_handle": null,
+            "website_url": "https://hc3.io/"
+          },
+          "cosine_dist": 0.3265830228524984,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Job Details</h2>Job Location <span aria-label=\"Job Location\" name=\"level\">Remote - Irondale, AL</span>Remote Type <span aria-label=\"Remote Type\" name=\"level\">Fully Remote</span>Travel Percentage <span aria-label=\"Travel Percentage\" name=\"level\">Negligible</span>Job Shift <span aria-label=\"Job Shift\" name=\"level\">Day</span><h2>Description</h2> <span name=\"jobDesc\"><h1>Purpose</h1>\n<p>The Software Engineer II plays a critical role in enhancing the technical capabilities of the software development team. Building on foundational skills, this role involves a deeper engagement in the software development lifecycle, including complex feature development and system design. This position requires a more independent approach to problem-solving and the ability to mentor level 1 engineers.\u00a0</p>\n<h1>Responsibilities</h1>\n<p>The responsibilities for this position include the following:</p>\n<ul>\n<li>Lead the design and development of new product features, ensuring alignment with business requirements.</li>\n<li>Independently maintain and extend existing applications.</li>\n<li>Create, review, and maintain detailed technical documentation and help refine team processes and best practices.</li>\n<li>Identify, troubleshoot, and resolve complex bugs and performance issues.</li>\n<li>Provide accurate time estimates and manage workload to meet deadlines.</li>\n<li>Actively participate in code reviews, providing constructive feedback.</li>\n<li>Assist in incident management and resolution, ensuring effective communication with client-facing teams.</li>\n<li>Mentor and guide level 1 engineers, fostering a collaborative learning environment.</li>\n</ul>\n</span><h2>Qualifications</h2> <span name=\"jobQualifications\"><h1>Competencies and Qualities</h1>\n<p>Qualified candidates must have the following competencies and qualities:</p>\n<ul>\n<li>Demonstrates advanced problem-solving skills and the ability to learn new technologies quickly</li>\n<li>Strong communication skills, capable of explaining technical concepts to non-technical stakeholders</li>\n<li>Proactive in identifying areas for technical and process improvements</li>\n<li>Demonstrates leadership qualities and the ability to mentor junior team members</li>\n<li>Able to manage multiple projects simultaneously and prioritize tasks effectively</li>\n<li>Maintains up-to-date knowledge of industry trends and best practices</li>\n<li>Shows a high degree of responsibility and accountability for delivering high-quality work</li>\n<li>Collaborative team player who can also work independently with minimal supervision</li>\n</ul>\n<h1>Education, Experience, and Certifications</h1>\n<h2>Required</h2>\n<ul>\n<li>5 years experience developing applications</li>\n<li>Bachelor's degree in a relevant field or equivalent experience</li>\n<li>Experience with modern server operating systems (i.e., Windows, Linux)</li>\n<li>Understanding of relational databases</li>\n<li>Experience with object-oriented design patterns and other modern software engineering principles</li>\n<li>Knowledge of modern web technologies</li>\n<li>Understanding of common Git source control workflows</li>\n</ul>\n<h2>Preferred</h2>\n<ul>\n<li>Experience with C# or PHP, Javascript, SQL, Linux</li>\n<li>Experience with Agile/Scrum development</li>\n<li>Experience with the Amazon Web Services (AWS) cloud platform or Microsoft Azure</li>\n<li>Full stack web development experience</li>\n<li>Experience developing web applications using a Javascript framework such as React or Angular</li>\n<li>Experience with the PHP Symfony or .NET Core framework</li>\n<li>Understanding of NO-SQL databases and their use cases</li>\n<li>Experience working in a modern CICD pipeline (e.g., TeamCity, Bamboo, Code Pipeline, Jenkins)</li>\n</ul>\n<h1>Supervisory Responsibility</h1>\n<p>While this position has no direct supervisory responsibilities, they will be a team leader who provides mentorship and technical oversight to peers.</p>\n<h1>Work Environment</h1>\n<p>This is a remote position with regular meetings and critical team discussions at the main office.</p>\n<h1>Travel</h1>\n<p>This position requires little to no travel. This role will occasionally travel to an HC3 office for team meetings.</p>\n<h1>Physical Demand</h1>\n<p>This role will require using a computer for long periods of time while either sitting or standing.</p>\n<h1>Position Type and Expected Hours</h1>\n<p>This is a full-time position for five, eight-hour days (at least 40 hours) per week. \u00a0</p>\n<h1>Other Duties</h1>\n<p>Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties, or responsibilities. Activities, duties, and responsibilities may change at any time with or without notice.</p>\n</span>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "233090",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Remote - Irondale, AL, 35210 (Remote)",
+          "published": "2025-07-16T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Alabama",
+              "code": "AL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4829764,
+              "name": "Alabama"
+            }
+          ],
+          "title": "Software Engineer II",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/smcnorthamerica/CANDIDATEPORTAL/jobs/5619",
+          "cities": [
+            {
+              "asciiname": "Noblesville",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4924198,
+              "latitude": "40.04559",
+              "longitude": "-86.00860",
+              "name": "Noblesville",
+              "population": 59093,
+              "state": {
+                "asciiname": "Indiana",
+                "code": "IN",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4921868,
+                "name": "Indiana"
+              },
+              "timezone": "America/Indiana/Indianapolis"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/smc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/08/logo_img_8VuCp0d.png",
+            "name": "SMC",
+            "source_id": 58,
+            "twitter_handle": "SMCCorporation",
+            "website_url": "https://www.smcusa.com/"
+          },
+          "cosine_dist": 0.3317152206613355,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "PURPOSE<br/>The Software Engineer will use their programming knowledge to deliver value to our organization as they work through the software development life cycle. The Software Engineer will focus on improving application performance and enhancing the user experience. This role works closely with the development team providing technical guidance and architectural advice. The software engineer ensures the design and coding meets SMC and professional standards.<br/><br/>ESSENTIAL DUTIES<br/>   \u2022 Provides support for current and future enterprise systems<br/>   \u2022 Collaborate with stakeholders, teammates, and partners to deliversolutions<br/>   \u2022 Promote and support innovation and new technology adoption<br/>   \u2022 Proactively solve business challenges using innovative design patterns and development tools<br/>   \u2022 Complete all tasks required by the defined project plan<br/>   \u2022 Adherence to SMC IT security policies and procedure<br/>   \u2022 Adhere to SMC\u2019s IT change control (enablement) process<br/>   \u2022 Responsible for developing and maintaining technical documentation<br/>   \u2022 Perform routine maintenance, upgrades, and enhancements for current and future enterprise systems<br/>   \u2022 Provide troubleshooting, debugging, and support for current and future enterprise software systems<br/>   \u2022 Adhere to SMC coding standards and practices<br/>   \u2022 Design, code, test, and implement software based on functional specification, optimized for system performance<br/>   \u2022 Manage the Software Development Lifecycle, guide system validation and testing methods<br/>   \u2022 Analyze and improve processes and coordinate modifications to existing and the installation of new systems.<br/>   \u2022 All other duties as assigned<br/><br/>PHYSICAL DEMANDS / WORK ENVIRONMENT<br/>   \u2022 Collaborative team environment in a shared workspace<br/>   \u2022 General office, computer room, warehouse, and factory areas<br/>   \u2022 Off-hours work and travel as required<br/>   \u2022 Sitting for long periods<br/>   \u2022 Minimum lifting requirements of 15 pounds<br/><br/>MINIMUM REQUIREMENTS<br/>   \u2022 Bachelor\u2019s degree in Computer Science / Information Technology or relevant work experience<br/>   \u2022 3+ years of experience with C#, .NET Core, .NET MVC, .NET Webforms<br/>   \u2022 3+ years of experience with MS SQL, SSRS, SSIS<br/>   \u2022 Basic understanding of ITSM Principles or ITIL4 Foundations certification<br/>   \u2022 Experience with different SDLC frameworks<br/>   \u2022 JavaScript and JavaScript frameworks (i.e., jQuery, Angular, React)<br/>   \u2022 Modern IDE and Source Control practices and platforms (i.e., Visual Studio, Resharper, Azure DevOps, GIT, Subversion)<br/>   \u2022 Working knowledge of version control (Git, Subversion, Azure DevOps)<br/>   \u2022 Modern web development practices (i.e., jQuery, Angular, React, HTML5, CSS3)<br/>   \u2022 Microservices architecture and RESTful APIs<br/>   \u2022 TDD, CI/CD (using Selenium, Cucumber, or other similar tools)<br/>   \u2022 Sitecore CMS<br/>   \u2022 Development Security Aware is a plus:<br/>         \u25e6 Open Web Application Security Project (OWASP)<br/>         \u25e6 Certified Secure Software Lifecycle Professional (CSSLP)<br/>         \u25e6 GIAC Certified Web Application Defender (GWEB)<br/>         \u25e6 GIAC Secure Software Programmer - .NET (GSSP-.NET)<br/>         \u25e6 GIAC Web Application Penetration Tester Web Application Defender (GWAPT)<br/>   \u2022 Knowledge of any of the following platform(s) is a plus:<br/>         \u25e6 ColdFusion<br/>         \u25e6 SugarCRM (LAMP stack)<br/>         \u25e6 Sitecore<br/>         \u25e6 IIS Administration<br/>         \u25e6 Containerization and Cloud-Native development practices<br/>   \u2022 Excellent interpersonal communication skills<br/><br/><br/>For internal use only: IT001",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "5619",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Noblesville, IN, US",
+          "published": "2025-05-06T13:26:45Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Indiana",
+              "code": "IN",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4921868,
+              "name": "Indiana"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.ultipro.com/CLU1001CLBH/JobBoard/3c27ab92-2a98-46a0-b719-3befeceb9024/OpportunityDetail?opportunityId=0d258796-7a2f-485b-b363-6547e78920f1",
+          "cities": [
+            {
+              "asciiname": "Pleasant Grove",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5779816,
+              "latitude": "40.36412",
+              "longitude": "-111.73854",
+              "name": "Pleasant Grove",
+              "population": 38052,
+              "state": {
+                "asciiname": "Utah",
+                "code": "UT",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5549030,
+                "name": "Utah"
+              },
+              "timezone": "America/Denver"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/foreup/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/06/foreup_logo.jpeg",
+            "name": "foreUP",
+            "source_id": 17,
+            "twitter_handle": null,
+            "website_url": "https://www.foreupgolf.com/"
+          },
+          "cosine_dist": 0.33273834354746223,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>The Software Engineer position involves interacting with a variety of individuals internally and externally and at all levels of the organization. Candidate must be driven, organized, detail-oriented, and have excellent communication skills. This position also requires in-depth knowledge of front end and back-end technologies.\u00a0</p>\n<p>\u00a0</p>\n<p>RESPONSIBILITIES AND DUTIES\u00a0</p>\n<ul>\n<li>Ability to work on both front end and back-end technologies</li>\n<li>Ability to take an idea from concept to reality in an iterative and highly releasable manner</li>\n<li>Ability to take design documents and turn them into functional code</li>\n<li>Ability to work independently and with other members of the team, including Quality Assurance engineers</li>\n<li>Comfortable refactoring/understanding legacy code and moving towards open standards</li>\n<li>Comfortable with writing, editing, and maintaining unit/feature tests</li>\n<li>Structured, disciplined approach to development, testing, and deployment.</li>\n<li>Provide correct bug fixes</li>\n<li>There is direct project oversight, but you are expected to take ownership of your work and your projects, establish deadlines, and communicate progress proactively</li>\n<li>Manage time across multiple projects and tasks in a deadline-driven, team environment.</li>\n<li>Administer critical analysis of test results and deliver solutions to problem areas.</li>\n<li>Generate statistics and write reports for management and/or team members on the status of the programming process.</li>\n<li>Self-management and time management are critical in this role.\u00a0</li>\n</ul>\n<p>\u00a0</p>\n<p>QUALIFICATIONS AND EXPERIENCE DESIRED\u00a0</p>\n<ul>\n<li>Bachelor\u2019s degree in Computer Science, MIS preferred or equivalent experience</li>\n<li>5+ years of extensive experience with PHP, Modern Frameworks (Symfony, Laravel, etc.), HTML5, jQuery, Vue, SASS &amp; CSS</li>\n<li>Experience working with AWS and cloud-based web applications is a plus</li>\n<li>Experienced with Jira and Agile environments\u00a0</li>\n</ul>\n<p>\u00a0\u00a0</p>\n<p>foreUP/Clubessential Holdings is an equal opportunity employer dedicated to building a diverse and inclusive workplace. Our company thrives upon the mutual respect and understanding between its employees, and as such, all qualified applicants/employees will receive consideration for employment without regard to that individual\u2019s age, race, color, religion or creed, national origin or ancestry, sex (including pregnancy), gender, gender identity, sexual orientation, veteran status, physical or mental disability, genetic information, ethnicity, citizenship, or any other characteristic protected by law.</p>\n<p>Clubessential Holdings maintains broad salary ranges for its roles in order to account for variations in knowledge, skills, experience, market conditions and locations, as well as reflects the Company's differing products, industries and lines of business. Candidates are typically placed into the range based on the preceding factors as well as internal peer equity.</p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "SOFTW001756",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Pleasant Grove, Utah, United States; Remote, United States",
+          "published": "2025-03-27T12:41:53Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Utah",
+              "code": "UT",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5549030,
+              "name": "Utah"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://avtc.catsone.com/careers/102881-General/jobs/16642479-Software-Engineer-ENG05-Cleared",
+          "cities": [
+            {
+              "asciiname": "Boston",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4930956,
+              "latitude": "42.35843",
+              "longitude": "-71.05977",
+              "name": "Boston",
+              "population": 675647,
+              "state": {
+                "asciiname": "Massachusetts",
+                "code": "MA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254926,
+                "name": "Massachusetts"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/avenue-technologies-and-commodities-inc-/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/08/avenue_technologies_and_commodities_inc__logo.jpeg",
+            "name": "Avenue Technologies and Commodities Inc.",
+            "source_id": 65,
+            "twitter_handle": null,
+            "website_url": "https://www.avtcgroup.com/"
+          },
+          "cosine_dist": 0.33391340469347797,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "&lt;strong&gt;Hybrid position in Boston, MA&lt;br /&gt;\nActive Secret Clearance or above&lt;/strong&gt;&lt;br /&gt;\n&lt;br /&gt;\nSenior Software Development Engineering labor hours. The primary tasking is expected to fall into three areas of required support:&lt;br /&gt;\n1.&lt;br /&gt;\nSoftware Development for Test Equipment (~0.75): Support the development of software architecture, managed software, and/or scripts for a new piece of test equipment. The design may call for experience with C, C++, C#, Python or similar languages. This task may also involve supporting the development of an executable simulation of the Test Equipment in MATLAB/Simulink. Support for setting up a Continuous Integration / Continuous Development (CI/CD) pipeline may also be requested.&lt;br /&gt;\n2.&lt;br /&gt;\nFlight Software Requirements and Architecture (~0.13): Support generation and decomposition of software requirements as well as architecture design for software-as-a-subsystem with an anticipated focus on requirements and solutions for software and message authentication.&lt;br /&gt;\n3.&lt;br /&gt;\nVirtual System Simulation Capability Integration (~0.12): Support integration of a Test Equipment executable simulation model into the larger system simulation capability.",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "16642479",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Boston, MA",
+          "published": "2025-04-03T14:12:25Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Massachusetts",
+              "code": "MA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254926,
+              "name": "Massachusetts"
+            }
+          ],
+          "title": "Software Engineer - ENG05 - Cleared",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/1327790",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/synergyecp/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_Wb7RGEu.png",
+            "name": "Synergy ECP",
+            "source_id": 30,
+            "twitter_handle": null,
+            "website_url": "https://www.synergyecp.com/"
+          },
+          "cosine_dist": 0.33395986401354516,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Description\n<p>\u00a0\u00a0</p><p>The Software Engineer designs, develops, tests, deploys, documents, maintains, and enhances complex and diverse software systems based upon documented requirements. These systems might include, but are not limited to, processing\u00ad intensive analytics, novel algorithm development, manipulation of extremely large data sets, real-time systems, business management information systems, and systems which incorporate data repositories, data transport services, and \u00a0application and systems development and monitoring. Works individually or as part of a team. Reviews and tests software components for adherence to the design requirements and documents test results. Resolves software problem reports. Utilizes software development and software design methodologies appropriate to the development environment. Provides specific input to the software components of system design to include hardware/software trade-offs, software reuse, use of Open Source Software (OSS) and/or Commercial Off\u00adThe-Shelf (COTS) Government Off-The-Shelf (GOTS) software in place of new development, and requirements analysis and synthesis from system level to individual software components. Experience developing in Unix. Ability to perform shell scripting. Working knowledge of Configuration Management (CM) tools and Web Services implementation.</p><p>\u00b7 Analyze user requirements to derive software design and performance requirements.</p><p>\u00b7 Debug existing software and correct defects.</p><p>\u00b7 Design and code new software or modify existing software to add new features.</p><p>\u00b7 Write or review software and system documentation.</p><p>\u00b7 Integrate existing software into new or modified systems or operating environments.</p><p>\u00b7 Develop simple data queries for existing or proposed databases or data repositories.</p><p>\u00b7 Software development using languages such as C, C++, Python, Ruby, Perl, JavaScript, etc.</p><p>\u00b7 Has experience with agile development processes.</p><p>\u00b7 Has experience with source code control systems, such as Git.</p><p>\u00b7 Serve as team lead at the level appropriate to the software development process being used on any particular project.</p><p>\u00b7 Design and development of relational and non-relational database applications.</p><p>\u00b7 Use of orchestration frameworks such as Spring and Kafka.</p><p>\u00b7 Familiarization with queue management systems</p><p>\u00b7 Develop or implement algorithms to meet or exceed system performance and functional standards.</p><p>\u00b7 Develop and execute test procedures for software components.</p><p>\u00b7 Develop software solutions by analyzing system perfonnance standards and conferring with users or system engineers; analyzing systems flow, data usage and work processes; and investigating problem areas.</p><p>\u00b7 Modify existing software to adapt to new hardware or to improve its performance</p><p>\u00b7 Design, develop, and modify software systems using scientific analysis and mathematical models to predict and measure outcomes and consequences of design decisions</p><p>\u00b7 Java development using the Eclipse IDE (Integrated Development Environment).</p><p>\u00b7 Development of Java 2 Enterprise Edition (J2EE) applications</p><p>\u00b7 Experience using collaboration and software development tools (ie. Atlassian).</p><p>\u00b7 Software development using continuous integration practices</p><p>\u00b7 Experience with container technologies (ie. Docker).</p><p>\u00b7 Unix shell scripting</p><p>\u00b7 Development of event driven or data driven analytics</p><p>\u00b7 Development of cloud-based solutions and technologies.</p><p>\u00b7 Design or implement complex algorithms requiring adherence to strict timing, system resource, or interface constraints. Perform quality control on team products.</p><p>\u00b7 Recommend and implement suggestions for improving documentation and software development process standards.</p><p>\u00b7 Oversee one or more software development teams and ensure the work is completed in accordance with the constraints of the software development process being used on any particular project.</p><p>\u00b7 Confer with system engineers and hardware engineers to derive software requirements and to obtain information on project limitations and capabilities, performance requirements, and interfaces.</p><p>\u00b7 Coordinate software installation on a system and monitor performance to ensure operational specifications are met.</p>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "1327790",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Annapolis Junction",
+          "published": "2025-06-06T09:50:35Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Maryland",
+              "code": "MD",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4361885,
+              "name": "Maryland"
+            }
+          ],
+          "title": "Software Engineer 3",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 6,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://avtc.catsone.com/careers/102881-General/jobs/16239438-Software-Engineer",
+          "cities": [
+            {
+              "asciiname": "Dallas",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4684888,
+              "latitude": "32.78306",
+              "longitude": "-96.80667",
+              "name": "Dallas",
+              "population": 1300092,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/avenue-technologies-and-commodities-inc-/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/08/avenue_technologies_and_commodities_inc__logo.jpeg",
+            "name": "Avenue Technologies and Commodities Inc.",
+            "source_id": 65,
+            "twitter_handle": null,
+            "website_url": "https://www.avtcgroup.com/"
+          },
+          "cosine_dist": 0.2882298139078847,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "As a candidate for this opportunity, you should have a good foundation in Java and extensive experience working in a Linux or UNIX environment. The candidate should have a demonstrable understanding of software principles, theories, and concepts related to software engineering (including software development lifecycle and software development process), design patterns and Object-Oriented analysis, design, and programming.&lt;br /&gt;\nResponsibilities:&lt;br /&gt;\n\u2022 Work as a software developer and integrator as part of a development team which utilizes a diverse dynamic workforce, including many experts in their fields. Specific duties include:&lt;br /&gt;\n\u2022 Responsible for performing design, development, integration, test and documentation duties to ensure proper operation of software platforms and applications&lt;br /&gt;\n\u2022 Integrate a wide variety of applications from various sources, while ensuring they meet performance standards for stability and resource utilization&lt;br /&gt;\n\u2022 Develop software tools to assist in creating new capabilities, to facilitate testing, and increase efficiency of yourself and the team&lt;br /&gt;\n\u2022 Adhere to accepted standards for development, including writing unit tests which provide a high percentage of code overage, participating in code peer reviews, conducting design reviews, and generating test plans to ensure maximum stability and quality of code&lt;br /&gt;\n\u2022 Participate in automation activities to establish Continuous Integration, Continuous Deployment and DevOps&lt;br /&gt;\nClearance Requirements:&lt;br /&gt;\nAn active and in-scope Top Secret/Sensitive Compartmented Information (TS/SCI) U.S. security clearance.&lt;br /&gt;\nRequired Experience:&lt;br /&gt;\n\u2022 Experience developing software using Java&lt;br /&gt;\n\u2022 A solid foundation in Linux or UNIX&lt;br /&gt;\n\u2022 Experience with AWS&lt;br /&gt;\nDesired Experience:&lt;br /&gt;\n\u2022 Security+ Certification&lt;br /&gt;\n\u2022 Experience with scripting languages such as JavaScript, Ruby or Python and familiarity with a JavaScript framework such as AngularJS, jQuery, or Backbone.js&lt;br /&gt;\n\u2022 Experience with C++ language&lt;br /&gt;\n\u2022 Experience with Containers such as Docker and/or Kubernetes&lt;br /&gt;\n\u2022 Experience with version control software such as ClearCase or GIT&lt;br /&gt;\n\u2022 Experience with continuous integration tools such as Hudson/Jenkins or Cruise Control&lt;br /&gt;\n\u2022 Experience utilizing relational databases such as Oracle, MarkLogic, Postgres&lt;br /&gt;\n\u2022 Experience utilizing non-relational databases such as MongoDB, Hadoop&lt;br /&gt;\nPreferred Education and Experience:&lt;br /&gt;\nTypically requires a degree in Science, Technology, Engineering or Mathematics (STEM) and a minimum of 5 years of prior relevant experience unless prohibited by local laws/regulations",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "16239438",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Dallas, TX",
+          "published": "2025-05-14T17:05:44Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/1335245",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/fuse-engineering/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_44GVG9M.png",
+            "name": "Fuse Engineering",
+            "source_id": 30,
+            "twitter_handle": null,
+            "website_url": "https://www.fuseeng.com/"
+          },
+          "cosine_dist": 0.3051575347474603,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Description\n<p>\u00a0\u00a0</p><p><strong>Position Description</strong></p><p>The Software Engineer shall be responsible for developing, sustaining, and troubleshooting team\u2019s software suite of web based mission applications in a Linux environment. Software Engineering activities include requirements analysis, design, implementation, testing, and integration with other COTS and FOSS products, packages, and libraries. The Software Engineer must have a demonstrated understanding of the software development lifecycle.</p><p><br/></p>\nRequirements\n<p>\u00a0<strong>Position Required Skills</strong></p><p>\u00a7 Experience using the Linux CLI</p><p>\u00a7 Experience developing with Java in a Linux computing environment</p><p>\u00a7 Experience developing with the Spring Framework including Spring Boot and Spring Integration</p><p>\u00a7 Experience developing web based UI applications using Javascript/Typescript, HTML and CSS</p><p>\u00a7 Experience developing with the React Javascript Framework\u00a0</p><p>\u00a7 Experience developing with NoSQL MongoDB (CRUD, Advanced Queries, Indexing, Sharding)\u00a0</p><p>\u00a7 Experience developing with FOSS Messaging Frameworks such as Kafka and RabbitMQ</p><p>\u00a7 Experience with CI/CD principles, methodologies, and tools such as GitLab CI and Jenkins</p><p>\u00a7 Experience with containerization technologies such as Docker</p><p>\u00a7 Experience using Git Version Control System</p><p><strong>Position Desired Skills</strong></p><p>\u00a7 Experience using the Atlassian Tool Suite (JIRA, Confluence)</p><p>\u00a7 Experience with UX graphic design and visualization techniques</p><p>\u00a7 Experience with container orchestration techniques such as Kubernetes</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "1335245",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Annapolis Junction, MD",
+          "published": "2025-05-18T10:43:45Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Maryland",
+              "code": "MD",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4361885,
+              "name": "Maryland"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.careers-page.com/key/job/4RXXX4W7",
+          "cities": [
+            {
+              "asciiname": "Palo Alto",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5380748,
+              "latitude": "37.44188",
+              "longitude": "-122.14302",
+              "name": "Palo Alto",
+              "population": 66853,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/key-ai/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_gahDxo8.png",
+            "name": "Key",
+            "source_id": 28,
+            "twitter_handle": null,
+            "website_url": "https://key.ai/"
+          },
+          "cosine_dist": 0.30743343650276345,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Job brief</h3>\n<p>We are seeking a Software Engineer to execute the full lifecycle of the product development, by programming well-designed, efficient, and testable code that meets specifications.</p>\n<h3>Responsibilities</h3>\n<ul><li>Develop new capabilities and re-architect parts of an existing system.</li><li>Take part in test-driven, iterative development, prototyping, and reviews with a team of developers.</li><li>Design and code middle and back-end in a clean and efficient way.</li><li>Implement scalable and robust services.</li><li>Develop external and internal APIs.</li><li>Develop and run unit and performance tests to ensure scalability and reliability.</li><li>Review and debug code.</li><li>Develops documentation, flowcharts, layouts, diagrams, charts, code comments, and clean code to explain and show solutions.</li><li>Determines and designs system specifications, standards, and programming to prepare and install solutions.</li></ul>\n<h3>Requirements</h3>\n<ul><li>Bachelor\u2019s degree in Software Engineering, Information Technology or related field</li><li>Between 1 and 3 years of experience in software engineering</li><li>Experience developing server-side web applications in Java</li><li>Experience developing Java Web Services with public API (e.g. REST, SOAP)</li><li>Experience with relational (e.g. MySQL, PostgreSQL) and NoSQL databases (e.g. MongoDB)</li><li>Proficient in object-oriented development</li><li>Able to effectively and quickly adopt new technology</li><li>Knowledge of Java frameworks, architecture, and design patterns</li><li>Good communication skills</li></ul>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "2986818",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Palo Alto, California, United States",
+          "published": "2025-07-31T08:53:18Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.careers-page.com/glint-tech-solutions-llc/job/QVR67948",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/glint-tech-solutions/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_5IZdRuL.png",
+            "name": "Glint Tech Solutions LLC",
+            "source_id": 28,
+            "twitter_handle": null,
+            "website_url": "https://www.glinttechsolutions.com/"
+          },
+          "cosine_dist": 0.32058392455667084,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Job brief</h3>\n<p>We are seeking a Software Engineer to execute the full lifecycle of the product development, by programming well-designed, efficient, and testable code that meets specifications.</p>\n<h3>Responsibilities</h3>\n<ul><li>Develop new capabilities and re-architect parts of an existing system.</li><li>Take part in test-driven, iterative development, prototyping, and reviews with a team of developers.</li><li>Design and code middle and back-end in a clean and efficient way.</li><li>Implement scalable and robust services.</li><li>Develop external and internal APIs.</li><li>Develop and run unit and performance tests to ensure scalability and reliability.</li><li>Review and debug code.</li><li>Develops documentation, flowcharts, layouts, diagrams, charts, code comments, and clean code to explain and show solutions.</li><li>Determines and designs system specifications, standards, and programming to prepare and install solutions.</li></ul>\n<h3>Requirements</h3>\n<ul><li>Bachelor\u2019s degree in Software Engineering, Information Technology or related field</li><li>Between 0 and 3 years of experience in software engineering</li><li>Experience developing server-side web applications in Java</li><li>Experience developing Java Web Services with public API (e.g. REST, SOAP)</li><li>Experience with relational (e.g. MySQL, PostgreSQL) and NoSQL databases (e.g. MongoDB)</li><li>Proficient in object-oriented development</li><li>Able to effectively and quickly adopt new technology</li><li>Knowledge of Java frameworks, architecture, and design patterns</li><li>Good communication skills</li></ul>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "2271797",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Texas, Texas, United States",
+          "published": "2025-04-01T11:56:22Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Software Engineer (Entry Level)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=ead7c127-8b17-40c2-9544-8de7935cd9dd",
+          "cities": [
+            {
+              "asciiname": "Clearwater",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4151316,
+              "latitude": "27.96585",
+              "longitude": "-82.80010",
+              "name": "Clearwater",
+              "population": 113003,
+              "state": {
+                "asciiname": "Florida",
+                "code": "FL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4155751,
+                "name": "Florida"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/storage-mobility-llc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_dZ8LgIw.png",
+            "name": "PODS",
+            "source_id": 17,
+            "twitter_handle": null,
+            "website_url": "https://www.pods.com/"
+          },
+          "cosine_dist": 0.3225073322284041,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Responsible for design and development of new applications or enhancements to current applications.\u00a0 Perform as technical lead on projects of moderate to high complexity that impact multiple departments, systems, or work flows.\u00a0 In addition, function as mentor to those on the team who need assistance in growing their skills.</p>\n<p>ESSENTIAL DUTIES AND RESPONSIBILITIES</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Perform technical design and lead technical design teams for new applications or enhancements to current applications</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Perform development of new applications or enhancements to current applications</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Lead technical teams through development efforts, including assigning tasks, monitoring development efforts, and performing code reviews</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Provide ongoing support and maintenance of existing applications</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 May perform other duties and responsibilities as assigned</p>\n<p>MANAGEMENT &amp; SUPERVISORY RESPONSIBILTIES</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Typically reports to Management.\u00a0 Direct supervisor job title(s) typically include: Sr Manager - \u00a0Software Engineering</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Job is NOT directly responsible for managing other employees (e.g., hiring/termination and/or pay decisions, performance management)</p>\n<p>JOB QUALIFICATIONS: Education &amp; Experience Requirements</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 B.S. in MIS, Computer Science or related field desired. Microsoft Certified Professional certification preferred</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 4 - 7 years in a development role</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Minimum of 5 years using object-oriented analysis and design principles</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Minimum of 5 years using Microsoft\u2019s .NET development platform or Java</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Minimum of 5 years using Enterprise database tools such as SQL Server or Oracle</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Minimum of 4 years performing application integration</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Minimum of 2 years in team leadership roles</p>\n<p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Or an equivalent combination of education, training or experience</p>\n<p>\u00a0</p>\n<p><strong>Unsolicited Resumes from Third-Party Recruiters \u00a0</strong></p>\n<p>Please note that as per PODS policy, we do not accept unsolicited resumes from third-party recruiters unless such recruiters are engaged to provide candidates for a specified opening and in alignment with our Inclusive Diversity values.\u00a0Any employment agency, person or entity that submits an unsolicited resume does so with the understanding that PODS will have the right to hire that applicant at its discretion without any fee owed to the submitting employment agency, person, or entity.\u00a0</p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "SOFTW003839",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Clearwater, Florida, United States",
+          "published": "2025-03-12T17:38:26Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Florida",
+              "code": "FL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155751,
+              "name": "Florida"
+            }
+          ],
+          "title": "Software Development Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.paycomonline.net/v4/ats/web.php/jobs/ViewJobDetails?job=233090&clientkey=85529F39BD144EE63FF1C7C94A5EDECD",
+          "cities": [
+            {
+              "asciiname": "Irondale",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4069243,
+              "latitude": "33.53816",
+              "longitude": "-86.70721",
+              "name": "Irondale",
+              "population": 12423,
+              "state": {
+                "asciiname": "Alabama",
+                "code": "AL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4829764,
+                "name": "Alabama"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/hc3-io/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_1RrTCiY.png",
+            "name": "HC3, Inc.",
+            "source_id": 66,
+            "twitter_handle": null,
+            "website_url": "https://hc3.io/"
+          },
+          "cosine_dist": 0.3265830228524984,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Job Details</h2>Job Location <span aria-label=\"Job Location\" name=\"level\">Remote - Irondale, AL</span>Remote Type <span aria-label=\"Remote Type\" name=\"level\">Fully Remote</span>Travel Percentage <span aria-label=\"Travel Percentage\" name=\"level\">Negligible</span>Job Shift <span aria-label=\"Job Shift\" name=\"level\">Day</span><h2>Description</h2> <span name=\"jobDesc\"><h1>Purpose</h1>\n<p>The Software Engineer II plays a critical role in enhancing the technical capabilities of the software development team. Building on foundational skills, this role involves a deeper engagement in the software development lifecycle, including complex feature development and system design. This position requires a more independent approach to problem-solving and the ability to mentor level 1 engineers.\u00a0</p>\n<h1>Responsibilities</h1>\n<p>The responsibilities for this position include the following:</p>\n<ul>\n<li>Lead the design and development of new product features, ensuring alignment with business requirements.</li>\n<li>Independently maintain and extend existing applications.</li>\n<li>Create, review, and maintain detailed technical documentation and help refine team processes and best practices.</li>\n<li>Identify, troubleshoot, and resolve complex bugs and performance issues.</li>\n<li>Provide accurate time estimates and manage workload to meet deadlines.</li>\n<li>Actively participate in code reviews, providing constructive feedback.</li>\n<li>Assist in incident management and resolution, ensuring effective communication with client-facing teams.</li>\n<li>Mentor and guide level 1 engineers, fostering a collaborative learning environment.</li>\n</ul>\n</span><h2>Qualifications</h2> <span name=\"jobQualifications\"><h1>Competencies and Qualities</h1>\n<p>Qualified candidates must have the following competencies and qualities:</p>\n<ul>\n<li>Demonstrates advanced problem-solving skills and the ability to learn new technologies quickly</li>\n<li>Strong communication skills, capable of explaining technical concepts to non-technical stakeholders</li>\n<li>Proactive in identifying areas for technical and process improvements</li>\n<li>Demonstrates leadership qualities and the ability to mentor junior team members</li>\n<li>Able to manage multiple projects simultaneously and prioritize tasks effectively</li>\n<li>Maintains up-to-date knowledge of industry trends and best practices</li>\n<li>Shows a high degree of responsibility and accountability for delivering high-quality work</li>\n<li>Collaborative team player who can also work independently with minimal supervision</li>\n</ul>\n<h1>Education, Experience, and Certifications</h1>\n<h2>Required</h2>\n<ul>\n<li>5 years experience developing applications</li>\n<li>Bachelor's degree in a relevant field or equivalent experience</li>\n<li>Experience with modern server operating systems (i.e., Windows, Linux)</li>\n<li>Understanding of relational databases</li>\n<li>Experience with object-oriented design patterns and other modern software engineering principles</li>\n<li>Knowledge of modern web technologies</li>\n<li>Understanding of common Git source control workflows</li>\n</ul>\n<h2>Preferred</h2>\n<ul>\n<li>Experience with C# or PHP, Javascript, SQL, Linux</li>\n<li>Experience with Agile/Scrum development</li>\n<li>Experience with the Amazon Web Services (AWS) cloud platform or Microsoft Azure</li>\n<li>Full stack web development experience</li>\n<li>Experience developing web applications using a Javascript framework such as React or Angular</li>\n<li>Experience with the PHP Symfony or .NET Core framework</li>\n<li>Understanding of NO-SQL databases and their use cases</li>\n<li>Experience working in a modern CICD pipeline (e.g., TeamCity, Bamboo, Code Pipeline, Jenkins)</li>\n</ul>\n<h1>Supervisory Responsibility</h1>\n<p>While this position has no direct supervisory responsibilities, they will be a team leader who provides mentorship and technical oversight to peers.</p>\n<h1>Work Environment</h1>\n<p>This is a remote position with regular meetings and critical team discussions at the main office.</p>\n<h1>Travel</h1>\n<p>This position requires little to no travel. This role will occasionally travel to an HC3 office for team meetings.</p>\n<h1>Physical Demand</h1>\n<p>This role will require using a computer for long periods of time while either sitting or standing.</p>\n<h1>Position Type and Expected Hours</h1>\n<p>This is a full-time position for five, eight-hour days (at least 40 hours) per week. \u00a0</p>\n<h1>Other Duties</h1>\n<p>Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties, or responsibilities. Activities, duties, and responsibilities may change at any time with or without notice.</p>\n</span>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "233090",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Remote - Irondale, AL, 35210 (Remote)",
+          "published": "2025-07-16T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Alabama",
+              "code": "AL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4829764,
+              "name": "Alabama"
+            }
+          ],
+          "title": "Software Engineer II",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/smcnorthamerica/CANDIDATEPORTAL/jobs/5619",
+          "cities": [
+            {
+              "asciiname": "Noblesville",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4924198,
+              "latitude": "40.04559",
+              "longitude": "-86.00860",
+              "name": "Noblesville",
+              "population": 59093,
+              "state": {
+                "asciiname": "Indiana",
+                "code": "IN",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4921868,
+                "name": "Indiana"
+              },
+              "timezone": "America/Indiana/Indianapolis"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/smc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/08/logo_img_8VuCp0d.png",
+            "name": "SMC",
+            "source_id": 58,
+            "twitter_handle": "SMCCorporation",
+            "website_url": "https://www.smcusa.com/"
+          },
+          "cosine_dist": 0.3317152206613355,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "PURPOSE<br/>The Software Engineer will use their programming knowledge to deliver value to our organization as they work through the software development life cycle. The Software Engineer will focus on improving application performance and enhancing the user experience. This role works closely with the development team providing technical guidance and architectural advice. The software engineer ensures the design and coding meets SMC and professional standards.<br/><br/>ESSENTIAL DUTIES<br/>   \u2022 Provides support for current and future enterprise systems<br/>   \u2022 Collaborate with stakeholders, teammates, and partners to deliversolutions<br/>   \u2022 Promote and support innovation and new technology adoption<br/>   \u2022 Proactively solve business challenges using innovative design patterns and development tools<br/>   \u2022 Complete all tasks required by the defined project plan<br/>   \u2022 Adherence to SMC IT security policies and procedure<br/>   \u2022 Adhere to SMC\u2019s IT change control (enablement) process<br/>   \u2022 Responsible for developing and maintaining technical documentation<br/>   \u2022 Perform routine maintenance, upgrades, and enhancements for current and future enterprise systems<br/>   \u2022 Provide troubleshooting, debugging, and support for current and future enterprise software systems<br/>   \u2022 Adhere to SMC coding standards and practices<br/>   \u2022 Design, code, test, and implement software based on functional specification, optimized for system performance<br/>   \u2022 Manage the Software Development Lifecycle, guide system validation and testing methods<br/>   \u2022 Analyze and improve processes and coordinate modifications to existing and the installation of new systems.<br/>   \u2022 All other duties as assigned<br/><br/>PHYSICAL DEMANDS / WORK ENVIRONMENT<br/>   \u2022 Collaborative team environment in a shared workspace<br/>   \u2022 General office, computer room, warehouse, and factory areas<br/>   \u2022 Off-hours work and travel as required<br/>   \u2022 Sitting for long periods<br/>   \u2022 Minimum lifting requirements of 15 pounds<br/><br/>MINIMUM REQUIREMENTS<br/>   \u2022 Bachelor\u2019s degree in Computer Science / Information Technology or relevant work experience<br/>   \u2022 3+ years of experience with C#, .NET Core, .NET MVC, .NET Webforms<br/>   \u2022 3+ years of experience with MS SQL, SSRS, SSIS<br/>   \u2022 Basic understanding of ITSM Principles or ITIL4 Foundations certification<br/>   \u2022 Experience with different SDLC frameworks<br/>   \u2022 JavaScript and JavaScript frameworks (i.e., jQuery, Angular, React)<br/>   \u2022 Modern IDE and Source Control practices and platforms (i.e., Visual Studio, Resharper, Azure DevOps, GIT, Subversion)<br/>   \u2022 Working knowledge of version control (Git, Subversion, Azure DevOps)<br/>   \u2022 Modern web development practices (i.e., jQuery, Angular, React, HTML5, CSS3)<br/>   \u2022 Microservices architecture and RESTful APIs<br/>   \u2022 TDD, CI/CD (using Selenium, Cucumber, or other similar tools)<br/>   \u2022 Sitecore CMS<br/>   \u2022 Development Security Aware is a plus:<br/>         \u25e6 Open Web Application Security Project (OWASP)<br/>         \u25e6 Certified Secure Software Lifecycle Professional (CSSLP)<br/>         \u25e6 GIAC Certified Web Application Defender (GWEB)<br/>         \u25e6 GIAC Secure Software Programmer - .NET (GSSP-.NET)<br/>         \u25e6 GIAC Web Application Penetration Tester Web Application Defender (GWAPT)<br/>   \u2022 Knowledge of any of the following platform(s) is a plus:<br/>         \u25e6 ColdFusion<br/>         \u25e6 SugarCRM (LAMP stack)<br/>         \u25e6 Sitecore<br/>         \u25e6 IIS Administration<br/>         \u25e6 Containerization and Cloud-Native development practices<br/>   \u2022 Excellent interpersonal communication skills<br/><br/><br/>For internal use only: IT001",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "5619",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Noblesville, IN, US",
+          "published": "2025-05-06T13:26:45Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Indiana",
+              "code": "IN",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4921868,
+              "name": "Indiana"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.ultipro.com/CLU1001CLBH/JobBoard/3c27ab92-2a98-46a0-b719-3befeceb9024/OpportunityDetail?opportunityId=0d258796-7a2f-485b-b363-6547e78920f1",
+          "cities": [
+            {
+              "asciiname": "Pleasant Grove",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5779816,
+              "latitude": "40.36412",
+              "longitude": "-111.73854",
+              "name": "Pleasant Grove",
+              "population": 38052,
+              "state": {
+                "asciiname": "Utah",
+                "code": "UT",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5549030,
+                "name": "Utah"
+              },
+              "timezone": "America/Denver"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/foreup/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/06/foreup_logo.jpeg",
+            "name": "foreUP",
+            "source_id": 17,
+            "twitter_handle": null,
+            "website_url": "https://www.foreupgolf.com/"
+          },
+          "cosine_dist": 0.33273834354746223,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>The Software Engineer position involves interacting with a variety of individuals internally and externally and at all levels of the organization. Candidate must be driven, organized, detail-oriented, and have excellent communication skills. This position also requires in-depth knowledge of front end and back-end technologies.\u00a0</p>\n<p>\u00a0</p>\n<p>RESPONSIBILITIES AND DUTIES\u00a0</p>\n<ul>\n<li>Ability to work on both front end and back-end technologies</li>\n<li>Ability to take an idea from concept to reality in an iterative and highly releasable manner</li>\n<li>Ability to take design documents and turn them into functional code</li>\n<li>Ability to work independently and with other members of the team, including Quality Assurance engineers</li>\n<li>Comfortable refactoring/understanding legacy code and moving towards open standards</li>\n<li>Comfortable with writing, editing, and maintaining unit/feature tests</li>\n<li>Structured, disciplined approach to development, testing, and deployment.</li>\n<li>Provide correct bug fixes</li>\n<li>There is direct project oversight, but you are expected to take ownership of your work and your projects, establish deadlines, and communicate progress proactively</li>\n<li>Manage time across multiple projects and tasks in a deadline-driven, team environment.</li>\n<li>Administer critical analysis of test results and deliver solutions to problem areas.</li>\n<li>Generate statistics and write reports for management and/or team members on the status of the programming process.</li>\n<li>Self-management and time management are critical in this role.\u00a0</li>\n</ul>\n<p>\u00a0</p>\n<p>QUALIFICATIONS AND EXPERIENCE DESIRED\u00a0</p>\n<ul>\n<li>Bachelor\u2019s degree in Computer Science, MIS preferred or equivalent experience</li>\n<li>5+ years of extensive experience with PHP, Modern Frameworks (Symfony, Laravel, etc.), HTML5, jQuery, Vue, SASS &amp; CSS</li>\n<li>Experience working with AWS and cloud-based web applications is a plus</li>\n<li>Experienced with Jira and Agile environments\u00a0</li>\n</ul>\n<p>\u00a0\u00a0</p>\n<p>foreUP/Clubessential Holdings is an equal opportunity employer dedicated to building a diverse and inclusive workplace. Our company thrives upon the mutual respect and understanding between its employees, and as such, all qualified applicants/employees will receive consideration for employment without regard to that individual\u2019s age, race, color, religion or creed, national origin or ancestry, sex (including pregnancy), gender, gender identity, sexual orientation, veteran status, physical or mental disability, genetic information, ethnicity, citizenship, or any other characteristic protected by law.</p>\n<p>Clubessential Holdings maintains broad salary ranges for its roles in order to account for variations in knowledge, skills, experience, market conditions and locations, as well as reflects the Company's differing products, industries and lines of business. Candidates are typically placed into the range based on the preceding factors as well as internal peer equity.</p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "SOFTW001756",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Pleasant Grove, Utah, United States; Remote, United States",
+          "published": "2025-03-27T12:41:53Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Utah",
+              "code": "UT",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5549030,
+              "name": "Utah"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://avtc.catsone.com/careers/102881-General/jobs/16642479-Software-Engineer-ENG05-Cleared",
+          "cities": [
+            {
+              "asciiname": "Boston",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4930956,
+              "latitude": "42.35843",
+              "longitude": "-71.05977",
+              "name": "Boston",
+              "population": 675647,
+              "state": {
+                "asciiname": "Massachusetts",
+                "code": "MA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254926,
+                "name": "Massachusetts"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/avenue-technologies-and-commodities-inc-/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/08/avenue_technologies_and_commodities_inc__logo.jpeg",
+            "name": "Avenue Technologies and Commodities Inc.",
+            "source_id": 65,
+            "twitter_handle": null,
+            "website_url": "https://www.avtcgroup.com/"
+          },
+          "cosine_dist": 0.33391340469347797,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "&lt;strong&gt;Hybrid position in Boston, MA&lt;br /&gt;\nActive Secret Clearance or above&lt;/strong&gt;&lt;br /&gt;\n&lt;br /&gt;\nSenior Software Development Engineering labor hours. The primary tasking is expected to fall into three areas of required support:&lt;br /&gt;\n1.&lt;br /&gt;\nSoftware Development for Test Equipment (~0.75): Support the development of software architecture, managed software, and/or scripts for a new piece of test equipment. The design may call for experience with C, C++, C#, Python or similar languages. This task may also involve supporting the development of an executable simulation of the Test Equipment in MATLAB/Simulink. Support for setting up a Continuous Integration / Continuous Development (CI/CD) pipeline may also be requested.&lt;br /&gt;\n2.&lt;br /&gt;\nFlight Software Requirements and Architecture (~0.13): Support generation and decomposition of software requirements as well as architecture design for software-as-a-subsystem with an anticipated focus on requirements and solutions for software and message authentication.&lt;br /&gt;\n3.&lt;br /&gt;\nVirtual System Simulation Capability Integration (~0.12): Support integration of a Test Equipment executable simulation model into the larger system simulation capability.",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "16642479",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Boston, MA",
+          "published": "2025-04-03T14:12:25Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Massachusetts",
+              "code": "MA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254926,
+              "name": "Massachusetts"
+            }
+          ],
+          "title": "Software Engineer - ENG05 - Cleared",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/1327790",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/synergyecp/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_Wb7RGEu.png",
+            "name": "Synergy ECP",
+            "source_id": 30,
+            "twitter_handle": null,
+            "website_url": "https://www.synergyecp.com/"
+          },
+          "cosine_dist": 0.33395986401354516,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Description\n<p>\u00a0\u00a0</p><p>The Software Engineer designs, develops, tests, deploys, documents, maintains, and enhances complex and diverse software systems based upon documented requirements. These systems might include, but are not limited to, processing\u00ad intensive analytics, novel algorithm development, manipulation of extremely large data sets, real-time systems, business management information systems, and systems which incorporate data repositories, data transport services, and \u00a0application and systems development and monitoring. Works individually or as part of a team. Reviews and tests software components for adherence to the design requirements and documents test results. Resolves software problem reports. Utilizes software development and software design methodologies appropriate to the development environment. Provides specific input to the software components of system design to include hardware/software trade-offs, software reuse, use of Open Source Software (OSS) and/or Commercial Off\u00adThe-Shelf (COTS) Government Off-The-Shelf (GOTS) software in place of new development, and requirements analysis and synthesis from system level to individual software components. Experience developing in Unix. Ability to perform shell scripting. Working knowledge of Configuration Management (CM) tools and Web Services implementation.</p><p>\u00b7 Analyze user requirements to derive software design and performance requirements.</p><p>\u00b7 Debug existing software and correct defects.</p><p>\u00b7 Design and code new software or modify existing software to add new features.</p><p>\u00b7 Write or review software and system documentation.</p><p>\u00b7 Integrate existing software into new or modified systems or operating environments.</p><p>\u00b7 Develop simple data queries for existing or proposed databases or data repositories.</p><p>\u00b7 Software development using languages such as C, C++, Python, Ruby, Perl, JavaScript, etc.</p><p>\u00b7 Has experience with agile development processes.</p><p>\u00b7 Has experience with source code control systems, such as Git.</p><p>\u00b7 Serve as team lead at the level appropriate to the software development process being used on any particular project.</p><p>\u00b7 Design and development of relational and non-relational database applications.</p><p>\u00b7 Use of orchestration frameworks such as Spring and Kafka.</p><p>\u00b7 Familiarization with queue management systems</p><p>\u00b7 Develop or implement algorithms to meet or exceed system performance and functional standards.</p><p>\u00b7 Develop and execute test procedures for software components.</p><p>\u00b7 Develop software solutions by analyzing system perfonnance standards and conferring with users or system engineers; analyzing systems flow, data usage and work processes; and investigating problem areas.</p><p>\u00b7 Modify existing software to adapt to new hardware or to improve its performance</p><p>\u00b7 Design, develop, and modify software systems using scientific analysis and mathematical models to predict and measure outcomes and consequences of design decisions</p><p>\u00b7 Java development using the Eclipse IDE (Integrated Development Environment).</p><p>\u00b7 Development of Java 2 Enterprise Edition (J2EE) applications</p><p>\u00b7 Experience using collaboration and software development tools (ie. Atlassian).</p><p>\u00b7 Software development using continuous integration practices</p><p>\u00b7 Experience with container technologies (ie. Docker).</p><p>\u00b7 Unix shell scripting</p><p>\u00b7 Development of event driven or data driven analytics</p><p>\u00b7 Development of cloud-based solutions and technologies.</p><p>\u00b7 Design or implement complex algorithms requiring adherence to strict timing, system resource, or interface constraints. Perform quality control on team products.</p><p>\u00b7 Recommend and implement suggestions for improving documentation and software development process standards.</p><p>\u00b7 Oversee one or more software development teams and ensure the work is completed in accordance with the constraints of the software development process being used on any particular project.</p><p>\u00b7 Confer with system engineers and hardware engineers to derive software requirements and to obtain information on project limitations and capabilities, performance requirements, and interfaces.</p><p>\u00b7 Coordinate software installation on a system and monitor performance to ensure operational specifications are met.</p>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "1327790",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Annapolis Junction",
+          "published": "2025-06-06T09:50:35Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Maryland",
+              "code": "MD",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4361885,
+              "name": "Maryland"
+            }
+          ],
+          "title": "Software Engineer 3",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 7,
+  "has_assertions": true,
+  "filters_tested": [
+    "company",
+    "country_code",
+    "exclude_expired",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "filters_json": [
+    {
+      "name": "company",
+      "operator": "contains",
+      "value": "Microsoft"
+    },
+    {
+      "name": "country_code",
+      "operator": "eq",
+      "value": "US"
+    },
+    {
+      "name": "exclude_expired",
+      "operator": "",
+      "value": true
+    },
+    {
+      "name": "include_agencies",
+      "operator": "eq",
+      "value": false
+    },
+    {
+      "name": "page_size",
+      "operator": "",
+      "value": 2
+    },
+    {
+      "name": "vec_text",
+      "operator": "contains",
+      "value": "Software Engineering Position"
+    }
+  ],
+  "quality_score": 1,
+  "reasoning": "The results returned are not relevant to the user's query for software engineering jobs specifically at Microsoft, as all results are from different companies. This indicates a severe classification error in filtering by company.",
+  "character_count": 65,
+  "processed_at": "2025-08-24T20:04:53.124885"
+}

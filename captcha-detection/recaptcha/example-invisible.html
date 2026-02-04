@@ -1,0 +1,87 @@
+<html dir="ltr">
+
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, user-scalable=yes">
+  <title>ReCAPTCHA demo</title>
+  <link rel="stylesheet" href="https://www.gstatic.com/recaptcha/releases/TkacYOdEJbdB_JjX802TMer9/demo__ltr.css"
+        type="text/css">
+  <script type="text/javascript" async="" charset="utf-8"
+          src="https://www.gstatic.com/recaptcha/releases/TkacYOdEJbdB_JjX802TMer9/recaptcha__en.js"
+          crossorigin="anonymous" integrity="sha384-Ft89l3aihBBhSrkZ/Syx/7cCCaryQcJICINmdoWVHhaQefSnqabq/akNl06biiHi"
+          nonce=""></script>
+  <script src="/recaptcha/api.js" async="" defer="" nonce=""></script>
+</head>
+
+<body>
+  <div class="sample-form">
+    <form id="recaptcha-demo-form" method="POST">
+      <fieldset>
+        <legend>Sample Form with ReCAPTCHA</legend>
+        <ul>
+          <li><label for="input-1">First Name</label><input class="jfk-textinput" id="input-1" name="input1" type="text"
+                   value="Jane" disabled="" aria-disabled="true"></li>
+          <li><label for="input-2">Last Name</label><input class="jfk-textinput" id="input-2" name="input2" type="text"
+                   value="Smith" disabled="" aria-disabled="true"></li>
+          <li><label for="input-3">Email</label><input class="jfk-textinput" id="input-3" name="input3" type="text"
+                   value="stopallbots@gmail.com" disabled="" aria-disabled="true"></li>
+          <li>
+            <p>Pick your favorite color:</p><label class="jfk-radiobutton-label" for="option-1"><input
+                     class="jfk-radiobutton-checked" type="radio" id="option-1" name="radios" value="option1"
+                     disabled="" aria-disabled="true" checked="" aria-checked="true">Red</label><label
+                   class="jfk-radiobutton-label" for="option-2"><input class="jfk-radiobutton" type="radio"
+                     id="option-2" name="radios" value="option2" disabled="" aria-disabled="true">Green</label>
+          </li>
+          <li>
+            <div class=""><!-- BEGIN: ReCAPTCHA implementation example. -->
+              <div id="recaptcha-demo" class="g-recaptcha" data-sitekey="6LfP0CITAAAAAHq9FOgCo7v_fb0-pmmH9VW3ziFs"
+                   data-callback="onSuccess" data-action="action" data-bind="recaptcha-demo-submit">
+                <div class="grecaptcha-badge" data-style="bottomright"
+                     style="width: 256px; height: 60px; display: block; transition: right 0.3s; position: fixed; bottom: 14px; right: -186px; box-shadow: gray 0px 0px 5px; border-radius: 2px; overflow: hidden;">
+                  <div class="grecaptcha-logo"><iframe title="reCAPTCHA" width="256" height="60" role="presentation"
+                            name="a-i9zdxbilztxg" frameborder="0" scrolling="no"
+                            sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation"
+                            src="https://www.google.com/recaptcha/api2/anchor?ar=1&amp;k=6LfP0CITAAAAAHq9FOgCo7v_fb0-pmmH9VW3ziFs&amp;co=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbTo0NDM.&amp;hl=en&amp;v=TkacYOdEJbdB_JjX802TMer9&amp;size=invisible&amp;sa=action&amp;anchor-ms=20000&amp;execute-ms=15000&amp;cb=n9z9xj2z2rx8"></iframe>
+                  </div>
+                  <div class="grecaptcha-error"></div><textarea id="g-recaptcha-response" name="g-recaptcha-response"
+                            class="g-recaptcha-response"
+                            style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea>
+                </div><iframe style="display: none;"></iframe>
+              </div>
+              <script nonce="">
+                var onSuccess = function (response) {
+                  var errorDivs = document.getElementsByClassName("recaptcha-error");
+                  if (errorDivs.length) {
+                    errorDivs[0].className = "";
+                  }
+                  var errorMsgs = document.getElementsByClassName("recaptcha-error-message");
+                  if (errorMsgs.length) {
+                    errorMsgs[0].parentNode.removeChild(errorMsgs[0]);
+                  }
+                  document.getElementById("recaptcha-demo-form").submit();
+                };</script>
+              <!-- Optional noscript fallback. --><!-- END: ReCAPTCHA implementation example. -->
+            </div>
+          </li>
+          <li><button id="recaptcha-demo-submit" type="button">Submit</button></li>
+        </ul>
+      </fieldset>
+    </form>
+  </div>
+  <div
+       style="visibility: hidden; position: absolute; width: 100%; top: -10000px; left: 0px; right: 0px; transition: visibility 0s linear 0.3s, opacity 0.3s linear; opacity: 0;">
+    <div
+         style="width: 100%; height: 100%; position: fixed; top: 0px; left: 0px; z-index: 2000000000; background-color: rgb(255, 255, 255); opacity: 0.5;">
+    </div>
+    <div
+         style="margin: 0px auto; top: 0px; left: 0px; right: 0px; position: fixed; border: 1px solid rgb(204, 204, 204); z-index: 2000000000; background-color: rgb(255, 255, 255);">
+      <iframe title="recaptcha challenge expires in two minutes" allow="camera" style="width: 100%; height: 100%;"
+              name="c-i9zdxbilztxg" frameborder="0" scrolling="no"
+              sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation"
+              src="https://www.google.com/recaptcha/api2/bframe?hl=en&amp;v=TkacYOdEJbdB_JjX802TMer9&amp;k=6LfP0CITAAAAAHq9FOgCo7v_fb0-pmmH9VW3ziFs&amp;bft=0dAFcWeA4cY9JctGxfHmmLiycmb0TCEcJl2vWHJ3sK9yMXMpC0-MHZ34pU3OLkrGFCFYVEdu9JkQu4W2Qh_LA34PttlqHgF0QHpA&amp;ca=true"></iframe>
+    </div>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,63 @@
+[
+  {
+    "id": 20,
+    "user_input": "400k sALARY AND UP",
+    "filters": [
+      { "name": "min_salary", "value": 400000, "operator": "gte" },
+      { "name": "page_size", "value": 3, "operator": "" },
+      { "name": "exclude_expired", "value": true, "operator": "" },
+      { "name": "country_code", "value": "US", "operator": "eq" }
+    ],
+    "created_at": "2025-08-08T16:06:26.098872Z",
+    "updated_at": "2025-08-08T16:06:26.098899Z"
+  },
+  {
+    "id": 19,
+    "user_input": "testing if this works as it should check me out",
+    "filters": [
+      { "name": "page_size", "value": 3, "operator": "" },
+      { "name": "exclude_expired", "value": true, "operator": "" },
+      { "name": "country_code", "value": "US", "operator": "eq" }
+    ],
+    "created_at": "2025-08-08T16:00:52.143296Z",
+    "updated_at": "2025-08-08T16:00:52.143313Z"
+  },
+  {
+    "id": 18,
+    "user_input": "Find me companies hiring software engineers in SF that are under 200 employees in size with competit...",
+    "filters": [
+      {
+        "name": "vec_text",
+        "value": "Software Engineer",
+        "operator": "contains"
+      },
+      { "name": "location", "value": "san francisco", "operator": "contains" },
+      { "name": "company_industry_id", "value": "1", "operator": "" },
+      { "name": "max_salary", "value": 200000, "operator": "lte" },
+      { "name": "page_size", "value": 3, "operator": "" },
+      { "name": "exclude_expired", "value": true, "operator": "" },
+      { "name": "country_code", "value": "US", "operator": "eq" }
+    ],
+    "created_at": "2025-08-08T02:53:05.021874Z",
+    "updated_at": "2025-08-08T02:53:05.021886Z"
+  },
+  {
+    "id": 17,
+    "user_input": "Find me companies hiring software engineers in SF that are under 200 employees in size with competit...",
+    "filters": [
+      {
+        "name": "vec_text",
+        "value": "Software Engineer",
+        "operator": "contains"
+      },
+      { "name": "location", "value": "san francisco", "operator": "contains" },
+      { "name": "company_industry_id", "value": "1", "operator": "" },
+      { "name": "max_salary", "value": 200000, "operator": "lte" },
+      { "name": "page_size", "value": 3, "operator": "" },
+      { "name": "exclude_expired", "value": true, "operator": "" },
+      { "name": "country_code", "value": "US", "operator": "eq" }
+    ],
+    "created_at": "2025-08-08T02:36:42.999395Z",
+    "updated_at": "2025-08-08T02:36:42.999412Z"
+  }
+]

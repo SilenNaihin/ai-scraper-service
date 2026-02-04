@@ -1,0 +1,72 @@
+{
+  "collection_name": "generated_design_product_leaders_top_ai_e2e",
+  "user_input": "Look for names of design and product leaders at top AI startups and companies.",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "012_post_tasks__route_request.json",
+      "method": "POST",
+      "url": "/tasks/route-request/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": "SKIPPED",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": "SKIPPED",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": "SKIPPED",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 7,
+  "has_assertions": true,
+  "filters_tested": [],
+  "enrichments_tested": [],
+  "filters_json": [],
+  "character_count": 78,
+  "quality_score": null,
+  "reasoning": "No data output found to evaluate",
+  "error": "No data results in test flow",
+  "processed_at": "2025-08-24T04:07:13.600625"
+}

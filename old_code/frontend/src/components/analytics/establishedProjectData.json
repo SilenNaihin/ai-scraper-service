@@ -1,0 +1,190 @@
+{
+  "uptime": {
+    "percentage": 99.2,
+    "period": "last 30 days",
+    "totalDowntime": "4h 32m",
+    "incidents": [
+      {
+        "timestamp": "2024-01-10T14:22:00Z",
+        "duration": "2h 15m",
+        "reason": "Database maintenance",
+        "resolved": true
+      },
+      {
+        "timestamp": "2024-01-05T03:45:00Z",
+        "duration": "1h 47m",
+        "reason": "API rate limit exceeded",
+        "resolved": true
+      },
+      {
+        "timestamp": "2023-12-28T16:30:00Z",
+        "duration": "30m",
+        "reason": "SSL certificate renewal",
+        "resolved": true
+      }
+    ],
+    "startDate": "2023-11-01T00:00:00Z",
+    "status": "healthy"
+  },
+  "tokens": {
+    "totalUsed": 2847629,
+    "totalCost": 284.76,
+    "period": "last 30 days",
+    "byModel": {
+      "gpt-4o-mini": {
+        "tokens": 1523847,
+        "cost": 152.38,
+        "requests": 2847
+      },
+      "claude-4-sonnet": {
+        "tokens": 892645,
+        "cost": 89.26,
+        "requests": 1685
+      },
+      "gpt-4o": {
+        "tokens": 431137,
+        "cost": 43.12,
+        "requests": 956
+      }
+    },
+    "trend": "up",
+    "percentageChange": "+23.5%"
+  },
+  "errors": {
+    "total": 156,
+    "period": "last 30 days",
+    "byType": {
+      "validation_error": 89,
+      "timeout": 34,
+      "auth_error": 12,
+      "rate_limit": 21
+    },
+    "recent": [
+      {
+        "timestamp": "2024-01-14T15:30:00Z",
+        "type": "rate_limit",
+        "message": "OpenAI API rate limit exceeded for organization",
+        "resolved": true
+      },
+      {
+        "timestamp": "2024-01-14T12:45:00Z",
+        "type": "validation_error",
+        "message": "Invalid LinkedIn URL format",
+        "resolved": true
+      },
+      {
+        "timestamp": "2024-01-14T09:22:00Z",
+        "type": "timeout",
+        "message": "External API timeout: company enrichment service",
+        "resolved": false
+      },
+      {
+        "timestamp": "2024-01-13T18:15:00Z",
+        "type": "auth_error",
+        "message": "Invalid API key for data provider",
+        "resolved": true
+      }
+    ],
+    "errorRate": 1.8
+  },
+  "load": {
+    "avgResponseTime": 1247,
+    "peakResponseTime": 8942,
+    "period": "last 30 days",
+    "requests": {
+      "total": 8642,
+      "successful": 8486,
+      "failed": 156,
+      "avgPerDay": 288.1
+    },
+    "performance": {
+      "status": "good",
+      "cpuUsage": 67,
+      "memoryUsage": 74,
+      "diskUsage": 23
+    }
+  },
+  "cardinality": {
+    "alerts": [
+      {
+        "id": "card_005",
+        "type": "warning",
+        "title": "High Error Rate",
+        "message": "Validation errors have increased 15% in the last week. Consider reviewing data source quality.",
+        "priority": "high",
+        "timestamp": "2024-01-14T08:00:00Z",
+        "actionable": true,
+        "action": "Review data sources"
+      },
+      {
+        "id": "card_004",
+        "type": "info",
+        "title": "Cost Optimization",
+        "message": "Consider switching 30% of GPT-4 requests to GPT-3.5-turbo to reduce costs by ~$45/month",
+        "priority": "medium",
+        "timestamp": "2024-01-13T12:00:00Z",
+        "actionable": true,
+        "action": "Optimize model usage"
+      },
+      {
+        "id": "card_003",
+        "type": "success",
+        "title": "Performance Improvement",
+        "message": "Response times improved 22% after infrastructure optimizations",
+        "priority": "low",
+        "timestamp": "2024-01-12T16:30:00Z",
+        "actionable": false
+      },
+      {
+        "id": "card_002",
+        "type": "warning",
+        "title": "Data Quality Alert",
+        "message": "Company industry field missing in 34% of new records. This affects filtering accuracy.",
+        "priority": "high",
+        "timestamp": "2024-01-11T09:45:00Z",
+        "actionable": true,
+        "action": "Enable industry enrichment"
+      }
+    ],
+    "dataQuality": {
+      "score": 72,
+      "issues": [
+        {
+          "field": "company_industry",
+          "issue": "Missing in 34% of records",
+          "impact": "high"
+        },
+        {
+          "field": "email_verified",
+          "issue": "Not verified in 18% of contacts",
+          "impact": "medium"
+        },
+        {
+          "field": "company_size",
+          "issue": "Inconsistent format in 12% of records",
+          "impact": "low"
+        }
+      ]
+    },
+    "recommendations": [
+      {
+        "type": "prompt_optimization",
+        "title": "Optimize validation prompts",
+        "description": "Current prompts are causing 23% more validation errors than optimal. Consider A/B testing new prompt variations.",
+        "priority": "high"
+      },
+      {
+        "type": "cost_optimization",
+        "title": "Model selection optimization",
+        "description": "Analysis shows 35% of GPT-4 requests could achieve same quality with GPT-3.5-turbo, saving ~$50/month",
+        "priority": "medium"
+      },
+      {
+        "type": "data_enrichment",
+        "title": "Industry classification",
+        "description": "Enable automatic industry classification to improve data completeness from 72% to estimated 91%",
+        "priority": "high"
+      }
+    ]
+  }
+}

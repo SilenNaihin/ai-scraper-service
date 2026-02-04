@@ -1,0 +1,2193 @@
+{
+  "collection_name": "generated_bilingual_spanish_agencies_pre2000_e2e",
+  "user_input": "Look for bilingual customer support roles requiring Spanish at agencies founded before 2000.",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "012_post_tasks__route_request.json",
+      "method": "POST",
+      "url": "/tasks/route-request/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 2,
+      "filters_applied": 7
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/altaresourceshcm/CANDIDATEPORTAL/jobs/8514",
+          "cities": [
+            {
+              "asciiname": "Brea",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5330582,
+              "latitude": "33.91668",
+              "longitude": "-117.90006",
+              "name": "Brea",
+              "population": 41944,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/alta-resources/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_WnDreNr.png",
+            "name": "Alta Resources",
+            "source_id": 58,
+            "twitter_handle": "AltaResources",
+            "website_url": "https://www.altaresources.com/"
+          },
+          "cosine_dist": 0.3348155221973924,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Alta Resources is Hiring!<br/><br/><br/>Summary<br/>EARN $17.00-$19.00 hr. Based on Experience<br/>The Bilingual Customer Care Representative position provides professional, quality, and \"best in class\" service (and sales support) for existing or prospective customers by using a consultative approach that reflects the culture and philosophies of Alta and our clients. This position will involve work activities in many capacities including, but not limited to: inbound and/or outbound phone calls, email, chat, letter, fax, mail and sample fulfillment, data entry, surveys, validation of orders, and social media.<br/><br/>Additional duties may include updating reports, assist in the final testing of new surveys and processes, and some data analysis. This role is responsible to facilitate, analyze and resolve any customer issues, provide product support and/or investigate questions or follow up to resolve those concerns in an accurate and timely manner to ensure customer retention and loyalty.<br/>Essential Duties &amp; Responsibility<br/>Other duties may be assigned.<br/><br/>   \u2022 Serves as a company ambassador by delivering a high level of professionalism and quality through the delivery of exceptional customer service and support by utilizing strong verbal and written communication skills and effective telephone techniques.<br/>   \u2022 Troubleshoots and problem solves customer's issues or concerns by providing solutions, recommendations, replacements, gathering of sensitive information, and/or detailed product information with a sense of urgency while using a positive and empathic approach at all times.<br/>   \u2022 Completes, maintains, and processes pertinent paperwork and records with a high attention to detail to ensure accurate data is entered in CRM, client systems, and other technology as needed. Additional duties may include balancing of orders, updating reports, assist in the final testing of new surveys, and some data analysis.<br/>   \u2022 May identify potential sales opportunities with customers regarding their product needs, or up selling related products.<br/>   \u2022 May translate and interpret foreign language(s) into English, and vice versa.<br/>   \u2022 Completes daily tasks within pre-established timelines by appropriately prioritizing multiple tasks within or across projects or cross functional teams with minimal direction from management.<br/>   \u2022 Meets all identified team and client performance metrics, goals and deadlines in a fast paced, ever changing, high performing team based environment. Provides back up support to other teams as needed.<br/>   \u2022 Takes the initiative to obtain and consistently upgrade product knowledge.<br/>   \u2022 Builds relationships and works closely with client, Alta co-workers, and all levels of the organization in a positive manner to supply necessary updates and reporting as needed.<br/>   \u2022 Recommends improvements to management in service, product, procedures, and/or packaging to support operational excellence or to prevent future issues of a similar nature.<br/>   \u2022 Report any training needs or system error/discrepancies to the supervisor.<br/>   \u2022 Complete other tasks as deemed appropriate by supervisor.<br/>   \u2022 Regular attendance, punctuality and adherence to agreed-upon schedule of availability are conditions of employment and essential function of this position.<br/>Leadership Responsibilities<br/>Although this position will not have responsibility for direct reports, the position requires active leadership in the way of supporting strategic initiatives as well as active personal development and application of the Six Sigma methodologies.<br/>Qualifications<br/>   \u2022 To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.<br/>   \u2022 Displays a high level of confidence, enthusiasm and a positive attitude with the desire to succeed and exceed customer expectations.  Has a passion to serve others.<br/>   \u2022 Excellent interpersonal, verbal and written communication skills. Ability to establish rapport, builds relationships and loyalty with external and internal customers and coworkers, and remains tactful when communicating negative information.<br/>   \u2022 Demonstrate an ability to display patience, empathy, and strong listening skills while ensuring customer needs are fulfilled in a timely and satisfactory fashion.<br/>   \u2022 Demonstrate an ability to maintain composure while diffusing and professionally negotiating a high-tension situation on a routine basis. Strong retention skills with the ability to follow a process flow and/or script as needed.<br/>   \u2022 Highly self-motivated with the ability to prioritize complex, diversified responsibilities, multi task effectively and execute tasks with minimum supervision. Strong organization and time management skills. Ability to remain focused and productive with tasks that may be repetitive. Strong attention to detail and accuracy.<br/>   \u2022 Solid logical decision making and troubleshooting skills with the ability to problem solve in a timely and effective manner. Exercises good judgment. Takes ownership of issues or questions and will escalate problems to the appropriate person and follow up accordingly to the customer. Knows when to involve supervisors.<br/>   \u2022 Ability to maintain a high level of confidentiality by handling sensitive and private client and customer information in accordance to Alta Resources and Client's policies and regulatory requirements.<br/>   \u2022 Embraces change and is flexible to the needs of the business and team.<br/>   \u2022 Proven ability to meet deadlines and key metrics, work independently, as a team player, and drive results in a fast paced, team based environment. Must be willing to assist teammates and build strong relationships to achieve company and department goals.<br/>   \u2022 Ability to accept and apply coaching and feedback from leadership.<br/>   \u2022 Proven track record of reliability and a strong work ethic is a must.<br/><br/>EDUCATION and/or EXPERIENCE<br/>   \u2022 High school diploma or equivalent (GED, HSED) required. Post high school education is preferred.<br/>   \u2022 Must be fluent in Spanish &amp; English as required by role.<br/>   \u2022 Previous work experience in customer service, sales, training, or member retention required. Industry experience or any other service related industry experience is a plus.<br/>   \u2022 Ability to quickly learn complex program and product knowledge, work on a PC, accessing and navigating multiple software applications in a Windows environment while talking to the customer on the phone via a headset at the same time. Beginner to Intermediate knowledge and use of Microsoft Suite, primarily in Word, Excel, PowerPoint, and Outlook is desired. Keying data entry efficiently and accurately with proficiency in typing/keyboard is required. Polished phone demeanor, tone and etiquette is required.<br/><br/><br/>Neenah, WI | Brea, CA | Fort Myers, FL | Pasig City, PH | Belize City, BZ | Mexico City, MX<br/>About Us | Careers | Need Assistance | 877.464.2582 | Privacy Policy",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "8514",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Brea, CA, 92821, USA",
+          "published": "2025-07-25T14:00:58Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "38000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Bilingual Customer Care Rep - Spanish",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/altaresourceshcm/CANDIDATEPORTAL/jobs/8564",
+          "cities": [
+            {
+              "asciiname": "Fort Myers",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155995,
+              "latitude": "26.62168",
+              "longitude": "-81.84059",
+              "name": "Fort Myers",
+              "population": 74013,
+              "state": {
+                "asciiname": "Florida",
+                "code": "FL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4155751,
+                "name": "Florida"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/alta-resources/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_WnDreNr.png",
+            "name": "Alta Resources",
+            "source_id": 58,
+            "twitter_handle": "AltaResources",
+            "website_url": "https://www.altaresources.com/"
+          },
+          "cosine_dist": 0.36023673112618415,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Alta Resources is Hiring!<br/><br/><br/>Summary<br/>The Bilingual Customer Care Representative position provides professional, quality, and \"best in class\" service (and sales support) for existing or prospective customers by using a consultative approach that reflects the culture and philosophies of Alta and our clients. This position will involve work activities in many capacities including, but not limited to: inbound and/or outbound phone calls, email, chat, letter, fax, mail and sample fulfillment, data entry, surveys, validation of orders, and social media.<br/><br/>Additional duties may include updating reports, assist in the final testing of new surveys and processes, and some data analysis. This role is responsible to facilitate, analyze and resolve any customer issues, provide product support and/or investigate questions or follow up to resolve those concerns in an accurate and timely manner to ensure customer retention and loyalty.<br/>Essential Duties &amp; Responsibility<br/>Other duties may be assigned.<br/><br/>   \u2022 Serves as a company ambassador by delivering a high level of professionalism and quality through the delivery of exceptional customer service and support by utilizing strong verbal and written communication skills and effective telephone techniques.<br/>   \u2022 Troubleshoots and problem solves customer's issues or concerns by providing solutions, recommendations, replacements, gathering of sensitive information, and/or detailed product information with a sense of urgency while using a positive and empathic approach at all times.<br/>   \u2022 Completes, maintains, and processes pertinent paperwork and records with a high attention to detail to ensure accurate data is entered in CRM, client systems, and other technology as needed. Additional duties may include balancing of orders, updating reports, assist in the final testing of new surveys, and some data analysis.<br/>   \u2022 May identify potential sales opportunities with customers regarding their product needs, or up selling related products.<br/>   \u2022 May translate and interpret foreign language(s) into English, and vice versa.<br/>   \u2022 Completes daily tasks within pre-established timelines by appropriately prioritizing multiple tasks within or across projects or cross functional teams with minimal direction from management.<br/>   \u2022 Meets all identified team and client performance metrics, goals and deadlines in a fast paced, ever changing, high performing team based environment. Provides back up support to other teams as needed.<br/>   \u2022 Takes the initiative to obtain and consistently upgrade product knowledge.<br/>   \u2022 Builds relationships and works closely with client, Alta co-workers, and all levels of the organization in a positive manner to supply necessary updates and reporting as needed.<br/>   \u2022 Recommends improvements to management in service, product, procedures, and/or packaging to support operational excellence or to prevent future issues of a similar nature.<br/>   \u2022 Report any training needs or system error/discrepancies to the supervisor.<br/>   \u2022 Complete other tasks as deemed appropriate by supervisor.<br/>   \u2022 Regular attendance, punctuality and adherence to agreed-upon schedule of availability are conditions of employment and essential function of this position.<br/>Leadership Responsibilities<br/>Although this position will not have responsibility for direct reports, the position requires active leadership in the way of supporting strategic initiatives as well as active personal development and application of the Six Sigma methodologies.<br/>Qualifications<br/>   \u2022 To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.<br/>   \u2022 Displays a high level of confidence, enthusiasm and a positive attitude with the desire to succeed and exceed customer expectations.  Has a passion to serve others.<br/>   \u2022 Excellent interpersonal, verbal and written communication skills. Ability to establish rapport, builds relationships and loyalty with external and internal customers and coworkers, and remains tactful when communicating negative information.<br/>   \u2022 Demonstrate an ability to display patience, empathy, and strong listening skills while ensuring customer needs are fulfilled in a timely and satisfactory fashion.<br/>   \u2022 Demonstrate an ability to maintain composure while diffusing and professionally negotiating a high-tension situation on a routine basis. Strong retention skills with the ability to follow a process flow and/or script as needed.<br/>   \u2022 Highly self-motivated with the ability to prioritize complex, diversified responsibilities, multi task effectively and execute tasks with minimum supervision. Strong organization and time management skills. Ability to remain focused and productive with tasks that may be repetitive. Strong attention to detail and accuracy.<br/>   \u2022 Solid logical decision making and troubleshooting skills with the ability to problem solve in a timely and effective manner. Exercises good judgment. Takes ownership of issues or questions and will escalate problems to the appropriate person and follow up accordingly to the customer. Knows when to involve supervisors.<br/>   \u2022 Ability to maintain a high level of confidentiality by handling sensitive and private client and customer information in accordance to Alta Resources and Client's policies and regulatory requirements.<br/>   \u2022 Embraces change and is flexible to the needs of the business and team.<br/>   \u2022 Proven ability to meet deadlines and key metrics, work independently, as a team player, and drive results in a fast paced, team based environment. Must be willing to assist teammates and build strong relationships to achieve company and department goals.<br/>   \u2022 Ability to accept and apply coaching and feedback from leadership.<br/>   \u2022 Proven track record of reliability and a strong work ethic is a must.<br/><br/>EDUCATION and/or EXPERIENCE<br/>   \u2022 High school diploma or equivalent (GED, HSED) required. Post high school education is preferred.<br/>   \u2022 Must be fluent in Spanish &amp; English, French &amp; English, or German &amp; English as required by role.<br/>   \u2022 Previous work experience in customer service, sales, training, or member retention required. Industry experience or any other service related industry experience is a plus.<br/>   \u2022 Ability to quickly learn complex program and product knowledge, work on a PC, accessing and navigating multiple software applications in a Windows environment while talking to the customer on the phone via a headset at the same time. Beginner to Intermediate knowledge and use of Microsoft Suite, primarily in Word, Excel, PowerPoint, and Outlook is desired. Keying data entry efficiently and accurately with proficiency in typing/keyboard is required. Polished phone demeanor, tone and etiquette is required.<br/><br/>TECHNOLOGY SKILL BASE<br/>This position requires a working knowledge of computer technology that includes, but is not limited to: Beginner to Intermediate Word, Excel, PowerPoint, and Microsoft Outlook. Must be able to effectively and efficiently utilize multiple Internet search windows. Individuals must possess the ability to learn and understand new software and other technology applications as introduced by the Client and Alta Resources.<br/><br/>LANGUAGE SKILLS<br/>Ability to read and comprehend simple instructions, short correspondence, and memos.  Ability to write simple correspondence.  Ability to effectively present information in one-on-one and small group situations to customers, clients, and other employees of the organization.<br/><br/>MATHEMATICAL SKILLS<br/>Ability to add and subtract two digit numbers and to multiply and divide with 10's and 100's.  Ability to perform these operations using units of American money and weight measurement, volume, and distance.<br/><br/>REASONING ABILITY<br/>Ability to apply common sense understanding to carry out instructions furnished in written, oral, or diagram form.  Ability to deal with problems involving several concrete variables in standardized situations.<br/>Work Environment<br/>Alta Resources is an equal employment opportunity employer.<br/><br/><br/>Neenah, WI | Brea, CA | Fort Myers, FL | Pasig City, PH | Belize City, BZ | Mexico City, MX<br/>About Us | Careers | Need Assistance | 877.464.2582 | Privacy Policy",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "8564",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Fort Myers, FL, 33913, USA",
+          "published": "2025-08-12T11:38:43Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Florida",
+              "code": "FL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155751,
+              "name": "Florida"
+            }
+          ],
+          "title": "Spanish Bilingual CCR",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/altaresourceshcm/CANDIDATEPORTAL/jobs/8562",
+          "cities": [
+            {
+              "asciiname": "Fort Myers",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155995,
+              "latitude": "26.62168",
+              "longitude": "-81.84059",
+              "name": "Fort Myers",
+              "population": 74013,
+              "state": {
+                "asciiname": "Florida",
+                "code": "FL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4155751,
+                "name": "Florida"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/alta-resources/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_WnDreNr.png",
+            "name": "Alta Resources",
+            "source_id": 58,
+            "twitter_handle": "AltaResources",
+            "website_url": "https://www.altaresources.com/"
+          },
+          "cosine_dist": 0.366297969898819,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Alta Resources is Hiring!<br/><br/><br/>Summary<br/>The Bilingual Customer Care Representative position provides professional, quality, and \"best in class\" service (and sales support) for existing or prospective customers by using a consultative approach that reflects the culture and philosophies of Alta and our clients. This position will involve work activities in many capacities including, but not limited to: inbound and/or outbound phone calls, email, chat, letter, fax, mail and sample fulfillment, data entry, surveys, validation of orders, and social media.<br/><br/>Additional duties may include updating reports, assist in the final testing of new surveys and processes, and some data analysis. This role is responsible to facilitate, analyze and resolve any customer issues, provide product support and/or investigate questions or follow up to resolve those concerns in an accurate and timely manner to ensure customer retention and loyalty.<br/>Essential Duties &amp; Responsibility<br/>Other duties may be assigned.<br/><br/>   \u2022 Serves as a company ambassador by delivering a high level of professionalism and quality through the delivery of exceptional customer service and support by utilizing strong verbal and written communication skills and effective telephone techniques.<br/>   \u2022 Troubleshoots and problem solves customer's issues or concerns by providing solutions, recommendations, replacements, gathering of sensitive information, and/or detailed product information with a sense of urgency while using a positive and empathic approach at all times.<br/>   \u2022 Completes, maintains, and processes pertinent paperwork and records with a high attention to detail to ensure accurate data is entered in CRM, client systems, and other technology as needed. Additional duties may include balancing of orders, updating reports, assist in the final testing of new surveys, and some data analysis.<br/>   \u2022 May identify potential sales opportunities with customers regarding their product needs, or up selling related products.<br/>   \u2022 May translate and interpret foreign language(s) into English, and vice versa.<br/>   \u2022 Completes daily tasks within pre-established timelines by appropriately prioritizing multiple tasks within or across projects or cross functional teams with minimal direction from management.<br/>   \u2022 Meets all identified team and client performance metrics, goals and deadlines in a fast paced, ever changing, high performing team based environment. Provides back up support to other teams as needed.<br/>   \u2022 Takes the initiative to obtain and consistently upgrade product knowledge.<br/>   \u2022 Builds relationships and works closely with client, Alta co-workers, and all levels of the organization in a positive manner to supply necessary updates and reporting as needed.<br/>   \u2022 Recommends improvements to management in service, product, procedures, and/or packaging to support operational excellence or to prevent future issues of a similar nature.<br/>   \u2022 Report any training needs or system error/discrepancies to the supervisor.<br/>   \u2022 Complete other tasks as deemed appropriate by supervisor.<br/>   \u2022 Regular attendance, punctuality and adherence to agreed-upon schedule of availability are conditions of employment and essential function of this position.<br/>Leadership Responsibilities<br/>Although this position will not have responsibility for direct reports, the position requires active leadership in the way of supporting strategic initiatives as well as active personal development and application of the Six Sigma methodologies.<br/>Qualifications<br/>   \u2022 To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.<br/>   \u2022 Displays a high level of confidence, enthusiasm and a positive attitude with the desire to succeed and exceed customer expectations.  Has a passion to serve others.<br/>   \u2022 Excellent interpersonal, verbal and written communication skills. Ability to establish rapport, builds relationships and loyalty with external and internal customers and coworkers, and remains tactful when communicating negative information.<br/>   \u2022 Demonstrate an ability to display patience, empathy, and strong listening skills while ensuring customer needs are fulfilled in a timely and satisfactory fashion.<br/>   \u2022 Demonstrate an ability to maintain composure while diffusing and professionally negotiating a high-tension situation on a routine basis. Strong retention skills with the ability to follow a process flow and/or script as needed.<br/>   \u2022 Highly self-motivated with the ability to prioritize complex, diversified responsibilities, multi task effectively and execute tasks with minimum supervision. Strong organization and time management skills. Ability to remain focused and productive with tasks that may be repetitive. Strong attention to detail and accuracy.<br/>   \u2022 Solid logical decision making and troubleshooting skills with the ability to problem solve in a timely and effective manner. Exercises good judgment. Takes ownership of issues or questions and will escalate problems to the appropriate person and follow up accordingly to the customer. Knows when to involve supervisors.<br/>   \u2022 Ability to maintain a high level of confidentiality by handling sensitive and private client and customer information in accordance to Alta Resources and Client's policies and regulatory requirements.<br/>   \u2022 Embraces change and is flexible to the needs of the business and team.<br/>   \u2022 Proven ability to meet deadlines and key metrics, work independently, as a team player, and drive results in a fast paced, team based environment. Must be willing to assist teammates and build strong relationships to achieve company and department goals.<br/>   \u2022 Ability to accept and apply coaching and feedback from leadership.<br/>   \u2022 Proven track record of reliability and a strong work ethic is a must.<br/><br/>EDUCATION and/or EXPERIENCE<br/>   \u2022 High school diploma or equivalent (GED, HSED) required. Post high school education is preferred.<br/>   \u2022 Must be fluent in Spanish &amp; English, French &amp; English, or German &amp; English as required by role.<br/>   \u2022 Previous work experience in customer service, sales, training, or member retention required. Industry experience or any other service related industry experience is a plus.<br/>   \u2022 Ability to quickly learn complex program and product knowledge, work on a PC, accessing and navigating multiple software applications in a Windows environment while talking to the customer on the phone via a headset at the same time. Beginner to Intermediate knowledge and use of Microsoft Suite, primarily in Word, Excel, PowerPoint, and Outlook is desired. Keying data entry efficiently and accurately with proficiency in typing/keyboard is required. Polished phone demeanor, tone and etiquette is required.<br/><br/>TECHNOLOGY SKILL BASE<br/>This position requires a working knowledge of computer technology that includes, but is not limited to: Beginner to Intermediate Word, Excel, PowerPoint, and Microsoft Outlook. Must be able to effectively and efficiently utilize multiple Internet search windows. Individuals must possess the ability to learn and understand new software and other technology applications as introduced by the Client and Alta Resources.<br/><br/>LANGUAGE SKILLS<br/>Ability to read and comprehend simple instructions, short correspondence, and memos.  Ability to write simple correspondence.  Ability to effectively present information in one-on-one and small group situations to customers, clients, and other employees of the organization.<br/><br/>MATHEMATICAL SKILLS<br/>Ability to add and subtract two digit numbers and to multiply and divide with 10's and 100's.  Ability to perform these operations using units of American money and weight measurement, volume, and distance.<br/><br/>REASONING ABILITY<br/>Ability to apply common sense understanding to carry out instructions furnished in written, oral, or diagram form.  Ability to deal with problems involving several concrete variables in standardized situations.<br/>Work Environment<br/>Alta Resources is an equal employment opportunity employer.<br/><br/><br/>Neenah, WI | Brea, CA | Fort Myers, FL | Pasig City, PH | Belize City, BZ | Mexico City, MX<br/>About Us | Careers | Need Assistance | 877.464.2582 | Privacy Policy",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "8562",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Fort Myers, FL, 33913, USA",
+          "published": "2025-08-12T11:37:04Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Florida",
+              "code": "FL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155751,
+              "name": "Florida"
+            }
+          ],
+          "title": "Bilingual French Customer Care Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/altaresourceshcm/CANDIDATEPORTAL/jobs/8494",
+          "cities": [
+            {
+              "asciiname": "Neenah",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5264223,
+              "latitude": "44.18582",
+              "longitude": "-88.46261",
+              "name": "Neenah",
+              "population": 25792,
+              "state": {
+                "asciiname": "Wisconsin",
+                "code": "WI",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5279468,
+                "name": "Wisconsin"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/alta-resources/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_WnDreNr.png",
+            "name": "Alta Resources",
+            "source_id": 58,
+            "twitter_handle": "AltaResources",
+            "website_url": "https://www.altaresources.com/"
+          },
+          "cosine_dist": 0.3822043475640622,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Alta Resources is Hiring!<br/><br/><br/>Alta Resources is hiring Spanish Bilingual Customer Service Representatives, located at our downtown Neenah call center, to support our client\u2019s products. You bring the desire to succeed as customer service professional and we\u2019ll provide the necessary training and on-going education. Previous work experience in healthcare, administrative, retail, food service or call center industries is helpful but not required.<br/><br/>Each of our client teams are like a small community within our company. Those members all have a passion to help and serve others. What we do, we do better than anyone. At Alta, people come first.<br/><br/>Duties &amp; Qualities<br/>   \u2022 Must be fluent in Spanish and English<br/>   \u2022 Use phone (voice), email and other forms of communication to address the needs of our client\u2019s customers<br/>   \u2022 Help facilitate, analyze &amp; resolve customer issues<br/>   \u2022 Provide product support, solutions &amp; additional product information<br/>   \u2022 Strong desire and passion to help and serve others<br/>   \u2022 High level of confidence, enthusiasm and a positive attitude<br/>   \u2022 Excellent verbal and written communication skills<br/>   \u2022 Ability to build relationships with clients, customers and co-workers<br/>Working at Alta Resources<br/>   \u2022 Work with people &amp; customers that are passionate about the same things you are<br/>   \u2022 Expand your writing &amp; communication skills<br/>   \u2022 On-the-job paid training<br/>   \u2022 Career advancement &amp; education reimbursements<br/>   \u2022 Product discounts, incentives and other freebies<br/>Additional Job Information<br/>   \u2022 Full benefits available for full-time employees including: PTO, holiday pay, insurance, 401(k) and education assistance<br/><br/><br/>Neenah, WI | Brea, CA | Fort Myers, FL | Pasig City, PH | Belize City, BZ | Mexico City, MX<br/>About Us | Careers | Need Assistance | 877.464.2582 | Privacy Policy",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "8494",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Neenah, WI, 54956, USA",
+          "published": "2025-07-07T16:45:05Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Wisconsin",
+              "code": "WI",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5279468,
+              "name": "Wisconsin"
+            }
+          ],
+          "title": "Spanish Bilingual Customer Care Rep",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-salelytics.icims.com/jobs/4745/10-06-25---bil-sr.-customer-care-associate---%2416.50-hour/job?in_iframe=1",
+          "cities": [
+            {
+              "asciiname": "San Antonio",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4726206,
+              "latitude": "29.42412",
+              "longitude": "-98.49363",
+              "name": "San Antonio",
+              "population": 1434625,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/salelytics",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/salelytics_logo.jpeg",
+            "name": "Salelytics",
+            "source_id": 16,
+            "twitter_handle": "SalelyticsHQ",
+            "website_url": "https://salelytics.com"
+          },
+          "cosine_dist": 0.41598280364119045,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Overview</h2>\n<p>Responsible for connecting with healthcare professionals in English and Spanish. In this role we're requiring strong communication and presentation skills to provide education and awareness to client products.\u00a0 Associates are responsible for processing various incoming and outgoing education focused phone calls for assigned clients and programs in accordance with policies, procedures, quality standards, and federal laws and regulation.</p>\n<p>\u00a0</p>\n<p>Wages: $16.50/hour</p>\n<h2>Responsibilities</h2>\n<p>Hiring location: 5000, Interstate 10 West, 11330 Frontage Rd, San Antonio, TX 78249</p>\n<p>\u00a0</p>\n<p><strong><u>Essential Duties:\u00a0 </u></strong></p>\n<p>Customer Care and Technical Job Functions\u2013Connect with customers and potential customers in order to help resolve and find solutions to customer issues of a general and/or technical nature, while ensuring adherence to corporate and department policies and procedures</p>\n<ul>\n<li>Exercise exceptional communication skills in an effort to optimize each contact with an existing or potential customer</li>\n<li>Process incoming and outgoing focused phone calls to collect information, investigate issues, or diagnose and troubleshoot problems</li>\n<li>Research and resolve issues, within the scope of responsibility</li>\n<li>Obtain, enter, and verify customer information in designated systems</li>\n<li>Document customer notes with clear, concise explanations in a timely, and accurate manner, navigating systems while on the phone and documenting as much of the conversation in real-time as possible</li>\n<li>Maintain established quality, calls/interactions per hour, and response time metrics, while supporting overall goals and objectives</li>\n<li>Maintain excellent product knowledge, stay informed with training updates and email updates</li>\n<li>Follow proper escalation pathways determined by each program and situations</li>\n<li>Escalate to Manager, any situation as documented in procedure or is outside of the associates control that could adversely impact the Company or Salelytics</li>\n<li>Ability to handle customer support inquiries and customer support complaints</li>\n<li>Ability to manage multiple\u00a0 channels\u00a0 of\u00a0 communication,\u00a0 including\u00a0 inbound\u00a0 and\u00a0 outbound\u00a0 phone, email, chat and paper</li>\n<li>Ability to move between varying types of inquiries within the same shift</li>\n<li>Communicate in English and Spanish</li>\n</ul>\n<p>\u00a0</p>\n<p><strong><u>Customer Retention/Generation/Qualification:</u></strong></p>\n<p>As required, perform calls to businesses and/or consumers in order to further qualify prospects, generate leads or retain customers for assigned client and program, ensuring adherence to established policies and procedures</p>\n<p><strong><u>Customer Care Associate Job Description:</u></strong></p>\n<p>This job description indicates in general the nature and levels of work, knowledge, skills, abilities and other essential functions (as covered under the Americans with Disabilities Act) expected of an incumbent. It is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities required of an incumbent. An incumbent may be asked to perform other duties as required.</p>\n<ul>\n<li>Optimize each contact by outlining opportunities and benefits of pursuing relationship with assigned client</li>\n<li>Document interactions based on client specifications in an accurate and timely manner</li>\n<li>Maintain established calls per hour and response time metrics, while supporting Company goals and objectives</li>\n</ul>\n<p>\u00a0</p>\n<p><strong><u>General Associate Job Responsibilities</u></strong></p>\n<ul>\n<li>Exercise exceptional customer service skills in an effort to optimize each contact with the customer</li>\n<li>Ensure that calls\u00a0 are\u00a0 processed\u00a0 in\u00a0 strict\u00a0 adherence\u00a0 to\u00a0 established\u00a0 policies,\u00a0 procedures,\u00a0 quality standards as well as applicable federal laws and regulations</li>\n<li>Assist in resolving routine program quality issues by identifying issue(s) and researching in a timely manner</li>\n<li>Maintain required documentation in an accurate and timely manner using established systems</li>\n<li>Maintain strict confidentiality of information provided by customer or data accessed within assigned systems</li>\n<li>Maintain an\u00a0 in-depth\u00a0 knowledge\u00a0 of\u00a0 assigned\u00a0 client's\u00a0 products\u00a0 and\u00a0 service,\u00a0 as\u00a0 well\u00a0 as policies\u00a0 and procedures regarding customer calls</li>\n<li>Establish and maintain a professional relationship with internal/external customers, team members and department contacts</li>\n<li>Escalate to supervisor any situation outside the employee\u2019s control that could adversely impact the services being provided</li>\n</ul>\n<p>\u00a0</p>\n<p><strong><u>Related Duties as Assigned</u></strong></p>\n<ul>\n<li>The job\u00a0 description\u00a0 documents\u00a0 the\u00a0 general\u00a0 nature\u00a0 and\u00a0 level\u00a0 of\u00a0 work\u00a0 but\u00a0 is\u00a0 not\u00a0 intended\u00a0 to\u00a0 be\u00a0 a comprehensive list of all activities, duties, and responsibilities required of job incumbents</li>\n<li>Consequently, job incumbents may be asked to perform other duties as required</li>\n<li>Also note,\u00a0 that\u00a0 reasonable\u00a0 accommodations may\u00a0 be\u00a0 made\u00a0 to\u00a0 enable\u00a0 individuals\u00a0 with\u00a0 disabilities\u00a0 to perform the functions outlined above</li>\n<li>Please contact \u00a0your\u00a0 local\u00a0 Employee\u00a0 Relations\u00a0 representative\u00a0 to\u00a0 request\u00a0 a\u00a0 review\u00a0 of\u00a0 any such accommodations</li>\n</ul>\n<h2>Qualifications</h2>\n<p>Posting Ends: 8/27/25</p>\n<p>\u00a0</p>\n<p><strong><u>Minimum Qualifications:\u00a0 </u></strong></p>\n<ul>\n<li>Ability to demonstrate internet-based, multi-screen computer navigation with ease</li>\n<li>Ability to demonstrate handheld, wireless device navigation and troubleshooting capabilities</li>\n<li>Ability to demonstrate customer engagement soft skills</li>\n<li>Ability to demonstrate understanding of the FDA regulated, Healthcare environment</li>\n<li>Minimum 6 months Healthcare experience or 6 months customer service experience, preferably in a call-center environment</li>\n<li>Preferred technical troubleshooting experience</li>\n<li>Preferred customer service experience</li>\n<li>Ability to fluently speak English &amp; Spanish</li>\n</ul>\n<p>MarketSource and Salelytics is an Equal Opportunity Employer and will consider all applications without regards to race, sex, age, color, religion, national origin, veteran status, disability, sexual orientation, gender identity, genetic information or any characteristic protected by law. If you would like to request reasonable accommodation, such as the modification or adjustment of the job application process or interviewing process due to a disability, please call 877-883-4575 or email <u>HR@MarketSource.com</u>.</p>\n<p>\u00a0</p>\n<p>Eligibility requirements apply to some benefits and may depend on your job classification and length of employment. Benefits are subject to change and may be subject to specific elections, plan, or program terms.\u00a0 This role may be eligible for the following:</p>\n<ul>\n<li>Medical, dental &amp; vision</li>\n<li>401(k)/Roth</li>\n<li>Insurance (Basic/Supplemental Life &amp; AD&amp;D)</li>\n<li>Short and long-term disability</li>\n<li>Health &amp; Dependent Care Spending Accounts (HSA &amp; DCFSA)</li>\n<li>Transportation benefits</li>\n<li>Employee Assistance Program</li>\n<li>Time Off/Leave (PTO, Vacation or Sick Leave)</li>\n</ul>\n<p>San Fran Candidates only: Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.</p>\n<p>Los Angeles Candidates only: We will consider for employment all qualified applicants, including those with criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the City of Los Angeles' Fair Chance Initiative for Hiring Ordinance.</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": null,
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Antonio, TX, United States",
+          "published": "2025-08-21T11:13:06Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "33000",
+          "salary_min": "33000",
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "10/06/25 - BIL Sr. Customer Care Associate - $16.50/hour",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://csipm.catsone.com/careers/113813-General/jobs/16639728-Bilingual-Leasing-Consultant",
+          "cities": [
+            {
+              "asciiname": "Tempe",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5317058,
+              "latitude": "33.41477",
+              "longitude": "-111.90931",
+              "name": "Tempe",
+              "population": 175826,
+              "state": {
+                "asciiname": "Arizona",
+                "code": "AZ",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5551752,
+                "name": "Arizona"
+              },
+              "timezone": "America/Phoenix"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/career-strategies/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_tJiqfZS.png",
+            "name": "Career Strategies, Inc.",
+            "source_id": 65,
+            "twitter_handle": null,
+            "website_url": "https://www.csi4jobs.com/"
+          },
+          "cosine_dist": 0.41423157368060803,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<span><b>Bilingual Leasing Consultant</b></span><br/>\n<span>Do you thrive in a fast-paced, customer-centered environment and have a passion for helping others find their perfect home? Join us as a <b>Bilingual Leasing Consultant</b>\u00a0and use your communication and organizational skills to make a positive impact in the lives of residents!</span><br/>\n<span><b>Your Role</b></span>\n<ul>\n<li><span><span><b>Guide Prospective Residents:</b> Lead informative and engaging property tours, highlighting features that make the community stand out.</span></span></li>\n<li><span><span><b>Deliver Exceptional Support:</b> Handle inquiries from prospects and residents promptly via phone, email, and in-person interactions.</span></span></li>\n<li><span><span><b>Utilize Technology:</b> Efficiently manage applications, resident information, and leasing tasks with tools like Yardi, CRM, or AppFolio.</span></span></li>\n<li><span><span><b>Promote Fairness:</b> Uphold Fair Housing guidelines to ensure an inclusive leasing process.</span></span></li>\n<li><span><span><b>Drive Team Goals:</b> Collaborate with your team to meet and exceed occupancy and leasing targets.</span></span></li>\n</ul>\n<span><b>What You Bring</b></span>\n<ul>\n<li><span><span><b>Bilingual Expertise:</b> Fluency in English and\u00a0Spanish\u00a0is essential.</span></span></li>\n<li><span><span><b>Leasing or Customer Service Experience:</b> At least 6 months in a Leasing Specialist role.</span></span></li>\n<li><span><span><b>Tech Proficiency:</b> Experience with leasing platforms like Yardi, CRM, or AppFolio.</span></span></li>\n<li><span><span><b>Knowledge of Regulations:</b> Understanding of Fair Housing laws and practices with recent training.</span></span></li>\n<li><span><span><b>Availability:</b> Flexible schedule, including weekends, to meet the needs of the community.</span></span></li>\n<li><span><span><b>Dependable Transportation:</b> Reliable commuting\u00a0to the property on time.</span></span></li>\n</ul>\n<br/>\n<span><span><strong>Pay</strong>: $19.00-$20.00 (dependent on qualifications and certifications)</span></span>\n<span><b>Why Choose Us?</b></span><br/>\n<span>Join a dynamic and supportive team where your bilingual skills and leasing expertise will be valued and rewarded. Enjoy opportunities for growth while making a meaningful impact in your community.</span><br/>\n<span><b>Take the next step in your career\u2014apply today to become a Bilingual Leasing Specialist!</b></span><br/>\n<br/>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "16639728",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Tempe, Arizona",
+          "published": "2025-04-01T23:22:11Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Arizona",
+              "code": "AZ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5551752,
+              "name": "Arizona"
+            }
+          ],
+          "title": "Bilingual Leasing Consultant",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://billgosling.wd5.myworkdayjobs.com/en-US/Global/job/Hampton-Virginia-2F/Floor-Support--Operations_REQ-00026521",
+          "cities": [
+            {
+              "asciiname": "Hampton",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4762894,
+              "latitude": "37.02987",
+              "longitude": "-76.34522",
+              "name": "Hampton",
+              "population": 136454,
+              "state": {
+                "asciiname": "Virginia",
+                "code": "VA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254928,
+                "name": "Virginia"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/bill-gosling-outsourcing",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_8RaC2z5.png",
+            "name": "Bill Gosling Outsourcing",
+            "source_id": 14,
+            "twitter_handle": "bgocareers",
+            "website_url": "https://www.billgosling.com/"
+          },
+          "cosine_dist": 0.4261772261819994,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><b>Join a Team That\u2019s Passionate About Making Lives Better!</b></p><p></p><p><span>At Bill Gosling Outsourcing, we believe that success starts with an amazing team. We are a global leader in outsourcing solutions, we focus on making lives better, one connection at a time. We provide tailored solutions to businesses around the globe, specializing in customer care, sales, and financial services. We\u2019re looking for enthusiastic, driven individuals to join our dynamic work environment where </span><i><span>fun meets results</span></i><span>!</span></p><p></p>The Floor Support acts as a subject matter expert in various processes as it relates to dealing with customers on a daily basis, promptly responding to all inquiries over the phone in a courteous and efficient manner and takes necessary follow up actions until the customer issues are fully resolved.<p></p><p><span><b>What You'll Do:</b></span></p><p>The Floor Support acts as a subject matter expert in various processes as it relates to dealing with customers on a daily basis, promptly responding to all inquiries over the phone in a courteous and efficient manner and takes necessary follow up actions until the customer issues are fully resolved.</p><ul><li>Assist team members by answering questions and providing support on customer transactions, including, but not limited to: taking escalated Supervisor calls, evaluating call recordings and QA call review</li><li>Assist with distribution of reports, mail, and other correspondence to team members</li><li>Flexible team player in respect to investing additional time in to the team when necessary; including coverage on when required and support in team hours tracking/progression throughout each month</li><li>Champion company core values and other company programs to engage and motivate our employees</li><li>Other duties as assigned</li></ul><p></p><h2><span>IND01</span></h2><p></p><h2><b>Education</b></h2><p><i>North America - Minimum High School Diploma or equivalent is required<br/>Philippines \u2013 Minimum of 2 years post-secondary or equivalent is required<br/>Costa Rica \u2013 No Minimum requirement<br/>United Kingdom \u2013 No Minimum requirement</i></p><p><i><span>Trinidad &amp; Tobago \u2013 Minimum 3 CSEC passes</span></i></p><p><i><span>English is compulsory in all locations</span></i></p><p><b>Experience</b></p><p><i>Previous experience in an Agent role</i></p><p></p><p><b><span>Certificates/Licenses</span></b></p><p><i>Must be able to be licensed with the appropriate collection/trace licenses for all applicable jurisdictions, if required</i></p><p></p><p><span><b>What We're Looking For:</b></span></p><p>All Information security responsibilities can be located in The Book of Bill (Global) and The Book of Bill (Global) \u2013 French. \u00a0Please note that Information security responsibilities are based on role.</p><p></p><p><span><b>Why Join Us?</b></span></p><ul><li><p><b>Growth Opportunities</b>: We believe in promoting from within and providing opportunities for career advancement.</p></li><li><p><b>Comprehensive Training</b>: We offer extensive paid training to ensure you\u2019re equipped for success.</p></li><li><p><b>Team-Oriented Culture</b>: Work in a collaborative, supportive environment with peers who are passionate about what they do.</p></li><li><p><b>Diversity &amp; Inclusion:</b> We celebrate the unique perspectives and contributions of all our employees.</p></li><li><p><b>Fun Workplace:</b> Join a vibrant team that knows how to have fun! From team engagement activities to social events, we foster a lively and inclusive work environment where you\u2019ll build strong connections.</p></li><li><p><b>State-of-the-Art Offices:</b> Work in our modern, well-equipped offices designed to enhance collaboration and productivity. \u00a0</p></li><li><p><b>Rewarding Work:</b> Help businesses grow while making a real difference in people\u2019s lives!</p></li></ul><p></p><p><span><span><b>Get to Know Us Better! </b></span>Follow us to get an insider view of our team in action, our values in motion, and a sneak peek into what makes us an awesome place to work!</span></p><p><span>\u00a0</span></p><p><span>Twitter &amp; Instagram: bgocareers\u00a0</span></p><p><span>Facebook: <a href=\"https://www.facebook.com/BillGoslingOutsourcing/\" rel=\"noopener noreferrer\" target=\"_blank\"><u>Bill Gosling Outsourcing</u></a></span></p><p><span>LinkedIn: <a href=\"https://www.linkedin.com/company/bill-gosling-outsourcing\" rel=\"noopener noreferrer\" target=\"_blank\"><u>Bill Gosling Outsourcing</u></a></span></p><p><span>Website \u2013 <a href=\"https://www.billgosling.com/careers\" rel=\"noopener noreferrer\" target=\"_blank\"><span><span><span><span><span><span><span>https://www.billgosling.com/careers</span></span></span></span></span></span></span></a></span></p><p><span>\u00a0</span></p><p><span><span>By applying to this position, you acknowledge that you have read and understood Bill Gosling Outsourcing\u2019s </span><a href=\"http://www.billgosling.com/privacy-policy/\" rel=\"noopener noreferrer\" target=\"_blank\">Privacy Policy</a><span> and consent to the collection, use, and storage of personal information in accordance with the policy.</span></span></p><p><span>\u00a0</span></p><p><span><i>At Bill Gosling Outsourcing, we believe that diversity makes us stronger. We welcome applicants from all backgrounds and are committed to creating an inclusive and supportive workplace where everyone can thrive. Regardless of your race, gender, age, ability status, or any other characteristic, you are valued here.</i>\u00a0<i>If you require accommodations at any stage of the hiring process, we are happy to work with you to ensure you have the support you need \u2013 just let us know.</i></span></p><p><span>\u00a0</span></p><p><span><span><b>Bill Gosling Outsourcing \u2013 Where your career thrives!</b></span></span></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "REQ-00026521",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Hampton, Virginia (2F), United States",
+          "published": "2025-08-21T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Virginia",
+              "code": "VA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254928,
+              "name": "Virginia"
+            }
+          ],
+          "title": "Floor Support, Operations",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://csipm.catsone.com/careers/113813-General/jobs/16642505-Bilingual-Leasing-Agent-Apartment-Community",
+          "cities": [
+            {
+              "asciiname": "Mesa",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5304391,
+              "latitude": "33.42227",
+              "longitude": "-111.82264",
+              "name": "Mesa",
+              "population": 471825,
+              "state": {
+                "asciiname": "Arizona",
+                "code": "AZ",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5551752,
+                "name": "Arizona"
+              },
+              "timezone": "America/Phoenix"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/career-strategies/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_tJiqfZS.png",
+            "name": "Career Strategies, Inc.",
+            "source_id": 65,
+            "twitter_handle": null,
+            "website_url": "https://www.csi4jobs.com/"
+          },
+          "cosine_dist": 0.43194379497974633,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<span><b>Your Role</b><br/>\nAs a Bilingual Leasing Agent, you'll play a vital role in providing exceptional service and fostering a welcoming community. Your responsibilities will include:</span>\n<ul>\n<li><span><span><b>Engage with Future Residents:</b>\u00a0Conduct engaging property tours that highlight the features and benefits of our apartments.</span></span></li>\n<li><span><span><b>Deliver Outstanding Service:</b>\u00a0Respond promptly and professionally to inquiries in person, over the phone, and through email to ensure prospects feel valued.</span></span></li>\n<li><span><span><b>Use Cutting-Edge Tools:</b>\u00a0Utilize property management software like Yardi, CRM, or AppFolio to process applications, maintain resident records, and streamline operations.</span></span></li>\n<li><span><span><b>Promote Fairness:</b>\u00a0Adhere to Fair Housing guidelines, creating an equitable experience for all.</span></span></li>\n<li><span><span><b>Achieve Goals as a Team:</b>\u00a0Collaborate with your team to meet leasing objectives, boost occupancy rates, and maintain a vibrant community.</span></span></li>\n</ul>\n<span><b>What You Bring</b></span>\n<ul>\n<li><span><span><b>Bilingual Skills:</b>\u00a0Fluency in English and Spanish is required.</span></span></li>\n<li><span><span><b>Experience:</b>\u00a0A minimum of 6 months of leasing experience at an apartment community is required.</span></span></li>\n<li><span><span><b>Communication Expertise:</b>\u00a0Strong written and verbal communication skills to connect effectively with diverse individuals.</span></span></li>\n<li><span><span><b>Tech Proficiency:</b>\u00a0Familiarity with leasing software such as Yardi, CRM, or AppFolio.</span></span></li>\n<li><span><span><b>Fair Housing Knowledge:</b>\u00a0Fair Housing training within the past two years is required.</span></span></li>\n<li><span><span><b>Availability:</b>\u00a0Flexibility to work weekends as needed.</span></span></li>\n<li><span><span><b>Reliable Transportation:</b>\u00a0Consistent and reliable transportation to commute to the property.</span></span></li>\n</ul>\n<span><b>What We Offer</b></span>\n<ul>\n<li><span><span>Competitive salary (Starting at $19.50-20.50)</span></span></li>\n<li><span><span>Opportunities for professional growth and development.</span></span></li>\n<li><span><span>A supportive and inclusive team environment.</span></span></li>\n<li><span><span>Public Subsidy ($5 a day)</span></span></li>\n<li><span><span>Work 20 miles or less from home to work!</span></span></li>\n</ul>\n<span><b>Join Our Team</b><br/>\nIf you\u2019re passionate about helping people find their next home and thrive in a collaborative, fast-paced environment, we\u2019d love to hear from you. Apply today and bring your bilingual skills to a role that makes a difference!</span><br/>\n<br/>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "16642505",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Mesa, Arizona",
+          "published": "2025-04-03T15:26:28Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Arizona",
+              "code": "AZ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5551752,
+              "name": "Arizona"
+            }
+          ],
+          "title": "Bilingual Leasing Agent (Apartment Community)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiterflow.com/talmoassociates/jobs/1330",
+          "cities": [
+            {
+              "asciiname": "Commerce",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5338929,
+              "latitude": "34.00057",
+              "longitude": "-118.15979",
+              "name": "Commerce",
+              "population": 13081,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/talmoandassociatesinc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zNfUdGl.png",
+            "name": "Talmo & Associates, Inc.",
+            "source_id": 54,
+            "twitter_handle": "TalmoInc",
+            "website_url": "https://www.talmoinc.com/"
+          },
+          "cosine_dist": 0.43404559504954243,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<strong>Join Our Global Supply Chain Team as an Order Processor!</strong>\n<p>We deliver more than just shipments\u2014we deliver solutions. Offering a full spectrum of services from logistics and warehousing to distribution, we manage the entire supply chain under one roof. Our reach spans from the Caribbean to Asia, North America to Central and South America. With deep industry knowledge and constant innovation, we've built a reputation we\u2019re proud to stand behind.</p>\n<p>Now, we\u2019re looking for a detail-focused, organized, and driven<strong> Bilingual Order Processor</strong> to join our growing Distribution team!</p>\n<p><strong>Schedule:</strong><br/>Monday \u2013 Friday | 8:30 AM \u2013 5:30 PM</p>\n<p><strong>Pay Rate:</strong><br/>Starting at $20/hour \u2013 Depending on Experience</p>\n<p><strong>Location: </strong>Commerce, CA</p>\n<p>\u00a0</p>\n<p><strong>What You\u2019ll Do:</strong></p>\n<ul>\n<li>\n<p>Process and enter customer orders accurately using our Magaya system</p>\n</li>\n<li>\n<p>Prepare shipping documents and manage shipment tracking</p>\n</li>\n<li>\n<p>Maintain organized records of orders, shipments, and inventory</p>\n</li>\n<li>\n<p>Collaborate with customer service and warehouse teams to ensure smooth order flow and client satisfaction</p>\n</li>\n</ul>\n<p><strong>Required:</strong></p>\n<ul>\n<li>\n<p>2 years of high-volume data entry and Order Processing\u00a0</p>\n</li>\n<li>\n<p>Strong communication and organizational skills</p>\n</li>\n<li>\n<p>Bilingual Spanish/ English necessary</p>\n</li>\n<li>\n<p>Excellent Data Entry with attention to detail</p>\n</li>\n<li>Good customer service attitude</li>\n<li>\n<p>Proficiency in Microsoft Office Suite (Excel, Word, Outlook)</p>\n</li>\n<li>\n<p>Experience with Magaya software is a plus, but not required</p>\n</li>\n</ul>\n<p>\u00a0</p>\n<p>Ready to join a company that connects continents and delivers excellence? <strong>Apply today and grow your career with us!</strong></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "db_b194b58df47bbdaf3f47aa46f1d6e01d__1330",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Commerce, CA",
+          "published": "2025-07-21T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "40000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Order Processor",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Contract"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/altaresourceshcm/CANDIDATEPORTAL/jobs/8490",
+          "cities": [
+            {
+              "asciiname": "Neenah",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5264223,
+              "latitude": "44.18582",
+              "longitude": "-88.46261",
+              "name": "Neenah",
+              "population": 25792,
+              "state": {
+                "asciiname": "Wisconsin",
+                "code": "WI",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5279468,
+                "name": "Wisconsin"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/alta-resources/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_WnDreNr.png",
+            "name": "Alta Resources",
+            "source_id": 58,
+            "twitter_handle": "AltaResources",
+            "website_url": "https://www.altaresources.com/"
+          },
+          "cosine_dist": 0.43438737835912944,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Alta Resources is Hiring!<br/><br/><br/>Alta Resources is hiring French Bilingual Customer Service Representatives, located at our downtown Neenah call center, to support our client\u2019s products. You bring the desire to succeed as customer service professional and we\u2019ll provide the necessary training and on-going education. Previous work experience in healthcare, administrative, retail, food service or call center industries is helpful but not required.<br/><br/>Each of our client teams are like a small community within our company. Those members all have a passion to help and serve others. What we do, we do better than anyone. At Alta, people come first.<br/><br/>Duties &amp; Qualities<br/>   \u2022 Must be fluent in French and English<br/>   \u2022 Use phone (voice), email and other forms of communication to address the needs of our client\u2019s customers<br/>   \u2022 Help facilitate, analyze &amp; resolve customer issues<br/>   \u2022 Provide product support, solutions &amp; additional product information<br/>   \u2022 Strong desire and passion to help and serve others<br/>   \u2022 High level of confidence, enthusiasm and a positive attitude<br/>   \u2022 Excellent verbal and written communication skills<br/>   \u2022 Ability to build relationships with clients, customers and co-workers<br/>Working at Alta Resources<br/>   \u2022 Work with people &amp; customers that are passionate about the same things you are<br/>   \u2022 Expand your writing &amp; communication skills<br/>   \u2022 On-the-job paid training<br/>   \u2022 Career advancement &amp; education reimbursements<br/>   \u2022 Product discounts, incentives and other freebies<br/>Additional Job Information<br/>   \u2022 Full benefits available for full-time employees including: PTO, holiday pay, insurance, 401(k) and education assistance<br/><br/><br/>Neenah, WI | Brea, CA | Fort Myers, FL | Pasig City, PH | Belize City, BZ | Mexico City, MX<br/>About Us | Careers | Need Assistance | 877.464.2582 | Privacy Policy",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "8490",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Neenah, WI, 54956, USA",
+          "published": "2025-07-07T16:13:39Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Wisconsin",
+              "code": "WI",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5279468,
+              "name": "Wisconsin"
+            }
+          ],
+          "title": "French Bilingual Customer Care Rep",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 2,
+      "filters_applied": 7,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/altaresourceshcm/CANDIDATEPORTAL/jobs/8514",
+          "cities": [
+            {
+              "asciiname": "Brea",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5330582,
+              "latitude": "33.91668",
+              "longitude": "-117.90006",
+              "name": "Brea",
+              "population": 41944,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/alta-resources/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_WnDreNr.png",
+            "name": "Alta Resources",
+            "source_id": 58,
+            "twitter_handle": "AltaResources",
+            "website_url": "https://www.altaresources.com/"
+          },
+          "cosine_dist": 0.3348155221973924,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Alta Resources is Hiring!<br/><br/><br/>Summary<br/>EARN $17.00-$19.00 hr. Based on Experience<br/>The Bilingual Customer Care Representative position provides professional, quality, and \"best in class\" service (and sales support) for existing or prospective customers by using a consultative approach that reflects the culture and philosophies of Alta and our clients. This position will involve work activities in many capacities including, but not limited to: inbound and/or outbound phone calls, email, chat, letter, fax, mail and sample fulfillment, data entry, surveys, validation of orders, and social media.<br/><br/>Additional duties may include updating reports, assist in the final testing of new surveys and processes, and some data analysis. This role is responsible to facilitate, analyze and resolve any customer issues, provide product support and/or investigate questions or follow up to resolve those concerns in an accurate and timely manner to ensure customer retention and loyalty.<br/>Essential Duties &amp; Responsibility<br/>Other duties may be assigned.<br/><br/>   \u2022 Serves as a company ambassador by delivering a high level of professionalism and quality through the delivery of exceptional customer service and support by utilizing strong verbal and written communication skills and effective telephone techniques.<br/>   \u2022 Troubleshoots and problem solves customer's issues or concerns by providing solutions, recommendations, replacements, gathering of sensitive information, and/or detailed product information with a sense of urgency while using a positive and empathic approach at all times.<br/>   \u2022 Completes, maintains, and processes pertinent paperwork and records with a high attention to detail to ensure accurate data is entered in CRM, client systems, and other technology as needed. Additional duties may include balancing of orders, updating reports, assist in the final testing of new surveys, and some data analysis.<br/>   \u2022 May identify potential sales opportunities with customers regarding their product needs, or up selling related products.<br/>   \u2022 May translate and interpret foreign language(s) into English, and vice versa.<br/>   \u2022 Completes daily tasks within pre-established timelines by appropriately prioritizing multiple tasks within or across projects or cross functional teams with minimal direction from management.<br/>   \u2022 Meets all identified team and client performance metrics, goals and deadlines in a fast paced, ever changing, high performing team based environment. Provides back up support to other teams as needed.<br/>   \u2022 Takes the initiative to obtain and consistently upgrade product knowledge.<br/>   \u2022 Builds relationships and works closely with client, Alta co-workers, and all levels of the organization in a positive manner to supply necessary updates and reporting as needed.<br/>   \u2022 Recommends improvements to management in service, product, procedures, and/or packaging to support operational excellence or to prevent future issues of a similar nature.<br/>   \u2022 Report any training needs or system error/discrepancies to the supervisor.<br/>   \u2022 Complete other tasks as deemed appropriate by supervisor.<br/>   \u2022 Regular attendance, punctuality and adherence to agreed-upon schedule of availability are conditions of employment and essential function of this position.<br/>Leadership Responsibilities<br/>Although this position will not have responsibility for direct reports, the position requires active leadership in the way of supporting strategic initiatives as well as active personal development and application of the Six Sigma methodologies.<br/>Qualifications<br/>   \u2022 To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.<br/>   \u2022 Displays a high level of confidence, enthusiasm and a positive attitude with the desire to succeed and exceed customer expectations.  Has a passion to serve others.<br/>   \u2022 Excellent interpersonal, verbal and written communication skills. Ability to establish rapport, builds relationships and loyalty with external and internal customers and coworkers, and remains tactful when communicating negative information.<br/>   \u2022 Demonstrate an ability to display patience, empathy, and strong listening skills while ensuring customer needs are fulfilled in a timely and satisfactory fashion.<br/>   \u2022 Demonstrate an ability to maintain composure while diffusing and professionally negotiating a high-tension situation on a routine basis. Strong retention skills with the ability to follow a process flow and/or script as needed.<br/>   \u2022 Highly self-motivated with the ability to prioritize complex, diversified responsibilities, multi task effectively and execute tasks with minimum supervision. Strong organization and time management skills. Ability to remain focused and productive with tasks that may be repetitive. Strong attention to detail and accuracy.<br/>   \u2022 Solid logical decision making and troubleshooting skills with the ability to problem solve in a timely and effective manner. Exercises good judgment. Takes ownership of issues or questions and will escalate problems to the appropriate person and follow up accordingly to the customer. Knows when to involve supervisors.<br/>   \u2022 Ability to maintain a high level of confidentiality by handling sensitive and private client and customer information in accordance to Alta Resources and Client's policies and regulatory requirements.<br/>   \u2022 Embraces change and is flexible to the needs of the business and team.<br/>   \u2022 Proven ability to meet deadlines and key metrics, work independently, as a team player, and drive results in a fast paced, team based environment. Must be willing to assist teammates and build strong relationships to achieve company and department goals.<br/>   \u2022 Ability to accept and apply coaching and feedback from leadership.<br/>   \u2022 Proven track record of reliability and a strong work ethic is a must.<br/><br/>EDUCATION and/or EXPERIENCE<br/>   \u2022 High school diploma or equivalent (GED, HSED) required. Post high school education is preferred.<br/>   \u2022 Must be fluent in Spanish &amp; English as required by role.<br/>   \u2022 Previous work experience in customer service, sales, training, or member retention required. Industry experience or any other service related industry experience is a plus.<br/>   \u2022 Ability to quickly learn complex program and product knowledge, work on a PC, accessing and navigating multiple software applications in a Windows environment while talking to the customer on the phone via a headset at the same time. Beginner to Intermediate knowledge and use of Microsoft Suite, primarily in Word, Excel, PowerPoint, and Outlook is desired. Keying data entry efficiently and accurately with proficiency in typing/keyboard is required. Polished phone demeanor, tone and etiquette is required.<br/><br/><br/>Neenah, WI | Brea, CA | Fort Myers, FL | Pasig City, PH | Belize City, BZ | Mexico City, MX<br/>About Us | Careers | Need Assistance | 877.464.2582 | Privacy Policy",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "8514",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Brea, CA, 92821, USA",
+          "published": "2025-07-25T14:00:58Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "38000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Bilingual Customer Care Rep - Spanish",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/altaresourceshcm/CANDIDATEPORTAL/jobs/8564",
+          "cities": [
+            {
+              "asciiname": "Fort Myers",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155995,
+              "latitude": "26.62168",
+              "longitude": "-81.84059",
+              "name": "Fort Myers",
+              "population": 74013,
+              "state": {
+                "asciiname": "Florida",
+                "code": "FL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4155751,
+                "name": "Florida"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/alta-resources/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_WnDreNr.png",
+            "name": "Alta Resources",
+            "source_id": 58,
+            "twitter_handle": "AltaResources",
+            "website_url": "https://www.altaresources.com/"
+          },
+          "cosine_dist": 0.36023673112618415,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Alta Resources is Hiring!<br/><br/><br/>Summary<br/>The Bilingual Customer Care Representative position provides professional, quality, and \"best in class\" service (and sales support) for existing or prospective customers by using a consultative approach that reflects the culture and philosophies of Alta and our clients. This position will involve work activities in many capacities including, but not limited to: inbound and/or outbound phone calls, email, chat, letter, fax, mail and sample fulfillment, data entry, surveys, validation of orders, and social media.<br/><br/>Additional duties may include updating reports, assist in the final testing of new surveys and processes, and some data analysis. This role is responsible to facilitate, analyze and resolve any customer issues, provide product support and/or investigate questions or follow up to resolve those concerns in an accurate and timely manner to ensure customer retention and loyalty.<br/>Essential Duties &amp; Responsibility<br/>Other duties may be assigned.<br/><br/>   \u2022 Serves as a company ambassador by delivering a high level of professionalism and quality through the delivery of exceptional customer service and support by utilizing strong verbal and written communication skills and effective telephone techniques.<br/>   \u2022 Troubleshoots and problem solves customer's issues or concerns by providing solutions, recommendations, replacements, gathering of sensitive information, and/or detailed product information with a sense of urgency while using a positive and empathic approach at all times.<br/>   \u2022 Completes, maintains, and processes pertinent paperwork and records with a high attention to detail to ensure accurate data is entered in CRM, client systems, and other technology as needed. Additional duties may include balancing of orders, updating reports, assist in the final testing of new surveys, and some data analysis.<br/>   \u2022 May identify potential sales opportunities with customers regarding their product needs, or up selling related products.<br/>   \u2022 May translate and interpret foreign language(s) into English, and vice versa.<br/>   \u2022 Completes daily tasks within pre-established timelines by appropriately prioritizing multiple tasks within or across projects or cross functional teams with minimal direction from management.<br/>   \u2022 Meets all identified team and client performance metrics, goals and deadlines in a fast paced, ever changing, high performing team based environment. Provides back up support to other teams as needed.<br/>   \u2022 Takes the initiative to obtain and consistently upgrade product knowledge.<br/>   \u2022 Builds relationships and works closely with client, Alta co-workers, and all levels of the organization in a positive manner to supply necessary updates and reporting as needed.<br/>   \u2022 Recommends improvements to management in service, product, procedures, and/or packaging to support operational excellence or to prevent future issues of a similar nature.<br/>   \u2022 Report any training needs or system error/discrepancies to the supervisor.<br/>   \u2022 Complete other tasks as deemed appropriate by supervisor.<br/>   \u2022 Regular attendance, punctuality and adherence to agreed-upon schedule of availability are conditions of employment and essential function of this position.<br/>Leadership Responsibilities<br/>Although this position will not have responsibility for direct reports, the position requires active leadership in the way of supporting strategic initiatives as well as active personal development and application of the Six Sigma methodologies.<br/>Qualifications<br/>   \u2022 To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.<br/>   \u2022 Displays a high level of confidence, enthusiasm and a positive attitude with the desire to succeed and exceed customer expectations.  Has a passion to serve others.<br/>   \u2022 Excellent interpersonal, verbal and written communication skills. Ability to establish rapport, builds relationships and loyalty with external and internal customers and coworkers, and remains tactful when communicating negative information.<br/>   \u2022 Demonstrate an ability to display patience, empathy, and strong listening skills while ensuring customer needs are fulfilled in a timely and satisfactory fashion.<br/>   \u2022 Demonstrate an ability to maintain composure while diffusing and professionally negotiating a high-tension situation on a routine basis. Strong retention skills with the ability to follow a process flow and/or script as needed.<br/>   \u2022 Highly self-motivated with the ability to prioritize complex, diversified responsibilities, multi task effectively and execute tasks with minimum supervision. Strong organization and time management skills. Ability to remain focused and productive with tasks that may be repetitive. Strong attention to detail and accuracy.<br/>   \u2022 Solid logical decision making and troubleshooting skills with the ability to problem solve in a timely and effective manner. Exercises good judgment. Takes ownership of issues or questions and will escalate problems to the appropriate person and follow up accordingly to the customer. Knows when to involve supervisors.<br/>   \u2022 Ability to maintain a high level of confidentiality by handling sensitive and private client and customer information in accordance to Alta Resources and Client's policies and regulatory requirements.<br/>   \u2022 Embraces change and is flexible to the needs of the business and team.<br/>   \u2022 Proven ability to meet deadlines and key metrics, work independently, as a team player, and drive results in a fast paced, team based environment. Must be willing to assist teammates and build strong relationships to achieve company and department goals.<br/>   \u2022 Ability to accept and apply coaching and feedback from leadership.<br/>   \u2022 Proven track record of reliability and a strong work ethic is a must.<br/><br/>EDUCATION and/or EXPERIENCE<br/>   \u2022 High school diploma or equivalent (GED, HSED) required. Post high school education is preferred.<br/>   \u2022 Must be fluent in Spanish &amp; English, French &amp; English, or German &amp; English as required by role.<br/>   \u2022 Previous work experience in customer service, sales, training, or member retention required. Industry experience or any other service related industry experience is a plus.<br/>   \u2022 Ability to quickly learn complex program and product knowledge, work on a PC, accessing and navigating multiple software applications in a Windows environment while talking to the customer on the phone via a headset at the same time. Beginner to Intermediate knowledge and use of Microsoft Suite, primarily in Word, Excel, PowerPoint, and Outlook is desired. Keying data entry efficiently and accurately with proficiency in typing/keyboard is required. Polished phone demeanor, tone and etiquette is required.<br/><br/>TECHNOLOGY SKILL BASE<br/>This position requires a working knowledge of computer technology that includes, but is not limited to: Beginner to Intermediate Word, Excel, PowerPoint, and Microsoft Outlook. Must be able to effectively and efficiently utilize multiple Internet search windows. Individuals must possess the ability to learn and understand new software and other technology applications as introduced by the Client and Alta Resources.<br/><br/>LANGUAGE SKILLS<br/>Ability to read and comprehend simple instructions, short correspondence, and memos.  Ability to write simple correspondence.  Ability to effectively present information in one-on-one and small group situations to customers, clients, and other employees of the organization.<br/><br/>MATHEMATICAL SKILLS<br/>Ability to add and subtract two digit numbers and to multiply and divide with 10's and 100's.  Ability to perform these operations using units of American money and weight measurement, volume, and distance.<br/><br/>REASONING ABILITY<br/>Ability to apply common sense understanding to carry out instructions furnished in written, oral, or diagram form.  Ability to deal with problems involving several concrete variables in standardized situations.<br/>Work Environment<br/>Alta Resources is an equal employment opportunity employer.<br/><br/><br/>Neenah, WI | Brea, CA | Fort Myers, FL | Pasig City, PH | Belize City, BZ | Mexico City, MX<br/>About Us | Careers | Need Assistance | 877.464.2582 | Privacy Policy",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "8564",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Fort Myers, FL, 33913, USA",
+          "published": "2025-08-12T11:38:43Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Florida",
+              "code": "FL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155751,
+              "name": "Florida"
+            }
+          ],
+          "title": "Spanish Bilingual CCR",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/altaresourceshcm/CANDIDATEPORTAL/jobs/8562",
+          "cities": [
+            {
+              "asciiname": "Fort Myers",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155995,
+              "latitude": "26.62168",
+              "longitude": "-81.84059",
+              "name": "Fort Myers",
+              "population": 74013,
+              "state": {
+                "asciiname": "Florida",
+                "code": "FL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4155751,
+                "name": "Florida"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/alta-resources/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_WnDreNr.png",
+            "name": "Alta Resources",
+            "source_id": 58,
+            "twitter_handle": "AltaResources",
+            "website_url": "https://www.altaresources.com/"
+          },
+          "cosine_dist": 0.366297969898819,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Alta Resources is Hiring!<br/><br/><br/>Summary<br/>The Bilingual Customer Care Representative position provides professional, quality, and \"best in class\" service (and sales support) for existing or prospective customers by using a consultative approach that reflects the culture and philosophies of Alta and our clients. This position will involve work activities in many capacities including, but not limited to: inbound and/or outbound phone calls, email, chat, letter, fax, mail and sample fulfillment, data entry, surveys, validation of orders, and social media.<br/><br/>Additional duties may include updating reports, assist in the final testing of new surveys and processes, and some data analysis. This role is responsible to facilitate, analyze and resolve any customer issues, provide product support and/or investigate questions or follow up to resolve those concerns in an accurate and timely manner to ensure customer retention and loyalty.<br/>Essential Duties &amp; Responsibility<br/>Other duties may be assigned.<br/><br/>   \u2022 Serves as a company ambassador by delivering a high level of professionalism and quality through the delivery of exceptional customer service and support by utilizing strong verbal and written communication skills and effective telephone techniques.<br/>   \u2022 Troubleshoots and problem solves customer's issues or concerns by providing solutions, recommendations, replacements, gathering of sensitive information, and/or detailed product information with a sense of urgency while using a positive and empathic approach at all times.<br/>   \u2022 Completes, maintains, and processes pertinent paperwork and records with a high attention to detail to ensure accurate data is entered in CRM, client systems, and other technology as needed. Additional duties may include balancing of orders, updating reports, assist in the final testing of new surveys, and some data analysis.<br/>   \u2022 May identify potential sales opportunities with customers regarding their product needs, or up selling related products.<br/>   \u2022 May translate and interpret foreign language(s) into English, and vice versa.<br/>   \u2022 Completes daily tasks within pre-established timelines by appropriately prioritizing multiple tasks within or across projects or cross functional teams with minimal direction from management.<br/>   \u2022 Meets all identified team and client performance metrics, goals and deadlines in a fast paced, ever changing, high performing team based environment. Provides back up support to other teams as needed.<br/>   \u2022 Takes the initiative to obtain and consistently upgrade product knowledge.<br/>   \u2022 Builds relationships and works closely with client, Alta co-workers, and all levels of the organization in a positive manner to supply necessary updates and reporting as needed.<br/>   \u2022 Recommends improvements to management in service, product, procedures, and/or packaging to support operational excellence or to prevent future issues of a similar nature.<br/>   \u2022 Report any training needs or system error/discrepancies to the supervisor.<br/>   \u2022 Complete other tasks as deemed appropriate by supervisor.<br/>   \u2022 Regular attendance, punctuality and adherence to agreed-upon schedule of availability are conditions of employment and essential function of this position.<br/>Leadership Responsibilities<br/>Although this position will not have responsibility for direct reports, the position requires active leadership in the way of supporting strategic initiatives as well as active personal development and application of the Six Sigma methodologies.<br/>Qualifications<br/>   \u2022 To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.<br/>   \u2022 Displays a high level of confidence, enthusiasm and a positive attitude with the desire to succeed and exceed customer expectations.  Has a passion to serve others.<br/>   \u2022 Excellent interpersonal, verbal and written communication skills. Ability to establish rapport, builds relationships and loyalty with external and internal customers and coworkers, and remains tactful when communicating negative information.<br/>   \u2022 Demonstrate an ability to display patience, empathy, and strong listening skills while ensuring customer needs are fulfilled in a timely and satisfactory fashion.<br/>   \u2022 Demonstrate an ability to maintain composure while diffusing and professionally negotiating a high-tension situation on a routine basis. Strong retention skills with the ability to follow a process flow and/or script as needed.<br/>   \u2022 Highly self-motivated with the ability to prioritize complex, diversified responsibilities, multi task effectively and execute tasks with minimum supervision. Strong organization and time management skills. Ability to remain focused and productive with tasks that may be repetitive. Strong attention to detail and accuracy.<br/>   \u2022 Solid logical decision making and troubleshooting skills with the ability to problem solve in a timely and effective manner. Exercises good judgment. Takes ownership of issues or questions and will escalate problems to the appropriate person and follow up accordingly to the customer. Knows when to involve supervisors.<br/>   \u2022 Ability to maintain a high level of confidentiality by handling sensitive and private client and customer information in accordance to Alta Resources and Client's policies and regulatory requirements.<br/>   \u2022 Embraces change and is flexible to the needs of the business and team.<br/>   \u2022 Proven ability to meet deadlines and key metrics, work independently, as a team player, and drive results in a fast paced, team based environment. Must be willing to assist teammates and build strong relationships to achieve company and department goals.<br/>   \u2022 Ability to accept and apply coaching and feedback from leadership.<br/>   \u2022 Proven track record of reliability and a strong work ethic is a must.<br/><br/>EDUCATION and/or EXPERIENCE<br/>   \u2022 High school diploma or equivalent (GED, HSED) required. Post high school education is preferred.<br/>   \u2022 Must be fluent in Spanish &amp; English, French &amp; English, or German &amp; English as required by role.<br/>   \u2022 Previous work experience in customer service, sales, training, or member retention required. Industry experience or any other service related industry experience is a plus.<br/>   \u2022 Ability to quickly learn complex program and product knowledge, work on a PC, accessing and navigating multiple software applications in a Windows environment while talking to the customer on the phone via a headset at the same time. Beginner to Intermediate knowledge and use of Microsoft Suite, primarily in Word, Excel, PowerPoint, and Outlook is desired. Keying data entry efficiently and accurately with proficiency in typing/keyboard is required. Polished phone demeanor, tone and etiquette is required.<br/><br/>TECHNOLOGY SKILL BASE<br/>This position requires a working knowledge of computer technology that includes, but is not limited to: Beginner to Intermediate Word, Excel, PowerPoint, and Microsoft Outlook. Must be able to effectively and efficiently utilize multiple Internet search windows. Individuals must possess the ability to learn and understand new software and other technology applications as introduced by the Client and Alta Resources.<br/><br/>LANGUAGE SKILLS<br/>Ability to read and comprehend simple instructions, short correspondence, and memos.  Ability to write simple correspondence.  Ability to effectively present information in one-on-one and small group situations to customers, clients, and other employees of the organization.<br/><br/>MATHEMATICAL SKILLS<br/>Ability to add and subtract two digit numbers and to multiply and divide with 10's and 100's.  Ability to perform these operations using units of American money and weight measurement, volume, and distance.<br/><br/>REASONING ABILITY<br/>Ability to apply common sense understanding to carry out instructions furnished in written, oral, or diagram form.  Ability to deal with problems involving several concrete variables in standardized situations.<br/>Work Environment<br/>Alta Resources is an equal employment opportunity employer.<br/><br/><br/>Neenah, WI | Brea, CA | Fort Myers, FL | Pasig City, PH | Belize City, BZ | Mexico City, MX<br/>About Us | Careers | Need Assistance | 877.464.2582 | Privacy Policy",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "8562",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Fort Myers, FL, 33913, USA",
+          "published": "2025-08-12T11:37:04Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Florida",
+              "code": "FL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155751,
+              "name": "Florida"
+            }
+          ],
+          "title": "Bilingual French Customer Care Representative",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/altaresourceshcm/CANDIDATEPORTAL/jobs/8494",
+          "cities": [
+            {
+              "asciiname": "Neenah",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5264223,
+              "latitude": "44.18582",
+              "longitude": "-88.46261",
+              "name": "Neenah",
+              "population": 25792,
+              "state": {
+                "asciiname": "Wisconsin",
+                "code": "WI",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5279468,
+                "name": "Wisconsin"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/alta-resources/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_WnDreNr.png",
+            "name": "Alta Resources",
+            "source_id": 58,
+            "twitter_handle": "AltaResources",
+            "website_url": "https://www.altaresources.com/"
+          },
+          "cosine_dist": 0.3822043475640622,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Alta Resources is Hiring!<br/><br/><br/>Alta Resources is hiring Spanish Bilingual Customer Service Representatives, located at our downtown Neenah call center, to support our client\u2019s products. You bring the desire to succeed as customer service professional and we\u2019ll provide the necessary training and on-going education. Previous work experience in healthcare, administrative, retail, food service or call center industries is helpful but not required.<br/><br/>Each of our client teams are like a small community within our company. Those members all have a passion to help and serve others. What we do, we do better than anyone. At Alta, people come first.<br/><br/>Duties &amp; Qualities<br/>   \u2022 Must be fluent in Spanish and English<br/>   \u2022 Use phone (voice), email and other forms of communication to address the needs of our client\u2019s customers<br/>   \u2022 Help facilitate, analyze &amp; resolve customer issues<br/>   \u2022 Provide product support, solutions &amp; additional product information<br/>   \u2022 Strong desire and passion to help and serve others<br/>   \u2022 High level of confidence, enthusiasm and a positive attitude<br/>   \u2022 Excellent verbal and written communication skills<br/>   \u2022 Ability to build relationships with clients, customers and co-workers<br/>Working at Alta Resources<br/>   \u2022 Work with people &amp; customers that are passionate about the same things you are<br/>   \u2022 Expand your writing &amp; communication skills<br/>   \u2022 On-the-job paid training<br/>   \u2022 Career advancement &amp; education reimbursements<br/>   \u2022 Product discounts, incentives and other freebies<br/>Additional Job Information<br/>   \u2022 Full benefits available for full-time employees including: PTO, holiday pay, insurance, 401(k) and education assistance<br/><br/><br/>Neenah, WI | Brea, CA | Fort Myers, FL | Pasig City, PH | Belize City, BZ | Mexico City, MX<br/>About Us | Careers | Need Assistance | 877.464.2582 | Privacy Policy",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "8494",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Neenah, WI, 54956, USA",
+          "published": "2025-07-07T16:45:05Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Wisconsin",
+              "code": "WI",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5279468,
+              "name": "Wisconsin"
+            }
+          ],
+          "title": "Spanish Bilingual Customer Care Rep",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-salelytics.icims.com/jobs/4745/10-06-25---bil-sr.-customer-care-associate---%2416.50-hour/job?in_iframe=1",
+          "cities": [
+            {
+              "asciiname": "San Antonio",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4726206,
+              "latitude": "29.42412",
+              "longitude": "-98.49363",
+              "name": "San Antonio",
+              "population": 1434625,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/salelytics",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/salelytics_logo.jpeg",
+            "name": "Salelytics",
+            "source_id": 16,
+            "twitter_handle": "SalelyticsHQ",
+            "website_url": "https://salelytics.com"
+          },
+          "cosine_dist": 0.41598280364119045,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Overview</h2>\n<p>Responsible for connecting with healthcare professionals in English and Spanish. In this role we're requiring strong communication and presentation skills to provide education and awareness to client products.\u00a0 Associates are responsible for processing various incoming and outgoing education focused phone calls for assigned clients and programs in accordance with policies, procedures, quality standards, and federal laws and regulation.</p>\n<p>\u00a0</p>\n<p>Wages: $16.50/hour</p>\n<h2>Responsibilities</h2>\n<p>Hiring location: 5000, Interstate 10 West, 11330 Frontage Rd, San Antonio, TX 78249</p>\n<p>\u00a0</p>\n<p><strong><u>Essential Duties:\u00a0 </u></strong></p>\n<p>Customer Care and Technical Job Functions\u2013Connect with customers and potential customers in order to help resolve and find solutions to customer issues of a general and/or technical nature, while ensuring adherence to corporate and department policies and procedures</p>\n<ul>\n<li>Exercise exceptional communication skills in an effort to optimize each contact with an existing or potential customer</li>\n<li>Process incoming and outgoing focused phone calls to collect information, investigate issues, or diagnose and troubleshoot problems</li>\n<li>Research and resolve issues, within the scope of responsibility</li>\n<li>Obtain, enter, and verify customer information in designated systems</li>\n<li>Document customer notes with clear, concise explanations in a timely, and accurate manner, navigating systems while on the phone and documenting as much of the conversation in real-time as possible</li>\n<li>Maintain established quality, calls/interactions per hour, and response time metrics, while supporting overall goals and objectives</li>\n<li>Maintain excellent product knowledge, stay informed with training updates and email updates</li>\n<li>Follow proper escalation pathways determined by each program and situations</li>\n<li>Escalate to Manager, any situation as documented in procedure or is outside of the associates control that could adversely impact the Company or Salelytics</li>\n<li>Ability to handle customer support inquiries and customer support complaints</li>\n<li>Ability to manage multiple\u00a0 channels\u00a0 of\u00a0 communication,\u00a0 including\u00a0 inbound\u00a0 and\u00a0 outbound\u00a0 phone, email, chat and paper</li>\n<li>Ability to move between varying types of inquiries within the same shift</li>\n<li>Communicate in English and Spanish</li>\n</ul>\n<p>\u00a0</p>\n<p><strong><u>Customer Retention/Generation/Qualification:</u></strong></p>\n<p>As required, perform calls to businesses and/or consumers in order to further qualify prospects, generate leads or retain customers for assigned client and program, ensuring adherence to established policies and procedures</p>\n<p><strong><u>Customer Care Associate Job Description:</u></strong></p>\n<p>This job description indicates in general the nature and levels of work, knowledge, skills, abilities and other essential functions (as covered under the Americans with Disabilities Act) expected of an incumbent. It is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities required of an incumbent. An incumbent may be asked to perform other duties as required.</p>\n<ul>\n<li>Optimize each contact by outlining opportunities and benefits of pursuing relationship with assigned client</li>\n<li>Document interactions based on client specifications in an accurate and timely manner</li>\n<li>Maintain established calls per hour and response time metrics, while supporting Company goals and objectives</li>\n</ul>\n<p>\u00a0</p>\n<p><strong><u>General Associate Job Responsibilities</u></strong></p>\n<ul>\n<li>Exercise exceptional customer service skills in an effort to optimize each contact with the customer</li>\n<li>Ensure that calls\u00a0 are\u00a0 processed\u00a0 in\u00a0 strict\u00a0 adherence\u00a0 to\u00a0 established\u00a0 policies,\u00a0 procedures,\u00a0 quality standards as well as applicable federal laws and regulations</li>\n<li>Assist in resolving routine program quality issues by identifying issue(s) and researching in a timely manner</li>\n<li>Maintain required documentation in an accurate and timely manner using established systems</li>\n<li>Maintain strict confidentiality of information provided by customer or data accessed within assigned systems</li>\n<li>Maintain an\u00a0 in-depth\u00a0 knowledge\u00a0 of\u00a0 assigned\u00a0 client's\u00a0 products\u00a0 and\u00a0 service,\u00a0 as\u00a0 well\u00a0 as policies\u00a0 and procedures regarding customer calls</li>\n<li>Establish and maintain a professional relationship with internal/external customers, team members and department contacts</li>\n<li>Escalate to supervisor any situation outside the employee\u2019s control that could adversely impact the services being provided</li>\n</ul>\n<p>\u00a0</p>\n<p><strong><u>Related Duties as Assigned</u></strong></p>\n<ul>\n<li>The job\u00a0 description\u00a0 documents\u00a0 the\u00a0 general\u00a0 nature\u00a0 and\u00a0 level\u00a0 of\u00a0 work\u00a0 but\u00a0 is\u00a0 not\u00a0 intended\u00a0 to\u00a0 be\u00a0 a comprehensive list of all activities, duties, and responsibilities required of job incumbents</li>\n<li>Consequently, job incumbents may be asked to perform other duties as required</li>\n<li>Also note,\u00a0 that\u00a0 reasonable\u00a0 accommodations may\u00a0 be\u00a0 made\u00a0 to\u00a0 enable\u00a0 individuals\u00a0 with\u00a0 disabilities\u00a0 to perform the functions outlined above</li>\n<li>Please contact \u00a0your\u00a0 local\u00a0 Employee\u00a0 Relations\u00a0 representative\u00a0 to\u00a0 request\u00a0 a\u00a0 review\u00a0 of\u00a0 any such accommodations</li>\n</ul>\n<h2>Qualifications</h2>\n<p>Posting Ends: 8/27/25</p>\n<p>\u00a0</p>\n<p><strong><u>Minimum Qualifications:\u00a0 </u></strong></p>\n<ul>\n<li>Ability to demonstrate internet-based, multi-screen computer navigation with ease</li>\n<li>Ability to demonstrate handheld, wireless device navigation and troubleshooting capabilities</li>\n<li>Ability to demonstrate customer engagement soft skills</li>\n<li>Ability to demonstrate understanding of the FDA regulated, Healthcare environment</li>\n<li>Minimum 6 months Healthcare experience or 6 months customer service experience, preferably in a call-center environment</li>\n<li>Preferred technical troubleshooting experience</li>\n<li>Preferred customer service experience</li>\n<li>Ability to fluently speak English &amp; Spanish</li>\n</ul>\n<p>MarketSource and Salelytics is an Equal Opportunity Employer and will consider all applications without regards to race, sex, age, color, religion, national origin, veteran status, disability, sexual orientation, gender identity, genetic information or any characteristic protected by law. If you would like to request reasonable accommodation, such as the modification or adjustment of the job application process or interviewing process due to a disability, please call 877-883-4575 or email <u>HR@MarketSource.com</u>.</p>\n<p>\u00a0</p>\n<p>Eligibility requirements apply to some benefits and may depend on your job classification and length of employment. Benefits are subject to change and may be subject to specific elections, plan, or program terms.\u00a0 This role may be eligible for the following:</p>\n<ul>\n<li>Medical, dental &amp; vision</li>\n<li>401(k)/Roth</li>\n<li>Insurance (Basic/Supplemental Life &amp; AD&amp;D)</li>\n<li>Short and long-term disability</li>\n<li>Health &amp; Dependent Care Spending Accounts (HSA &amp; DCFSA)</li>\n<li>Transportation benefits</li>\n<li>Employee Assistance Program</li>\n<li>Time Off/Leave (PTO, Vacation or Sick Leave)</li>\n</ul>\n<p>San Fran Candidates only: Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.</p>\n<p>Los Angeles Candidates only: We will consider for employment all qualified applicants, including those with criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the City of Los Angeles' Fair Chance Initiative for Hiring Ordinance.</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": null,
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Antonio, TX, United States",
+          "published": "2025-08-21T11:13:06Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "33000",
+          "salary_min": "33000",
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "10/06/25 - BIL Sr. Customer Care Associate - $16.50/hour",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://csipm.catsone.com/careers/113813-General/jobs/16639728-Bilingual-Leasing-Consultant",
+          "cities": [
+            {
+              "asciiname": "Tempe",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5317058,
+              "latitude": "33.41477",
+              "longitude": "-111.90931",
+              "name": "Tempe",
+              "population": 175826,
+              "state": {
+                "asciiname": "Arizona",
+                "code": "AZ",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5551752,
+                "name": "Arizona"
+              },
+              "timezone": "America/Phoenix"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/career-strategies/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_tJiqfZS.png",
+            "name": "Career Strategies, Inc.",
+            "source_id": 65,
+            "twitter_handle": null,
+            "website_url": "https://www.csi4jobs.com/"
+          },
+          "cosine_dist": 0.41423157368060803,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<span><b>Bilingual Leasing Consultant</b></span><br/>\n<span>Do you thrive in a fast-paced, customer-centered environment and have a passion for helping others find their perfect home? Join us as a <b>Bilingual Leasing Consultant</b>\u00a0and use your communication and organizational skills to make a positive impact in the lives of residents!</span><br/>\n<span><b>Your Role</b></span>\n<ul>\n<li><span><span><b>Guide Prospective Residents:</b> Lead informative and engaging property tours, highlighting features that make the community stand out.</span></span></li>\n<li><span><span><b>Deliver Exceptional Support:</b> Handle inquiries from prospects and residents promptly via phone, email, and in-person interactions.</span></span></li>\n<li><span><span><b>Utilize Technology:</b> Efficiently manage applications, resident information, and leasing tasks with tools like Yardi, CRM, or AppFolio.</span></span></li>\n<li><span><span><b>Promote Fairness:</b> Uphold Fair Housing guidelines to ensure an inclusive leasing process.</span></span></li>\n<li><span><span><b>Drive Team Goals:</b> Collaborate with your team to meet and exceed occupancy and leasing targets.</span></span></li>\n</ul>\n<span><b>What You Bring</b></span>\n<ul>\n<li><span><span><b>Bilingual Expertise:</b> Fluency in English and\u00a0Spanish\u00a0is essential.</span></span></li>\n<li><span><span><b>Leasing or Customer Service Experience:</b> At least 6 months in a Leasing Specialist role.</span></span></li>\n<li><span><span><b>Tech Proficiency:</b> Experience with leasing platforms like Yardi, CRM, or AppFolio.</span></span></li>\n<li><span><span><b>Knowledge of Regulations:</b> Understanding of Fair Housing laws and practices with recent training.</span></span></li>\n<li><span><span><b>Availability:</b> Flexible schedule, including weekends, to meet the needs of the community.</span></span></li>\n<li><span><span><b>Dependable Transportation:</b> Reliable commuting\u00a0to the property on time.</span></span></li>\n</ul>\n<br/>\n<span><span><strong>Pay</strong>: $19.00-$20.00 (dependent on qualifications and certifications)</span></span>\n<span><b>Why Choose Us?</b></span><br/>\n<span>Join a dynamic and supportive team where your bilingual skills and leasing expertise will be valued and rewarded. Enjoy opportunities for growth while making a meaningful impact in your community.</span><br/>\n<span><b>Take the next step in your career\u2014apply today to become a Bilingual Leasing Specialist!</b></span><br/>\n<br/>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "16639728",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Tempe, Arizona",
+          "published": "2025-04-01T23:22:11Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Arizona",
+              "code": "AZ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5551752,
+              "name": "Arizona"
+            }
+          ],
+          "title": "Bilingual Leasing Consultant",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://billgosling.wd5.myworkdayjobs.com/en-US/Global/job/Hampton-Virginia-2F/Floor-Support--Operations_REQ-00026521",
+          "cities": [
+            {
+              "asciiname": "Hampton",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4762894,
+              "latitude": "37.02987",
+              "longitude": "-76.34522",
+              "name": "Hampton",
+              "population": 136454,
+              "state": {
+                "asciiname": "Virginia",
+                "code": "VA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254928,
+                "name": "Virginia"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/bill-gosling-outsourcing",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_8RaC2z5.png",
+            "name": "Bill Gosling Outsourcing",
+            "source_id": 14,
+            "twitter_handle": "bgocareers",
+            "website_url": "https://www.billgosling.com/"
+          },
+          "cosine_dist": 0.4261772261819994,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><b>Join a Team That\u2019s Passionate About Making Lives Better!</b></p><p></p><p><span>At Bill Gosling Outsourcing, we believe that success starts with an amazing team. We are a global leader in outsourcing solutions, we focus on making lives better, one connection at a time. We provide tailored solutions to businesses around the globe, specializing in customer care, sales, and financial services. We\u2019re looking for enthusiastic, driven individuals to join our dynamic work environment where </span><i><span>fun meets results</span></i><span>!</span></p><p></p>The Floor Support acts as a subject matter expert in various processes as it relates to dealing with customers on a daily basis, promptly responding to all inquiries over the phone in a courteous and efficient manner and takes necessary follow up actions until the customer issues are fully resolved.<p></p><p><span><b>What You'll Do:</b></span></p><p>The Floor Support acts as a subject matter expert in various processes as it relates to dealing with customers on a daily basis, promptly responding to all inquiries over the phone in a courteous and efficient manner and takes necessary follow up actions until the customer issues are fully resolved.</p><ul><li>Assist team members by answering questions and providing support on customer transactions, including, but not limited to: taking escalated Supervisor calls, evaluating call recordings and QA call review</li><li>Assist with distribution of reports, mail, and other correspondence to team members</li><li>Flexible team player in respect to investing additional time in to the team when necessary; including coverage on when required and support in team hours tracking/progression throughout each month</li><li>Champion company core values and other company programs to engage and motivate our employees</li><li>Other duties as assigned</li></ul><p></p><h2><span>IND01</span></h2><p></p><h2><b>Education</b></h2><p><i>North America - Minimum High School Diploma or equivalent is required<br/>Philippines \u2013 Minimum of 2 years post-secondary or equivalent is required<br/>Costa Rica \u2013 No Minimum requirement<br/>United Kingdom \u2013 No Minimum requirement</i></p><p><i><span>Trinidad &amp; Tobago \u2013 Minimum 3 CSEC passes</span></i></p><p><i><span>English is compulsory in all locations</span></i></p><p><b>Experience</b></p><p><i>Previous experience in an Agent role</i></p><p></p><p><b><span>Certificates/Licenses</span></b></p><p><i>Must be able to be licensed with the appropriate collection/trace licenses for all applicable jurisdictions, if required</i></p><p></p><p><span><b>What We're Looking For:</b></span></p><p>All Information security responsibilities can be located in The Book of Bill (Global) and The Book of Bill (Global) \u2013 French. \u00a0Please note that Information security responsibilities are based on role.</p><p></p><p><span><b>Why Join Us?</b></span></p><ul><li><p><b>Growth Opportunities</b>: We believe in promoting from within and providing opportunities for career advancement.</p></li><li><p><b>Comprehensive Training</b>: We offer extensive paid training to ensure you\u2019re equipped for success.</p></li><li><p><b>Team-Oriented Culture</b>: Work in a collaborative, supportive environment with peers who are passionate about what they do.</p></li><li><p><b>Diversity &amp; Inclusion:</b> We celebrate the unique perspectives and contributions of all our employees.</p></li><li><p><b>Fun Workplace:</b> Join a vibrant team that knows how to have fun! From team engagement activities to social events, we foster a lively and inclusive work environment where you\u2019ll build strong connections.</p></li><li><p><b>State-of-the-Art Offices:</b> Work in our modern, well-equipped offices designed to enhance collaboration and productivity. \u00a0</p></li><li><p><b>Rewarding Work:</b> Help businesses grow while making a real difference in people\u2019s lives!</p></li></ul><p></p><p><span><span><b>Get to Know Us Better! </b></span>Follow us to get an insider view of our team in action, our values in motion, and a sneak peek into what makes us an awesome place to work!</span></p><p><span>\u00a0</span></p><p><span>Twitter &amp; Instagram: bgocareers\u00a0</span></p><p><span>Facebook: <a href=\"https://www.facebook.com/BillGoslingOutsourcing/\" rel=\"noopener noreferrer\" target=\"_blank\"><u>Bill Gosling Outsourcing</u></a></span></p><p><span>LinkedIn: <a href=\"https://www.linkedin.com/company/bill-gosling-outsourcing\" rel=\"noopener noreferrer\" target=\"_blank\"><u>Bill Gosling Outsourcing</u></a></span></p><p><span>Website \u2013 <a href=\"https://www.billgosling.com/careers\" rel=\"noopener noreferrer\" target=\"_blank\"><span><span><span><span><span><span><span>https://www.billgosling.com/careers</span></span></span></span></span></span></span></a></span></p><p><span>\u00a0</span></p><p><span><span>By applying to this position, you acknowledge that you have read and understood Bill Gosling Outsourcing\u2019s </span><a href=\"http://www.billgosling.com/privacy-policy/\" rel=\"noopener noreferrer\" target=\"_blank\">Privacy Policy</a><span> and consent to the collection, use, and storage of personal information in accordance with the policy.</span></span></p><p><span>\u00a0</span></p><p><span><i>At Bill Gosling Outsourcing, we believe that diversity makes us stronger. We welcome applicants from all backgrounds and are committed to creating an inclusive and supportive workplace where everyone can thrive. Regardless of your race, gender, age, ability status, or any other characteristic, you are valued here.</i>\u00a0<i>If you require accommodations at any stage of the hiring process, we are happy to work with you to ensure you have the support you need \u2013 just let us know.</i></span></p><p><span>\u00a0</span></p><p><span><span><b>Bill Gosling Outsourcing \u2013 Where your career thrives!</b></span></span></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "REQ-00026521",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Hampton, Virginia (2F), United States",
+          "published": "2025-08-21T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Virginia",
+              "code": "VA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254928,
+              "name": "Virginia"
+            }
+          ],
+          "title": "Floor Support, Operations",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://csipm.catsone.com/careers/113813-General/jobs/16642505-Bilingual-Leasing-Agent-Apartment-Community",
+          "cities": [
+            {
+              "asciiname": "Mesa",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5304391,
+              "latitude": "33.42227",
+              "longitude": "-111.82264",
+              "name": "Mesa",
+              "population": 471825,
+              "state": {
+                "asciiname": "Arizona",
+                "code": "AZ",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5551752,
+                "name": "Arizona"
+              },
+              "timezone": "America/Phoenix"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/career-strategies/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_tJiqfZS.png",
+            "name": "Career Strategies, Inc.",
+            "source_id": 65,
+            "twitter_handle": null,
+            "website_url": "https://www.csi4jobs.com/"
+          },
+          "cosine_dist": 0.43194379497974633,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<span><b>Your Role</b><br/>\nAs a Bilingual Leasing Agent, you'll play a vital role in providing exceptional service and fostering a welcoming community. Your responsibilities will include:</span>\n<ul>\n<li><span><span><b>Engage with Future Residents:</b>\u00a0Conduct engaging property tours that highlight the features and benefits of our apartments.</span></span></li>\n<li><span><span><b>Deliver Outstanding Service:</b>\u00a0Respond promptly and professionally to inquiries in person, over the phone, and through email to ensure prospects feel valued.</span></span></li>\n<li><span><span><b>Use Cutting-Edge Tools:</b>\u00a0Utilize property management software like Yardi, CRM, or AppFolio to process applications, maintain resident records, and streamline operations.</span></span></li>\n<li><span><span><b>Promote Fairness:</b>\u00a0Adhere to Fair Housing guidelines, creating an equitable experience for all.</span></span></li>\n<li><span><span><b>Achieve Goals as a Team:</b>\u00a0Collaborate with your team to meet leasing objectives, boost occupancy rates, and maintain a vibrant community.</span></span></li>\n</ul>\n<span><b>What You Bring</b></span>\n<ul>\n<li><span><span><b>Bilingual Skills:</b>\u00a0Fluency in English and Spanish is required.</span></span></li>\n<li><span><span><b>Experience:</b>\u00a0A minimum of 6 months of leasing experience at an apartment community is required.</span></span></li>\n<li><span><span><b>Communication Expertise:</b>\u00a0Strong written and verbal communication skills to connect effectively with diverse individuals.</span></span></li>\n<li><span><span><b>Tech Proficiency:</b>\u00a0Familiarity with leasing software such as Yardi, CRM, or AppFolio.</span></span></li>\n<li><span><span><b>Fair Housing Knowledge:</b>\u00a0Fair Housing training within the past two years is required.</span></span></li>\n<li><span><span><b>Availability:</b>\u00a0Flexibility to work weekends as needed.</span></span></li>\n<li><span><span><b>Reliable Transportation:</b>\u00a0Consistent and reliable transportation to commute to the property.</span></span></li>\n</ul>\n<span><b>What We Offer</b></span>\n<ul>\n<li><span><span>Competitive salary (Starting at $19.50-20.50)</span></span></li>\n<li><span><span>Opportunities for professional growth and development.</span></span></li>\n<li><span><span>A supportive and inclusive team environment.</span></span></li>\n<li><span><span>Public Subsidy ($5 a day)</span></span></li>\n<li><span><span>Work 20 miles or less from home to work!</span></span></li>\n</ul>\n<span><b>Join Our Team</b><br/>\nIf you\u2019re passionate about helping people find their next home and thrive in a collaborative, fast-paced environment, we\u2019d love to hear from you. Apply today and bring your bilingual skills to a role that makes a difference!</span><br/>\n<br/>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "16642505",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Mesa, Arizona",
+          "published": "2025-04-03T15:26:28Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Arizona",
+              "code": "AZ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5551752,
+              "name": "Arizona"
+            }
+          ],
+          "title": "Bilingual Leasing Agent (Apartment Community)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiterflow.com/talmoassociates/jobs/1330",
+          "cities": [
+            {
+              "asciiname": "Commerce",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5338929,
+              "latitude": "34.00057",
+              "longitude": "-118.15979",
+              "name": "Commerce",
+              "population": 13081,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/talmoandassociatesinc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zNfUdGl.png",
+            "name": "Talmo & Associates, Inc.",
+            "source_id": 54,
+            "twitter_handle": "TalmoInc",
+            "website_url": "https://www.talmoinc.com/"
+          },
+          "cosine_dist": 0.43404559504954243,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<strong>Join Our Global Supply Chain Team as an Order Processor!</strong>\n<p>We deliver more than just shipments\u2014we deliver solutions. Offering a full spectrum of services from logistics and warehousing to distribution, we manage the entire supply chain under one roof. Our reach spans from the Caribbean to Asia, North America to Central and South America. With deep industry knowledge and constant innovation, we've built a reputation we\u2019re proud to stand behind.</p>\n<p>Now, we\u2019re looking for a detail-focused, organized, and driven<strong> Bilingual Order Processor</strong> to join our growing Distribution team!</p>\n<p><strong>Schedule:</strong><br/>Monday \u2013 Friday | 8:30 AM \u2013 5:30 PM</p>\n<p><strong>Pay Rate:</strong><br/>Starting at $20/hour \u2013 Depending on Experience</p>\n<p><strong>Location: </strong>Commerce, CA</p>\n<p>\u00a0</p>\n<p><strong>What You\u2019ll Do:</strong></p>\n<ul>\n<li>\n<p>Process and enter customer orders accurately using our Magaya system</p>\n</li>\n<li>\n<p>Prepare shipping documents and manage shipment tracking</p>\n</li>\n<li>\n<p>Maintain organized records of orders, shipments, and inventory</p>\n</li>\n<li>\n<p>Collaborate with customer service and warehouse teams to ensure smooth order flow and client satisfaction</p>\n</li>\n</ul>\n<p><strong>Required:</strong></p>\n<ul>\n<li>\n<p>2 years of high-volume data entry and Order Processing\u00a0</p>\n</li>\n<li>\n<p>Strong communication and organizational skills</p>\n</li>\n<li>\n<p>Bilingual Spanish/ English necessary</p>\n</li>\n<li>\n<p>Excellent Data Entry with attention to detail</p>\n</li>\n<li>Good customer service attitude</li>\n<li>\n<p>Proficiency in Microsoft Office Suite (Excel, Word, Outlook)</p>\n</li>\n<li>\n<p>Experience with Magaya software is a plus, but not required</p>\n</li>\n</ul>\n<p>\u00a0</p>\n<p>Ready to join a company that connects continents and delivers excellence? <strong>Apply today and grow your career with us!</strong></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "db_b194b58df47bbdaf3f47aa46f1d6e01d__1330",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Commerce, CA",
+          "published": "2025-07-21T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "40000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Order Processor",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Contract"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/altaresourceshcm/CANDIDATEPORTAL/jobs/8490",
+          "cities": [
+            {
+              "asciiname": "Neenah",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5264223,
+              "latitude": "44.18582",
+              "longitude": "-88.46261",
+              "name": "Neenah",
+              "population": 25792,
+              "state": {
+                "asciiname": "Wisconsin",
+                "code": "WI",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5279468,
+                "name": "Wisconsin"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": true,
+            "linkedin_url": "https://www.linkedin.com/company/alta-resources/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_WnDreNr.png",
+            "name": "Alta Resources",
+            "source_id": 58,
+            "twitter_handle": "AltaResources",
+            "website_url": "https://www.altaresources.com/"
+          },
+          "cosine_dist": 0.43438737835912944,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Alta Resources is Hiring!<br/><br/><br/>Alta Resources is hiring French Bilingual Customer Service Representatives, located at our downtown Neenah call center, to support our client\u2019s products. You bring the desire to succeed as customer service professional and we\u2019ll provide the necessary training and on-going education. Previous work experience in healthcare, administrative, retail, food service or call center industries is helpful but not required.<br/><br/>Each of our client teams are like a small community within our company. Those members all have a passion to help and serve others. What we do, we do better than anyone. At Alta, people come first.<br/><br/>Duties &amp; Qualities<br/>   \u2022 Must be fluent in French and English<br/>   \u2022 Use phone (voice), email and other forms of communication to address the needs of our client\u2019s customers<br/>   \u2022 Help facilitate, analyze &amp; resolve customer issues<br/>   \u2022 Provide product support, solutions &amp; additional product information<br/>   \u2022 Strong desire and passion to help and serve others<br/>   \u2022 High level of confidence, enthusiasm and a positive attitude<br/>   \u2022 Excellent verbal and written communication skills<br/>   \u2022 Ability to build relationships with clients, customers and co-workers<br/>Working at Alta Resources<br/>   \u2022 Work with people &amp; customers that are passionate about the same things you are<br/>   \u2022 Expand your writing &amp; communication skills<br/>   \u2022 On-the-job paid training<br/>   \u2022 Career advancement &amp; education reimbursements<br/>   \u2022 Product discounts, incentives and other freebies<br/>Additional Job Information<br/>   \u2022 Full benefits available for full-time employees including: PTO, holiday pay, insurance, 401(k) and education assistance<br/><br/><br/>Neenah, WI | Brea, CA | Fort Myers, FL | Pasig City, PH | Belize City, BZ | Mexico City, MX<br/>About Us | Careers | Need Assistance | 877.464.2582 | Privacy Policy",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "8490",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Neenah, WI, 54956, USA",
+          "published": "2025-07-07T16:13:39Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Wisconsin",
+              "code": "WI",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5279468,
+              "name": "Wisconsin"
+            }
+          ],
+          "title": "French Bilingual Customer Care Rep",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 7,
+  "has_assertions": true,
+  "filters_tested": [
+    "company_founded_before",
+    "company_is_agency",
+    "country_code",
+    "exclude_expired",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "filters_json": [
+    {
+      "name": "company_founded_before",
+      "operator": "lte",
+      "value": 2000
+    },
+    {
+      "name": "company_is_agency",
+      "operator": "eq",
+      "value": true
+    },
+    {
+      "name": "country_code",
+      "operator": "eq",
+      "value": "US"
+    },
+    {
+      "name": "exclude_expired",
+      "operator": "",
+      "value": true
+    },
+    {
+      "name": "include_agencies",
+      "operator": "eq",
+      "value": false
+    },
+    {
+      "name": "page_size",
+      "operator": "",
+      "value": 2
+    },
+    {
+      "name": "vec_text",
+      "operator": "contains",
+      "value": "Bilingual Customer Support Position AND Spanish"
+    }
+  ],
+  "quality_score": 2,
+  "reasoning": "The results primarily feature roles from a single company (Alta Resources) and include irrelevant positions (e.g., Bilingual French Customer Care Representative) that do not meet the bilingual Spanish requirement. Additionally, the presence of a job with an expiration date indicates potential misclassification issues.",
+  "character_count": 92,
+  "processed_at": "2025-08-24T04:07:04.129670"
+}

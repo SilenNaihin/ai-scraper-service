@@ -1,0 +1,27 @@
+{
+  "assertions": [
+    {
+      "name": "status_code_check",
+      "operator": "eq",
+      "selector": "{{status_code}}",
+      "value": 200
+    },
+    {
+      "name": "quality_score_check",
+      "operator": "gte",
+      "selector": "{{json_output.quality_score}}",
+      "value": 3
+    },
+    {
+      "name": "quality_reasoning_exists",
+      "operator": "exists",
+      "selector": "{{json_output.quality_reasoning}}",
+      "value": true
+    }
+  ],
+  "json_input": {
+    "data_feed_id": "{{step_010.json_output.id}}"
+  },
+  "method": "POST",
+  "url": "/tasks/run-wait-result/evaluate-workflow/"
+}

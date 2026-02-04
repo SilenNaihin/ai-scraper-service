@@ -1,0 +1,1159 @@
+{
+  "collection_name": "filter_editing_e2e",
+  "user_input": "React developers in San Francisco startups",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "020_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 7
+    },
+    {
+      "file": "030_put_data_feeds__filters_update.json",
+      "method": "PUT",
+      "url": "/data-feeds/{{step_010.json_output.id}}/filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 2,
+      "filters_applied": 7,
+      "results_count": 5,
+      "data": [
+        {
+          "application_url": "https://apply.workable.com/j/68C4E1FBEE/apply",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/itsacheckmate/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_yUtuvkz.png",
+            "name": "Checkmate",
+            "source_id": 4,
+            "twitter_handle": "itsacheckmate",
+            "website_url": "https://itsacheckmate.com"
+          },
+          "cosine_dist": 0.3977988647231756,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p></p><p>As a Senior Python Developer, you will work with our application and collaborate with third-party teams to integrate our application with theirs.</p><p></p><p>Our backend is a set of APIs consumed by various frontend React applications, including online ordering websites, mobile apps, and in-store ordering kiosks. We have three main APIs, each quite large: Admin API (for the admin panel), Order API (for e-commerce products), and In-store API (for our in-store products, including kiosks and kitchen display systems).</p><p></p><p>The main application is based on Flask and uses MySQL for its database. We do not use an ORM to talk to the database, so you must be well-versed in writing SQL and working directly with a database to be effective. </p><p></p><ul> <li>Integrating with APIs provided by the backend team to provide seamless connections between our applications.</li> <li>Integrating with external APIs directly.</li> <li>Expanding the capabilities of our REST APIs: building new endpoints using the OpenAPI specification.</li> <li>Building new backend functionalities to help expand the feature set of our customer-facing products.</li> <li>Improving the end-user experience by reducing the latency of API endpoints using all tools available (SQL queries, indices, caching, background tasks, Datadog APM, etc.).</li> <li>Tracking down and fixing bugs encountered by end users.</li> <li>Refactoring parts of the application that require modernization.</li> <li>Expanding the scope and coverage of the automated test suite.</li> </ul><p><strong>Requirements</strong></p><p></p><ul> <li>Powerful written and verbal communication skills.</li> <li>5-10 years as a Python Developer.</li> <li>Experience with Flask or Django, with a strong preference for Flask experience.</li> <li>A thorough understanding of working directly with databases and writing custom SQL queries.</li> <li>Experience working on a consumer-facing application with high-performance requirements.</li> <li>Experience integrating with external APIs for payments and other non-core features.</li> <li>Experience working on an e-commerce application, preferably in the restaurant or retail industry.</li> <li>Knowledge of and experience with CRM and/or loyalty &amp; marketing applications, directly or indirectly by integrating with such systems.</li> <li>Hands-on experience with Celery, Redis, Docker, Linux, and AWS is a plus.</li> <li>Experience working with an established code base and taking ownership of certain parts of the code base (if you have only worked on projects built from scratch, this role is not for you).</li> <li>Ability to work independently with minimal supervision: You should be a self-starter who doesn\u2019t require constant oversight to stay on task and enjoys solving problems primarily on your own.</li> <li>BSc in Computer Science, Engineering, or relevant field.</li> <li>The employee needs to be available until at least 4 pm. US Eastern Time. Since we hire from across the world, our employees need to coordinate and be present in real time.</li> </ul><p>100% Remote</p><p>$180,000 - $200,000</p><p><strong>Benefits</strong></p><ul> <li>Health Care Plan (Medical, Dental &amp; Vision)</li> <li>Retirement Plan (401k)</li> <li>Life Insurance (Basic, Voluntary &amp; AD&amp;D)</li> <li>Flexible Paid Time Off </li> <li>Family Leave (Maternity, Paternity)</li> <li>Short Term &amp; Long Term Disability</li> <li>Training &amp; Development</li> <li>Work From Home</li> <li>Stock Option Plan</li> </ul>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "68C4E1FBEE",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, New York, United States - Remote",
+          "published": "2025-07-17T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "200000",
+          "salary_min": "180000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Senior Python Developer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://boards.greenhouse.io/point72/jobs/8036928002?gh_jid=8036928002",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/point72-asset-management-l-p-",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_uxXcyy1.png",
+            "name": "Point72",
+            "source_id": 1,
+            "twitter_handle": "point72careers",
+            "website_url": "https://www.point72.com/"
+          },
+          "cosine_dist": 0.43020787193245047,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We are passionate about data. We collaborate to build elegant, effective, scalable and highly reliable solutions to empower predictive modelling in finance.</p>\n<p>Cubist\u2019s data services group is looking\u00a0for a junior\u00a0Quantitative Software Developer to join our dedicated team. Our group is responsible for the timely delivery of comprehensive and error-free data to\u00a0some of the most demanding and successful systematic Portfolio Managers in the world.</p>\n<p>This exceptional individual\u00a0will be a member of a small team of data and software developers who play a\u00a0vital role in ensuring the smooth day-to-day\u00a0implementation of a large research infrastructure, and the live production trading\u00a0of billions of dollars of capital across global capital markets, including equities, futures, options and other financial instruments.\u00a0</p>\n<p><strong>RESPONSIBILITIES\u00a0</strong></p>\n<ul>\n<li>Building processes and technology tools to ingest, tag, and clean datasets.</li>\n<li>Assisting Data Analysts and Data Scientists with data processing, enrichment, and product development.</li>\n<li>Contributing to existing infrastructure and applications primarily written in Python, but also Go and C++.</li>\n<li>Monitoring\u00a0and enhancing\u00a0the\u00a0automated data collection and cleansing\u00a0infrastructure.</li>\n<li>Researching new technologies for improved data management and efficient retrieval.</li>\n</ul>\n<p><strong>REQUIREMENTS\u00a0</strong></p>\n<ul>\n<li>Bachelor\u2019s degree or higher in computer science, engineering or a relevant quantitative field such as Mathematics, Statistics, Physics.</li>\n<li>Proficiency in Python and its ecosystem (numpy, pandas, polars, scikit-learn), with an understanding of Python and library internals.</li>\n<li>Proficiency with Go and/or C++ is a big plus.</li>\n<li>Hands-on experience with software architecture and engineering best practices (testing, CI/CD, monitoring, profiling, version control).</li>\n<li>Strong problem-solving skills, ability to analyze and solve intricate problems, optimize code, and develop efficient solutions in a fast-paced environment.</li>\n<li>Intellectual curiosity and a love of learning.</li>\n<li>Strong oral\u00a0and written\u00a0communication skills.</li>\n<li>Commitment to the highest ethical standards.</li>\n</ul>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "8036928002",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York",
+          "published": "2025-06-16T13:24:08Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Python Developer, Cubist Data Services",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/wehrtyou/jobs/4384499",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/hudson-river-trading",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_TaceFU7.png",
+            "name": "Hudson River Trading",
+            "source_id": 1,
+            "twitter_handle": "wehrtyou",
+            "website_url": "https://www.hudsonrivertrading.com/"
+          },
+          "cosine_dist": 0.450637513801615,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span>Working as a coder at Hudson River Trading (HRT) means working on a small, highly productive, and efficient team. You may see \"trading\" in our name and assume you'll be relegated to some dark corner to code for the \"business,\" but that could not be further from the truth!\u00a0</span></p>\n<p><span>At HRT, an automated trading firm based in NYC, the code you write *is* our business, so it is everyone's job to make sure our developers have everything they need to do their jobs well.</span></p>\n<p><span>HRT\u2019s two main programming languages are C++ and Python. We use C++ for anything latency-sensitive that sits on the critical trading path, and we use Python for everything else. With Python, we monitor live trading, build our distributed computing platform, process large amounts of data, and write all of our internal tools.</span></p>\n<p><span>As a Python Engineer at HRT, you\u2019ll have an incredible opportunity to work in cutting-edge distributed compute environments at one of the top algorithmic trading companies in the world. You\u2019ll collaborate with researchers and engineers to build high-impact products, help HRT tackle exciting new initiatives, and streamline every part of the trade cycle.\u00a0</span></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li><span>Help us develop software that reaches every office and department at HRT while using the latest technologies and techniques in Python and software engineering to drive improvements to our systems, new and old.</span></li>\n<li><span>HRT has many high-impact areas where we use Python; here\u2019s what you could work on as a Python Engineer here:</span></li>\n<ul>\n<li><span>Improving job orchestration and scheduling in our huge compute cluster.</span></li>\n<li><span>Building Python tooling and environments for all developers at HRT.</span></li>\n<li><span>Deploying, automating, and monitoring systems for global trade management and post-trade analysis.</span></li>\n<li><span>Building systems for hardware verification and tooling.</span></li>\n<li><span>Writing software that supports data ETL pipelines covering all types of inputs, from market data to image and text processing.</span></li>\n</ul>\n</ul>\n<p><strong>Profile</strong></p>\n<ul>\n<li><span>You\u2019re one of the top devs in your current organization, as measured by productivity, technical capability, and helpfulness to other devs.</span></li>\n<li><span>Experience deploying and maintaining applications. You\u2019ve managed an application from the design phase through the production phase.</span></li>\n<li><span>Ability to look at code, figure out how it works, and identify how to make it better.</span></li>\n<li><span>You really like to work with people who challenge you and make you better at what you do.\u200b</span></li>\n<li><span>In your spare time you code, tinker, read, explore, break things, and have an insatiable curiosity for all things computer-related \u2014 you'll find like-minded people here.</span></li>\n</ul>\n<p><strong>Qualifications</strong></p>\n<ul>\n<li><span>Bachelor's degree in Computer Science, Computer Engineering, or a related field</span></li>\n<li><span>Deep Python experience is required, daily use of most recent standards preferred</span></li>\n<li><span>Advanced\u00a0 knowledge of the Python ecosystem, including best practices</span></li>\n<li><span>Superior design, debugging, and problem solving skills</span></li>\n<li><span>Knowledge of UNIX operating systems (we use Linux), system/processor performance, and network communication</span></li>\n</ul>\n<p>The estimated base salary range for this position is $150,000 to $250,000 per year, based on job-related skills and experience. This role will also be eligible for discretionary performance-based bonuses and a competitive benefits package.</p><p><strong>Culture</strong></p>\n<p><span>Hudson River Trading (HRT) brings a scientific approach to trading financial products. We have built one of the world's most sophisticated computing environments for research and development. Our researchers are at the forefront of innovation in the world of algorithmic trading. <br/><br/><span>At HRT we welcome a variety of expertise: mathematics and computer science, physics and engineering, media and tech. We\u2019re a community of self-starters who are motivated by the excitement of being at the cutting edge of automation in every part of our organization\u2014from trading, to business operations, to recruiting and beyond. We value openness and transparency, and celebrate great ideas from HRT veterans and new hires alike. At HRT we\u2019re friends and colleagues \u2013 whether we are sharing a meal, playing the latest board game, or writing elegant code. We embrace a culture of togetherness that extends far beyond the walls of our office.</span><br/><br/>Feel like you belong at HRT? Our goal is to find the best people and bring them together to do great work in a place where everyone is valued. HRT is proud of our diverse staff; we have offices all over the globe and benefit from our varied and unique perspectives. HRT is an equal opportunity employer; so whoever you are we\u2019d love to get to know you.</span></p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "4384499",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY, United States",
+          "published": "2025-03-31T12:32:21Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "250000",
+          "salary_min": "150000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Senior Python Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=4384499",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/hudson-river-trading",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_TaceFU7.png",
+            "name": "Hudson River Trading",
+            "source_id": 1,
+            "twitter_handle": "wehrtyou",
+            "website_url": "https://www.hudsonrivertrading.com/"
+          },
+          "cosine_dist": 0.450637513801615,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span>Working as a coder at Hudson River Trading (HRT) means working on a small, highly productive, and efficient team. You may see \"trading\" in our name and assume you'll be relegated to some dark corner to code for the \"business,\" but that could not be further from the truth!\u00a0</span></p>\n<p><span>At HRT, an automated trading firm based in NYC, the code you write *is* our business, so it is everyone's job to make sure our developers have everything they need to do their jobs well.</span></p>\n<p><span>HRT\u2019s two main programming languages are C++ and Python. We use C++ for anything latency-sensitive that sits on the critical trading path, and we use Python for everything else. With Python, we monitor live trading, build our distributed computing platform, process large amounts of data, and write all of our internal tools.</span></p>\n<p><span>As a Python Engineer at HRT, you\u2019ll have an incredible opportunity to work in cutting-edge distributed compute environments at one of the top algorithmic trading companies in the world. You\u2019ll collaborate with researchers and engineers to build high-impact products, help HRT tackle exciting new initiatives, and streamline every part of the trade cycle.\u00a0</span></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li><span>Help us develop software that reaches every office and department at HRT while using the latest technologies and techniques in Python and software engineering to drive improvements to our systems, new and old.</span></li>\n<li><span>HRT has many high-impact areas where we use Python; here\u2019s what you could work on as a Python Engineer here:</span></li>\n<ul>\n<li><span>Improving job orchestration and scheduling in our huge compute cluster.</span></li>\n<li><span>Building Python tooling and environments for all developers at HRT.</span></li>\n<li><span>Deploying, automating, and monitoring systems for global trade management and post-trade analysis.</span></li>\n<li><span>Building systems for hardware verification and tooling.</span></li>\n<li><span>Writing software that supports data ETL pipelines covering all types of inputs, from market data to image and text processing.</span></li>\n</ul>\n</ul>\n<p><strong>Profile</strong></p>\n<ul>\n<li><span>You\u2019re one of the top devs in your current organization, as measured by productivity, technical capability, and helpfulness to other devs.</span></li>\n<li><span>Experience deploying and maintaining applications. You\u2019ve managed an application from the design phase through the production phase.</span></li>\n<li><span>Ability to look at code, figure out how it works, and identify how to make it better.</span></li>\n<li><span>You really like to work with people who challenge you and make you better at what you do.\u200b</span></li>\n<li><span>In your spare time you code, tinker, read, explore, break things, and have an insatiable curiosity for all things computer-related \u2014 you'll find like-minded people here.</span></li>\n</ul>\n<p><strong>Qualifications</strong></p>\n<ul>\n<li><span>Bachelor's degree in Computer Science, Computer Engineering, or a related field</span></li>\n<li><span>Deep Python experience is required, daily use of most recent standards preferred</span></li>\n<li><span>Advanced\u00a0 knowledge of the Python ecosystem, including best practices</span></li>\n<li><span>Superior design, debugging, and problem solving skills</span></li>\n<li><span>Knowledge of UNIX operating systems (we use Linux), system/processor performance, and network communication</span></li>\n</ul>\n<p>The estimated base salary range for this position is $150,000 to $250,000 per year, based on job-related skills and experience. This role will also be eligible for discretionary performance-based bonuses and a competitive benefits package.</p><p><strong>Culture</strong></p>\n<p><span>Hudson River Trading (HRT) brings a scientific approach to trading financial products. We have built one of the world's most sophisticated computing environments for research and development. Our researchers are at the forefront of innovation in the world of algorithmic trading. <br/><br/><span>At HRT we welcome a variety of expertise: mathematics and computer science, physics and engineering, media and tech. We\u2019re a community of self-starters who are motivated by the excitement of being at the cutting edge of automation in every part of our organization\u2014from trading, to business operations, to recruiting and beyond. We value openness and transparency, and celebrate great ideas from HRT veterans and new hires alike. At HRT we\u2019re friends and colleagues \u2013 whether we are sharing a meal, playing the latest board game, or writing elegant code. We embrace a culture of togetherness that extends far beyond the walls of our office.</span><br/><br/>Feel like you belong at HRT? Our goal is to find the best people and bring them together to do great work in a place where everyone is valued. HRT is proud of our diverse staff; we have offices all over the globe and benefit from our varied and unique perspectives. HRT is an equal opportunity employer; so whoever you are we\u2019d love to get to know you.</span></p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "4384499",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY, United States",
+          "published": "2025-04-17T13:15:18Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "250000",
+          "salary_min": "150000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Senior Python Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/AD58F4A4CF/apply",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/pierce-professional-resources/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_OXJVA4f.png",
+            "name": "Pierce",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://www.pierce.com"
+          },
+          "cosine_dist": 0.45853591253812853,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>As a Jr Developer specializing in Python and SQL within the Financial Services domain, you will work closely with senior developers and project managers to design, develop, test, and maintain software applications. You will support the development of data pipelines, automate processes, and help optimize performance for financial applications.</p><p>Key responsibilities include writing clear and efficient code, collaborating with cross-functional teams to gather requirements, performing regular testing and debugging, and contributing to the continuous improvement of development processes.</p><p><strong>Requirements</strong></p><ul> <li>Bachelor's degree in Computer Science, Information Technology, or a related field.</li> <li>Experience with Python and SQL</li> <li>Understanding of financial services or related industry is preferred.</li> <li>Ability to work effectively in a team environment and communicate technical concepts to non-technical stakeholders.</li> <li>Familiarity with version control systems (e.g., Git) is a plus.</li> <li>Strong problem-solving skills and willingness to learn.</li> <li>Ability to manage multiple tasks and meet deadlines.</li> <li>Knowledge of financial data structures and regulations is beneficial.</li> </ul>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "AD58F4A4CF",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, New York, United States",
+          "published": "2025-06-17T13:25:38Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Jr Developer (Python/SQL) - Financial Services",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            },
+            {
+              "id": "{{MASKED}}",
+              "name": "Contract"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "040_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 7,
+      "results_count": 5,
+      "data": [
+        {
+          "application_url": "https://apply.workable.com/j/68C4E1FBEE/apply",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/itsacheckmate/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_yUtuvkz.png",
+            "name": "Checkmate",
+            "source_id": 4,
+            "twitter_handle": "itsacheckmate",
+            "website_url": "https://itsacheckmate.com"
+          },
+          "cosine_dist": 0.3977988647231756,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p></p><p>As a Senior Python Developer, you will work with our application and collaborate with third-party teams to integrate our application with theirs.</p><p></p><p>Our backend is a set of APIs consumed by various frontend React applications, including online ordering websites, mobile apps, and in-store ordering kiosks. We have three main APIs, each quite large: Admin API (for the admin panel), Order API (for e-commerce products), and In-store API (for our in-store products, including kiosks and kitchen display systems).</p><p></p><p>The main application is based on Flask and uses MySQL for its database. We do not use an ORM to talk to the database, so you must be well-versed in writing SQL and working directly with a database to be effective. </p><p></p><ul> <li>Integrating with APIs provided by the backend team to provide seamless connections between our applications.</li> <li>Integrating with external APIs directly.</li> <li>Expanding the capabilities of our REST APIs: building new endpoints using the OpenAPI specification.</li> <li>Building new backend functionalities to help expand the feature set of our customer-facing products.</li> <li>Improving the end-user experience by reducing the latency of API endpoints using all tools available (SQL queries, indices, caching, background tasks, Datadog APM, etc.).</li> <li>Tracking down and fixing bugs encountered by end users.</li> <li>Refactoring parts of the application that require modernization.</li> <li>Expanding the scope and coverage of the automated test suite.</li> </ul><p><strong>Requirements</strong></p><p></p><ul> <li>Powerful written and verbal communication skills.</li> <li>5-10 years as a Python Developer.</li> <li>Experience with Flask or Django, with a strong preference for Flask experience.</li> <li>A thorough understanding of working directly with databases and writing custom SQL queries.</li> <li>Experience working on a consumer-facing application with high-performance requirements.</li> <li>Experience integrating with external APIs for payments and other non-core features.</li> <li>Experience working on an e-commerce application, preferably in the restaurant or retail industry.</li> <li>Knowledge of and experience with CRM and/or loyalty &amp; marketing applications, directly or indirectly by integrating with such systems.</li> <li>Hands-on experience with Celery, Redis, Docker, Linux, and AWS is a plus.</li> <li>Experience working with an established code base and taking ownership of certain parts of the code base (if you have only worked on projects built from scratch, this role is not for you).</li> <li>Ability to work independently with minimal supervision: You should be a self-starter who doesn\u2019t require constant oversight to stay on task and enjoys solving problems primarily on your own.</li> <li>BSc in Computer Science, Engineering, or relevant field.</li> <li>The employee needs to be available until at least 4 pm. US Eastern Time. Since we hire from across the world, our employees need to coordinate and be present in real time.</li> </ul><p>100% Remote</p><p>$180,000 - $200,000</p><p><strong>Benefits</strong></p><ul> <li>Health Care Plan (Medical, Dental &amp; Vision)</li> <li>Retirement Plan (401k)</li> <li>Life Insurance (Basic, Voluntary &amp; AD&amp;D)</li> <li>Flexible Paid Time Off </li> <li>Family Leave (Maternity, Paternity)</li> <li>Short Term &amp; Long Term Disability</li> <li>Training &amp; Development</li> <li>Work From Home</li> <li>Stock Option Plan</li> </ul>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "68C4E1FBEE",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, New York, United States - Remote",
+          "published": "2025-07-17T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "200000",
+          "salary_min": "180000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Senior Python Developer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://boards.greenhouse.io/point72/jobs/8036928002?gh_jid=8036928002",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/point72-asset-management-l-p-",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_uxXcyy1.png",
+            "name": "Point72",
+            "source_id": 1,
+            "twitter_handle": "point72careers",
+            "website_url": "https://www.point72.com/"
+          },
+          "cosine_dist": 0.43020787193245047,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We are passionate about data. We collaborate to build elegant, effective, scalable and highly reliable solutions to empower predictive modelling in finance.</p>\n<p>Cubist\u2019s data services group is looking\u00a0for a junior\u00a0Quantitative Software Developer to join our dedicated team. Our group is responsible for the timely delivery of comprehensive and error-free data to\u00a0some of the most demanding and successful systematic Portfolio Managers in the world.</p>\n<p>This exceptional individual\u00a0will be a member of a small team of data and software developers who play a\u00a0vital role in ensuring the smooth day-to-day\u00a0implementation of a large research infrastructure, and the live production trading\u00a0of billions of dollars of capital across global capital markets, including equities, futures, options and other financial instruments.\u00a0</p>\n<p><strong>RESPONSIBILITIES\u00a0</strong></p>\n<ul>\n<li>Building processes and technology tools to ingest, tag, and clean datasets.</li>\n<li>Assisting Data Analysts and Data Scientists with data processing, enrichment, and product development.</li>\n<li>Contributing to existing infrastructure and applications primarily written in Python, but also Go and C++.</li>\n<li>Monitoring\u00a0and enhancing\u00a0the\u00a0automated data collection and cleansing\u00a0infrastructure.</li>\n<li>Researching new technologies for improved data management and efficient retrieval.</li>\n</ul>\n<p><strong>REQUIREMENTS\u00a0</strong></p>\n<ul>\n<li>Bachelor\u2019s degree or higher in computer science, engineering or a relevant quantitative field such as Mathematics, Statistics, Physics.</li>\n<li>Proficiency in Python and its ecosystem (numpy, pandas, polars, scikit-learn), with an understanding of Python and library internals.</li>\n<li>Proficiency with Go and/or C++ is a big plus.</li>\n<li>Hands-on experience with software architecture and engineering best practices (testing, CI/CD, monitoring, profiling, version control).</li>\n<li>Strong problem-solving skills, ability to analyze and solve intricate problems, optimize code, and develop efficient solutions in a fast-paced environment.</li>\n<li>Intellectual curiosity and a love of learning.</li>\n<li>Strong oral\u00a0and written\u00a0communication skills.</li>\n<li>Commitment to the highest ethical standards.</li>\n</ul>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "8036928002",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York",
+          "published": "2025-06-16T13:24:08Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Python Developer, Cubist Data Services",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/wehrtyou/jobs/4384499",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/hudson-river-trading",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_TaceFU7.png",
+            "name": "Hudson River Trading",
+            "source_id": 1,
+            "twitter_handle": "wehrtyou",
+            "website_url": "https://www.hudsonrivertrading.com/"
+          },
+          "cosine_dist": 0.450637513801615,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span>Working as a coder at Hudson River Trading (HRT) means working on a small, highly productive, and efficient team. You may see \"trading\" in our name and assume you'll be relegated to some dark corner to code for the \"business,\" but that could not be further from the truth!\u00a0</span></p>\n<p><span>At HRT, an automated trading firm based in NYC, the code you write *is* our business, so it is everyone's job to make sure our developers have everything they need to do their jobs well.</span></p>\n<p><span>HRT\u2019s two main programming languages are C++ and Python. We use C++ for anything latency-sensitive that sits on the critical trading path, and we use Python for everything else. With Python, we monitor live trading, build our distributed computing platform, process large amounts of data, and write all of our internal tools.</span></p>\n<p><span>As a Python Engineer at HRT, you\u2019ll have an incredible opportunity to work in cutting-edge distributed compute environments at one of the top algorithmic trading companies in the world. You\u2019ll collaborate with researchers and engineers to build high-impact products, help HRT tackle exciting new initiatives, and streamline every part of the trade cycle.\u00a0</span></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li><span>Help us develop software that reaches every office and department at HRT while using the latest technologies and techniques in Python and software engineering to drive improvements to our systems, new and old.</span></li>\n<li><span>HRT has many high-impact areas where we use Python; here\u2019s what you could work on as a Python Engineer here:</span></li>\n<ul>\n<li><span>Improving job orchestration and scheduling in our huge compute cluster.</span></li>\n<li><span>Building Python tooling and environments for all developers at HRT.</span></li>\n<li><span>Deploying, automating, and monitoring systems for global trade management and post-trade analysis.</span></li>\n<li><span>Building systems for hardware verification and tooling.</span></li>\n<li><span>Writing software that supports data ETL pipelines covering all types of inputs, from market data to image and text processing.</span></li>\n</ul>\n</ul>\n<p><strong>Profile</strong></p>\n<ul>\n<li><span>You\u2019re one of the top devs in your current organization, as measured by productivity, technical capability, and helpfulness to other devs.</span></li>\n<li><span>Experience deploying and maintaining applications. You\u2019ve managed an application from the design phase through the production phase.</span></li>\n<li><span>Ability to look at code, figure out how it works, and identify how to make it better.</span></li>\n<li><span>You really like to work with people who challenge you and make you better at what you do.\u200b</span></li>\n<li><span>In your spare time you code, tinker, read, explore, break things, and have an insatiable curiosity for all things computer-related \u2014 you'll find like-minded people here.</span></li>\n</ul>\n<p><strong>Qualifications</strong></p>\n<ul>\n<li><span>Bachelor's degree in Computer Science, Computer Engineering, or a related field</span></li>\n<li><span>Deep Python experience is required, daily use of most recent standards preferred</span></li>\n<li><span>Advanced\u00a0 knowledge of the Python ecosystem, including best practices</span></li>\n<li><span>Superior design, debugging, and problem solving skills</span></li>\n<li><span>Knowledge of UNIX operating systems (we use Linux), system/processor performance, and network communication</span></li>\n</ul>\n<p>The estimated base salary range for this position is $150,000 to $250,000 per year, based on job-related skills and experience. This role will also be eligible for discretionary performance-based bonuses and a competitive benefits package.</p><p><strong>Culture</strong></p>\n<p><span>Hudson River Trading (HRT) brings a scientific approach to trading financial products. We have built one of the world's most sophisticated computing environments for research and development. Our researchers are at the forefront of innovation in the world of algorithmic trading. <br/><br/><span>At HRT we welcome a variety of expertise: mathematics and computer science, physics and engineering, media and tech. We\u2019re a community of self-starters who are motivated by the excitement of being at the cutting edge of automation in every part of our organization\u2014from trading, to business operations, to recruiting and beyond. We value openness and transparency, and celebrate great ideas from HRT veterans and new hires alike. At HRT we\u2019re friends and colleagues \u2013 whether we are sharing a meal, playing the latest board game, or writing elegant code. We embrace a culture of togetherness that extends far beyond the walls of our office.</span><br/><br/>Feel like you belong at HRT? Our goal is to find the best people and bring them together to do great work in a place where everyone is valued. HRT is proud of our diverse staff; we have offices all over the globe and benefit from our varied and unique perspectives. HRT is an equal opportunity employer; so whoever you are we\u2019d love to get to know you.</span></p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "4384499",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY, United States",
+          "published": "2025-03-31T12:32:21Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "250000",
+          "salary_min": "150000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Senior Python Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=4384499",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/hudson-river-trading",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_TaceFU7.png",
+            "name": "Hudson River Trading",
+            "source_id": 1,
+            "twitter_handle": "wehrtyou",
+            "website_url": "https://www.hudsonrivertrading.com/"
+          },
+          "cosine_dist": 0.450637513801615,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span>Working as a coder at Hudson River Trading (HRT) means working on a small, highly productive, and efficient team. You may see \"trading\" in our name and assume you'll be relegated to some dark corner to code for the \"business,\" but that could not be further from the truth!\u00a0</span></p>\n<p><span>At HRT, an automated trading firm based in NYC, the code you write *is* our business, so it is everyone's job to make sure our developers have everything they need to do their jobs well.</span></p>\n<p><span>HRT\u2019s two main programming languages are C++ and Python. We use C++ for anything latency-sensitive that sits on the critical trading path, and we use Python for everything else. With Python, we monitor live trading, build our distributed computing platform, process large amounts of data, and write all of our internal tools.</span></p>\n<p><span>As a Python Engineer at HRT, you\u2019ll have an incredible opportunity to work in cutting-edge distributed compute environments at one of the top algorithmic trading companies in the world. You\u2019ll collaborate with researchers and engineers to build high-impact products, help HRT tackle exciting new initiatives, and streamline every part of the trade cycle.\u00a0</span></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li><span>Help us develop software that reaches every office and department at HRT while using the latest technologies and techniques in Python and software engineering to drive improvements to our systems, new and old.</span></li>\n<li><span>HRT has many high-impact areas where we use Python; here\u2019s what you could work on as a Python Engineer here:</span></li>\n<ul>\n<li><span>Improving job orchestration and scheduling in our huge compute cluster.</span></li>\n<li><span>Building Python tooling and environments for all developers at HRT.</span></li>\n<li><span>Deploying, automating, and monitoring systems for global trade management and post-trade analysis.</span></li>\n<li><span>Building systems for hardware verification and tooling.</span></li>\n<li><span>Writing software that supports data ETL pipelines covering all types of inputs, from market data to image and text processing.</span></li>\n</ul>\n</ul>\n<p><strong>Profile</strong></p>\n<ul>\n<li><span>You\u2019re one of the top devs in your current organization, as measured by productivity, technical capability, and helpfulness to other devs.</span></li>\n<li><span>Experience deploying and maintaining applications. You\u2019ve managed an application from the design phase through the production phase.</span></li>\n<li><span>Ability to look at code, figure out how it works, and identify how to make it better.</span></li>\n<li><span>You really like to work with people who challenge you and make you better at what you do.\u200b</span></li>\n<li><span>In your spare time you code, tinker, read, explore, break things, and have an insatiable curiosity for all things computer-related \u2014 you'll find like-minded people here.</span></li>\n</ul>\n<p><strong>Qualifications</strong></p>\n<ul>\n<li><span>Bachelor's degree in Computer Science, Computer Engineering, or a related field</span></li>\n<li><span>Deep Python experience is required, daily use of most recent standards preferred</span></li>\n<li><span>Advanced\u00a0 knowledge of the Python ecosystem, including best practices</span></li>\n<li><span>Superior design, debugging, and problem solving skills</span></li>\n<li><span>Knowledge of UNIX operating systems (we use Linux), system/processor performance, and network communication</span></li>\n</ul>\n<p>The estimated base salary range for this position is $150,000 to $250,000 per year, based on job-related skills and experience. This role will also be eligible for discretionary performance-based bonuses and a competitive benefits package.</p><p><strong>Culture</strong></p>\n<p><span>Hudson River Trading (HRT) brings a scientific approach to trading financial products. We have built one of the world's most sophisticated computing environments for research and development. Our researchers are at the forefront of innovation in the world of algorithmic trading. <br/><br/><span>At HRT we welcome a variety of expertise: mathematics and computer science, physics and engineering, media and tech. We\u2019re a community of self-starters who are motivated by the excitement of being at the cutting edge of automation in every part of our organization\u2014from trading, to business operations, to recruiting and beyond. We value openness and transparency, and celebrate great ideas from HRT veterans and new hires alike. At HRT we\u2019re friends and colleagues \u2013 whether we are sharing a meal, playing the latest board game, or writing elegant code. We embrace a culture of togetherness that extends far beyond the walls of our office.</span><br/><br/>Feel like you belong at HRT? Our goal is to find the best people and bring them together to do great work in a place where everyone is valued. HRT is proud of our diverse staff; we have offices all over the globe and benefit from our varied and unique perspectives. HRT is an equal opportunity employer; so whoever you are we\u2019d love to get to know you.</span></p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "4384499",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY, United States",
+          "published": "2025-04-17T13:15:18Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "250000",
+          "salary_min": "150000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Senior Python Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/AD58F4A4CF/apply",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/pierce-professional-resources/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_OXJVA4f.png",
+            "name": "Pierce",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://www.pierce.com"
+          },
+          "cosine_dist": 0.45853591253812853,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>As a Jr Developer specializing in Python and SQL within the Financial Services domain, you will work closely with senior developers and project managers to design, develop, test, and maintain software applications. You will support the development of data pipelines, automate processes, and help optimize performance for financial applications.</p><p>Key responsibilities include writing clear and efficient code, collaborating with cross-functional teams to gather requirements, performing regular testing and debugging, and contributing to the continuous improvement of development processes.</p><p><strong>Requirements</strong></p><ul> <li>Bachelor's degree in Computer Science, Information Technology, or a related field.</li> <li>Experience with Python and SQL</li> <li>Understanding of financial services or related industry is preferred.</li> <li>Ability to work effectively in a team environment and communicate technical concepts to non-technical stakeholders.</li> <li>Familiarity with version control systems (e.g., Git) is a plus.</li> <li>Strong problem-solving skills and willingness to learn.</li> <li>Ability to manage multiple tasks and meet deadlines.</li> <li>Knowledge of financial data structures and regulations is beneficial.</li> </ul>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "AD58F4A4CF",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, New York, United States",
+          "published": "2025-06-17T13:25:38Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Jr Developer (Python/SQL) - Financial Services",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            },
+            {
+              "id": "{{MASKED}}",
+              "name": "Contract"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 6,
+  "has_assertions": true,
+  "filters_tested": [
+    "city_name",
+    "company_type_id",
+    "country_code",
+    "exclude_expired",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "filters_json": [
+    {
+      "name": "city_name",
+      "operator": "eq",
+      "value": "San Francisco"
+    },
+    {
+      "name": "company_type_id",
+      "operator": "",
+      "value": "1"
+    },
+    {
+      "name": "country_code",
+      "operator": "eq",
+      "value": "US"
+    },
+    {
+      "name": "exclude_expired",
+      "operator": "",
+      "value": true
+    },
+    {
+      "name": "include_agencies",
+      "operator": "eq",
+      "value": false
+    },
+    {
+      "name": "page_size",
+      "operator": "",
+      "value": 5
+    },
+    {
+      "name": "vec_text",
+      "operator": "contains",
+      "value": "React Developer Position"
+    }
+  ],
+  "quality_score": 1,
+  "reasoning": "The results returned are entirely irrelevant to the user query for 'React developers in San Francisco startups', as all jobs listed are for Python developers in New York, indicating a severe misclassification and failure to meet the specified filters.",
+  "character_count": 42,
+  "processed_at": "2025-08-24T04:06:43.645358"
+}

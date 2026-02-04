@@ -1,0 +1,27 @@
+[project]
+name = "google-jobs-scraper"
+version = "0.1.0"
+description = "A Google Jobs scraper using Playwright and Quart"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "playwright==1.55.0",
+    "beautifulsoup4==4.13.5",
+    # https://flask.palletsprojects.com/en/3.0.x/async-await/
+    # Will use this to run the flask app in an asyncio event loop
+    "Quart==0.20.0",
+    "python-dotenv>=1.1.1",
+    "boto3",
+    "aiohttp[speedups]>=3.12.5",
+    "markdownify>=0.13.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.uv]
+dev-dependencies = []

@@ -1,0 +1,48 @@
+{
+  "collection_name": "put_data_feed_e2e",
+  "user_input": "Find remote Python developer jobs in San Francisco",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "020_put_data_feeds__update_user_input.json",
+      "method": "PUT",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 4,
+  "has_assertions": false,
+  "filters_tested": [],
+  "enrichments_tested": [],
+  "filters_json": [],
+  "character_count": 50,
+  "quality_score": null,
+  "reasoning": "No data output found to evaluate",
+  "error": "No data results in test flow",
+  "processed_at": "2025-08-24T04:06:43.646328"
+}

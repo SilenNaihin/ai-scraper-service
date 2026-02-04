@@ -1,0 +1,11 @@
+{
+  "include": ["job_scraper_server"],
+  "executionEnvironments": [
+    {
+      "root": "./job_scraper_server",
+      "extraPaths": [
+        "./job_scraper_server/src"
+      ]
+    }
+  ]
+}

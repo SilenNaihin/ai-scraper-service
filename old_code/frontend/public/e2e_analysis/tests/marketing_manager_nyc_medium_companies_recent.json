@@ -1,0 +1,2205 @@
+{
+  "collection_name": "marketing_manager_nyc_medium_companies_recent",
+  "user_input": "Find marketing manager roles in New York City at companies with 100-1000 employees that were posted in the last 30 days.",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "012_post_tasks__route_request.json",
+      "method": "POST",
+      "url": "/tasks/route-request/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 2,
+      "filters_applied": 9
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://apply.workable.com/j/9BB133C3DF/apply",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/nyc-alliance/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_UKgTcsq.png",
+            "name": "NYC Alliance",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://www.nycalliance.com"
+          },
+          "cosine_dist": 0.38021104770086966,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>NYC Alliance Company LLC is looking for a creative and strategic Retail Marketing Specialist - Social Media to join our dynamic marketing team. In this role, you will be responsible for developing and executing social media marketing strategies to enhance brand awareness, engage our audience, and drive foot traffic to our retail locations. You will play a key role in bridging our online presence with our physical stores, fostering a strong community around our brand.</p><p><br/></p><p><strong>Key Responsibilities:</strong></p><ul> <li>Develop and manage the social media strategy specifically for retail marketing initiatives</li> <li>Create engaging and visually appealing content for various social media platforms, including Instagram, Facebook, and Twitter</li> <li>Collaborate with the marketing team to align social media efforts with overall marketing campaigns</li> <li>Monitor social media performance metrics and analyze engagement data to optimize future strategies</li> <li>Engage with followers, respond to inquiries, and foster a community on social media</li> <li>Plan and promote events, promotions, and product launches through social media channels</li> <li>Stay up-to-date with social media trends and best practices to ensure the brand remains relevant</li> </ul><p><strong>Requirements</strong></p><ul> <li>Bachelor's degree in Marketing, Communications, or a related field</li> <li>2+ years of experience in retail marketing or social media management</li> <li>Strong understanding of social media platforms and their respective audiences</li> <li>Excellent written and verbal communication skills</li> <li>Proficient in graphic design tools (e.g. Canva, Adobe Creative Suite) and social media management software</li> <li>Ability to analyze data and insights to drive decision-making</li> <li>Creative mindset with a passion for storytelling and brand building</li> <li>Strong organizational skills and ability to manage multiple projects simultaneously</li> </ul><p><strong>Benefits</strong></p><ul> <li>Competitive compensation packages</li> <li>Medical, Dental, Vision, FSA</li> <li>Retirement Savings Plan Match</li> <li>Summer Fridays</li> <li>Discounts and More!</li> <li>Annual Salary $80,000 -$90,000</li> <li>The offered salary for this position will vary based on role requirements determined by NYC Alliance, skill set and years of experience.</li> </ul>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "9BB133C3DF",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, New York, United States",
+          "published": "2025-08-20T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "90000",
+          "salary_min": "80000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Retail Marketing Specialist - Social Media",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.smartrecruiters.com/InspiraMarketing/744000073373286-account-manager",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/inspira-marketing-group/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_cBAeX5a.png",
+            "name": "Inspira Marketing Group",
+            "source_id": 11,
+            "twitter_handle": null,
+            "website_url": "https://inspiramarketing.com/"
+          },
+          "cosine_dist": 0.3815969823152612,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Company Description</h3><p>Enthuse is an education-led marketing agency. We\u2019re a passionate team of marketers, educators, and instructional designers all dedicated to a singular mission \u2013 we teach the world to love our client\u2019s brands.\u00a0\u00a0</p><p>We\u2019re also one of the fastest growing WBENC-certified, 100% women-owned and led marketing agencies in the United States. So,\u202fjoin us and help create\u202fengaging content, delivered by world-class storytellers through unforgettable experiences that drive real business results. And do so while taking pride in the fact that each year, we devote a portion of our profits to help empower other women entrepreneurs who often don\u2019t have equitable access to resources like capital, mentorship, and community.\u00a0</p><h3>Job Description</h3><p>The Account Manager is responsible for delivering against client projects and program scopes.</p><p>The Account Manager will play a key role on the agency team. Reporting into the Senior Account Manager, The Account Manager will serve as a trusted point of contact for clients and the agency account team. The role will focus on developing the agency's relationship with a designated client.</p><p><strong>This is hybrid position and will be a mix of in office and remote, in accordance with company policy.</strong></p><p><strong>Job responsibilities will include but are not limited to:\u00a0</strong></p><ul><li>Develop and execute comprehensive account plans, setting clear goals and strategies to meet client objectives.</li><li>Foster strong client relationships through regular communication, including meetings, calls, and presentations.</li><li>Collaborate with internal teams (creative, production, strategy, media, etc.) to develop innovative and impactful solutions that address client challenges.</li><li>Serve as a strategic advisor to clients, providing insights and recommendations to optimize marketing efforts.</li><li>Execute on-site client events on behalf of the agency.</li><li>Oversee project timelines and budgets, ensuring deliverables are met on time and within scope.</li><li>Monitor and analyze campaign performance, providing timely reports and actionable insights to clients.</li><li>Actively seek opportunities to upsell and expand existing accounts, identifying additional areas of value for clients.</li><li>Stay up-to-date with industry trends, market developments, and competitors' activities to provide thought leadership and inform strategic initiatives.</li><li>If applicable Lead and mentor direct reports, providing guidance and support for their professional growth.</li></ul><p>The physical demands of this role require the following:\u202f\u00a0</p><ul><li>Bending, squatting, crouching and reaching,\u202fclimbing, kneeling, and stooping including to arrange and display</li><li>Frequent lifting and moving cases of product and other objects of\u202f50\u202fpounds or more\u00a0</li></ul><h3>Qualifications</h3><ul><li>Bachelor's degree in Marketing, Communications, or a related field</li><li>2-5 years of experience in account management within an advertising agency or marketing consultancy, preferably with integrated and event experience</li><li>Required travel up to 10%</li><li>Proven track record of successfully managing client accounts and driving measurable results</li><li>Excellent communication and interpersonal skills, with the ability to build and maintain strong client relationships</li><li>Very proficient in Microsoft Excel and Microsoft PowerPoint</li><li>Strong strategic thinking and problem-solving abilities, with a focus on identifying opportunities for growth and optimization</li><li>Strong copywriting skills with an emphasis on external communications and social media</li><li>Ability to lead and inspire cross-functional teams, fostering collaboration and driving excellence</li><li>Up-to-date knowledge of digital marketing trends, technologies, and best practices</li><li>Demonstrated ability to work in a fast-paced, deadline-driven environment</li><li>Occasional travel as required</li><li>Manage administrative tasks with attention to meeting agency compliance guidelines and standards</li></ul><h3>Additional Information</h3><p>The base compensation range for this job classification is between $64,350.00-$77,000.00 annually. The determination of what a specific employee in this job classification is paid depends on a number of factors, including, but not limited to, prior employment history/job-related skills and qualifications, length of service and geographic location. This job classification is bonus-eligible, with bonus potential subject to applicable bonus plan terms and conditions.\u00a0</p><p>This position offers incentive opportunities\u202fplus full benefits including Medical, Dental, Vision, 401k with match, PTO time and more!\u00a0</p><p>Enthuse Marketing is proud to be an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion,\u202fage,\u202fsex, sexual orientation, gender identity\u202for expression, national origin, citizenship, disability,\u202fgenetics, pregnancy,\u202fprotected veteran status or other characteristics protected by applicable federal, state, or local law.\u00a0</p><p>Enthuse is committed to providing reasonable accommodations to qualified individuals with disabilities and for other reasons in the employment application and hiring process, in accordance with applicable law. To request an accommodation please contact\u202f<a href=\"mailto:recruitment@enthuse-marketing.com\">recruitment@enthuse-marketing.com</a>.\u00a0</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "744000073373286",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY, United States",
+          "published": "2025-07-29T18:51:06Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "77000",
+          "salary_min": "64350",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Account Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://celtra.hire.trakstar.com/jobs/fk0p5xu",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/celtra",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/celtra",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_jzFVQQG.png",
+            "name": "Celtra",
+            "source_id": 9,
+            "twitter_handle": "Celtra",
+            "website_url": "https://celtra.com/"
+          },
+          "cosine_dist": 0.38177559819745965,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2 id=\"job_meta\">\n<p>Location: New York,New York,United States </p>\n</h2>\n\n<p>Celtra is seeking a Senior Product Manager for our Creative Automation solution to drive innovation of enterprise-level workflow capabilities for marketers and marketing teams. Our Creative Automation technology enables customers to create digital assets at an unprecedented scale, helping them to keep marketing fresh across any and all regions, learn quickly, and get back to what is most important, the creative. This technology and business line already supports many of the most creative brands in the world with a wealth of untapped opportunity - and this individual will be a major contributor to that growth. While co-owning the roadmap for this product within our Creative Automation business, you will help solve challenging growth problems: How do we enable marketers to produce high quality digital creative and assets in a low touch manner? How can post-production workflows be more flexible and intuitive to client different needs? Where can we and should we integrate with other workflow and project management solutions? And many more.\u00a0</p><p><br/><strong>Responsibilities</strong></p><ul><li>Finding new product market growth opportunities with fortune 1000 brands and major agencies\u00a0</li><li>Fully cover the enterprise-level workflow challenges of this product line: scale, communication, flexible processes, enterprise collaboration, and more</li><li>Co-ownership and responsibility of the respective roadmap</li><li>Lead full lifecycle of new products and features development from product discovery to market rollout and client adoption in collaboration with engineering teams and marketing</li><li>Contributing to the development of business plans, forecasting, pricing, and positioning of new product offerings</li><li>Working closely with customers on product discovery and new opportunities through alpha/beta experiments and testing as well as with sales and customer success to drive deals and satisfaction</li></ul><p><br/><strong>Requirements</strong></p><ul><li>An engineering, technology, or business oriented degree or background</li><li>Min. 5yr of general product management and/or engineering experience within a SaaS environment, ideally working with CRM, BPM, and/or other workflow solutions</li><li>Exceptional communication skills and ability to articulate complex ideas in written, spoken and visual language</li><li>Experience in designing experiments, interpreting data</li><li>Curiosity to spot and actively pursue opportunities to improve development and/or business processes</li><li>Ability to re-engineer complex systems and their logic in order to simplify user interaction</li><li>Broad visual vocabulary with the ability to consistently expand an existing design language, as well as art direct a new one from scratch</li><li>Prior experience developing integration and/or APIs (a plus)</li></ul><p>\u00a0</p><p><strong>About Celtra</strong><br/>Celtra is redefining digital advertising by making it faster, smarter, and more effective. Our software solutions automate creative production, optimize performance with AI-driven insights, and simplify media activation. Marketers can personalize ads at scale, adapt them for any channel, and leverage real-time data to drive better results. Top brands like Spotify, Adidas, Unilever, Hearst, and Bloomberg trust Celtra to boost engagement, streamline workflows, and maximize ad impact.</p><p><strong>Empowering Creativity through Diversity &amp; Inclusion</strong><br/>Our mission is to empower creativity - and we cannot fulfill our mission without different perspectives. Diversity drives innovation, and Celtra is committed to diversity, equity, inclusion, and belonging.\u00a0</p><p>Every employee is empowered at Celtra - no matter your race, age, religion, gender identity, sexual orientation, physical or mental ability, or ethnicity. \u00a0We hire the best, and develop our teams through continuous education and mentorship, in a community where everyone can bring their whole selves to work.</p><p>\u00a0</p><p>Base Salary Range: $95,000 - $135,000 plus bonus - dependent on seniority and applicable experience\u00a0</p><p><a href=\"https://www.celtra.com/candidate-privacy-policy/\">https://www.celtra.com/candidate-privacy-policy/</a></p>\n\n\n<a href=\"https://celtra.recruiterbox.com/jobs/fk0p5xu/?apply=true\">Apply to this job</a>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "fk0p5xu",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, New York, United States",
+          "published": "2025-08-19T18:30:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "135000",
+          "salary_min": "95000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Senior Product Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-cadent.icims.com/jobs/1217/product-marketing-manager/job?in_iframe=1",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/cadenttv/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/cadenttv_logo_1.jpeg",
+            "name": "Cadent",
+            "source_id": 16,
+            "twitter_handle": "CadentTV",
+            "website_url": "https://cadent.tv/"
+          },
+          "cosine_dist": 0.3967849745427421,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Overview</h2>\n<p>Cadent ignites seamless connections between brands, publishers, and consumers through our predictive AI platform. Built on 15+ years of proprietary data and leveraging over 22,000 custom predictive models, our unified platform combines best-in-class predictive targeting, audience creation, and seamless orchestration across all media and buying models\u2014delivering continuous optimization and real-time performance in today's fragmented media landscape. Rooted in curiosity, fueled by passion, and driven by a people-first mindset, we connect strategy to execution to ignite growth and impact.</p>\n<p>\u00a0</p>\n<p>As a Product Marketing Manager, you will be a strategic leader within our Product Marketing team, with a primary focus on Solutions. You will take ownership of key initiatives to empower our sellers and customers with best-in-class solutions and messaging, translating complex product capabilities into compelling, market-ready narratives. This role demands a proactive approach to simplifying complexity, purposefully differentiating our offerings, and showcasing the true value and proven success of Cadent's solutions.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li><strong>Drive Vertical Playbook Creation:</strong> Lead the development of comprehensive playbooks tailored for different industry verticals, collaborating closely with the sales team to ensure strategies and content are practical, effective, and align with market needs, thereby guiding effective solution implementation.</li>\n<li><strong>Lead Product Launch Marketing:</strong> Drive the product marketing efforts for new product rollouts, coordinating cross-functional teams (Inventory, Data, Creative, Product, Data) to ensure seamless go-to-market strategies and successful market integration.</li>\n<li><strong>Drive Competitive Intelligence:</strong> Drive Cadent's competitive intelligence initiatives, conducting in-depth analysis of the market landscape, defining actionable insights, and effectively disseminating competitive positioning and strategies across the organization.</li>\n<li><strong>Analyze Product Performance &amp; Strategy:</strong> Collaborate with the Revenue Operations team to request and build out strategic dashboards in Salesforce quantify product success, sell-through, and market adoption</li>\n<li><strong>Develop &amp; Maintain Solutions Content &amp; Messaging:</strong> Own the comprehensive development and ongoing maintenance of solutions-focused marketing and sales content and messaging, including value propositions, ensuring clarity and differentiation through data-driven narratives.</li>\n<li><strong>Cultivate Sales Feedback &amp; Strategy:</strong> Establish mechanisms for continuous feedback from the sales team on solution effectiveness, messaging, and evolving market needs. Synthesize these insights and translate them into actionable product marketing strategies and improvements.</li>\n<li><strong>Define &amp; Validate Target Audiences:</strong> Lead the strategic understanding and definition of our target markets and customer segments, validating hypotheses through research to ensure all messaging and solutions are highly relevant and impactful.</li>\n<li><strong>Leverage AI for Efficiency:</strong> Proactively identify and implement AI tools and technologies to streamline product marketing processes, enhance content creation, and improve overall team efficiency and output.</li>\n<li><strong>Deliver Compelling Presentations:</strong> Comfortably and effectively present complex information, strategies, and value propositions to sales teams and other internal stakeholders.</li>\n</ul>\n<h2>Qualifications</h2>\n<ul>\n<li>4-7 years of progressive experience in product marketing, advertising, programmatic media, or related fields on the publisher, agency, or brand side, with demonstrated ownership of key initiatives.</li>\n<li>Strong experience in video or CTV advertising is highly desirable.</li>\n<li>Proven ability to lead initiatives, manage projects, and influence cross-functional teams.</li>\n<li>Proficiency in PowerPoint and Excel is required, with familiarity in tools like ChatGPT or Agentspace being a plus.</li>\n<li>Exceptional communication, presentation, and collaboration skills.</li>\n<li>A strategic, self-starter mentality, highly organized, and adaptable in a fast-paced, evolving environment.</li>\n<li>Demonstrated ability to manage multiple priorities and meet deadlines while maintaining a keen attention to detail.</li>\n<li>Deep understanding of current digital advertising, industry ecosystem, and media trends, with a passion for innovation.</li>\n</ul>\n<p>So, if the leading edge of media technology is the place you want to be, please contact us today and let\u2019s start the conversation!</p>\n<p>\u00a0</p>\n<p><strong>The posted compensation range reflects a base salary that may vary based on a candidate\u2019s experience and location; those with more relevant experience or residing in higher-cost markets may be eligible for compensation at the upper end of the range.</strong></p>\n<p>\u00a0</p>\n<p><em>Cadent is an Equal Opportunity Employer and is committed to supporting all it\u2019s employees when it comes to Inclusion &amp; Diversity. Cadent\u2019s policy is to provide equal opportunity for applicants &amp; employees without regard to race, color, religion, creed, gender, gender identity or expression, sexual identity or orientation, age, national origin or ancestry, citizenship, disability or medical condition (including pregnancy, childbirth, or related medical condition), sexual and reproductive health decisions, genetic information, marital status (including domestic partnerships and civil unions), pregnancy, culture ancestry, familial or caregiver status, military status, veteran status, socioeconomic status, unemployment status, status as a victim of domestic violence or any other basis prohibited by law. and will not discriminate against the basis of disability. This commitment is honored when it comes to decisions on hiring, recruiting, training, promotions, compensations, benefits, transfers and terminations.</em></p>\n<p>\u00a0</p>\n<p><em>Cadent is seeking to actively engage with our employees from a wide variety of cultures and to connect with our clients differently. Our workforce has generational diversity that supports greater innovation when we maximize representation of all diversity. Our active employee resource groups promote engagement across all groups of individuals that are represented within the company and externally.</em></p>\n<p>\u00a0</p>\n<h2>Pay Range</h2>USD $90,000.00 - USD $110,000.00 /Yr.",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": null,
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY, United States",
+          "published": "2025-08-05T04:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "110000",
+          "salary_min": "90000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Product Marketing Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/emarketer/jobs/5621213004",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/emarketer-inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_4dfP8TM.png",
+            "name": "EMARKETER",
+            "source_id": 1,
+            "twitter_handle": "EMARKETER",
+            "website_url": "https://www.emarketer.com/"
+          },
+          "cosine_dist": 0.4071186603599909,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>EMARKETER is the leading research, data, and insights provider for marketing, advertising, and commerce professionals. Our data-centric forecasts and rigorous analysis empower strategic decisions for brands, agencies, media platforms, technology companies, and more. With a strong focus on the transformation of digital advertising and ecommerce, EMARKETER\u2019s forecasts, reports, and benchmarks enable global companies to anticipate tomorrow\u2019s market trends for confidence today. EMARKETER is a division of Axel Springer SE, one of Europe\u2019s largest media companies.\u00a0</p><p><strong>We\u2019re hiring a Senior Account Manager to join our Mid-Market Account Management team at EMARKETER.\u00a0</strong></p>\n<h3><strong>The Role &amp; Team:</strong></h3>\n<p>As an Account Manager, you will focus on ensuring customer success, retention and growth, while constantly looking for opportunities to broaden client relationships within some of our largest accounts. An Account Manager\u2019s client book is composed of the world\u2019s largest brands and media players.\u00a0</p>\n<p>This is a hybrid role working from our New York City HQ at One Liberty Plaza two times a week.</p>\n<h3><strong>The Ideal Candidate is:</strong></h3>\n<ul>\n<li><strong>A leader</strong> committed to fostering an inclusive culture and values a representative workplace that embraces diversity of thought and experience.</li>\n<li><strong>A strategic problem solver and negotiator</strong> who understands clients\u2019 needs and always figures out a way to make it work. You think creatively to relieve pain points and circumvent obstacles to hit goals.</li>\n<li><strong>A confident communicator</strong> who understands how to effectively tailor messaging and articulate value, be it in person, on the phone, or over email. You have an affinity for navigating difficult conversations and can hold your ground in negotiations.</li>\n<li><strong>A results driven and a tenacious go-getter</strong> who\u2019s excited by new challenges and stays positive in the face of adversity. You expect yourself to hit - if not exceed - your goals and know how to make it happen. A sales minded professional with an aptitude for building long-term relationships. You\u2019re always looking for ways to optimize.</li>\n</ul>\n<h3><strong>Key Responsibilities:</strong></h3>\n<ul>\n<li>Manage day-to-day relationships within a portfolio of 30+ high-value clients, creating and executing tailored account growth strategies.</li>\n<li>Consistently identify and close upsell and cross-sell opportunities by understanding client business needs, market challenges, and EMARKETER\u2019s full product suite.</li>\n<li>Proactively prospect within existing accounts to expand relationships into new departments, teams, and business units.</li>\n<li>Build strong relationships with key stakeholders and navigate C-level discussions and negotiations to secure renewals and long-term contracts.</li>\n<li>Maintain high levels of client engagement through regular touchpoints, business reviews, and solution-driven conversations.</li>\n<li>Establish and clearly communicate the value proposition of EMARKETER, using data and insights to demonstrate ROI.</li>\n<li>Collaborate with internal teams (product, marketing, customer success) to deliver value-driven solutions and optimize client outcomes.</li>\n</ul>\n<h3><strong>Desired skills and experience:</strong></h3>\n<ul>\n<li>3\u20135+ years in full-cycle B2B account management for a subscription-based or SaaS product, with a proven track record in upselling, cross-selling, prospecting, and account expansion.</li>\n<li>Demonstrated success negotiating contracts and renewals with senior executives and C-level clients.</li>\n<li>Strong sales acumen with consistent quota attainment or overachievement.</li>\n<li>Experience building multi-threaded relationships to drive growth and retention.</li>\n<li>Prior experience in digital marketing, media, or SaaS is highly preferred.</li>\n<li>Dedication to client success, with the ability to translate business needs into tailored</li>\n</ul>\n<p><strong>Applicants must be authorized to work in the United States without the need for visa sponsorship, now or in the future.</strong></p>\n<p><strong>Salary &amp; Benefits:</strong></p>\n<ul>\n<li>Base Salary: Account Manager: $75,000-$85,000, Senior Account Manager: $85,000-$100,000<strong> </strong>(dependent on skills &amp; experience)</li>\n<li>On-Target Earnings (OTE): Account Manager $110,000-$120,000, Senior Account Manager $120,000-$135,000 (includes base salary + commission)</li>\n<li>Unlimited PTO, 10 paid holidays, and 16 weeks of parental leave</li>\n<li>Comprehensive medical, dental, and vision insurance plans</li>\n<li>Matched and vested 401k plan</li>\n<li>Access to resources for financial planning guidance, family planning services, mental health reach-out and Employee Assistance Programs (EAP)</li>\n</ul><strong>About EMARKETER:</strong>\n\u00a0\nEMARKETER is the world's leading research company focused on digital transformation. We hire people who are passionate about providing business leaders with actionable data and insights in the areas of digital marketing and advertising, media, retail and ecommerce, financial services, healthcare, and more. Our clients, who rely on our content to make informed decisions, include top global brands within Fortune 1000 companies, as well as smaller firms striving to compete in a digital age.\n\u00a0\nAt EMARKETER, we pride ourselves on an inclusive work environment and continuously strive for diversity of thought, identity, and experience while encouraging growth and providing support to team members throughout the organization. EMARKETER is committed to corporate transparency through regular business updates and an always-open line of communication.\u00a0<br/><br/>To learn more about what it\u2019s like to work at EMARKETER check out our <a href=\"https://www.emarketer.com/careers/\">careers page</a> and <a href=\"https://www.linkedin.com/company/emarketer-inc/life/33872e1c-1370-485f-ba86-e31902442c55/\">life page</a>.",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "5621213004",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, New York, United States",
+          "published": "2025-08-14T20:52:25Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "135000",
+          "salary_min": "75000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Senior Account Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-cadent.icims.com/jobs/1214/product-marketing-sr.-associate/job?in_iframe=1",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/cadenttv/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/cadenttv_logo_1.jpeg",
+            "name": "Cadent",
+            "source_id": 16,
+            "twitter_handle": "CadentTV",
+            "website_url": "https://cadent.tv/"
+          },
+          "cosine_dist": 0.4132642332608236,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Overview</h2>\n<p>Cadent ignites seamless connections between brands, publishers, and consumers through our predictive AI platform. Built on 15+ years of proprietary data and leveraging over 22,000 custom predictive models, our unified platform combines best-in-class predictive targeting, audience creation, and seamless orchestration across all media and buying models\u2014delivering continuous optimization and real-time performance in today's fragmented media landscape. Rooted in curiosity, fueled by passion, and driven by a people-first mindset, we connect strategy to execution to ignite growth and impact.</p>\n<p>\u00a0</p>\n<p>As a Product Marketing Sr. Associate, you will be an integral part of our Product Marketing team, with a core focus on Solutions. In this role, you will play a crucial part in empowering our sellers and customers with best-in-class solutions and messaging. You will simplify complexity, purposefully differentiate our offerings, and highlight true value by translating product capabilities into market-ready, solution-first narratives. You will act as a solution storyteller, customer translator and credibility builder, showcasing the real-world impact and proven success of Cadent's solutions.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li><strong>Develop Client Success Stories:</strong> Identify and develop compelling case studies that support our solutions, verticals, and various client outcomes.</li>\n<li><strong>Create Vertical-Specific Strategies &amp; Insights:</strong> Analyze top-selling and trending products within verticals to develop comprehensive insights and sales playbooks that help solve for industry-specific challenges</li>\n<li><strong>Create Strategic Playbooks:</strong> Build comprehensive playbooks tailored for different industry verticals, guiding effective solution implementation.</li>\n<li><strong>Support New Product Launches:</strong> Collaborate closely with Inventory, Data, Creative, Product, and other cross-functional teams to support new product rollouts and ensure seamless market integration.</li>\n<li><strong>Drive Competitive Intelligence:</strong> Conduct competitive intelligence gathering and analysis to maintain Cadent's strategic advantage in the market.</li>\n<li><strong>Track Product Performance:</strong> Utilize Salesforce tracking to quantify product success and sell-through, including the creation of informative dashboards.</li>\n<li><strong>Produce Tentpole Event Materials:</strong> Develop marketing materials for key tentpole events and initiatives throughout the year.</li>\n<li><strong>Assist in Solutions Material Creation:</strong> Support the creation of a wide range of solutions-focused marketing and sales materials through thorough research, data gathering, and content development.</li>\n<li><strong>Gather Sales Feedback:</strong> Partner with the sales team to collect feedback on solution effectiveness, messaging, and market needs, driving continuous improvement.</li>\n<li><strong>Articulate Value Propositions:</strong> Present confidently to internal and external stakeholders, articulating product value propositions and market differentiators.</li>\n<li><strong>Define Target Audiences:</strong> Understand and define our target markets and customer segments to ensure messaging and solutions are highly relevant and impactful.</li>\n</ul>\n<h2>Qualifications</h2>\n<ul>\n<li>2-4 years of experience in advertising, programmatic media, or related fields on the publisher, agency, or brand side.</li>\n<li>Experience in digital, video or CTV advertising is highly desirable.</li>\n<li>Openness to individuals new to product marketing, provided they possess relevant transferable experience.</li>\n<li>Proficiency in PowerPoint and Excel is required, with familiarity in tools like ChatGPT or Agentspace being a plus.</li>\n<li>Strong communication and collaboration skills.</li>\n<li>A self-starter mentality, highly organized, and adaptable in a fast-paced environment.</li>\n<li>Deadline- and detail-oriented, with a proven ability to manage multiple priorities.</li>\n<li>Informed on current digital advertising and media trends.</li>\n</ul>\n<p>So, if the leading edge of media technology is the place you want to be, please contact us today and let\u2019s start the conversation!</p>\n<p>\u00a0</p>\n<p><strong>The posted compensation range is based on experience and location; candidates in higher-cost markets may be eligible for compensation at the upper end of the range.</strong></p>\n<p>\u00a0</p>\n<p><em>Cadent is an Equal Opportunity Employer and is committed to supporting all it\u2019s employees when it comes to Inclusion &amp; Diversity. Cadent\u2019s policy is to provide equal opportunity for applicants &amp; employees without regard to race, color, religion, creed, gender, gender identity or expression, sexual identity or orientation, age, national origin or ancestry, citizenship, disability or medical condition (including pregnancy, childbirth, or related medical condition), sexual and reproductive health decisions, genetic information, marital status (including domestic partnerships and civil unions), pregnancy, culture ancestry, familial or caregiver status, military status, veteran status, socioeconomic status, unemployment status, status as a victim of domestic violence or any other basis prohibited by law. and will not discriminate against the basis of disability. This commitment is honored when it comes to decisions on hiring, recruiting, training, promotions, compensations, benefits, transfers and terminations.</em></p>\n<p>\u00a0</p>\n<p><em>Cadent is seeking to actively engage with our employees from a wide variety of cultures and to connect with our clients differently. Our workforce has generational diversity that supports greater innovation when we maximize representation of all diversity. Our active employee resource groups promote engagement across all groups of individuals that are represented within the company and externally.</em></p>\n<h2>Pay Range</h2>USD $80,000.00 - USD $95,000.00 /Yr.",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": null,
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY, United States",
+          "published": "2025-07-29T04:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "95000",
+          "salary_min": "80000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Product Marketing Sr. Associate",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-mlssoccer.icims.com/jobs/2180/marketing-technology-specialist/job?in_iframe=1",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/major-league-soccer/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_oZIkIjH.png",
+            "name": "Major League Soccer",
+            "source_id": 16,
+            "twitter_handle": "mls",
+            "website_url": "https://www.mlssoccer.com/"
+          },
+          "cosine_dist": 0.4147817353107024,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Overview</h2>\n<p>The MarTech Specialist will be responsible for bridging the Marketing and Technology teams, leveraging technology to enhance marketing efforts at both the League and Club levels. They will be responsible for supporting clubs with their marketing technology needs, managing and optimizing marketing technology platforms, ensuring seamless integrations with other systems and enhancing the Club Marketing teams\u2019 ability to achieve success.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Address Marketing Technology needs of the League and our Clubs</li>\n<li>Manage marketing tools and technologies, such as CRM, email marketing platforms, and content management systems (CMS)</li>\n<li>Ensure all marketing technologies are integrated and functioning efficiently to support marketing campaigns and objectives</li>\n<li>Build and maintain strong relationships across multiple levels within organization and with our Clubs and partners</li>\n<li>Prioritize incoming requests from all Clubs and League departments, and successfully manage timelines and launches</li>\n<li>Contribute to the development of best practices, policies, and guidelines</li>\n<li>Work directly with our Clubs to support their digital efforts</li>\n</ul>\n<h2>Qualifications</h2>\n<ul>\n<li>Bachelor\u2019s Degree required</li>\n<li>3+ years of experience required</li>\n</ul>\n<p><strong><u>Required Skills</u></strong></p>\n<ul>\n<li>Deep understanding of Cookies/Pixels/Tags and Cookie Consent Technologies such as OneTrust</li>\n<li>Experience and understanding of Tag Management solutions such as Google/Adobe Tag Manager</li>\n<li>Deep understanding of Web Analytics solutions such as GA4, Adobe Analytics</li>\n<li>Broad MarTech &amp; AdTech experience</li>\n<li>Deep understanding of Google Ads platforms to support our digital Ads business</li>\n<li>High-level of commitment to a quality work product and organizational ethics, integrity and compliance</li>\n<li>Ability to work effectively in a fast paced, team environment</li>\n<li>Strong interpersonal skills and the ability to effectively communicate, both verbally and in writing</li>\n<li>Demonstrated decision making and problem-solving skills</li>\n<li>High attention to detail with the ability to multi-task and meet deadlines with minimal supervision</li>\n<li>Proficiency in Word, Excel, PowerPoint and Outlook</li>\n</ul>\n<p><strong><u>Desired Skills</u></strong></p>\n<ul>\n<li>Salesforce Marketing Cloud</li>\n<li>Content Management Systems such as Deltatre</li>\n</ul>\n<p><strong><u>Total Rewards</u></strong></p>\n<p>Major League Soccer offers a competitive starting base salary of $62,400 - $75,000, based on individual qualifications, market financials, and operational business needs. We are committed to providing a Total Rewards package that attracts, supports, engages, and retains talent. Our benefits package includes comprehensive medical, dental, and vision coverage, a $500 wellness reimbursement, and generous Holiday and PTO schedule to promote work-life balance. We also prioritize career and professional development, offering on-the-job training, feedback, and ongoing educational opportunities.</p>\n<p>\u00a0</p>\n<p>We believe in the power of in-person collaboration to fuel creativity, strengthen connections, and cultivate a vibrant workplace. As a result, employees are required to work from an MLS office at least four days a week. We understand the value of balance, so employees also have the flexibility of working remotely on Fridays, along with the option to take up to two additional remote flex days each month.</p>\n<p>\u00a0</p>\n<p>At Major League Soccer, we are proud to be an equal opportunity employer. We value diversity and inclusion and believe that a diverse workforce enhances our ability to compete in the marketplace. We are committed to providing equal employment opportunities to all individuals regardless of race, color, religion, sex, sexual orientation, gender identity or expression, pregnancy, age, national origin, disability status, genetic information, protected veteran status, or any other characteristic protected by law.</p>\n<p>\u00a0</p>\n<p>We are dedicated to ensuring that individuals with disabilities are provided reasonable accommodation throughout the job application or interview process, essential job functions, and other benefits and privileges of employment. If you require accommodation, please contact us to request it.</p>\n<p>\u00a0</p>\n<p>Join our team and be part of the Major League Soccer family, where we elevate the game and inspire greatness!</p>\n<p>\u00a0</p>\n<p>\u00a0</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": null,
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY, United States",
+          "published": "2025-08-06T04:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "75000",
+          "salary_min": "62400",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Marketing Technology Specialist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.eu.greenhouse.io/optimove/jobs/4656963101",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://linkedin.com/company/optimove/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/optimove_logo.jpeg",
+            "name": "Optimove",
+            "source_id": 1,
+            "twitter_handle": "optimove",
+            "website_url": "https://optimove.com/"
+          },
+          "cosine_dist": 0.41527735500208596,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Optimove is a global marketing tech company, recognized as a Leader by Forrester and a Challenger by Gartner. We work with some of the world's most exciting brands, such as Sephora, Staples, and Entain, who love our thought-provoking combination of art and science. With a strong product, a proven business, and the DNA of a vibrant, fast-growing startup, we're on the cusp of our next growth spurt. It's the perfect time to join our team of ~500 thinkers and doers across NYC, LDN, TLV, and other locations, where 2 of every 3 managers were promoted from within. Growing your career with Optimove is basically guaranteed.\u00a0</p><p>Events are a central part of our marketing strategy. Our team is growing, and we are looking for a seasoned individual to join our marketing team in New York as a Marketing Events Manager, who will be responsible for defining and delivering Optimove\u2019s events strategy in the Americas.</p>\n<p>The ideal candidate is a highly-motivated team player with exceptional project management and organization skills, seeking an excellent opportunity to learn and grow within a lively and challenging environment. As a Marketing Events Manager, you\u2019ll play a crucial part in Optimove\u2019s marketing across the region!</p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Manage and execute Optimove\u2019s presence in industry-leading conferences and self-produced events in North America</li>\n<li>Identify, prioritize and qualify industry events for the sales team to attend</li>\n<li>Project manage the events from start to finish: manage production, timeline, budget, venue, vendor sourcing, etc.</li>\n<li>Coordinate with multiple key stakeholders and third-party providers</li>\n<li>Work cross-functionally with different marketing and sales teams to ensure all event assets (print, digital, content) and deadlines are identified and met</li>\n<li>Oversee events onsite and trouble-shooting at all conferences and self-produced events</li>\n<li>Manage sponsorship contract negotiations</li>\n<li>Track and measure the effectiveness of events against KPIs, ensure that all events contribute to overall sales and marketing objectives, and lead pre and post-event briefings and reporting</li>\n<li>Support the development and production of marketing and promotional materials as requested</li>\n<li>Assure dynamic collaboration between the Americas office and the global marketing team</li>\n<li>Champion the company brand identity across all developed materials</li>\n<li>Increase operational efficiency of global marketing activities</li>\n</ul>\n<p><span>\u00a0</span><strong>Requirements:<span>\u00a0</span></strong></p>\n<ul>\n<li>Bachelor\u2019s Degree</li>\n<li>2-3 years\u2019 experience with event production and management (small intimate events and large flagship events)<span>\u00a0</span></li>\n<li><span>\u00a0</span>Excellent project management, negotiation, and organizational skills<span>\u00a0</span></li>\n<li>Experience managing large budgets and delivering events within those budgets</li>\n<li>Excellent written and verbal communication skills \u2013 ability to quickly build relationships and drive delivery from other team members, external stakeholders, and third-party providers</li>\n<li>Results-driven, proactive, and able to work autonomously</li>\n<li><span>\u00a0</span>Well organized, methodical and self-motivated</li>\n<li>Ability to prioritize and balance multiple projects simultaneously</li>\n<li>Ability to work under pressure and have strong problem-solving capabilities</li>\n<li>Outstanding attention to detail and great analytical skills</li>\n<li>Willingness to travel to manage events onsite as needed</li>\n<li>Must be eligible to work in the United States<span>\u00a0</span></li>\n</ul>\n<p>\u00a0</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4656963101",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY",
+          "published": "2025-08-19T13:43:44Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Marketing Events Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/72C10D26E6/apply",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/lifemd-inc",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_mkuaLDO.png",
+            "name": "LifeMD",
+            "source_id": 4,
+            "twitter_handle": "lifemd",
+            "website_url": "https://www.lifemd.com/"
+          },
+          "cosine_dist": 0.41829061650494903,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>About us</strong></p><p>LifeMD is a leading digital healthcare company committed to expanding access to virtual care, pharmacy services, and diagnostics by making them more affordable and convenient for all.\u00a0Focused on both treatment and prevention, our unique care model is designed to optimize the patient experience and improve outcomes across more than 200 health concerns.\u00a0</p><p>To support our expanding patient base, LifeMD leverages a vertically-integrated, proprietary digital care platform, a 50-state affiliated medical group, a 22,500-square-foot affiliated pharmacy, and a U.S.-based patient care center.\u00a0Our company \u2014 with offices in New York City; Greenville, SC; and Huntington Beach, CA \u2014 is powered by a dynamic team of passionate professionals. From clinicians and technologists to creatives and analysts, we're united by a shared mission to revolutionize healthcare.\u00a0Employees enjoy a collaborative and inclusive work environment, hybrid work culture, and numerous opportunities for growth. Want your work to matter? Join us in building a future of accessible, innovative, and compassionate care.</p><p></p><p><strong>About the role</strong></p><p>As Product Marketing Manager, you will be driving go-to-market initiatives, with the ultimate goal of continued optimization and growth of the LifeMD portfolio. Using a data-driven and market evidence approach, and working cross-functionally and collaboratively with technical, operational, and growth and retention marketing specialists, this role will be responsible for the overarching strategy that will power launch and the scaling of new and existing product offerings. The role will be expected to develop a deep understanding of the customer experience, competitive landscape, and target buyers across brands \u2013 and will be required to balance multiple responsibilities, prioritize efficiently, and succeed in a cross-functional capacity.</p><p></p><p><strong>Key Responsibilities:</strong></p><ul> <li>Assist in the development and maintenance of a prioritized product roadmap, incorporating customer feedback, market analysis, and strategic business objectives</li> <li>Collaborate with product management and UX/UI teams to define clear, concise user stories and detailed acceptance criteria</li> <li>Conduct regular user acceptance testing (UAT) and quality assurance (QA) of the patient experience, alongside competitive research, to drive continuous product improvement</li> <li>Oversee lifecycle of complementary product offerings, from ideation and development to launch, go-to-market, and ongoing scaling</li> <li>Work closely with operations to develop resources needed by the clinical and care center team to deliver exceptional patient care</li> <li>In coordination with finance, develop appropriate pricing models; partner with acquisition to create target personas and refine promotional language</li> <li>Build strategies that focus on cross-selling within the LifeMD portfolio, including nurturing audiences that would benefit from specialty/chronic care</li> <li>Enhance patient loyalty and long-term engagement through continuous improvement of patient-facing resources, including the LifeMD app</li> <li>Identify and manage partnerships that can support product and growth goals</li> <li>Define and track key performance indicators (KPIs), aligned with overall company budget and business goals, and leverage analytics to identify areas for optimization</li> </ul><p><strong>Requirements</strong></p><p><u>Basic Qualifications: </u></p><ul> <li>5+ years of experience in product management, product marketing, product ownership or a similar role</li> <li>Proven track record of success in assisting in the growth of a product line or business unit for a digital healthcare company</li> <li>Strong understanding of product development methodologies; experience with product discovery/validation techniques and proficiency with project/product management tools (e.g., Figma, Jira, ClickUp)</li> </ul><p><u></u></p><p><u>Preferred Qualifications: </u></p><ul> <li>Excellent communication, presentation, and interpersonal skills</li> <li>Ability to prioritize effectively and manage multiple projects simultaneously</li> <li>Data-driven with excellent decision-making skills</li> <li>Ability to thrive in a fast-paced, dynamic environment</li> </ul><p><strong>Benefits</strong></p><ul><ul> <li>Salary Range: $130,000-$150,000</li> <li>Health Care Plan (Medical, Dental &amp; Vision)</li> <li>Retirement Plan (401k, IRA)</li> <li>Life Insurance (Basic, Voluntary &amp; AD&amp;D)</li> <li>Unlimited PTO Policy</li> <li>Paid Holidays</li> <li>Short Term &amp; Long Term Disability</li> <li>Training &amp; Development</li> </ul></ul>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "72C10D26E6",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, New York, United States",
+          "published": "2025-07-25T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "150000",
+          "salary_min": "130000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Product Marketing Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://wmeimg.wd1.myworkdayjobs.com/en-US/160over90US/job/NY-New-York---Park-Ave-South/Marketing-Manager_JR26600-2",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/160over90",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_P7u2slR.png",
+            "name": "160over90",
+            "source_id": 14,
+            "twitter_handle": "160over90",
+            "website_url": "https://www.160over90.com/"
+          },
+          "cosine_dist": 0.4212725325298513,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Who We Are:<p></p><p></p>160over90 is an award-winning global marketing agency which forges stronger human connections and creates shared moments where people feel something real. With 800 thinkers, doers, and makers across every cultural corner of the world, the agency offers a full-service, channel-agnostic approach and a deep connection to the people, places, and properties that drive the conversation of tomorrow. 160over90 works with leading brands including AB InBev, Amazon, Coca-Cola, DP World, Macy\u2019s, Marriott International, McDonald\u2019s, Verizon and Visa. 160over90 is part of WME Group, a global representation business comprising the world\u2019s leading talent, intellectual property and brands.<p></p><p></p><p></p><p>We are looking for a Marketing Manager to join our corporate marketing and communications team to support across a variety of growing initiatives across the agency, specifically focusing on owned social media channels, awards and speaking opportunities, and internal communications.</p><p></p><p><b><span>Responsibilities:</span></b></p><ul><li>Oversee award submissions management across 160over90\u2019s disciplines and geographies</li><li>Keep tabs of the key deadlines, award shows, work categories and associated fees</li><li>Build strategy and recommendation for shows into which the agency enters</li><li>Partner with key leads within each discipline to build out strong award submissions, including writing/editing entries and developing creative assets as needed</li><li>Liaise and foster relations with key points of contact at each of the award shows</li><li>Seek out jury opportunities on the award shows for leaders within 160over90</li><li>Help to communicate award wins and shortlists to appropriate parties within the agency</li><li>Support agency\u2019s web development team to ensure 160over90.com remains up-to-date with relevant case studies and news</li><li>Liaise with account leads across disciplines and geographies to source work highlights for internal weekly newsletter, leading the development and deployment of the content</li><li>Liaise with the agency\u2019s corporate communications lead to source highlights from across the network for internal weekly newsletter and other internal forums, including regular Town Halls</li><li>Liaise with individual office leads to support the planning and development of internal cultural initiatives</li><li>Support the programming development and execution of routine Town Hall forums for global audience</li><li>Act as \u201ceditor in chief\u201d for the agency\u2019s brand to develop and implement 160over90\u2019s monthly social content calendar as well as lead community management across LinkedIn and Instagram accounts</li><li>Support social content development for 160over90\u2019s senior leadership team</li></ul><p></p><p><b><span>You Have These Skills:</span></b></p><ul><li>At least 5 years of marketing experience (agency corporate <span>marketing/communications</span> experience is a plus)</li><li>General knowledge of the key industry award shows, including One Show, Cannes Lions, Effies, D&amp;AD, Ad Club, Clios, Sports Business Journal, PRWeek, Ex Awards, for example (and strong recommendations on other shows we might consider entering)</li><li>Experience working with multiple offices, some of which are located outside of the U.S.</li></ul><ul><li>Strong writing and storytelling abilities and understanding of brand tone of voice</li><li>Experience creating content across social media platforms with the goal of driving follower growth and engagement among industry and internal stakeholders</li><li>Discerning eye into what work will place in what shows</li><li>Strong understanding and curiosity about the marketing landscape, including areas of advertising, branding, communications &amp; PR, experiential and partnerships, though what is unknown, there is a willingness to learn about each of the disciplines</li><li>Strong cultural acumen and understanding of what\u2019s trending to foster proactive, forward-thinking on how to create compelling social content (e.g. social videos, lives, memes, graphics, motion graphics, GIFs, etc.)</li><li>Eager and willingness to roll-up sleeves and jump in</li><li>Ability to make strategic decisions, always keeping what\u2019s best for the business at the forefront</li></ul><p></p><p>Per local requirements and in the interest of transparency, the range shown below reflects the prevalent current hiring range for this position. Hiring pay rates are based on a number of factors, including location and may vary depending on job-related qualifications, knowledge, skills and experience.\u00a0The company strives to provide locally competitive rewards packages, which include base rate along with, as applicable, short- and long-term incentives, growth and developmental opportunities, and robust benefits, such as health care, retirement, vacation and other paid time off, and additional offerings.</p><p></p><p><br/><span>Hiring Range Minimum</span>:</p>$75,000 annually<p></p><p><span>Hiring Range Maximum: </span></p>$100,000 annually<p></p><p></p>160/90 is proud to be an equal opportunity employer that encourages applications from qualified, eligible candidates from all backgrounds and life experiences regardless of race, gender identity,  disability, age, sexual orientation, religion, or belief.",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "JR26600",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "NY-New York - Park Ave South, United States",
+          "published": "2025-07-29T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "100000",
+          "salary_min": "75000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Marketing Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 9,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://apply.workable.com/j/9BB133C3DF/apply",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/nyc-alliance/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_UKgTcsq.png",
+            "name": "NYC Alliance",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://www.nycalliance.com"
+          },
+          "cosine_dist": 0.38021104770086966,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>NYC Alliance Company LLC is looking for a creative and strategic Retail Marketing Specialist - Social Media to join our dynamic marketing team. In this role, you will be responsible for developing and executing social media marketing strategies to enhance brand awareness, engage our audience, and drive foot traffic to our retail locations. You will play a key role in bridging our online presence with our physical stores, fostering a strong community around our brand.</p><p><br/></p><p><strong>Key Responsibilities:</strong></p><ul> <li>Develop and manage the social media strategy specifically for retail marketing initiatives</li> <li>Create engaging and visually appealing content for various social media platforms, including Instagram, Facebook, and Twitter</li> <li>Collaborate with the marketing team to align social media efforts with overall marketing campaigns</li> <li>Monitor social media performance metrics and analyze engagement data to optimize future strategies</li> <li>Engage with followers, respond to inquiries, and foster a community on social media</li> <li>Plan and promote events, promotions, and product launches through social media channels</li> <li>Stay up-to-date with social media trends and best practices to ensure the brand remains relevant</li> </ul><p><strong>Requirements</strong></p><ul> <li>Bachelor's degree in Marketing, Communications, or a related field</li> <li>2+ years of experience in retail marketing or social media management</li> <li>Strong understanding of social media platforms and their respective audiences</li> <li>Excellent written and verbal communication skills</li> <li>Proficient in graphic design tools (e.g. Canva, Adobe Creative Suite) and social media management software</li> <li>Ability to analyze data and insights to drive decision-making</li> <li>Creative mindset with a passion for storytelling and brand building</li> <li>Strong organizational skills and ability to manage multiple projects simultaneously</li> </ul><p><strong>Benefits</strong></p><ul> <li>Competitive compensation packages</li> <li>Medical, Dental, Vision, FSA</li> <li>Retirement Savings Plan Match</li> <li>Summer Fridays</li> <li>Discounts and More!</li> <li>Annual Salary $80,000 -$90,000</li> <li>The offered salary for this position will vary based on role requirements determined by NYC Alliance, skill set and years of experience.</li> </ul>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "9BB133C3DF",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, New York, United States",
+          "published": "2025-08-20T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "90000",
+          "salary_min": "80000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Retail Marketing Specialist - Social Media",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.smartrecruiters.com/InspiraMarketing/744000073373286-account-manager",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/inspira-marketing-group/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_cBAeX5a.png",
+            "name": "Inspira Marketing Group",
+            "source_id": 11,
+            "twitter_handle": null,
+            "website_url": "https://inspiramarketing.com/"
+          },
+          "cosine_dist": 0.3815969823152612,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Company Description</h3><p>Enthuse is an education-led marketing agency. We\u2019re a passionate team of marketers, educators, and instructional designers all dedicated to a singular mission \u2013 we teach the world to love our client\u2019s brands.\u00a0\u00a0</p><p>We\u2019re also one of the fastest growing WBENC-certified, 100% women-owned and led marketing agencies in the United States. So,\u202fjoin us and help create\u202fengaging content, delivered by world-class storytellers through unforgettable experiences that drive real business results. And do so while taking pride in the fact that each year, we devote a portion of our profits to help empower other women entrepreneurs who often don\u2019t have equitable access to resources like capital, mentorship, and community.\u00a0</p><h3>Job Description</h3><p>The Account Manager is responsible for delivering against client projects and program scopes.</p><p>The Account Manager will play a key role on the agency team. Reporting into the Senior Account Manager, The Account Manager will serve as a trusted point of contact for clients and the agency account team. The role will focus on developing the agency's relationship with a designated client.</p><p><strong>This is hybrid position and will be a mix of in office and remote, in accordance with company policy.</strong></p><p><strong>Job responsibilities will include but are not limited to:\u00a0</strong></p><ul><li>Develop and execute comprehensive account plans, setting clear goals and strategies to meet client objectives.</li><li>Foster strong client relationships through regular communication, including meetings, calls, and presentations.</li><li>Collaborate with internal teams (creative, production, strategy, media, etc.) to develop innovative and impactful solutions that address client challenges.</li><li>Serve as a strategic advisor to clients, providing insights and recommendations to optimize marketing efforts.</li><li>Execute on-site client events on behalf of the agency.</li><li>Oversee project timelines and budgets, ensuring deliverables are met on time and within scope.</li><li>Monitor and analyze campaign performance, providing timely reports and actionable insights to clients.</li><li>Actively seek opportunities to upsell and expand existing accounts, identifying additional areas of value for clients.</li><li>Stay up-to-date with industry trends, market developments, and competitors' activities to provide thought leadership and inform strategic initiatives.</li><li>If applicable Lead and mentor direct reports, providing guidance and support for their professional growth.</li></ul><p>The physical demands of this role require the following:\u202f\u00a0</p><ul><li>Bending, squatting, crouching and reaching,\u202fclimbing, kneeling, and stooping including to arrange and display</li><li>Frequent lifting and moving cases of product and other objects of\u202f50\u202fpounds or more\u00a0</li></ul><h3>Qualifications</h3><ul><li>Bachelor's degree in Marketing, Communications, or a related field</li><li>2-5 years of experience in account management within an advertising agency or marketing consultancy, preferably with integrated and event experience</li><li>Required travel up to 10%</li><li>Proven track record of successfully managing client accounts and driving measurable results</li><li>Excellent communication and interpersonal skills, with the ability to build and maintain strong client relationships</li><li>Very proficient in Microsoft Excel and Microsoft PowerPoint</li><li>Strong strategic thinking and problem-solving abilities, with a focus on identifying opportunities for growth and optimization</li><li>Strong copywriting skills with an emphasis on external communications and social media</li><li>Ability to lead and inspire cross-functional teams, fostering collaboration and driving excellence</li><li>Up-to-date knowledge of digital marketing trends, technologies, and best practices</li><li>Demonstrated ability to work in a fast-paced, deadline-driven environment</li><li>Occasional travel as required</li><li>Manage administrative tasks with attention to meeting agency compliance guidelines and standards</li></ul><h3>Additional Information</h3><p>The base compensation range for this job classification is between $64,350.00-$77,000.00 annually. The determination of what a specific employee in this job classification is paid depends on a number of factors, including, but not limited to, prior employment history/job-related skills and qualifications, length of service and geographic location. This job classification is bonus-eligible, with bonus potential subject to applicable bonus plan terms and conditions.\u00a0</p><p>This position offers incentive opportunities\u202fplus full benefits including Medical, Dental, Vision, 401k with match, PTO time and more!\u00a0</p><p>Enthuse Marketing is proud to be an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion,\u202fage,\u202fsex, sexual orientation, gender identity\u202for expression, national origin, citizenship, disability,\u202fgenetics, pregnancy,\u202fprotected veteran status or other characteristics protected by applicable federal, state, or local law.\u00a0</p><p>Enthuse is committed to providing reasonable accommodations to qualified individuals with disabilities and for other reasons in the employment application and hiring process, in accordance with applicable law. To request an accommodation please contact\u202f<a href=\"mailto:recruitment@enthuse-marketing.com\">recruitment@enthuse-marketing.com</a>.\u00a0</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "744000073373286",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY, United States",
+          "published": "2025-07-29T18:51:06Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "77000",
+          "salary_min": "64350",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Account Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://celtra.hire.trakstar.com/jobs/fk0p5xu",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/celtra",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/celtra",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_jzFVQQG.png",
+            "name": "Celtra",
+            "source_id": 9,
+            "twitter_handle": "Celtra",
+            "website_url": "https://celtra.com/"
+          },
+          "cosine_dist": 0.38177559819745965,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2 id=\"job_meta\">\n<p>Location: New York,New York,United States </p>\n</h2>\n\n<p>Celtra is seeking a Senior Product Manager for our Creative Automation solution to drive innovation of enterprise-level workflow capabilities for marketers and marketing teams. Our Creative Automation technology enables customers to create digital assets at an unprecedented scale, helping them to keep marketing fresh across any and all regions, learn quickly, and get back to what is most important, the creative. This technology and business line already supports many of the most creative brands in the world with a wealth of untapped opportunity - and this individual will be a major contributor to that growth. While co-owning the roadmap for this product within our Creative Automation business, you will help solve challenging growth problems: How do we enable marketers to produce high quality digital creative and assets in a low touch manner? How can post-production workflows be more flexible and intuitive to client different needs? Where can we and should we integrate with other workflow and project management solutions? And many more.\u00a0</p><p><br/><strong>Responsibilities</strong></p><ul><li>Finding new product market growth opportunities with fortune 1000 brands and major agencies\u00a0</li><li>Fully cover the enterprise-level workflow challenges of this product line: scale, communication, flexible processes, enterprise collaboration, and more</li><li>Co-ownership and responsibility of the respective roadmap</li><li>Lead full lifecycle of new products and features development from product discovery to market rollout and client adoption in collaboration with engineering teams and marketing</li><li>Contributing to the development of business plans, forecasting, pricing, and positioning of new product offerings</li><li>Working closely with customers on product discovery and new opportunities through alpha/beta experiments and testing as well as with sales and customer success to drive deals and satisfaction</li></ul><p><br/><strong>Requirements</strong></p><ul><li>An engineering, technology, or business oriented degree or background</li><li>Min. 5yr of general product management and/or engineering experience within a SaaS environment, ideally working with CRM, BPM, and/or other workflow solutions</li><li>Exceptional communication skills and ability to articulate complex ideas in written, spoken and visual language</li><li>Experience in designing experiments, interpreting data</li><li>Curiosity to spot and actively pursue opportunities to improve development and/or business processes</li><li>Ability to re-engineer complex systems and their logic in order to simplify user interaction</li><li>Broad visual vocabulary with the ability to consistently expand an existing design language, as well as art direct a new one from scratch</li><li>Prior experience developing integration and/or APIs (a plus)</li></ul><p>\u00a0</p><p><strong>About Celtra</strong><br/>Celtra is redefining digital advertising by making it faster, smarter, and more effective. Our software solutions automate creative production, optimize performance with AI-driven insights, and simplify media activation. Marketers can personalize ads at scale, adapt them for any channel, and leverage real-time data to drive better results. Top brands like Spotify, Adidas, Unilever, Hearst, and Bloomberg trust Celtra to boost engagement, streamline workflows, and maximize ad impact.</p><p><strong>Empowering Creativity through Diversity &amp; Inclusion</strong><br/>Our mission is to empower creativity - and we cannot fulfill our mission without different perspectives. Diversity drives innovation, and Celtra is committed to diversity, equity, inclusion, and belonging.\u00a0</p><p>Every employee is empowered at Celtra - no matter your race, age, religion, gender identity, sexual orientation, physical or mental ability, or ethnicity. \u00a0We hire the best, and develop our teams through continuous education and mentorship, in a community where everyone can bring their whole selves to work.</p><p>\u00a0</p><p>Base Salary Range: $95,000 - $135,000 plus bonus - dependent on seniority and applicable experience\u00a0</p><p><a href=\"https://www.celtra.com/candidate-privacy-policy/\">https://www.celtra.com/candidate-privacy-policy/</a></p>\n\n\n<a href=\"https://celtra.recruiterbox.com/jobs/fk0p5xu/?apply=true\">Apply to this job</a>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "fk0p5xu",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, New York, United States",
+          "published": "2025-08-19T18:30:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "135000",
+          "salary_min": "95000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Senior Product Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-cadent.icims.com/jobs/1217/product-marketing-manager/job?in_iframe=1",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/cadenttv/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/cadenttv_logo_1.jpeg",
+            "name": "Cadent",
+            "source_id": 16,
+            "twitter_handle": "CadentTV",
+            "website_url": "https://cadent.tv/"
+          },
+          "cosine_dist": 0.3967849745427421,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Overview</h2>\n<p>Cadent ignites seamless connections between brands, publishers, and consumers through our predictive AI platform. Built on 15+ years of proprietary data and leveraging over 22,000 custom predictive models, our unified platform combines best-in-class predictive targeting, audience creation, and seamless orchestration across all media and buying models\u2014delivering continuous optimization and real-time performance in today's fragmented media landscape. Rooted in curiosity, fueled by passion, and driven by a people-first mindset, we connect strategy to execution to ignite growth and impact.</p>\n<p>\u00a0</p>\n<p>As a Product Marketing Manager, you will be a strategic leader within our Product Marketing team, with a primary focus on Solutions. You will take ownership of key initiatives to empower our sellers and customers with best-in-class solutions and messaging, translating complex product capabilities into compelling, market-ready narratives. This role demands a proactive approach to simplifying complexity, purposefully differentiating our offerings, and showcasing the true value and proven success of Cadent's solutions.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li><strong>Drive Vertical Playbook Creation:</strong> Lead the development of comprehensive playbooks tailored for different industry verticals, collaborating closely with the sales team to ensure strategies and content are practical, effective, and align with market needs, thereby guiding effective solution implementation.</li>\n<li><strong>Lead Product Launch Marketing:</strong> Drive the product marketing efforts for new product rollouts, coordinating cross-functional teams (Inventory, Data, Creative, Product, Data) to ensure seamless go-to-market strategies and successful market integration.</li>\n<li><strong>Drive Competitive Intelligence:</strong> Drive Cadent's competitive intelligence initiatives, conducting in-depth analysis of the market landscape, defining actionable insights, and effectively disseminating competitive positioning and strategies across the organization.</li>\n<li><strong>Analyze Product Performance &amp; Strategy:</strong> Collaborate with the Revenue Operations team to request and build out strategic dashboards in Salesforce quantify product success, sell-through, and market adoption</li>\n<li><strong>Develop &amp; Maintain Solutions Content &amp; Messaging:</strong> Own the comprehensive development and ongoing maintenance of solutions-focused marketing and sales content and messaging, including value propositions, ensuring clarity and differentiation through data-driven narratives.</li>\n<li><strong>Cultivate Sales Feedback &amp; Strategy:</strong> Establish mechanisms for continuous feedback from the sales team on solution effectiveness, messaging, and evolving market needs. Synthesize these insights and translate them into actionable product marketing strategies and improvements.</li>\n<li><strong>Define &amp; Validate Target Audiences:</strong> Lead the strategic understanding and definition of our target markets and customer segments, validating hypotheses through research to ensure all messaging and solutions are highly relevant and impactful.</li>\n<li><strong>Leverage AI for Efficiency:</strong> Proactively identify and implement AI tools and technologies to streamline product marketing processes, enhance content creation, and improve overall team efficiency and output.</li>\n<li><strong>Deliver Compelling Presentations:</strong> Comfortably and effectively present complex information, strategies, and value propositions to sales teams and other internal stakeholders.</li>\n</ul>\n<h2>Qualifications</h2>\n<ul>\n<li>4-7 years of progressive experience in product marketing, advertising, programmatic media, or related fields on the publisher, agency, or brand side, with demonstrated ownership of key initiatives.</li>\n<li>Strong experience in video or CTV advertising is highly desirable.</li>\n<li>Proven ability to lead initiatives, manage projects, and influence cross-functional teams.</li>\n<li>Proficiency in PowerPoint and Excel is required, with familiarity in tools like ChatGPT or Agentspace being a plus.</li>\n<li>Exceptional communication, presentation, and collaboration skills.</li>\n<li>A strategic, self-starter mentality, highly organized, and adaptable in a fast-paced, evolving environment.</li>\n<li>Demonstrated ability to manage multiple priorities and meet deadlines while maintaining a keen attention to detail.</li>\n<li>Deep understanding of current digital advertising, industry ecosystem, and media trends, with a passion for innovation.</li>\n</ul>\n<p>So, if the leading edge of media technology is the place you want to be, please contact us today and let\u2019s start the conversation!</p>\n<p>\u00a0</p>\n<p><strong>The posted compensation range reflects a base salary that may vary based on a candidate\u2019s experience and location; those with more relevant experience or residing in higher-cost markets may be eligible for compensation at the upper end of the range.</strong></p>\n<p>\u00a0</p>\n<p><em>Cadent is an Equal Opportunity Employer and is committed to supporting all it\u2019s employees when it comes to Inclusion &amp; Diversity. Cadent\u2019s policy is to provide equal opportunity for applicants &amp; employees without regard to race, color, religion, creed, gender, gender identity or expression, sexual identity or orientation, age, national origin or ancestry, citizenship, disability or medical condition (including pregnancy, childbirth, or related medical condition), sexual and reproductive health decisions, genetic information, marital status (including domestic partnerships and civil unions), pregnancy, culture ancestry, familial or caregiver status, military status, veteran status, socioeconomic status, unemployment status, status as a victim of domestic violence or any other basis prohibited by law. and will not discriminate against the basis of disability. This commitment is honored when it comes to decisions on hiring, recruiting, training, promotions, compensations, benefits, transfers and terminations.</em></p>\n<p>\u00a0</p>\n<p><em>Cadent is seeking to actively engage with our employees from a wide variety of cultures and to connect with our clients differently. Our workforce has generational diversity that supports greater innovation when we maximize representation of all diversity. Our active employee resource groups promote engagement across all groups of individuals that are represented within the company and externally.</em></p>\n<p>\u00a0</p>\n<h2>Pay Range</h2>USD $90,000.00 - USD $110,000.00 /Yr.",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": null,
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY, United States",
+          "published": "2025-08-05T04:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "110000",
+          "salary_min": "90000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Product Marketing Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/emarketer/jobs/5621213004",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/emarketer-inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_4dfP8TM.png",
+            "name": "EMARKETER",
+            "source_id": 1,
+            "twitter_handle": "EMARKETER",
+            "website_url": "https://www.emarketer.com/"
+          },
+          "cosine_dist": 0.4071186603599909,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>EMARKETER is the leading research, data, and insights provider for marketing, advertising, and commerce professionals. Our data-centric forecasts and rigorous analysis empower strategic decisions for brands, agencies, media platforms, technology companies, and more. With a strong focus on the transformation of digital advertising and ecommerce, EMARKETER\u2019s forecasts, reports, and benchmarks enable global companies to anticipate tomorrow\u2019s market trends for confidence today. EMARKETER is a division of Axel Springer SE, one of Europe\u2019s largest media companies.\u00a0</p><p><strong>We\u2019re hiring a Senior Account Manager to join our Mid-Market Account Management team at EMARKETER.\u00a0</strong></p>\n<h3><strong>The Role &amp; Team:</strong></h3>\n<p>As an Account Manager, you will focus on ensuring customer success, retention and growth, while constantly looking for opportunities to broaden client relationships within some of our largest accounts. An Account Manager\u2019s client book is composed of the world\u2019s largest brands and media players.\u00a0</p>\n<p>This is a hybrid role working from our New York City HQ at One Liberty Plaza two times a week.</p>\n<h3><strong>The Ideal Candidate is:</strong></h3>\n<ul>\n<li><strong>A leader</strong> committed to fostering an inclusive culture and values a representative workplace that embraces diversity of thought and experience.</li>\n<li><strong>A strategic problem solver and negotiator</strong> who understands clients\u2019 needs and always figures out a way to make it work. You think creatively to relieve pain points and circumvent obstacles to hit goals.</li>\n<li><strong>A confident communicator</strong> who understands how to effectively tailor messaging and articulate value, be it in person, on the phone, or over email. You have an affinity for navigating difficult conversations and can hold your ground in negotiations.</li>\n<li><strong>A results driven and a tenacious go-getter</strong> who\u2019s excited by new challenges and stays positive in the face of adversity. You expect yourself to hit - if not exceed - your goals and know how to make it happen. A sales minded professional with an aptitude for building long-term relationships. You\u2019re always looking for ways to optimize.</li>\n</ul>\n<h3><strong>Key Responsibilities:</strong></h3>\n<ul>\n<li>Manage day-to-day relationships within a portfolio of 30+ high-value clients, creating and executing tailored account growth strategies.</li>\n<li>Consistently identify and close upsell and cross-sell opportunities by understanding client business needs, market challenges, and EMARKETER\u2019s full product suite.</li>\n<li>Proactively prospect within existing accounts to expand relationships into new departments, teams, and business units.</li>\n<li>Build strong relationships with key stakeholders and navigate C-level discussions and negotiations to secure renewals and long-term contracts.</li>\n<li>Maintain high levels of client engagement through regular touchpoints, business reviews, and solution-driven conversations.</li>\n<li>Establish and clearly communicate the value proposition of EMARKETER, using data and insights to demonstrate ROI.</li>\n<li>Collaborate with internal teams (product, marketing, customer success) to deliver value-driven solutions and optimize client outcomes.</li>\n</ul>\n<h3><strong>Desired skills and experience:</strong></h3>\n<ul>\n<li>3\u20135+ years in full-cycle B2B account management for a subscription-based or SaaS product, with a proven track record in upselling, cross-selling, prospecting, and account expansion.</li>\n<li>Demonstrated success negotiating contracts and renewals with senior executives and C-level clients.</li>\n<li>Strong sales acumen with consistent quota attainment or overachievement.</li>\n<li>Experience building multi-threaded relationships to drive growth and retention.</li>\n<li>Prior experience in digital marketing, media, or SaaS is highly preferred.</li>\n<li>Dedication to client success, with the ability to translate business needs into tailored</li>\n</ul>\n<p><strong>Applicants must be authorized to work in the United States without the need for visa sponsorship, now or in the future.</strong></p>\n<p><strong>Salary &amp; Benefits:</strong></p>\n<ul>\n<li>Base Salary: Account Manager: $75,000-$85,000, Senior Account Manager: $85,000-$100,000<strong> </strong>(dependent on skills &amp; experience)</li>\n<li>On-Target Earnings (OTE): Account Manager $110,000-$120,000, Senior Account Manager $120,000-$135,000 (includes base salary + commission)</li>\n<li>Unlimited PTO, 10 paid holidays, and 16 weeks of parental leave</li>\n<li>Comprehensive medical, dental, and vision insurance plans</li>\n<li>Matched and vested 401k plan</li>\n<li>Access to resources for financial planning guidance, family planning services, mental health reach-out and Employee Assistance Programs (EAP)</li>\n</ul><strong>About EMARKETER:</strong>\n\u00a0\nEMARKETER is the world's leading research company focused on digital transformation. We hire people who are passionate about providing business leaders with actionable data and insights in the areas of digital marketing and advertising, media, retail and ecommerce, financial services, healthcare, and more. Our clients, who rely on our content to make informed decisions, include top global brands within Fortune 1000 companies, as well as smaller firms striving to compete in a digital age.\n\u00a0\nAt EMARKETER, we pride ourselves on an inclusive work environment and continuously strive for diversity of thought, identity, and experience while encouraging growth and providing support to team members throughout the organization. EMARKETER is committed to corporate transparency through regular business updates and an always-open line of communication.\u00a0<br/><br/>To learn more about what it\u2019s like to work at EMARKETER check out our <a href=\"https://www.emarketer.com/careers/\">careers page</a> and <a href=\"https://www.linkedin.com/company/emarketer-inc/life/33872e1c-1370-485f-ba86-e31902442c55/\">life page</a>.",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "5621213004",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, New York, United States",
+          "published": "2025-08-14T20:52:25Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "135000",
+          "salary_min": "75000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Senior Account Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-cadent.icims.com/jobs/1214/product-marketing-sr.-associate/job?in_iframe=1",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/cadenttv/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/cadenttv_logo_1.jpeg",
+            "name": "Cadent",
+            "source_id": 16,
+            "twitter_handle": "CadentTV",
+            "website_url": "https://cadent.tv/"
+          },
+          "cosine_dist": 0.4132642332608236,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Overview</h2>\n<p>Cadent ignites seamless connections between brands, publishers, and consumers through our predictive AI platform. Built on 15+ years of proprietary data and leveraging over 22,000 custom predictive models, our unified platform combines best-in-class predictive targeting, audience creation, and seamless orchestration across all media and buying models\u2014delivering continuous optimization and real-time performance in today's fragmented media landscape. Rooted in curiosity, fueled by passion, and driven by a people-first mindset, we connect strategy to execution to ignite growth and impact.</p>\n<p>\u00a0</p>\n<p>As a Product Marketing Sr. Associate, you will be an integral part of our Product Marketing team, with a core focus on Solutions. In this role, you will play a crucial part in empowering our sellers and customers with best-in-class solutions and messaging. You will simplify complexity, purposefully differentiate our offerings, and highlight true value by translating product capabilities into market-ready, solution-first narratives. You will act as a solution storyteller, customer translator and credibility builder, showcasing the real-world impact and proven success of Cadent's solutions.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li><strong>Develop Client Success Stories:</strong> Identify and develop compelling case studies that support our solutions, verticals, and various client outcomes.</li>\n<li><strong>Create Vertical-Specific Strategies &amp; Insights:</strong> Analyze top-selling and trending products within verticals to develop comprehensive insights and sales playbooks that help solve for industry-specific challenges</li>\n<li><strong>Create Strategic Playbooks:</strong> Build comprehensive playbooks tailored for different industry verticals, guiding effective solution implementation.</li>\n<li><strong>Support New Product Launches:</strong> Collaborate closely with Inventory, Data, Creative, Product, and other cross-functional teams to support new product rollouts and ensure seamless market integration.</li>\n<li><strong>Drive Competitive Intelligence:</strong> Conduct competitive intelligence gathering and analysis to maintain Cadent's strategic advantage in the market.</li>\n<li><strong>Track Product Performance:</strong> Utilize Salesforce tracking to quantify product success and sell-through, including the creation of informative dashboards.</li>\n<li><strong>Produce Tentpole Event Materials:</strong> Develop marketing materials for key tentpole events and initiatives throughout the year.</li>\n<li><strong>Assist in Solutions Material Creation:</strong> Support the creation of a wide range of solutions-focused marketing and sales materials through thorough research, data gathering, and content development.</li>\n<li><strong>Gather Sales Feedback:</strong> Partner with the sales team to collect feedback on solution effectiveness, messaging, and market needs, driving continuous improvement.</li>\n<li><strong>Articulate Value Propositions:</strong> Present confidently to internal and external stakeholders, articulating product value propositions and market differentiators.</li>\n<li><strong>Define Target Audiences:</strong> Understand and define our target markets and customer segments to ensure messaging and solutions are highly relevant and impactful.</li>\n</ul>\n<h2>Qualifications</h2>\n<ul>\n<li>2-4 years of experience in advertising, programmatic media, or related fields on the publisher, agency, or brand side.</li>\n<li>Experience in digital, video or CTV advertising is highly desirable.</li>\n<li>Openness to individuals new to product marketing, provided they possess relevant transferable experience.</li>\n<li>Proficiency in PowerPoint and Excel is required, with familiarity in tools like ChatGPT or Agentspace being a plus.</li>\n<li>Strong communication and collaboration skills.</li>\n<li>A self-starter mentality, highly organized, and adaptable in a fast-paced environment.</li>\n<li>Deadline- and detail-oriented, with a proven ability to manage multiple priorities.</li>\n<li>Informed on current digital advertising and media trends.</li>\n</ul>\n<p>So, if the leading edge of media technology is the place you want to be, please contact us today and let\u2019s start the conversation!</p>\n<p>\u00a0</p>\n<p><strong>The posted compensation range is based on experience and location; candidates in higher-cost markets may be eligible for compensation at the upper end of the range.</strong></p>\n<p>\u00a0</p>\n<p><em>Cadent is an Equal Opportunity Employer and is committed to supporting all it\u2019s employees when it comes to Inclusion &amp; Diversity. Cadent\u2019s policy is to provide equal opportunity for applicants &amp; employees without regard to race, color, religion, creed, gender, gender identity or expression, sexual identity or orientation, age, national origin or ancestry, citizenship, disability or medical condition (including pregnancy, childbirth, or related medical condition), sexual and reproductive health decisions, genetic information, marital status (including domestic partnerships and civil unions), pregnancy, culture ancestry, familial or caregiver status, military status, veteran status, socioeconomic status, unemployment status, status as a victim of domestic violence or any other basis prohibited by law. and will not discriminate against the basis of disability. This commitment is honored when it comes to decisions on hiring, recruiting, training, promotions, compensations, benefits, transfers and terminations.</em></p>\n<p>\u00a0</p>\n<p><em>Cadent is seeking to actively engage with our employees from a wide variety of cultures and to connect with our clients differently. Our workforce has generational diversity that supports greater innovation when we maximize representation of all diversity. Our active employee resource groups promote engagement across all groups of individuals that are represented within the company and externally.</em></p>\n<h2>Pay Range</h2>USD $80,000.00 - USD $95,000.00 /Yr.",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": null,
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY, United States",
+          "published": "2025-07-29T04:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "95000",
+          "salary_min": "80000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Product Marketing Sr. Associate",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-mlssoccer.icims.com/jobs/2180/marketing-technology-specialist/job?in_iframe=1",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/major-league-soccer/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_oZIkIjH.png",
+            "name": "Major League Soccer",
+            "source_id": 16,
+            "twitter_handle": "mls",
+            "website_url": "https://www.mlssoccer.com/"
+          },
+          "cosine_dist": 0.4147817353107024,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Overview</h2>\n<p>The MarTech Specialist will be responsible for bridging the Marketing and Technology teams, leveraging technology to enhance marketing efforts at both the League and Club levels. They will be responsible for supporting clubs with their marketing technology needs, managing and optimizing marketing technology platforms, ensuring seamless integrations with other systems and enhancing the Club Marketing teams\u2019 ability to achieve success.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Address Marketing Technology needs of the League and our Clubs</li>\n<li>Manage marketing tools and technologies, such as CRM, email marketing platforms, and content management systems (CMS)</li>\n<li>Ensure all marketing technologies are integrated and functioning efficiently to support marketing campaigns and objectives</li>\n<li>Build and maintain strong relationships across multiple levels within organization and with our Clubs and partners</li>\n<li>Prioritize incoming requests from all Clubs and League departments, and successfully manage timelines and launches</li>\n<li>Contribute to the development of best practices, policies, and guidelines</li>\n<li>Work directly with our Clubs to support their digital efforts</li>\n</ul>\n<h2>Qualifications</h2>\n<ul>\n<li>Bachelor\u2019s Degree required</li>\n<li>3+ years of experience required</li>\n</ul>\n<p><strong><u>Required Skills</u></strong></p>\n<ul>\n<li>Deep understanding of Cookies/Pixels/Tags and Cookie Consent Technologies such as OneTrust</li>\n<li>Experience and understanding of Tag Management solutions such as Google/Adobe Tag Manager</li>\n<li>Deep understanding of Web Analytics solutions such as GA4, Adobe Analytics</li>\n<li>Broad MarTech &amp; AdTech experience</li>\n<li>Deep understanding of Google Ads platforms to support our digital Ads business</li>\n<li>High-level of commitment to a quality work product and organizational ethics, integrity and compliance</li>\n<li>Ability to work effectively in a fast paced, team environment</li>\n<li>Strong interpersonal skills and the ability to effectively communicate, both verbally and in writing</li>\n<li>Demonstrated decision making and problem-solving skills</li>\n<li>High attention to detail with the ability to multi-task and meet deadlines with minimal supervision</li>\n<li>Proficiency in Word, Excel, PowerPoint and Outlook</li>\n</ul>\n<p><strong><u>Desired Skills</u></strong></p>\n<ul>\n<li>Salesforce Marketing Cloud</li>\n<li>Content Management Systems such as Deltatre</li>\n</ul>\n<p><strong><u>Total Rewards</u></strong></p>\n<p>Major League Soccer offers a competitive starting base salary of $62,400 - $75,000, based on individual qualifications, market financials, and operational business needs. We are committed to providing a Total Rewards package that attracts, supports, engages, and retains talent. Our benefits package includes comprehensive medical, dental, and vision coverage, a $500 wellness reimbursement, and generous Holiday and PTO schedule to promote work-life balance. We also prioritize career and professional development, offering on-the-job training, feedback, and ongoing educational opportunities.</p>\n<p>\u00a0</p>\n<p>We believe in the power of in-person collaboration to fuel creativity, strengthen connections, and cultivate a vibrant workplace. As a result, employees are required to work from an MLS office at least four days a week. We understand the value of balance, so employees also have the flexibility of working remotely on Fridays, along with the option to take up to two additional remote flex days each month.</p>\n<p>\u00a0</p>\n<p>At Major League Soccer, we are proud to be an equal opportunity employer. We value diversity and inclusion and believe that a diverse workforce enhances our ability to compete in the marketplace. We are committed to providing equal employment opportunities to all individuals regardless of race, color, religion, sex, sexual orientation, gender identity or expression, pregnancy, age, national origin, disability status, genetic information, protected veteran status, or any other characteristic protected by law.</p>\n<p>\u00a0</p>\n<p>We are dedicated to ensuring that individuals with disabilities are provided reasonable accommodation throughout the job application or interview process, essential job functions, and other benefits and privileges of employment. If you require accommodation, please contact us to request it.</p>\n<p>\u00a0</p>\n<p>Join our team and be part of the Major League Soccer family, where we elevate the game and inspire greatness!</p>\n<p>\u00a0</p>\n<p>\u00a0</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": null,
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY, United States",
+          "published": "2025-08-06T04:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "75000",
+          "salary_min": "62400",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Marketing Technology Specialist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.eu.greenhouse.io/optimove/jobs/4656963101",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://linkedin.com/company/optimove/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/optimove_logo.jpeg",
+            "name": "Optimove",
+            "source_id": 1,
+            "twitter_handle": "optimove",
+            "website_url": "https://optimove.com/"
+          },
+          "cosine_dist": 0.41527735500208596,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Optimove is a global marketing tech company, recognized as a Leader by Forrester and a Challenger by Gartner. We work with some of the world's most exciting brands, such as Sephora, Staples, and Entain, who love our thought-provoking combination of art and science. With a strong product, a proven business, and the DNA of a vibrant, fast-growing startup, we're on the cusp of our next growth spurt. It's the perfect time to join our team of ~500 thinkers and doers across NYC, LDN, TLV, and other locations, where 2 of every 3 managers were promoted from within. Growing your career with Optimove is basically guaranteed.\u00a0</p><p>Events are a central part of our marketing strategy. Our team is growing, and we are looking for a seasoned individual to join our marketing team in New York as a Marketing Events Manager, who will be responsible for defining and delivering Optimove\u2019s events strategy in the Americas.</p>\n<p>The ideal candidate is a highly-motivated team player with exceptional project management and organization skills, seeking an excellent opportunity to learn and grow within a lively and challenging environment. As a Marketing Events Manager, you\u2019ll play a crucial part in Optimove\u2019s marketing across the region!</p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Manage and execute Optimove\u2019s presence in industry-leading conferences and self-produced events in North America</li>\n<li>Identify, prioritize and qualify industry events for the sales team to attend</li>\n<li>Project manage the events from start to finish: manage production, timeline, budget, venue, vendor sourcing, etc.</li>\n<li>Coordinate with multiple key stakeholders and third-party providers</li>\n<li>Work cross-functionally with different marketing and sales teams to ensure all event assets (print, digital, content) and deadlines are identified and met</li>\n<li>Oversee events onsite and trouble-shooting at all conferences and self-produced events</li>\n<li>Manage sponsorship contract negotiations</li>\n<li>Track and measure the effectiveness of events against KPIs, ensure that all events contribute to overall sales and marketing objectives, and lead pre and post-event briefings and reporting</li>\n<li>Support the development and production of marketing and promotional materials as requested</li>\n<li>Assure dynamic collaboration between the Americas office and the global marketing team</li>\n<li>Champion the company brand identity across all developed materials</li>\n<li>Increase operational efficiency of global marketing activities</li>\n</ul>\n<p><span>\u00a0</span><strong>Requirements:<span>\u00a0</span></strong></p>\n<ul>\n<li>Bachelor\u2019s Degree</li>\n<li>2-3 years\u2019 experience with event production and management (small intimate events and large flagship events)<span>\u00a0</span></li>\n<li><span>\u00a0</span>Excellent project management, negotiation, and organizational skills<span>\u00a0</span></li>\n<li>Experience managing large budgets and delivering events within those budgets</li>\n<li>Excellent written and verbal communication skills \u2013 ability to quickly build relationships and drive delivery from other team members, external stakeholders, and third-party providers</li>\n<li>Results-driven, proactive, and able to work autonomously</li>\n<li><span>\u00a0</span>Well organized, methodical and self-motivated</li>\n<li>Ability to prioritize and balance multiple projects simultaneously</li>\n<li>Ability to work under pressure and have strong problem-solving capabilities</li>\n<li>Outstanding attention to detail and great analytical skills</li>\n<li>Willingness to travel to manage events onsite as needed</li>\n<li>Must be eligible to work in the United States<span>\u00a0</span></li>\n</ul>\n<p>\u00a0</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4656963101",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, NY",
+          "published": "2025-08-19T13:43:44Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Marketing Events Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/72C10D26E6/apply",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/lifemd-inc",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_mkuaLDO.png",
+            "name": "LifeMD",
+            "source_id": 4,
+            "twitter_handle": "lifemd",
+            "website_url": "https://www.lifemd.com/"
+          },
+          "cosine_dist": 0.41829061650494903,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>About us</strong></p><p>LifeMD is a leading digital healthcare company committed to expanding access to virtual care, pharmacy services, and diagnostics by making them more affordable and convenient for all.\u00a0Focused on both treatment and prevention, our unique care model is designed to optimize the patient experience and improve outcomes across more than 200 health concerns.\u00a0</p><p>To support our expanding patient base, LifeMD leverages a vertically-integrated, proprietary digital care platform, a 50-state affiliated medical group, a 22,500-square-foot affiliated pharmacy, and a U.S.-based patient care center.\u00a0Our company \u2014 with offices in New York City; Greenville, SC; and Huntington Beach, CA \u2014 is powered by a dynamic team of passionate professionals. From clinicians and technologists to creatives and analysts, we're united by a shared mission to revolutionize healthcare.\u00a0Employees enjoy a collaborative and inclusive work environment, hybrid work culture, and numerous opportunities for growth. Want your work to matter? Join us in building a future of accessible, innovative, and compassionate care.</p><p></p><p><strong>About the role</strong></p><p>As Product Marketing Manager, you will be driving go-to-market initiatives, with the ultimate goal of continued optimization and growth of the LifeMD portfolio. Using a data-driven and market evidence approach, and working cross-functionally and collaboratively with technical, operational, and growth and retention marketing specialists, this role will be responsible for the overarching strategy that will power launch and the scaling of new and existing product offerings. The role will be expected to develop a deep understanding of the customer experience, competitive landscape, and target buyers across brands \u2013 and will be required to balance multiple responsibilities, prioritize efficiently, and succeed in a cross-functional capacity.</p><p></p><p><strong>Key Responsibilities:</strong></p><ul> <li>Assist in the development and maintenance of a prioritized product roadmap, incorporating customer feedback, market analysis, and strategic business objectives</li> <li>Collaborate with product management and UX/UI teams to define clear, concise user stories and detailed acceptance criteria</li> <li>Conduct regular user acceptance testing (UAT) and quality assurance (QA) of the patient experience, alongside competitive research, to drive continuous product improvement</li> <li>Oversee lifecycle of complementary product offerings, from ideation and development to launch, go-to-market, and ongoing scaling</li> <li>Work closely with operations to develop resources needed by the clinical and care center team to deliver exceptional patient care</li> <li>In coordination with finance, develop appropriate pricing models; partner with acquisition to create target personas and refine promotional language</li> <li>Build strategies that focus on cross-selling within the LifeMD portfolio, including nurturing audiences that would benefit from specialty/chronic care</li> <li>Enhance patient loyalty and long-term engagement through continuous improvement of patient-facing resources, including the LifeMD app</li> <li>Identify and manage partnerships that can support product and growth goals</li> <li>Define and track key performance indicators (KPIs), aligned with overall company budget and business goals, and leverage analytics to identify areas for optimization</li> </ul><p><strong>Requirements</strong></p><p><u>Basic Qualifications: </u></p><ul> <li>5+ years of experience in product management, product marketing, product ownership or a similar role</li> <li>Proven track record of success in assisting in the growth of a product line or business unit for a digital healthcare company</li> <li>Strong understanding of product development methodologies; experience with product discovery/validation techniques and proficiency with project/product management tools (e.g., Figma, Jira, ClickUp)</li> </ul><p><u></u></p><p><u>Preferred Qualifications: </u></p><ul> <li>Excellent communication, presentation, and interpersonal skills</li> <li>Ability to prioritize effectively and manage multiple projects simultaneously</li> <li>Data-driven with excellent decision-making skills</li> <li>Ability to thrive in a fast-paced, dynamic environment</li> </ul><p><strong>Benefits</strong></p><ul><ul> <li>Salary Range: $130,000-$150,000</li> <li>Health Care Plan (Medical, Dental &amp; Vision)</li> <li>Retirement Plan (401k, IRA)</li> <li>Life Insurance (Basic, Voluntary &amp; AD&amp;D)</li> <li>Unlimited PTO Policy</li> <li>Paid Holidays</li> <li>Short Term &amp; Long Term Disability</li> <li>Training &amp; Development</li> </ul></ul>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "72C10D26E6",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, New York, United States",
+          "published": "2025-07-25T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "150000",
+          "salary_min": "130000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Product Marketing Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://wmeimg.wd1.myworkdayjobs.com/en-US/160over90US/job/NY-New-York---Park-Ave-South/Marketing-Manager_JR26600-2",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/160over90",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_P7u2slR.png",
+            "name": "160over90",
+            "source_id": 14,
+            "twitter_handle": "160over90",
+            "website_url": "https://www.160over90.com/"
+          },
+          "cosine_dist": 0.4212725325298513,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Who We Are:<p></p><p></p>160over90 is an award-winning global marketing agency which forges stronger human connections and creates shared moments where people feel something real. With 800 thinkers, doers, and makers across every cultural corner of the world, the agency offers a full-service, channel-agnostic approach and a deep connection to the people, places, and properties that drive the conversation of tomorrow. 160over90 works with leading brands including AB InBev, Amazon, Coca-Cola, DP World, Macy\u2019s, Marriott International, McDonald\u2019s, Verizon and Visa. 160over90 is part of WME Group, a global representation business comprising the world\u2019s leading talent, intellectual property and brands.<p></p><p></p><p></p><p>We are looking for a Marketing Manager to join our corporate marketing and communications team to support across a variety of growing initiatives across the agency, specifically focusing on owned social media channels, awards and speaking opportunities, and internal communications.</p><p></p><p><b><span>Responsibilities:</span></b></p><ul><li>Oversee award submissions management across 160over90\u2019s disciplines and geographies</li><li>Keep tabs of the key deadlines, award shows, work categories and associated fees</li><li>Build strategy and recommendation for shows into which the agency enters</li><li>Partner with key leads within each discipline to build out strong award submissions, including writing/editing entries and developing creative assets as needed</li><li>Liaise and foster relations with key points of contact at each of the award shows</li><li>Seek out jury opportunities on the award shows for leaders within 160over90</li><li>Help to communicate award wins and shortlists to appropriate parties within the agency</li><li>Support agency\u2019s web development team to ensure 160over90.com remains up-to-date with relevant case studies and news</li><li>Liaise with account leads across disciplines and geographies to source work highlights for internal weekly newsletter, leading the development and deployment of the content</li><li>Liaise with the agency\u2019s corporate communications lead to source highlights from across the network for internal weekly newsletter and other internal forums, including regular Town Halls</li><li>Liaise with individual office leads to support the planning and development of internal cultural initiatives</li><li>Support the programming development and execution of routine Town Hall forums for global audience</li><li>Act as \u201ceditor in chief\u201d for the agency\u2019s brand to develop and implement 160over90\u2019s monthly social content calendar as well as lead community management across LinkedIn and Instagram accounts</li><li>Support social content development for 160over90\u2019s senior leadership team</li></ul><p></p><p><b><span>You Have These Skills:</span></b></p><ul><li>At least 5 years of marketing experience (agency corporate <span>marketing/communications</span> experience is a plus)</li><li>General knowledge of the key industry award shows, including One Show, Cannes Lions, Effies, D&amp;AD, Ad Club, Clios, Sports Business Journal, PRWeek, Ex Awards, for example (and strong recommendations on other shows we might consider entering)</li><li>Experience working with multiple offices, some of which are located outside of the U.S.</li></ul><ul><li>Strong writing and storytelling abilities and understanding of brand tone of voice</li><li>Experience creating content across social media platforms with the goal of driving follower growth and engagement among industry and internal stakeholders</li><li>Discerning eye into what work will place in what shows</li><li>Strong understanding and curiosity about the marketing landscape, including areas of advertising, branding, communications &amp; PR, experiential and partnerships, though what is unknown, there is a willingness to learn about each of the disciplines</li><li>Strong cultural acumen and understanding of what\u2019s trending to foster proactive, forward-thinking on how to create compelling social content (e.g. social videos, lives, memes, graphics, motion graphics, GIFs, etc.)</li><li>Eager and willingness to roll-up sleeves and jump in</li><li>Ability to make strategic decisions, always keeping what\u2019s best for the business at the forefront</li></ul><p></p><p>Per local requirements and in the interest of transparency, the range shown below reflects the prevalent current hiring range for this position. Hiring pay rates are based on a number of factors, including location and may vary depending on job-related qualifications, knowledge, skills and experience.\u00a0The company strives to provide locally competitive rewards packages, which include base rate along with, as applicable, short- and long-term incentives, growth and developmental opportunities, and robust benefits, such as health care, retirement, vacation and other paid time off, and additional offerings.</p><p></p><p><br/><span>Hiring Range Minimum</span>:</p>$75,000 annually<p></p><p><span>Hiring Range Maximum: </span></p>$100,000 annually<p></p><p></p>160/90 is proud to be an equal opportunity employer that encourages applications from qualified, eligible candidates from all backgrounds and life experiences regardless of race, gender identity,  disability, age, sexual orientation, religion, or belief.",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "JR26600",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "NY-New York - Park Ave South, United States",
+          "published": "2025-07-29T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "100000",
+          "salary_min": "75000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Marketing Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 7,
+  "has_assertions": true,
+  "filters_tested": [
+    "city_name",
+    "company_max_size",
+    "company_min_size",
+    "country_code",
+    "exclude_expired",
+    "include_agencies",
+    "max_age",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "filters_json": [
+    {
+      "name": "city_name",
+      "operator": "eq",
+      "value": "New York"
+    },
+    {
+      "name": "company_max_size",
+      "operator": "lte",
+      "value": 1000
+    },
+    {
+      "name": "company_min_size",
+      "operator": "gte",
+      "value": 100
+    },
+    {
+      "name": "country_code",
+      "operator": "eq",
+      "value": "US"
+    },
+    {
+      "name": "exclude_expired",
+      "operator": "",
+      "value": true
+    },
+    {
+      "name": "include_agencies",
+      "operator": "eq",
+      "value": false
+    },
+    {
+      "name": "max_age",
+      "operator": "",
+      "value": 30
+    },
+    {
+      "name": "page_size",
+      "operator": "",
+      "value": 2
+    },
+    {
+      "name": "vec_text",
+      "operator": "contains",
+      "value": "Marketing Manager Position"
+    }
+  ],
+  "quality_score": 2,
+  "reasoning": "The results returned do not match the user query for marketing manager roles, as none of the jobs listed are for marketing manager positions. Additionally, the roles do not align with the specified company size filter of 100-1000 employees, indicating a major filter misclassification.",
+  "character_count": 120,
+  "processed_at": "2025-08-24T20:04:47.285625"
+}

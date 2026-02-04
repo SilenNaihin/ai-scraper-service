@@ -1,0 +1,1693 @@
+{
+  "collection_name": "hubspot_experts_hiring",
+  "user_input": "Companies hiring HubSpot experts",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "012_post_tasks__route_request.json",
+      "method": "POST",
+      "url": "/tasks/route-request/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 2,
+      "filters_applied": 5
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://evenbound.applytojob.com/apply/2MgKYXIChc/HubSpot-Strategist",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/evenbound/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_vCwJ6ba.png",
+            "name": "Evenbound",
+            "source_id": 26,
+            "twitter_handle": "evenbound",
+            "website_url": "https://evenbound.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span><span>At Evenbound, we exist to help B2B industrial companies unlock growth by aligning their teams, systems, and strategy on the HubSpot platform. At Evenbound, we exist to empower our clients and our team members to reach their full potential as we create and grow end-to-end solutions on HubSpot. We are a growth agency, specializing in HubSpot, digital transformation, and business strategy. We commonly execute HubSpot implementations &amp; onboardings, custom integrations, HubSpot admin work, and more. Our team is growing, and we are looking for a HubSpot Strategist to take us to the next level.\u00a0</span></span></p>\u00a0<p><span><span>What You\u2019ll Do</span></span></p><p><span><span>As our HubSpot Strategist, you'll be responsible for developing and executing strategic HubSpot solutions that drive meaningful results for our clients. You will lead client engagements from a strategy perspective, mapping business objectives to HubSpot functionality and guide teams through the implementation of systems, campaigns, and automation. You\u2019ll play a pivotal role in uncovering growth opportunities, diagnosing challenges, and positioning HubSpot as the platform to solve them.</span></span></p><p><span><span>This is a client-facing role that requires critical thinking, strategic foresight, and deep knowledge of the HubSpot platform.</span></span></p><h3><span><span>Responsibilities:\u00a0</span></span></h3><ul><li><span><span>Strategic Discovery &amp; Planning:</span></span><span><span> Conduct deep discovery to understand client goals and pain points. Develop strategic roadmaps and HubSpot-centered plans that align with business objectives.</span></span></li><li><span><span>Platform Implementation &amp; Onboarding:</span></span><span><span> Own and execute the implementation and onboarding of new HubSpot portals, ensuring clients are set up for long-term success.</span></span></li><li><span><span>Client Advisor:</span></span><span><span> Develop trust as a HubSpot expert to clients, delivering proactive insights, identifying new opportunities, and ensuring alignment between strategic goals and platform execution.</span></span></li><li><span><span>Enablement &amp; RevOps:</span></span><span><span> Support alignment across marketing, sales, and service client teams by developing strategies that increase efficiency and improve outcomes.</span></span></li><li><span><span>Measurement &amp; Reporting:</span></span><span><span> Define key metrics, establish reporting frameworks, and measure performance to refine strategies over time.</span></span></li></ul><p></p><p><span><span>Qualifications:</span></span></p><p><span><span>To excel in this role, you should possess the following qualifications:\u00a0</span></span></p><ul><li><span><span>3 to 5 years of strategic consulting, preferably in a HubSpot agency or B2B services environment. Special consideration given to those with experience in industrial manufacturing.</span></span></li><li><span><span>Intimate knowledge of all HubSpot Hubs with certifications to prove it, plus high level understanding of business systems, processes, and data</span></span></li><li><span><span>Strong strategic thinking skills and the ability to connect high-level business goals to tactical platform execution.</span></span></li><li><span><span>Ability to communicate clearly with both technical and non-technical stakeholders.</span></span></li><li><span><span>Experience confidently leading client calls, presenting strategies, and providing consultative guidance.</span></span></li><li><span><span>Comfortable meeting deadlines and working in a remote, fast-paced, and collaborative environment</span></span></li></ul>\u00a0<p><span><span>Our Core Values</span></span></p><p><span><span>Our Core Values determine how we show up and interact with each other and our clients. We act with integrity, strategy, and authenticity in everything we do. We take our work - but not ourselves - seriously, and we value being able to laugh and connect with one another.\u00a0</span></span></p><ul><li><span><span>Technical expertise.</span></span></li><li><span><span>Strategic thinking.</span></span></li><li><span><span>Exceptional communication.</span></span></li><li><span><span>Start fast. Learn fast.</span></span></li><li><span><span>Win and grow as a team.</span></span></li></ul>\u00a0<p><span><span>Benefits and Perks:</span></span></p><ul><li><span><span>Health + Dental Insurance</span></span></li><li><span><span>Bonus Program</span></span></li><li><span><span>Flexible work time\u00a0</span></span></li><li><span><span>PTO: 18 Vacation Days, 16 Paid Holidays + your birthday off!</span></span></li><li><span><span>401(k) with company match</span></span></li><li><span><span>Company-paid short-term disability</span></span></li><li><span><span>Voluntary long-term disability + life insurance</span></span></li></ul>\u00a0<p><span><span>Work where you want, when you want. </span></span><span><span>At Evenbound, we believe we work best when we set our own productive schedules. That flexibility extends to where we work, too. While we have an office in downtown Grand Haven that we love, our team is distributed and works remotely (you are welcome to visit the office anytime). There's no weekly \"in the office\" quota to meet \u2014 we work to get work done, however that works for you.</span></span></p>\u00a0<p><span><span>Regular team meet-ups.</span></span><span><span> Since the Evenbound team is primarily remote, we work hard to schedule team meet-up opportunities when we can. From camping to ski trips to industry conferences, we believe that hanging out in person makes our team stronger, helping to build real relationships in a virtual world.\u00a0</span></span></p>\u00a0<p><span><span>Our Tech Stack</span></span></p><p><span><span>We don\u2019t expect everyone to have experience with the technology that we use, but if you do, we certainly want to know about it. Here is a basic list of technologies we use:</span></span></p><ul><li><span><span>HubSpot CRM</span></span></li><li><span><span>Google Suite</span></span></li><li><span><span>Slack</span></span></li><li><span><span>ClickUp</span></span></li><li><span><span>PandaDoc</span></span></li><li><span><span>LucidChart</span></span></li><li><span><span>Zoom</span></span></li><li><span><span>Fathom</span></span></li><li><span><span>ChatGPT</span></span></li><li><span><span>Loom</span></span></li></ul>\u00a0<p><span><span>Our Commitment to Diversity, Equity, Inclusion, + Belonging\u00a0</span></span></p><p><span><span>Evenbound\u2019s mission - our reason for existing - is to empower our clients + team members to reach their full potential. To us, that means every single person on and engaging with, our team has the right to feel they belong in an inclusive, equitable, and diverse work experience.\u00a0</span></span></p>\u00a0<p><span><span>We\u2019re committed to learning and growing. This Core Value of ours speaks to the fact that we acknowledge there\u2019s a lot of space to learn, grow, and support the areas of DEIB, both now and in the future. We understand the responsibility we have to elevate underrepresented voices, to take an active role in promoting equity and belonging, and to always seek opportunities to create more inclusive ways for all individuals to be able to show up authentically, just as they are.\u00a0</span></span></p><br/>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "2MgKYXIChc",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States - Remote",
+          "published": "2025-08-18T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "86000",
+          "salary_min": "74000",
+          "states": [],
+          "title": "HubSpot Strategist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://evenbound.applytojob.com/apply/Fk4j0BB2Wk/HubSpot-Program-Manager",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/evenbound/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_vCwJ6ba.png",
+            "name": "Evenbound",
+            "source_id": 26,
+            "twitter_handle": "evenbound",
+            "website_url": "https://evenbound.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span><span>At Evenbound, we exist to help B2B industrial companies unlock growth by aligning their teams, systems, and strategy on the HubSpot platform. While we started as a growth marketing agency, we have evolved into a specialized HubSpot CRM consulting firm that delivers strategy, complex implementations, and system integrations that drive measurable results. Our work includes CRM architecture, automation, data strategy, and team enablement, all tailored for industrial clients with complex needs. We are growing quickly and looking for a HubSpot Project Manager to be a strategic project leader that can build, develop, and empower HubSpot teams. A good portion of your time will be spent organizing HubSpot-centric projects. You will be responsible for keeping projects on time and on budget, organizing team workloads, and with quality assurance of the work our team completes.</span></span></p>\u00a0<p><span><span>What You\u2019ll Do</span></span></p><p><span><span>As our HubSpot Project Manager, you\u2019ll ensure our client projects are delivered with excellence, on time, within scope, and aligned to strategic goals. You\u2019ll own the planning and coordination of HubSpot engagements, working across teams to bring structure, clarity, and accountability to every phase of delivery. This role is unique as it gives you the opportunity to equally split your time managing projects and also tactically execute on implementations and optimizations for clients.\u00a0</span></span></p><p><span><span>You will act as the hub of communication between clients and the HubSpot delivery team. This is a client-facing role that requires critical thinking, strategic foresight, and deep knowledge of the HubSpot platform.</span></span></p><h3><span><span>Responsibilities:\u00a0</span></span></h3><ul><li><span><span>Project Planning &amp; Execution: </span></span><span><span>Build detailed project plans and timelines using ClickUp and HubSpot, keeping work organized and team members aligned.</span></span></li><li><span><span>Client Communication: </span></span><span><span>Serve as the main point of contact for day-to-day communications and timelines, ensuring clients feel confident in the process and informed at every step.</span></span></li><li><span><span>Team Coordination: </span></span><span><span>Work cross-functionally with strategists, admins and developers to assign and track tasks, manage workloads, and remove blockers.</span></span></li><li><span><span>Hands-on HubSpot Execution:</span></span><span><span> Optimize HubSpot setups across all hubs; Build and manage workflows, sequences, forms, pipelines, dashboards, and reports.\u00a0</span></span></li><li><span><span>Scope &amp; Budget Management: </span></span><span><span>Ensure projects stay within defined scope and budgets. Flag risks early and facilitate scope changes when needed.</span></span></li><li><span><span>Quality Assurance: </span></span><span><span>Coordinate reviews and testing cycles to ensure all deliverables meet expectations before launch.</span></span></li><li><span><span>Reporting &amp; Tracking: </span></span><span><span>Maintain accurate records of project progress, time tracking, and deliverables. Provide regular status updates to internal and client stakeholders</span></span><span><span>.</span></span></li></ul><p><span><span>Qualifications:</span></span></p><p><span><span>To excel in this role, you should possess the following qualifications:\u00a0</span></span></p><ul><li><span><span>3 to 5 years of strategic project management, preferably in a HubSpot agency or B2B services environment. Special consideration given to those with experience in industrial manufacturing.</span></span></li><li><span><span>Strong organizational skills and attention to detail \u2014 you keep complex projects moving forward with clarity and calm.</span></span></li><li><span><span>Intimate knowledge of HubSpot CRM, business systems, processes, and data</span></span></li><li><span><span>Experience managing multiple projects across different timelines and teams.</span></span></li><li><span><span>Excellent communication skills \u2014 verbal and written \u2014 and confidence in leading client meetings.</span></span></li><li><span><span>Proficiency in project management tools (ClickUp preferred) and process design/improvement</span></span></li><li><span><span>Comfort working in a remote, fast-paced, and collaborative environment</span></span></li></ul>\u00a0<p><span><span>Our Core Values</span></span></p><p><span><span>Our Core Values determine how we show up and interact with each other and our clients. We act with integrity, strategy, and authenticity in everything we do. We take our work - but not ourselves - seriously, and we value being able to laugh and connect with one another.</span></span></p><ul><li><span><span>Technical expertise.</span></span></li><li><span><span>Strategic thinking.</span></span></li><li><span><span>Exceptional communication.</span></span></li><li><span><span>Start fast. Learn fast.</span></span></li><li><span><span>Win and grow as a team.</span></span></li></ul>\u00a0<p><span><span>Benefits and Perks:</span></span></p><ul><li><span><span>Health + Dental Insurance</span></span></li><li><span><span>Bonus Program</span></span></li><li><span><span>Flexible work time\u00a0</span></span></li><li><span><span>PTO: 18 Vacation Days, 16 Paid Holidays + your birthday off!</span></span></li><li><span><span>401(k) with company match</span></span></li><li><span><span>Company-paid short-term disability</span></span></li><li><span><span>Voluntary long-term disability + life insurance</span></span></li></ul>\u00a0<p><span><span>Work where you want, when you want. </span></span><span><span>At Evenbound, we believe we work best when we set our own productive schedules. That flexibility extends to where we work, too. While we have an office in downtown Grand Haven that we love, our team is distributed and works remotely (you are welcome to visit the office anytime). There's no weekly \"in the office\" quota to meet \u2014 we work to get work done, however that works for you.</span></span></p>\u00a0<p><span><span>Regular team meet-ups.</span></span><span><span> Since the Evenbound team is primarily remote, we work hard to schedule team meet-up opportunities when we can. From camping to ski trips to industry conferences, we believe that hanging out in person makes our team stronger, helping to build real relationships in a virtual world.</span></span></p>\u00a0<p><span><span>Our Tech Stack</span></span></p><p><span><span>We don\u2019t expect everyone to have experience with the technology that we use, but if you do, we certainly want to know about it. Here is a basic list of technologies we use:</span></span></p><ul><li><span><span>HubSpot CRM</span></span></li><li><span><span>Google Suite</span></span></li><li><span><span>Slack</span></span></li><li><span><span>ClickUp</span></span></li><li><span><span>PandaDoc</span></span></li><li><span><span>LucidChart</span></span></li><li><span><span>Zoom</span></span></li><li><span><span>Fathom</span></span></li><li><span><span>ChatGPT</span></span></li><li><span><span>Apollo</span></span></li></ul>\u00a0<p><span><span>Our Commitment to Diversity, Equity, Inclusion, + Belonging\u00a0</span></span></p><p><span><span>Evenbound\u2019s mission - our reason for existing - is to empower our clients + team members to reach their full potential. To us, that means every single person on and engaging with, our team has the right to feel they belong in an inclusive, equitable, and diverse work experience.</span></span></p>\u00a0<p><span><span>We\u2019re committed to learning and growing. This Core Value of ours speaks to the fact that we acknowledge there\u2019s a lot of space to learn, grow, and support the areas of DEIB, both now and in the future. We understand the responsibility we have to elevate underrepresented voices, to take an active role in promoting equity and belonging, and to always seek opportunities to create more inclusive ways for all individuals to be able to show up authentically, just as they are.</span></span></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "Fk4j0BB2Wk",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States - Remote",
+          "published": "2025-08-18T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "84000",
+          "salary_min": "76000",
+          "states": [],
+          "title": "HubSpot Program Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://evenbound.applytojob.com/apply/o8jzf94Hqn/HubSpot-Solutions-Architect",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/evenbound/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_vCwJ6ba.png",
+            "name": "Evenbound",
+            "source_id": 26,
+            "twitter_handle": "evenbound",
+            "website_url": "https://evenbound.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p></p><p><span><span>At Evenbound, we exist to empower our clients and our team members to reach their full potential as we create and grow end-to-end solutions on HubSpot. We are a growth marketing agency, specializing in HubSpot, digital transformation, and marketing strategy. Our ideal clients are B2B industrial and technology/SaaS organizations. We commonly execute HubSpot implementations &amp; onboardings, website projects, and Team-as-a-Service retainers for our clients. Our team is growing, and we are looking for a HubSpot Solutions Architect to take us to the next level.\u00a0</span></span></p>\u00a0<p><span><span>What You\u2019ll Do</span></span></p><p><span><span>As our HubSpot Solutions Architect, you\u2019ll lead solutions design and audits, helping to map HubSpot solutions and client needs. You will work with sales to help scope new projects and you will often be pulled in by our Team-as-a-Service (retainer clients) teams when they require technical insights beyond their ability. This role is client-facing. You will need to possess the ability to communicate technical concepts to non-technical stakeholders and collaborate across teams, and then be able to execute on the work you design.\u00a0</span></span></p>\u00a0<p><span><span>Responsibilities:</span></span></p><p><span><span>As the HubSpot Solutions Architect, your key responsibilities will include:</span></span></p><ul><li><span><span>CRM System Design: </span></span><span><span>Design and implement CRM systems tailored to meet the specific needs of our clients, ensuring seamless integration and optimal functionality.\u00a0</span></span></li><li><span><span>Integration &amp; Automation:</span></span><span><span> Lead integrations between HubSpot and clients\u2019 existing business systems, understand custom APIs, data workflows, and automation that streamline processes and enhance functionality. Ensure data integrity and consistency across clients\u2019 systems.</span></span></li><li><span><span>Training &amp; Documentation:</span></span><span><span> Provide training to client teams on HubSpot functionalities, empowering them to utilize the platform effectively. Document integrations in plain language, create data maps, and build ERDs in LucidChart.</span></span></li><li><span><span>Cross-functional Collaboration</span></span><span><span>: Collaborate with cross-functional teams to define the architecture and scope of HubSpot projects.</span></span></li><li><span><span>Impeccable Communication:</span></span><span><span> Lead technical discovery calls and be able to articulate direction clearly, collaborate, brainstorm, consider multiple perspectives, and work with different communication styles.</span></span></li><li><span><span>Sales Support:</span></span><span><span> Join sales calls to gather detailed requirements and translate them into technical solutions that drive measurable business results. Collaborate closely with our strategic partners to develop and execute growth strategies that help clients achieve their business goals.</span></span></li></ul><br/><br/>\u00a0<p><span><span>Qualifications:</span></span></p><p><span><span>To excel in this role, you should possess the following qualifications:\u00a0</span></span></p><ul><li><span><span>3+ years working in an agency setting preferred</span></span></li><li><span><span>You can translate rough business requirements to technical specifications</span></span></li><li><span><span>Ability to read API documentation and understand what's possible</span></span></li><li><span><span>Experience utilizing native HubSpot custom applications to sync data to other systems</span></span></li><li><span><span>Experience using 3rd-party/iPaaS systems (Zapier, Hightouch) to enable data syncs and integrations</span></span></li><li><span><span>Strong background in revenue operations and technical consulting, with high level of expertise on the HubSpot platform (sales, service, marketing, Content, operations)</span></span></li><li><span><span>Experience in a client-facing role, presenting solution design</span></span></li><li><span><span>Experience with the HubSpot/Salesforce Integration</span></span></li><li><span><span>Expertise with data modeling and designing systems infrastructure</span></span></li><li><span><span>Understand advanced HubSpot development, such as serverless functions, custom coded actions, etc.\u00a0</span></span></li><li><span><span>High familiarity with HubSpot\u2019s API</span></span></li><li><span><span>In-depth knowledge of Webhooks and REST APIs</span></span></li><li><span><span>Ability to show previous scoping and technical documentation that supports your experience and expertise</span></span></li><li><span><span>Special considerations to those with certifications and knowledge around Artificial Intelligence</span></span></li></ul>\u00a0<p><span><span>Our Core Values</span></span></p><p><span><span>Our Core Values determine how we show up and interact with each other and our clients. We act with integrity, strategy, and authenticity in everything we do. We take our work - but not ourselves - seriously, and we value being able to laugh and connect with one another.\u00a0</span></span></p>\u00a0<ul><li><span><span>Technical expertise.</span></span></li><li><span><span>Strategic thinking.</span></span></li><li><span><span>Exceptional communication.</span></span></li><li><span><span>Start fast. Learn fast.</span></span></li><li><span><span>Win and grow as a team.</span></span></li></ul>\u00a0<p><span><span>Benefits and Perks:</span></span></p><ul><li><span><span>Health + Dental Insurance</span></span></li><li><span><span>Bonus Program</span></span></li><li><span><span>Flexible work time\u00a0</span></span></li><li><span><span>PTO: 18 Vacation Days, 16 Paid Holidays + your birthday off!</span></span></li><li><span><span>401(k) with company match</span></span></li><li><span><span>Company-paid short term disability</span></span></li><li><span><span>Voluntary long-term disability + life insurance</span></span></li></ul><br/><br/>\u00a0<p><span><span>Work where you want, when you want. </span></span><span><span>At Evenbound, we believe we work best when we set our own productive schedules. That flexibility extends to where we work, too. While we have an office in downtown Grand Haven that we love, our team is distributed and works remotely (you are welcome to visit the office anytime). There's no weekly \"in the office\" quota to meet \u2014 we work to get work done, however that works for you.</span></span></p>\u00a0<p><span><span>Regular team meet-ups.</span></span><span><span> Since the Evenbound team is primarily remote, we work hard to schedule team meet-up opportunities when we can. From camping to ski trips to industry conferences, we believe that hanging out in person makes our team stronger, helping to build real relationships in a virtual world.\u00a0</span></span></p>\u00a0<p><span><span>Our Tech Stack</span></span></p><p><span><span>We don\u2019t expect everyone to have experience with the technology that we use, but if you do, we certainly want to know about it. Here is a basic list of technologies we use:</span></span></p><ul><li><span><span>HubSpot CRM</span></span></li><li><span><span>Google Suite</span></span></li><li><span><span>Slack</span></span></li><li><span><span>ClickUp</span></span></li><li><span><span>PandaDoc</span></span></li><li><span><span>LucidChart</span></span></li><li><span><span>Zoom</span></span></li><li><span><span>Fathom</span></span></li><li><span><span>ChatGPT</span></span></li><li><span><span>Loom</span></span></li></ul>\u00a0<p><span><span>Our Commitment to Diversity, Equity, Inclusion, + Belonging\u00a0</span></span></p><p><span><span>Evenbound\u2019s mission \u2014 our reason for existing \u2014 is to empower our clients + team members to reach their full potential. To us, that means every single person on and engaging with our team has the right to feel they belong in an inclusive, equitable, and diverse work experience.\u00a0</span></span></p>\u00a0<p><span><span>We\u2019re committed to learning and growing. This Core Value of ours speaks to the fact we acknowledge there\u2019s a lot of space to learn, grow, and support the areas of DEIB, both now and in the future. We understand the responsibility we have to elevate underrepresented voices, to take an active role in promoting equity and belonging, and to always seek opportunities to create more inclusive ways for all individuals to be able to show up authentically just as they are.\u00a0</span></span></p><p></p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "o8jzf94Hqn",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States - Remote",
+          "published": "2025-08-18T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "96000",
+          "salary_min": "84000",
+          "states": [],
+          "title": "HubSpot Solutions Architect",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3499686",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/the-norfolk-companies/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/08/the_norfolk_companies_logo.jpeg",
+            "name": "The Norfolk Companies",
+            "source_id": 30,
+            "twitter_handle": null,
+            "website_url": "https://thenorfolkcompanies.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Description</p><p>Norfolk Kitchen &amp; Bath is a family-owned business who has been a leader in kitchen design for over 30 years. We take pride in the ability to offer beautiful kitchens and bath designs and provide exceptional service to our clients. We are excited to offer the opportunity to join our Braintree showroom team as a Showroom Coordinator.</p><p><br/></p><p>This is a great opportunity for someone who has been in an office manager or front desk administrative role where the work environment was fast-paced. The Showroom Coordinator position is customer-facing and you must be very organized and able to juggle multiple tasks.</p><p><br/></p><p>If you enjoy working in a beautiful location and spend your free time watching HGTV and scrolling through Pinterest for interior design ideas, we may be the \"home\" for you. The Showroom Coordinator is key to keeping the day-to-day running smoothly by assisting customers, and designers and managing the flow of work. Providing exceptional customer service is one of our core values at Norfolk and the Coordinator will be on the front line.</p><p><br/></p><p><em>Here are some details of what you will be doing in the role,</em></p><p>You will be the 1st contact for most clients who reach out via email, web appointment, email, or simply walk in. You will screen the customer and find out what they may be interested in and where they are in their decision-making timeline. You may introduce them to some of the cabinet lines within the showroom and then coordinate with a designer. There are opportunities to also sell products, such as vanities, hardware, or miscellaneous items, and are eligible for commissions, but this is not a sales role, we just like to reward you for the sales you do completely.</p><p><br/></p><p>Keeping the showroom presentable is key to providing the best customer experience, so the Showroom Sales Coordinator will be responsible for the upkeep of displays, keeping products current as well as common areas neat and organized.</p><p>Requirements</p><p><em><strong>Want to know more? Candidate would have:</strong></em></p><ul><li>Self starter and motivated to learn and grow</li><li>Highly organized and able to maintain a neat and clean work station</li><li>Interest in the kitchen and bath industry</li><li>Ability to multi-task; well organized</li><li>Friendly, courteous and professional manner with high level of customer service</li><li>Ability to use internet effectively to source product and related information</li><li>To maintain the goodwill of the company\u2019s customers and potential customers</li></ul><p>E<strong>ducation and Experience</strong></p><ul><li>Experience using a CRM to manage sales pipeline, preferably HubSpot</li><li>Experience managing a front reception area or office, preferably in a sales environment</li><li>2+ years of customer facing support in a sales/retail work environment</li><li>Proficient with Microsoft Office \u2013 Outlook, Word, Excel &amp; Teams</li><li>Kitchen cabinet product knowledge, helpful but willing to train</li></ul><p><strong>Physical Requirements</strong></p><ul><li>Able to work every Saturday. You would be scheduled off on Sundays and one other day during the week. (fixed schedule)</li><li>Able to work on PC screens for data entry</li><li>Able to walk, bend, stand ad needed to work with customers through our showroom</li><li>Professional, friendly demeanor &amp; appearance</li></ul><p><br/></p><p>PM19</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "3499686",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Mattapan, MA, US",
+          "published": "2025-08-15T00:05:44Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "52000",
+          "salary_min": "44000",
+          "states": [
+            {
+              "asciiname": "Massachusetts",
+              "code": "MA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254926,
+              "name": "Massachusetts"
+            }
+          ],
+          "title": "Sales Administrator Hubspot",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/53708A4F56/apply",
+          "cities": [
+            {
+              "asciiname": "Chicago",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4887398,
+              "latitude": "41.85003",
+              "longitude": "-87.65005",
+              "name": "Chicago",
+              "population": 2696555,
+              "state": {
+                "asciiname": "Illinois",
+                "code": "IL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4896861,
+                "name": "Illinois"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/hubledigital",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_7PiZ7Lc.png",
+            "name": "Huble",
+            "source_id": 4,
+            "twitter_handle": "hubledigital",
+            "website_url": "https://www.hubledigital.com"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Welcome to Huble \ud83d\udc4b, a <strong>HubSpot\u2019s 2024 global partner of the year! </strong>We are a global HubSpot, AI, marketing &amp; creative consultancy enabling mid-market and enterprise businesses move faster, adapt smarter, and innovate freely\u2014by building their business around HubSpot\u2019s CRM. We believe in striking a balance between professionalism and being human.</p><p></p><p></p><p>As a<strong> Senior HubSpot CX Marketing Consultant,</strong> your role requires expert knowledge in the MarTech space. This entails consulting with clients to understand their business and marketing needs, developing effective marketing strategies and technology architectures, configuring technology systems, and managing change processes. </p><p></p><p><em><strong>To enable our teams to work synchronously, this role would be best suited for someone based in Central or Eastern time zones.</strong></em></p><p></p><p></p><p><strong>\ud83d\ude80 Here are a few of the tasks you'll get to work on</strong></p><p></p><ul> <li>Design and execute a cutting-edge marketing strategy and framework, adeptly anticipating and meeting the unique demands of our valued clients. Your goal will be to ensure exceptional client satisfaction throughout the entire process.</li> <li>Initial setup and training for clients. The work will involve setting up tools after the Solution Architect has completed their architecture and configuration.</li> <li>Provide continuous consultancy for clients by managing a wish list of client needs and goals.</li> <li>Take ownership of integration projects in which you actively participate, from a Marketing and CX perspective.</li> <li>Analyse and provide recommendations on how clients can follow marketing and technology best practices through technology audits.</li> <li>Ensuring integrated reporting across the tech solutions to enable closed-loop reporting and ensure integrations meet these criteria.</li> <li>Keep up to date with and communicate new technology products, features and changes to existing features within the marketing space.</li> <li>Provide expertise in technology features and how to leverage these for marketing &amp; relevant communications.</li> </ul><p></p><p><strong>\ud83c\udfd7\ufe0f To excel in this role, you should have the following</strong></p><p></p><ul> <li>Extensive experience in digital marketing, preferably in a client-facing consulting or specialist role within a digital agency or consultancy.</li> <li>A solid knowledge of HubSpot or equivalent CRM platforms such as Salesforce, Pardot, or Marketo.</li> <li>Exceptional communication and writing skills in English with the ability to articulate concepts clearly.</li> <li>A strong business acumen and the ability to conduct engaging presentations.</li> <li>Hands-on experience with online marketing tools, methodologies, and practices.</li> <li>Familiarity with agile marketing and the ability to adapt to changing processes.</li> <li>A solid understanding of Inbound Marketing and Customer Experience (CX) Marketing.</li> <li>Technical proficiency and the ability to quickly grasp our technology stack.</li> <li>Basic knowledge of HTML and CSS is a plus.</li> </ul><p></p><p>\u26a1\ufe0f\u00a0<strong>These personal qualities are key to your success</strong></p><p></p><ul> <li>Innovative and driven by an entrepreneurial spirit.</li> <li>Outstanding interpersonal skills, adept at working independently or collaboratively.</li> <li>Emotionally intelligent and displaying maturity.</li> <li>Exude enthusiasm and a deep passion for your work.</li> <li>Possess an impeccable attention to detail and meticulousness.</li> <li>Focused on delivering quality results at all times.</li> </ul><p></p><p><strong>\ud83d\udc65 Meet the Team</strong></p><p></p><p>You'll be an integral part of the team, collaborating closely with Amy Dwyer (Chief Strategy &amp; Solution Officer), Craig Johnston (Consulting Team Lead) and fellow consultants spread across various regions. </p><p></p><p></p><p>\ud83d\udee3\ufe0f\u00a0<strong>Interview Process</strong></p><p></p><ul> <li>1st Interview (30 min)</li> <li>Presentation Interview (60 min)</li> <li>Final Interview (30 min)</li> </ul><p><em>We aim to complete the process in under 15 working days (subject to availability).</em></p><p></p><p></p><p><strong>\ud83c\udf81 As part of the remuneration package, you will receive the following</strong></p><p></p><p>The salary range is between USD 90,000 - USD 80,000 per annum, depending on skills and experience, with the following benefits</p><ul> <li>\ud83c\udf0d <strong>Work from anywhere -</strong> Enjoy the freedom of remote work.</li> <li> <strong>\ud83c\udfe6 Pension scheme -</strong> Enjoy a discretionary 401K Match.</li> <li> <strong>\ud83c\udfe5 Healthcare benefits- </strong> Join our company healthcare scheme after just one full calendar month of service.</li> <li> <strong>\ud83e\ude91 Create your ideal workspace -</strong> Receive a budget to set up your home office with your preferred desk and chair.</li> <li> <strong>\ud83d\udcbb Choice of devices - </strong>Choose between a MacBook or Windows Laptop, complete with a monitor and mouse.</li> <li> <strong>\ud83c\udf34 Generous leave policy - </strong>Enjoy 19 annual leave days, in addition to Public and Banking Holidays, and receive 1 bonus day for special occasions like your Birthday.</li> <li> <strong>\ud83e\uddd8 Flexible working hours - </strong>Benefit from flexible working hours to accommodate your personal needs, whether it's for leisure or family commitments.</li> <li> <strong>\ud83d\udc55 Show your company pride - </strong>Get your hands on Huble Swag.</li> </ul><p></p><p><strong>\ud83e\udd1d Keen to Huble with us?</strong></p><p></p><p>If you are ready to take on this exciting opportunity and join our team, we would love to hear from you. Apply today and let's Huble together!</p><p></p><p></p><p><em><strong>NB - </strong></em><em>Please note that candidates must have the legal right to work in the USA.</em></p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "53708A4F56",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Chicago, Illinois, United States - Remote",
+          "published": "2025-08-15T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "90000",
+          "salary_min": "80000",
+          "states": [
+            {
+              "asciiname": "Illinois",
+              "code": "IL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4896861,
+              "name": "Illinois"
+            }
+          ],
+          "title": "Senior HubSpot CX Marketing Consultant (USA)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.kicksaw.com/careers?gh_jid=4597302005",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/kicksaw/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_kb2FHRL.png",
+            "name": "Kicksaw",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.kicksaw.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Who we are:</strong></p>\n<p>First impressions matter. Kicksaw is on a mission to transform the Salesforce consulting industry, putting employees and customers first. As a leader in the Salesforce ecosystem, we help companies manage their implementation processes, drive greater efficiencies, and create unmatched client relationships.</p><p><strong>About the role:</strong></p>\n<p>We\u2019re seeking an experienced Marketing Implementation Consultant with hands-on Marketing Cloud Account Engagement (Pardot) and HubSpot experience and a proven track record of implementing successful marketing automation projects for clients. The Marketing Implementation Consultant serves as our marketing clients\u2019 main point of contact to provide strategic recommendations, deploy marketing solutions, and manage projects to ensure a successful implementation is delivered on time and on target. This role is part of our Marketing Operations (MOPS) team and reports to the Delivery Manager. This is an exciting opportunity to drive Salesforce marketing automation implementations and drive successful client relationships in a consulting group looking to <a href=\"https://www.kicksaw.com/blog/how-kicksaw-killed-utilization\">rid the world of the utilization model for billing</a>!</p>\n<p>This is a <strong>3-month contract role</strong> with the potential to transition to full-time employment. The contract pays <strong>$53\u2013$60 USD/hour</strong>, equivalent to a base salary range of <strong>$110,000\u2013$125,000 USD</strong> on an annualized basis. This position is 100% remote for candidates based in the United States or Canada.</p>\n<p><strong>Key Responsibilities</strong></p>\n<ul>\n<li>Lead full project implementations that exploit the full capabilities (discover, design, implement, and optimize) of Salesforce, Marketing Cloud Account Engagement (Pardot), and HubSpot</li>\n<li>Collaborate with peers and marketing clients to build consensus</li>\n<li>Provide strategy and best practices to marketing clients</li>\n<li>Provide training and support to marketing clients</li>\n<li>Facilitate a smooth transition for new marketing clients from the time of sale through the implementation process</li>\n<li>Deliver exceptional value and client satisfaction by exhibiting accountability for all elements of your project(s) including scope, schedule, risks, dependencies, and issues</li>\n<li>Create and configure Salesforce campaigns</li>\n<li>Assist with internal training and onboarding, as needed</li>\n</ul>\n<p><strong>The Marketing Implementation Consultant is a critical position within the Kicksaw community! Our ideal candidate has experience in the following key areas:</strong></p>\n<p><strong>Technical experience:</strong></p>\n<ul>\n<li>2+ years of marketing automation implementation or admin experience (Marketing Cloud Account Engagement (Pardot) and HubSpot)</li>\n<li>2+ relevant certification(s): HubSpot Marketing Certification, HubSpot Admin Certification, Marketing Cloud Account Engagement (Pardot) Specialist, and Marketing Cloud Account Engagement (Pardot) Consultant</li>\n<li>2+ full project implementations of a B2B Marketing Automation Platform (Pardot, HubSpot, Marketing Cloud Account Engagement, Marketo, etc.) that exploit the full capabilities (discover, design, implement and optimize) of Salesforce</li>\n<li>Basic creation of HTML, CSS, and JavaScript</li>\n<li>Able to walk through technical logic at a detailed level</li>\n<li>Understands technical stories and technical debt</li>\n<li>Understands underlying technical architecture at a detailed level</li>\n<li>Sales Cloud knowledge and ability to set up marketing relevant features (Engagement History, Campaign Influence, etc.)</li>\n<li>Prior experience with project management, deploying marketing solutions, and Marketing Cloud Account Engagement (Pardot) and HubSpot solutions</li>\n<li>Prior experience integrating Marketing Automation Platforms with Salesforce</li>\n<li>Prior experience reporting and analyzing marketing data</li>\n</ul>\n<p><strong>Marketing automation experience:</strong></p>\n<ul>\n<li>Knowledge of Demand Generation functionalities including webinar setup, email campaigns, lead nurturing, paid media promotion, content syndication, and lead generation, etc.</li>\n<li>Familiarity with Campaign attribution and can explain first-touch, last-touch, and multi-touch attribution</li>\n</ul>\n<p><strong>Delivery experience:</strong></p>\n<ul>\n<li>2+ years of consultant and account management experience</li>\n<li>2+ years of SaaS project management experience, including gathering requirements from the client, tracking and planning projects, and working with business stakeholders within a cross-functional matrix environment</li>\n<li>Organized and disciplined about tracking projects, delivery, and timelines</li>\n<li>Comfortable challenging assumptions and pushing back on ideas or solutions that aren\u2019t best practices</li>\n<li>Proven track record of demonstrating and driving results and accountability of business needs</li>\n<li>Strong communication skills with a genuine interest in helping people and the ability to communicate clearly and succinctly via email, slack, or over the phone</li>\n<li>Flexible and able to easily pivot from one priority to another without missing a beat</li>\n<li>Strong task and client management skills and the ability to work with and manage multiple clients/projects simultaneously</li>\n<li>Ability to build and maintain relationships with clients, in any capacity</li>\n</ul>\n<p><strong>Nice to have:</strong></p>\n<ul>\n<li>Experience with 3rd party integrations\u00a0</li>\n<li>Experience with Salesforce Marketing Cloud Engagement\u00a0</li>\n</ul><p><strong>Why you\u2019ll love working at Kicksaw:</strong></p>\n<p>Join a growing company with a clear vision to scale! In addition to competitive compensation and benefits, you\u2019ll get to work with curious, knowledgeable, and adventurous team members who enjoy their work and are passionate about what they do.</p>\n<p>Kicksaw is made up of a diverse group of lifelong learners, pioneering spirits, and creative thinkers. We\u2019re all unique, but there are certain core values that we each adhere to. They\u2019re our guiding principles, our collective \u201cNorth Star,\u201d that we live by today and push to be better at tomorrow:</p>\n<ul>\n<li>Be You</li>\n<li>Own It</li>\n<li>Work Together</li>\n<li>Keep It Simple</li>\n</ul>\n<p>At Kicksaw, we\u2019re growing fast and are anticipating more growth to come in 2025. We need great leaders to get there! If this role speaks to you, and you want to work with a company that\u2019s fully remote, committed to supporting veterans, and focused on quality of life then please apply!\u00a0</p>\n<p><strong>About Kicksaw:</strong></p>\n<p>Salesforce implementations, minus the headache. We\u2019re all about forward-thinking, savvy solutions, done right the first time. It\u2019s innovation the way you always dreamed it could be.</p>\n<p><strong><span>Kicksaw is proud to be an Equal Opportunity Employer and provides equal employment opportunities to all employees and applicants regardless of race, color, religion, gender, gender identity, age, national origin, disability, parental or pregnancy status, marriage and civil partnership, sexual orientation, veteran status, or any other characteristic protected by law. Reasonable accommodations will be made to meet the requirements of the Americans with Disabilities Act and will be provided as requested by candidates taking part in all aspects of the selection process. All your information will be kept confidential according to EEO guidelines.</span></strong></p>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "4597302005",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-08-13T15:08:16Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "110000",
+          "salary_min": "106000",
+          "states": [],
+          "title": "Marketing Implementation Consultant (Hubspot/Pardot)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://vensure-employer-services.hiringthing.com/job/947622/hubspot-crm-administrator-az-on-site",
+          "cities": [
+            {
+              "asciiname": "Chandler",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5289282,
+              "latitude": "33.30616",
+              "longitude": "-111.84125",
+              "name": "Chandler",
+              "population": 260828,
+              "state": {
+                "asciiname": "Arizona",
+                "code": "AZ",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5551752,
+                "name": "Arizona"
+              },
+              "timezone": "America/Phoenix"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/vensurehr/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/logo_img_pduPtFf.png",
+            "name": "Vensure Employer Solutions",
+            "source_id": 42,
+            "twitter_handle": "VensureServices",
+            "website_url": "https://www.vensureinc.com"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>We are a proud work-from-office company. If you're ready to work on-site in a dynamic, global company, we'd love to hear from you</strong>.</p><p><strong>About Us</strong></p><p><strong>Vensure Employer Solutions</strong>\u00a0is the largest privately held organization in the HR technology and service sector, providing a comprehensive portfolio of solutions, including HR/HCM technology, managed services, and global business process outsourcing (BPO). The company and its service providers collectively serve over 95,000 businesses and process over $135B in annual payroll. As a \"One Employer Solution\u201d headquartered in Chandler, Arizona, Vensure helps thousands of businesses streamline and grow their operations with custom strategies that benefit both employers and employees. Find out more by visiting\u00a0<a href=\"http://www.vensure.com/\">www.vensure.com</a>\u00a0.</p><p><strong>Position Summary</strong></p><p>We are seeking a detail-oriented and strategic\u00a0<b>HubSpot CRM Administrator</b>\u00a0to manage, optimize, and support our CRM system. This role is responsible for the daily administration of HubSpot, ensuring data accuracy, enhancing user experience, and aligning the CRM with our business goals. You'll work closely with marketing, sales, revenue operations and customer service teams to ensure seamless operations and support revenue growth initiatives.</p><p><strong>Essential Duties and Responsibilities</strong></p><ul><li><strong>HubSpot CRM Management:</strong><ul><li>Administer day-to-day operations of HubSpot, including user management, workflows, data imports/exports, properties, and integrations.</li><li>Monitor system performance, troubleshoot issues, and ensure the CRM is functioning as intended.</li><li>Maintain database health through regular audits and deduplication processes.</li></ul></li><li><strong>Process Optimization:</strong><ul><li>Develop and refine sales, marketing, and customer service workflows, automations, and pipelines to improve efficiency.</li><li>Support lead management, deal tracking, and reporting processes aligned with business KPIs.</li></ul></li><li><strong>Training &amp; Support:</strong><ul><li>Provide training, support, and documentation for end-users across departments.</li><li>Serve as the primary point of contact for CRM-related questions and support tickets.</li></ul></li><li><strong>Reporting &amp; Analytics:</strong><ul><li>Build and maintain dashboards and reports for various stakeholders.</li><li>Provide insights and recommendations based on CRM data analysis.</li></ul></li><li><strong>Integrations &amp; Tools:</strong><ul><li>Manage integrations between HubSpot and third-party tools (e.g., Zoom)</li><li>Collaborate with IT or external vendors to implement technical solutions.</li></ul></li></ul><p><strong>Knowledge, Skills, and Abilities</strong></p><ul><li>Strong understanding of inbound marketing and sales operations.</li><li>Proficient in data management, segmentation, and reporting tools.</li><li>Excellent analytical, organizational, and problem-solving skills.</li><li>Ability to communicate technical concepts to non-technical users</li></ul><p><strong>Education &amp; Experience</strong></p><ul><li>Bachelor's degree in Marketing, Business, Information Systems, or related field preferred; an additional four years of work experience in lieu.</li><li>A minimum of 5 years of experience as a HubSpot administrator or similar CRM management role.</li><li>HubSpot certifications (e.g., HubSpot Marketing Software, HubSpot Sales Software) preferred.</li></ul>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "947622",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Chandler, AZ, US",
+          "published": "2025-08-12T22:00:13Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Arizona",
+              "code": "AZ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5551752,
+              "name": "Arizona"
+            }
+          ],
+          "title": "Hubspot CRM Administrator - AZ - On Site",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/inspiraeducation/jobs/4771046008",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/inspiraeducation/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/inspirafutures_logo.jpeg",
+            "name": "Inspira Education",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.inspiraeducationgroup.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>About Inspira Education</strong></p>\n<p>Inspira Education Group is one of the fastest-growing edtech startups in the US. We started with a simple mission to democratize access to high-quality coaching so that every student in the world has an equal opportunity to access the best opportunities.\u00a0</p>\n<p>As the world\u2019s leading network of top admissions coaches in medical, legal, business, and college studies, we\u2019re building software and services in one place\u2014disrupting long-entrenched application processes with products and experiences that strive to provide an equal platform for candidates from diverse backgrounds worldwide.\u00a0</p>\n<p>As one of the fastest-growing edtech firms in the world, we are backed by some of the leading venture capital firms and investors in the world, including Zeev Ventures, Quiet Capital, Craft Ventures, Jeff Fluhr (Founder of Stubhub), and David Sacks (Former COO of PayPal and Founder of Yammer).</p><p><strong>The Role</strong></p>\n<p>We're on the hunt for our very first CRM, operations, and process leader \u2013 a powerhouse role where you can truly make an impact. In this exciting position, you'll partner closely with our dynamic marketing, sales, and student success teams to supercharge our effectiveness on a global scale.<br/><br/>As a CRM operations and process visionary, you\u2019ll be at the forefront of driving productivity and creating scalable operations that empower our organization to reach new heights. If you love diving into DTC sales motions, have a knack for CRM systems (we use HubSpot), and are passionate about supporting a vibrant, growing team, we want to hear from you! The ideal candidate thrives in a fast-paced environment, relishes the challenge of creative problem-solving, and has a fierce bias for action and results. You\u2019ll play a vital role in scaling Inspira\u2019s revenue funnel by implementing efficient processes, enabling every role in our organization, utilizing the best tools, and delivering insightful business intelligence.<br/><br/><strong>This is a hybrid role that requires you to be in person in our NYC office a few days a week.</strong></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Collaborate with sales, marketing, and operations teams to enhance operational excellence and rigor in the business</li>\n<li>Define, develop, and implement sales, marketing, and student success support systems and scalable processes</li>\n<li>Work closely with key stakeholders/cross-functional teams to understand operational needs and improve existing workflows</li>\n<li>Educate the sales, marketing, and student success teams about process changes and system updates, keeping them informed about change management</li>\n<li>Assist the team in finding simple and scalable process solutions for day-to-day challenges</li>\n<li>Ensure data accuracy in <a href=\"https://www.hubspot.com/\">HubSpot CRM</a></li>\n<li>Lead all attribution infrastructure - UTM tracking, Google Analytics, Ad platforms</li>\n<li>Integrate all of our platforms, e.g., GTM, GA4, and HubSpot</li>\n<li>Integrate our third-party tools with GTM, GA4, and HubSpot (e.g., webinar tools, outgrow, etc.)</li>\n<li>Write and maintain documentation for operation processes</li>\n<li>Prepare ad hoc analyses and participate in special projects as needed</li>\n<li>Create and maintain reports and dashboards that facilitate quick decision-making at scale</li>\n<li>Drive process improvement, adoption, and effectiveness at all levels of the sales process</li>\n</ul>\n<p><strong>Qualifications</strong></p>\n<ul>\n<li>4+ years of experience in Business, Sales, Success Operations, or a similar role</li>\n<li>Proven experience collaborating with sales, marketing, and operations teams to drive strategic initiatives</li>\n<li>Bachelor\u2019s degree required, Masters degree preferred</li>\n<li>Experience in a startup environment and a demonstrated ability to work within a scaling team, ideally having been part of a team with less than 50 employees</li>\n<li>Strong knowledge and understanding of sales and customer success disciplines</li>\n<li>Solid functional understanding of<a href=\"https://www.hubspot.com/\"> HubSpot CRM</a>, with robust experience in creating and maintaining reports and dashboards</li>\n<li>Excellent analytical thinking skills, with the ability to break down ambiguous problems into clear, manageable components and identify optimal solutions</li>\n<li>Exceptional verbal and written communication skills, along with strong organizational abilities; experience in project or program management is a plus</li>\n<li>Strong problem-solving and troubleshooting skills, with the ability to escalate issues and roadblocks as necessary</li>\n<li>Commitment to drive actionable outcomes and results</li>\n<li>Ability to balance a sharp focus on measurable outcomes with genuine empathy for people, customers, and the business. Flexible team player with a proactive approach</li>\n<li>High energy, humility, and the capacity to work effectively with diverse personalities</li>\n<li>This is a hands-on position; the ideal candidate must be willing to \"roll up their sleeves\u201d</li>\n</ul>\n<p><strong>What we look for</strong></p>\n<ul>\n<li>A passion for cultivating authentic connections\u00a0</li>\n<li>Individuals who embody a winning attitude\u00a0</li>\n<li>A mindset fueled by curiosity\u00a0</li>\n<li>Determination to hustle and overcome challenges\u00a0</li>\n<li>An infectious enthusiasm and adaptability\u00a0</li>\n<li>Boundless energy and relentless tenacity</li>\n</ul>\n<p><em>The targeted pay range for this role is: $100,000-$130,000 (including performance bonus). Actual salary is dependent upon several factors, including the applicant's experience, knowledge, skills, and abilities, as well as internal equity among our team and geographic location. The pay ratio between base pay and target incentive will be finalized at the offer. The pay range is subject to the discretion of the Company.</em></p>\n<p><strong>Why you'll love Inspira</strong></p>\n<ul>\n<li>Amazing people with a great vision and values</li>\n<li>Ability to work directly with co-founders and drive impact super quickly</li>\n<li>Your work directly impacts the lives and careers of students across the globe</li>\n<li>100% coverage of health, vision, and dental benefits</li>\n<li>Flexible Paid-time Off</li>\n<li>Ownership - Significant Company Equity as part of a compensation package</li>\n<li>Learning and Development Budget\u00a0</li>\n<li>Retirement Savings Plans - 401k with matching</li>\n<li>Diversity and inclusion programs that promote employee resource groups like OWN (Outreach Women's Network), AAPI, Rainbow (LGBTQIA+), Gender+, LatinX, Black Excellence, Disability Community, and Veterans</li>\n<li><strong>Note: certain benefits are not provided to 1099 contract worker</strong></li>\n</ul>\n\n<p>Interested in learning more about Inspira Education, please visit <a href=\"https://www.inspiraeducationgroup.com/\">Inspira Education Group</a>. \u00a0</p>\n<p><em>Inspira Education Group does not discriminate based on race, sex, color, religion, age, national origin, marital status, disability, veteran status, genetic information, </em><em>sexual orientation, gender identity, or any other reason prohibited by law in providing employment opportunities and benefits.</em></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4771046008",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York City, New York",
+          "published": "2025-08-11T19:40:11Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "130000",
+          "salary_min": "100000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "HubSpot Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/inspiraeducation/jobs/4771047008",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/inspiraeducation/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/inspirafutures_logo.jpeg",
+            "name": "Inspira Education",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.inspiraeducationgroup.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>About Inspira Education</strong></p>\n<p>Inspira Education Group is one of the fastest-growing edtech startups in the US. We started with a simple mission to democratize access to high-quality coaching so that every student in the world has an equal opportunity to access the best opportunities.\u00a0</p>\n<p>As the world\u2019s leading network of top admissions coaches in medical, legal, business, and college studies, we\u2019re building software and services in one place\u2014disrupting long-entrenched application processes with products and experiences that strive to provide an equal platform for candidates from diverse backgrounds worldwide.\u00a0</p>\n<p>As one of the fastest-growing edtech firms in the world, we are backed by some of the leading venture capital firms and investors in the world, including Zeev Ventures, Quiet Capital, Craft Ventures, Jeff Fluhr (Founder of Stubhub), and David Sacks (Former COO of PayPal and Founder of Yammer).</p><p><strong>The Role</strong></p>\n<p>We're on the hunt for our very first CRM, operations, and process leader \u2013 a powerhouse role where you can truly make an impact. In this exciting position, you'll partner closely with our dynamic marketing, sales, and student success teams to supercharge our effectiveness on a global scale.<br/><br/>As a CRM operations and process visionary, you\u2019ll be at the forefront of driving productivity and creating scalable operations that empower our organization to reach new heights. If you love diving into DTC sales motions, have a knack for CRM systems (we use HubSpot), and are passionate about supporting a vibrant, growing team, we want to hear from you! The ideal candidate thrives in a fast-paced environment, relishes the challenge of creative problem-solving, and has a fierce bias for action and results. You\u2019ll play a vital role in scaling Inspira\u2019s revenue funnel by implementing efficient processes, enabling every role in our organization, utilizing the best tools, and delivering insightful business intelligence.<br/><br/><strong>This is a hybrid role that requires you to be in person in our NYC office a few days a week.</strong></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Collaborate with sales, marketing, and operations teams to enhance operational excellence and rigor in the business</li>\n<li>Define, develop, and implement sales, marketing, and student success support systems and scalable processes</li>\n<li>Work closely with key stakeholders/cross-functional teams to understand operational needs and improve existing workflows</li>\n<li>Educate the sales, marketing, and student success teams about process changes and system updates, keeping them informed about change management</li>\n<li>Assist the team in finding simple and scalable process solutions for day-to-day challenges</li>\n<li>Ensure data accuracy in <a href=\"https://www.hubspot.com/\">HubSpot CRM</a></li>\n<li>Lead all attribution infrastructure - UTM tracking, Google Analytics, Ad platforms</li>\n<li>Integrate all of our platforms, e.g., GTM, GA4, and HubSpot</li>\n<li>Integrate our third-party tools with GTM, GA4, and HubSpot (e.g., webinar tools, outgrow, etc.)</li>\n<li>Write and maintain documentation for operation processes</li>\n<li>Prepare ad hoc analyses and participate in special projects as needed</li>\n<li>Create and maintain reports and dashboards that facilitate quick decision-making at scale</li>\n<li>Drive process improvement, adoption, and effectiveness at all levels of the sales process</li>\n</ul>\n<p><strong>Qualifications</strong></p>\n<ul>\n<li>4+ years of experience in Business, Sales, Success Operations, or a similar role</li>\n<li>Proven experience collaborating with sales, marketing, and operations teams to drive strategic initiatives</li>\n<li>Bachelor\u2019s degree required, Masters degree preferred</li>\n<li>Experience in a startup environment and a demonstrated ability to work within a scaling team, ideally having been part of a team with less than 50 employees</li>\n<li>Strong knowledge and understanding of sales and customer success disciplines</li>\n<li>Solid functional understanding of<a href=\"https://www.hubspot.com/\"> HubSpot CRM</a>, with robust experience in creating and maintaining reports and dashboards</li>\n<li>Excellent analytical thinking skills, with the ability to break down ambiguous problems into clear, manageable components and identify optimal solutions</li>\n<li>Exceptional verbal and written communication skills, along with strong organizational abilities; experience in project or program management is a plus</li>\n<li>Strong problem-solving and troubleshooting skills, with the ability to escalate issues and roadblocks as necessary</li>\n<li>Commitment to drive actionable outcomes and results</li>\n<li>Ability to balance a sharp focus on measurable outcomes with genuine empathy for people, customers, and the business. Flexible team player with a proactive approach</li>\n<li>High energy, humility, and the capacity to work effectively with diverse personalities</li>\n<li>This is a hands-on position; the ideal candidate must be willing to \"roll up their sleeves\u201d</li>\n</ul>\n<p><strong>What we look for</strong></p>\n<ul>\n<li>A passion for cultivating authentic connections\u00a0</li>\n<li>Individuals who embody a winning attitude\u00a0</li>\n<li>A mindset fueled by curiosity\u00a0</li>\n<li>Determination to hustle and overcome challenges\u00a0</li>\n<li>An infectious enthusiasm and adaptability\u00a0</li>\n<li>Boundless energy and relentless tenacity</li>\n</ul>\n<p><em>The targeted pay range for this role is: $100,000-$130,000 (including performance bonus). Actual salary is dependent upon several factors, including the applicant's experience, knowledge, skills, and abilities, as well as internal equity among our team and geographic location. The pay ratio between base pay and target incentive will be finalized at the offer. The pay range is subject to the discretion of the Company.</em></p>\n<p><strong>Why you'll love Inspira</strong></p>\n<ul>\n<li>Amazing people with a great vision and values</li>\n<li>Ability to work directly with co-founders and drive impact super quickly</li>\n<li>Your work directly impacts the lives and careers of students across the globe</li>\n<li>100% coverage of health, vision, and dental benefits</li>\n<li>Flexible Paid-time Off</li>\n<li>Ownership - Significant Company Equity as part of a compensation package</li>\n<li>Learning and Development Budget\u00a0</li>\n<li>Retirement Savings Plans - 401k with matching</li>\n<li>Diversity and inclusion programs that promote employee resource groups like OWN (Outreach Women's Network), AAPI, Rainbow (LGBTQIA+), Gender+, LatinX, Black Excellence, Disability Community, and Veterans</li>\n<li><strong>Note: certain benefits are not provided to 1099 contract worker</strong></li>\n</ul>\n\n<p>Interested in learning more about Inspira Education, please visit <a href=\"https://www.inspiraeducationgroup.com/\">Inspira Education Group</a>. \u00a0</p>\n<p><em>Inspira Education Group does not discriminate based on race, sex, color, religion, age, national origin, marital status, disability, veteran status, genetic information, </em><em>sexual orientation, gender identity, or any other reason prohibited by law in providing employment opportunities and benefits.</em></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4771047008",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York City, New York",
+          "published": "2025-08-11T19:40:10Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "130000",
+          "salary_min": "100000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "HubSpot Administrator",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://doyouconvert.hire.trakstar.com/jobs/fk0pet1",
+          "cities": [
+            {
+              "asciiname": "Dallas",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4684888,
+              "latitude": "32.78306",
+              "longitude": "-96.80667",
+              "name": "Dallas",
+              "population": 1300092,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/doyouconvert/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_c1xIYGG.png",
+            "name": "Do You Convert",
+            "source_id": 9,
+            "twitter_handle": null,
+            "website_url": "https://doyouconvert.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2 id=\"job_meta\">\n<p>Location: Dallas,Texas,United States </p>\n</h2>\n\n<p dir=\"ltr\">Job Title: Hubspot CRM Implementation Specialist\u00a0</p><p dir=\"ltr\">Location: Remote (U.S.-based)</p><p dir=\"ltr\">About Us:<br/>Do You Convert is a leading online sales and marketing partner for the homebuilding industry, helping homebuilders streamline operations, enhance customer relationships, and improve sales performance. We are seeking a skilled Hubspot CRM Implementation Specialist to develop and optimize CRM solutions tailored explicitly for homebuilders, with a primary focus on HubSpot and secondary experience with other CRMs. If you have experience in CRM implementation and enjoy creating seamless customer engagement workflows, we\u2019d love to hear from you!</p><p dir=\"ltr\">Role Overview:<br/>As a Hubspot CRM Implementation Specialist, you will be responsible for designing, implementing, and optimizing CRM systems to support homebuilders in managing leads, sales pipelines, warranty tracking, and customer service. You will work closely with sales, marketing, and operations teams to ensure CRM solutions align with the unique needs of the homebuilding industry.</p><p dir=\"ltr\">Key Responsibilities:</p><ul><li dir=\"ltr\"><p dir=\"ltr\">Lead the implementation and optimization of HubSpot for homebuilders, focusing on lead management, sales tracking, and post-sale customer service.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Develop and automate workflows, pipelines, and lead-nurturing sequences specific to the homebuilding sales cycle.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Design and manage custom CRM dashboards, reports, and analytics tailored for sales teams, construction project managers, and customer service teams.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Ensure seamless integration between CRM and homebuilder-specific tools, such as ERP systems, warranty management software, and marketing automation platforms.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Provide training and documentation for internal teams on CRM best practices and functionality relevant to homebuilders.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Troubleshoot and resolve technical CRM issues, working with internal teams or external vendors as needed.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Maintain data integrity, compliance, and security within CRM systems, ensuring homebuilder client data is well-managed.</p></li></ul><p dir=\"ltr\">Qualifications &amp; Skills:</p><ul><li dir=\"ltr\"><p dir=\"ltr\">3+ years of experience in CRM implementation\u00a0</p></li><li dir=\"ltr\"><p dir=\"ltr\">HubSpot expertise is a must, with hands-on experience configuring workflows, automations, and integrations tailored to homebuilders.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Experience with Salesforce is a plus, including Sales Cloud, integrations, and reporting for homebuilder sales and operations teams.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Strong understanding of homebuilder sales processes, from lead generation to contract signing and post-sale customer service.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Experience with API integrations, webhooks, and CRM customizations.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Knowledge of CRM data structures, reporting, and analytics for homebuilder KPIs.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Ability to troubleshoot issues and optimize CRM performance.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Excellent communication skills, with the ability to train and support non-technical users in the homebuilding industry.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Strong problem-solving and project management skills.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Ability to work independently in a fully remote environment.</p></li></ul><p dir=\"ltr\">Preferred Qualifications:</p><ul><li dir=\"ltr\"><p dir=\"ltr\">Experience with HubSpot CMS, HubSpot Service Hub, and HubSpot Operations Hub for homebuilders.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Certifications in HubSpot and/or Salesforce (e.g., HubSpot Solutions Architect, Salesforce Administrator).</p></li></ul><p dir=\"ltr\">Why Join Us?</p><ul><li dir=\"ltr\"><p dir=\"ltr\">100% remote role\u00a0</p></li><li dir=\"ltr\"><p dir=\"ltr\">Opportunity to work with a growing team and make a real impact on the homebuilding industry.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Professional development and certification reimbursement opportunities.</p></li></ul><p dir=\"ltr\">\u00a0</p>\n\n\n<a href=\"https://doyouconvert.recruiterbox.com/jobs/fk0pet1/?apply=true\">Apply to this job</a>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "fk0pet1",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Dallas, Texas, United States",
+          "published": "2025-08-08T18:30:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Hubspot CRM Implementation Specialist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 5,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://evenbound.applytojob.com/apply/2MgKYXIChc/HubSpot-Strategist",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/evenbound/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_vCwJ6ba.png",
+            "name": "Evenbound",
+            "source_id": 26,
+            "twitter_handle": "evenbound",
+            "website_url": "https://evenbound.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span><span>At Evenbound, we exist to help B2B industrial companies unlock growth by aligning their teams, systems, and strategy on the HubSpot platform. At Evenbound, we exist to empower our clients and our team members to reach their full potential as we create and grow end-to-end solutions on HubSpot. We are a growth agency, specializing in HubSpot, digital transformation, and business strategy. We commonly execute HubSpot implementations &amp; onboardings, custom integrations, HubSpot admin work, and more. Our team is growing, and we are looking for a HubSpot Strategist to take us to the next level.\u00a0</span></span></p>\u00a0<p><span><span>What You\u2019ll Do</span></span></p><p><span><span>As our HubSpot Strategist, you'll be responsible for developing and executing strategic HubSpot solutions that drive meaningful results for our clients. You will lead client engagements from a strategy perspective, mapping business objectives to HubSpot functionality and guide teams through the implementation of systems, campaigns, and automation. You\u2019ll play a pivotal role in uncovering growth opportunities, diagnosing challenges, and positioning HubSpot as the platform to solve them.</span></span></p><p><span><span>This is a client-facing role that requires critical thinking, strategic foresight, and deep knowledge of the HubSpot platform.</span></span></p><h3><span><span>Responsibilities:\u00a0</span></span></h3><ul><li><span><span>Strategic Discovery &amp; Planning:</span></span><span><span> Conduct deep discovery to understand client goals and pain points. Develop strategic roadmaps and HubSpot-centered plans that align with business objectives.</span></span></li><li><span><span>Platform Implementation &amp; Onboarding:</span></span><span><span> Own and execute the implementation and onboarding of new HubSpot portals, ensuring clients are set up for long-term success.</span></span></li><li><span><span>Client Advisor:</span></span><span><span> Develop trust as a HubSpot expert to clients, delivering proactive insights, identifying new opportunities, and ensuring alignment between strategic goals and platform execution.</span></span></li><li><span><span>Enablement &amp; RevOps:</span></span><span><span> Support alignment across marketing, sales, and service client teams by developing strategies that increase efficiency and improve outcomes.</span></span></li><li><span><span>Measurement &amp; Reporting:</span></span><span><span> Define key metrics, establish reporting frameworks, and measure performance to refine strategies over time.</span></span></li></ul><p></p><p><span><span>Qualifications:</span></span></p><p><span><span>To excel in this role, you should possess the following qualifications:\u00a0</span></span></p><ul><li><span><span>3 to 5 years of strategic consulting, preferably in a HubSpot agency or B2B services environment. Special consideration given to those with experience in industrial manufacturing.</span></span></li><li><span><span>Intimate knowledge of all HubSpot Hubs with certifications to prove it, plus high level understanding of business systems, processes, and data</span></span></li><li><span><span>Strong strategic thinking skills and the ability to connect high-level business goals to tactical platform execution.</span></span></li><li><span><span>Ability to communicate clearly with both technical and non-technical stakeholders.</span></span></li><li><span><span>Experience confidently leading client calls, presenting strategies, and providing consultative guidance.</span></span></li><li><span><span>Comfortable meeting deadlines and working in a remote, fast-paced, and collaborative environment</span></span></li></ul>\u00a0<p><span><span>Our Core Values</span></span></p><p><span><span>Our Core Values determine how we show up and interact with each other and our clients. We act with integrity, strategy, and authenticity in everything we do. We take our work - but not ourselves - seriously, and we value being able to laugh and connect with one another.\u00a0</span></span></p><ul><li><span><span>Technical expertise.</span></span></li><li><span><span>Strategic thinking.</span></span></li><li><span><span>Exceptional communication.</span></span></li><li><span><span>Start fast. Learn fast.</span></span></li><li><span><span>Win and grow as a team.</span></span></li></ul>\u00a0<p><span><span>Benefits and Perks:</span></span></p><ul><li><span><span>Health + Dental Insurance</span></span></li><li><span><span>Bonus Program</span></span></li><li><span><span>Flexible work time\u00a0</span></span></li><li><span><span>PTO: 18 Vacation Days, 16 Paid Holidays + your birthday off!</span></span></li><li><span><span>401(k) with company match</span></span></li><li><span><span>Company-paid short-term disability</span></span></li><li><span><span>Voluntary long-term disability + life insurance</span></span></li></ul>\u00a0<p><span><span>Work where you want, when you want. </span></span><span><span>At Evenbound, we believe we work best when we set our own productive schedules. That flexibility extends to where we work, too. While we have an office in downtown Grand Haven that we love, our team is distributed and works remotely (you are welcome to visit the office anytime). There's no weekly \"in the office\" quota to meet \u2014 we work to get work done, however that works for you.</span></span></p>\u00a0<p><span><span>Regular team meet-ups.</span></span><span><span> Since the Evenbound team is primarily remote, we work hard to schedule team meet-up opportunities when we can. From camping to ski trips to industry conferences, we believe that hanging out in person makes our team stronger, helping to build real relationships in a virtual world.\u00a0</span></span></p>\u00a0<p><span><span>Our Tech Stack</span></span></p><p><span><span>We don\u2019t expect everyone to have experience with the technology that we use, but if you do, we certainly want to know about it. Here is a basic list of technologies we use:</span></span></p><ul><li><span><span>HubSpot CRM</span></span></li><li><span><span>Google Suite</span></span></li><li><span><span>Slack</span></span></li><li><span><span>ClickUp</span></span></li><li><span><span>PandaDoc</span></span></li><li><span><span>LucidChart</span></span></li><li><span><span>Zoom</span></span></li><li><span><span>Fathom</span></span></li><li><span><span>ChatGPT</span></span></li><li><span><span>Loom</span></span></li></ul>\u00a0<p><span><span>Our Commitment to Diversity, Equity, Inclusion, + Belonging\u00a0</span></span></p><p><span><span>Evenbound\u2019s mission - our reason for existing - is to empower our clients + team members to reach their full potential. To us, that means every single person on and engaging with, our team has the right to feel they belong in an inclusive, equitable, and diverse work experience.\u00a0</span></span></p>\u00a0<p><span><span>We\u2019re committed to learning and growing. This Core Value of ours speaks to the fact that we acknowledge there\u2019s a lot of space to learn, grow, and support the areas of DEIB, both now and in the future. We understand the responsibility we have to elevate underrepresented voices, to take an active role in promoting equity and belonging, and to always seek opportunities to create more inclusive ways for all individuals to be able to show up authentically, just as they are.\u00a0</span></span></p><br/>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "2MgKYXIChc",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States - Remote",
+          "published": "2025-08-18T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "86000",
+          "salary_min": "74000",
+          "states": [],
+          "title": "HubSpot Strategist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://evenbound.applytojob.com/apply/Fk4j0BB2Wk/HubSpot-Program-Manager",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/evenbound/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_vCwJ6ba.png",
+            "name": "Evenbound",
+            "source_id": 26,
+            "twitter_handle": "evenbound",
+            "website_url": "https://evenbound.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span><span>At Evenbound, we exist to help B2B industrial companies unlock growth by aligning their teams, systems, and strategy on the HubSpot platform. While we started as a growth marketing agency, we have evolved into a specialized HubSpot CRM consulting firm that delivers strategy, complex implementations, and system integrations that drive measurable results. Our work includes CRM architecture, automation, data strategy, and team enablement, all tailored for industrial clients with complex needs. We are growing quickly and looking for a HubSpot Project Manager to be a strategic project leader that can build, develop, and empower HubSpot teams. A good portion of your time will be spent organizing HubSpot-centric projects. You will be responsible for keeping projects on time and on budget, organizing team workloads, and with quality assurance of the work our team completes.</span></span></p>\u00a0<p><span><span>What You\u2019ll Do</span></span></p><p><span><span>As our HubSpot Project Manager, you\u2019ll ensure our client projects are delivered with excellence, on time, within scope, and aligned to strategic goals. You\u2019ll own the planning and coordination of HubSpot engagements, working across teams to bring structure, clarity, and accountability to every phase of delivery. This role is unique as it gives you the opportunity to equally split your time managing projects and also tactically execute on implementations and optimizations for clients.\u00a0</span></span></p><p><span><span>You will act as the hub of communication between clients and the HubSpot delivery team. This is a client-facing role that requires critical thinking, strategic foresight, and deep knowledge of the HubSpot platform.</span></span></p><h3><span><span>Responsibilities:\u00a0</span></span></h3><ul><li><span><span>Project Planning &amp; Execution: </span></span><span><span>Build detailed project plans and timelines using ClickUp and HubSpot, keeping work organized and team members aligned.</span></span></li><li><span><span>Client Communication: </span></span><span><span>Serve as the main point of contact for day-to-day communications and timelines, ensuring clients feel confident in the process and informed at every step.</span></span></li><li><span><span>Team Coordination: </span></span><span><span>Work cross-functionally with strategists, admins and developers to assign and track tasks, manage workloads, and remove blockers.</span></span></li><li><span><span>Hands-on HubSpot Execution:</span></span><span><span> Optimize HubSpot setups across all hubs; Build and manage workflows, sequences, forms, pipelines, dashboards, and reports.\u00a0</span></span></li><li><span><span>Scope &amp; Budget Management: </span></span><span><span>Ensure projects stay within defined scope and budgets. Flag risks early and facilitate scope changes when needed.</span></span></li><li><span><span>Quality Assurance: </span></span><span><span>Coordinate reviews and testing cycles to ensure all deliverables meet expectations before launch.</span></span></li><li><span><span>Reporting &amp; Tracking: </span></span><span><span>Maintain accurate records of project progress, time tracking, and deliverables. Provide regular status updates to internal and client stakeholders</span></span><span><span>.</span></span></li></ul><p><span><span>Qualifications:</span></span></p><p><span><span>To excel in this role, you should possess the following qualifications:\u00a0</span></span></p><ul><li><span><span>3 to 5 years of strategic project management, preferably in a HubSpot agency or B2B services environment. Special consideration given to those with experience in industrial manufacturing.</span></span></li><li><span><span>Strong organizational skills and attention to detail \u2014 you keep complex projects moving forward with clarity and calm.</span></span></li><li><span><span>Intimate knowledge of HubSpot CRM, business systems, processes, and data</span></span></li><li><span><span>Experience managing multiple projects across different timelines and teams.</span></span></li><li><span><span>Excellent communication skills \u2014 verbal and written \u2014 and confidence in leading client meetings.</span></span></li><li><span><span>Proficiency in project management tools (ClickUp preferred) and process design/improvement</span></span></li><li><span><span>Comfort working in a remote, fast-paced, and collaborative environment</span></span></li></ul>\u00a0<p><span><span>Our Core Values</span></span></p><p><span><span>Our Core Values determine how we show up and interact with each other and our clients. We act with integrity, strategy, and authenticity in everything we do. We take our work - but not ourselves - seriously, and we value being able to laugh and connect with one another.</span></span></p><ul><li><span><span>Technical expertise.</span></span></li><li><span><span>Strategic thinking.</span></span></li><li><span><span>Exceptional communication.</span></span></li><li><span><span>Start fast. Learn fast.</span></span></li><li><span><span>Win and grow as a team.</span></span></li></ul>\u00a0<p><span><span>Benefits and Perks:</span></span></p><ul><li><span><span>Health + Dental Insurance</span></span></li><li><span><span>Bonus Program</span></span></li><li><span><span>Flexible work time\u00a0</span></span></li><li><span><span>PTO: 18 Vacation Days, 16 Paid Holidays + your birthday off!</span></span></li><li><span><span>401(k) with company match</span></span></li><li><span><span>Company-paid short-term disability</span></span></li><li><span><span>Voluntary long-term disability + life insurance</span></span></li></ul>\u00a0<p><span><span>Work where you want, when you want. </span></span><span><span>At Evenbound, we believe we work best when we set our own productive schedules. That flexibility extends to where we work, too. While we have an office in downtown Grand Haven that we love, our team is distributed and works remotely (you are welcome to visit the office anytime). There's no weekly \"in the office\" quota to meet \u2014 we work to get work done, however that works for you.</span></span></p>\u00a0<p><span><span>Regular team meet-ups.</span></span><span><span> Since the Evenbound team is primarily remote, we work hard to schedule team meet-up opportunities when we can. From camping to ski trips to industry conferences, we believe that hanging out in person makes our team stronger, helping to build real relationships in a virtual world.</span></span></p>\u00a0<p><span><span>Our Tech Stack</span></span></p><p><span><span>We don\u2019t expect everyone to have experience with the technology that we use, but if you do, we certainly want to know about it. Here is a basic list of technologies we use:</span></span></p><ul><li><span><span>HubSpot CRM</span></span></li><li><span><span>Google Suite</span></span></li><li><span><span>Slack</span></span></li><li><span><span>ClickUp</span></span></li><li><span><span>PandaDoc</span></span></li><li><span><span>LucidChart</span></span></li><li><span><span>Zoom</span></span></li><li><span><span>Fathom</span></span></li><li><span><span>ChatGPT</span></span></li><li><span><span>Apollo</span></span></li></ul>\u00a0<p><span><span>Our Commitment to Diversity, Equity, Inclusion, + Belonging\u00a0</span></span></p><p><span><span>Evenbound\u2019s mission - our reason for existing - is to empower our clients + team members to reach their full potential. To us, that means every single person on and engaging with, our team has the right to feel they belong in an inclusive, equitable, and diverse work experience.</span></span></p>\u00a0<p><span><span>We\u2019re committed to learning and growing. This Core Value of ours speaks to the fact that we acknowledge there\u2019s a lot of space to learn, grow, and support the areas of DEIB, both now and in the future. We understand the responsibility we have to elevate underrepresented voices, to take an active role in promoting equity and belonging, and to always seek opportunities to create more inclusive ways for all individuals to be able to show up authentically, just as they are.</span></span></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "Fk4j0BB2Wk",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States - Remote",
+          "published": "2025-08-18T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "84000",
+          "salary_min": "76000",
+          "states": [],
+          "title": "HubSpot Program Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://evenbound.applytojob.com/apply/o8jzf94Hqn/HubSpot-Solutions-Architect",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/evenbound/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_vCwJ6ba.png",
+            "name": "Evenbound",
+            "source_id": 26,
+            "twitter_handle": "evenbound",
+            "website_url": "https://evenbound.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p></p><p><span><span>At Evenbound, we exist to empower our clients and our team members to reach their full potential as we create and grow end-to-end solutions on HubSpot. We are a growth marketing agency, specializing in HubSpot, digital transformation, and marketing strategy. Our ideal clients are B2B industrial and technology/SaaS organizations. We commonly execute HubSpot implementations &amp; onboardings, website projects, and Team-as-a-Service retainers for our clients. Our team is growing, and we are looking for a HubSpot Solutions Architect to take us to the next level.\u00a0</span></span></p>\u00a0<p><span><span>What You\u2019ll Do</span></span></p><p><span><span>As our HubSpot Solutions Architect, you\u2019ll lead solutions design and audits, helping to map HubSpot solutions and client needs. You will work with sales to help scope new projects and you will often be pulled in by our Team-as-a-Service (retainer clients) teams when they require technical insights beyond their ability. This role is client-facing. You will need to possess the ability to communicate technical concepts to non-technical stakeholders and collaborate across teams, and then be able to execute on the work you design.\u00a0</span></span></p>\u00a0<p><span><span>Responsibilities:</span></span></p><p><span><span>As the HubSpot Solutions Architect, your key responsibilities will include:</span></span></p><ul><li><span><span>CRM System Design: </span></span><span><span>Design and implement CRM systems tailored to meet the specific needs of our clients, ensuring seamless integration and optimal functionality.\u00a0</span></span></li><li><span><span>Integration &amp; Automation:</span></span><span><span> Lead integrations between HubSpot and clients\u2019 existing business systems, understand custom APIs, data workflows, and automation that streamline processes and enhance functionality. Ensure data integrity and consistency across clients\u2019 systems.</span></span></li><li><span><span>Training &amp; Documentation:</span></span><span><span> Provide training to client teams on HubSpot functionalities, empowering them to utilize the platform effectively. Document integrations in plain language, create data maps, and build ERDs in LucidChart.</span></span></li><li><span><span>Cross-functional Collaboration</span></span><span><span>: Collaborate with cross-functional teams to define the architecture and scope of HubSpot projects.</span></span></li><li><span><span>Impeccable Communication:</span></span><span><span> Lead technical discovery calls and be able to articulate direction clearly, collaborate, brainstorm, consider multiple perspectives, and work with different communication styles.</span></span></li><li><span><span>Sales Support:</span></span><span><span> Join sales calls to gather detailed requirements and translate them into technical solutions that drive measurable business results. Collaborate closely with our strategic partners to develop and execute growth strategies that help clients achieve their business goals.</span></span></li></ul><br/><br/>\u00a0<p><span><span>Qualifications:</span></span></p><p><span><span>To excel in this role, you should possess the following qualifications:\u00a0</span></span></p><ul><li><span><span>3+ years working in an agency setting preferred</span></span></li><li><span><span>You can translate rough business requirements to technical specifications</span></span></li><li><span><span>Ability to read API documentation and understand what's possible</span></span></li><li><span><span>Experience utilizing native HubSpot custom applications to sync data to other systems</span></span></li><li><span><span>Experience using 3rd-party/iPaaS systems (Zapier, Hightouch) to enable data syncs and integrations</span></span></li><li><span><span>Strong background in revenue operations and technical consulting, with high level of expertise on the HubSpot platform (sales, service, marketing, Content, operations)</span></span></li><li><span><span>Experience in a client-facing role, presenting solution design</span></span></li><li><span><span>Experience with the HubSpot/Salesforce Integration</span></span></li><li><span><span>Expertise with data modeling and designing systems infrastructure</span></span></li><li><span><span>Understand advanced HubSpot development, such as serverless functions, custom coded actions, etc.\u00a0</span></span></li><li><span><span>High familiarity with HubSpot\u2019s API</span></span></li><li><span><span>In-depth knowledge of Webhooks and REST APIs</span></span></li><li><span><span>Ability to show previous scoping and technical documentation that supports your experience and expertise</span></span></li><li><span><span>Special considerations to those with certifications and knowledge around Artificial Intelligence</span></span></li></ul>\u00a0<p><span><span>Our Core Values</span></span></p><p><span><span>Our Core Values determine how we show up and interact with each other and our clients. We act with integrity, strategy, and authenticity in everything we do. We take our work - but not ourselves - seriously, and we value being able to laugh and connect with one another.\u00a0</span></span></p>\u00a0<ul><li><span><span>Technical expertise.</span></span></li><li><span><span>Strategic thinking.</span></span></li><li><span><span>Exceptional communication.</span></span></li><li><span><span>Start fast. Learn fast.</span></span></li><li><span><span>Win and grow as a team.</span></span></li></ul>\u00a0<p><span><span>Benefits and Perks:</span></span></p><ul><li><span><span>Health + Dental Insurance</span></span></li><li><span><span>Bonus Program</span></span></li><li><span><span>Flexible work time\u00a0</span></span></li><li><span><span>PTO: 18 Vacation Days, 16 Paid Holidays + your birthday off!</span></span></li><li><span><span>401(k) with company match</span></span></li><li><span><span>Company-paid short term disability</span></span></li><li><span><span>Voluntary long-term disability + life insurance</span></span></li></ul><br/><br/>\u00a0<p><span><span>Work where you want, when you want. </span></span><span><span>At Evenbound, we believe we work best when we set our own productive schedules. That flexibility extends to where we work, too. While we have an office in downtown Grand Haven that we love, our team is distributed and works remotely (you are welcome to visit the office anytime). There's no weekly \"in the office\" quota to meet \u2014 we work to get work done, however that works for you.</span></span></p>\u00a0<p><span><span>Regular team meet-ups.</span></span><span><span> Since the Evenbound team is primarily remote, we work hard to schedule team meet-up opportunities when we can. From camping to ski trips to industry conferences, we believe that hanging out in person makes our team stronger, helping to build real relationships in a virtual world.\u00a0</span></span></p>\u00a0<p><span><span>Our Tech Stack</span></span></p><p><span><span>We don\u2019t expect everyone to have experience with the technology that we use, but if you do, we certainly want to know about it. Here is a basic list of technologies we use:</span></span></p><ul><li><span><span>HubSpot CRM</span></span></li><li><span><span>Google Suite</span></span></li><li><span><span>Slack</span></span></li><li><span><span>ClickUp</span></span></li><li><span><span>PandaDoc</span></span></li><li><span><span>LucidChart</span></span></li><li><span><span>Zoom</span></span></li><li><span><span>Fathom</span></span></li><li><span><span>ChatGPT</span></span></li><li><span><span>Loom</span></span></li></ul>\u00a0<p><span><span>Our Commitment to Diversity, Equity, Inclusion, + Belonging\u00a0</span></span></p><p><span><span>Evenbound\u2019s mission \u2014 our reason for existing \u2014 is to empower our clients + team members to reach their full potential. To us, that means every single person on and engaging with our team has the right to feel they belong in an inclusive, equitable, and diverse work experience.\u00a0</span></span></p>\u00a0<p><span><span>We\u2019re committed to learning and growing. This Core Value of ours speaks to the fact we acknowledge there\u2019s a lot of space to learn, grow, and support the areas of DEIB, both now and in the future. We understand the responsibility we have to elevate underrepresented voices, to take an active role in promoting equity and belonging, and to always seek opportunities to create more inclusive ways for all individuals to be able to show up authentically just as they are.\u00a0</span></span></p><p></p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "o8jzf94Hqn",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States - Remote",
+          "published": "2025-08-18T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "96000",
+          "salary_min": "84000",
+          "states": [],
+          "title": "HubSpot Solutions Architect",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3499686",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/the-norfolk-companies/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/08/the_norfolk_companies_logo.jpeg",
+            "name": "The Norfolk Companies",
+            "source_id": 30,
+            "twitter_handle": null,
+            "website_url": "https://thenorfolkcompanies.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Description</p><p>Norfolk Kitchen &amp; Bath is a family-owned business who has been a leader in kitchen design for over 30 years. We take pride in the ability to offer beautiful kitchens and bath designs and provide exceptional service to our clients. We are excited to offer the opportunity to join our Braintree showroom team as a Showroom Coordinator.</p><p><br/></p><p>This is a great opportunity for someone who has been in an office manager or front desk administrative role where the work environment was fast-paced. The Showroom Coordinator position is customer-facing and you must be very organized and able to juggle multiple tasks.</p><p><br/></p><p>If you enjoy working in a beautiful location and spend your free time watching HGTV and scrolling through Pinterest for interior design ideas, we may be the \"home\" for you. The Showroom Coordinator is key to keeping the day-to-day running smoothly by assisting customers, and designers and managing the flow of work. Providing exceptional customer service is one of our core values at Norfolk and the Coordinator will be on the front line.</p><p><br/></p><p><em>Here are some details of what you will be doing in the role,</em></p><p>You will be the 1st contact for most clients who reach out via email, web appointment, email, or simply walk in. You will screen the customer and find out what they may be interested in and where they are in their decision-making timeline. You may introduce them to some of the cabinet lines within the showroom and then coordinate with a designer. There are opportunities to also sell products, such as vanities, hardware, or miscellaneous items, and are eligible for commissions, but this is not a sales role, we just like to reward you for the sales you do completely.</p><p><br/></p><p>Keeping the showroom presentable is key to providing the best customer experience, so the Showroom Sales Coordinator will be responsible for the upkeep of displays, keeping products current as well as common areas neat and organized.</p><p>Requirements</p><p><em><strong>Want to know more? Candidate would have:</strong></em></p><ul><li>Self starter and motivated to learn and grow</li><li>Highly organized and able to maintain a neat and clean work station</li><li>Interest in the kitchen and bath industry</li><li>Ability to multi-task; well organized</li><li>Friendly, courteous and professional manner with high level of customer service</li><li>Ability to use internet effectively to source product and related information</li><li>To maintain the goodwill of the company\u2019s customers and potential customers</li></ul><p>E<strong>ducation and Experience</strong></p><ul><li>Experience using a CRM to manage sales pipeline, preferably HubSpot</li><li>Experience managing a front reception area or office, preferably in a sales environment</li><li>2+ years of customer facing support in a sales/retail work environment</li><li>Proficient with Microsoft Office \u2013 Outlook, Word, Excel &amp; Teams</li><li>Kitchen cabinet product knowledge, helpful but willing to train</li></ul><p><strong>Physical Requirements</strong></p><ul><li>Able to work every Saturday. You would be scheduled off on Sundays and one other day during the week. (fixed schedule)</li><li>Able to work on PC screens for data entry</li><li>Able to walk, bend, stand ad needed to work with customers through our showroom</li><li>Professional, friendly demeanor &amp; appearance</li></ul><p><br/></p><p>PM19</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "3499686",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Mattapan, MA, US",
+          "published": "2025-08-15T00:05:44Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "52000",
+          "salary_min": "44000",
+          "states": [
+            {
+              "asciiname": "Massachusetts",
+              "code": "MA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254926,
+              "name": "Massachusetts"
+            }
+          ],
+          "title": "Sales Administrator Hubspot",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/53708A4F56/apply",
+          "cities": [
+            {
+              "asciiname": "Chicago",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4887398,
+              "latitude": "41.85003",
+              "longitude": "-87.65005",
+              "name": "Chicago",
+              "population": 2696555,
+              "state": {
+                "asciiname": "Illinois",
+                "code": "IL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4896861,
+                "name": "Illinois"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/hubledigital",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_7PiZ7Lc.png",
+            "name": "Huble",
+            "source_id": 4,
+            "twitter_handle": "hubledigital",
+            "website_url": "https://www.hubledigital.com"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Welcome to Huble \ud83d\udc4b, a <strong>HubSpot\u2019s 2024 global partner of the year! </strong>We are a global HubSpot, AI, marketing &amp; creative consultancy enabling mid-market and enterprise businesses move faster, adapt smarter, and innovate freely\u2014by building their business around HubSpot\u2019s CRM. We believe in striking a balance between professionalism and being human.</p><p></p><p></p><p>As a<strong> Senior HubSpot CX Marketing Consultant,</strong> your role requires expert knowledge in the MarTech space. This entails consulting with clients to understand their business and marketing needs, developing effective marketing strategies and technology architectures, configuring technology systems, and managing change processes. </p><p></p><p><em><strong>To enable our teams to work synchronously, this role would be best suited for someone based in Central or Eastern time zones.</strong></em></p><p></p><p></p><p><strong>\ud83d\ude80 Here are a few of the tasks you'll get to work on</strong></p><p></p><ul> <li>Design and execute a cutting-edge marketing strategy and framework, adeptly anticipating and meeting the unique demands of our valued clients. Your goal will be to ensure exceptional client satisfaction throughout the entire process.</li> <li>Initial setup and training for clients. The work will involve setting up tools after the Solution Architect has completed their architecture and configuration.</li> <li>Provide continuous consultancy for clients by managing a wish list of client needs and goals.</li> <li>Take ownership of integration projects in which you actively participate, from a Marketing and CX perspective.</li> <li>Analyse and provide recommendations on how clients can follow marketing and technology best practices through technology audits.</li> <li>Ensuring integrated reporting across the tech solutions to enable closed-loop reporting and ensure integrations meet these criteria.</li> <li>Keep up to date with and communicate new technology products, features and changes to existing features within the marketing space.</li> <li>Provide expertise in technology features and how to leverage these for marketing &amp; relevant communications.</li> </ul><p></p><p><strong>\ud83c\udfd7\ufe0f To excel in this role, you should have the following</strong></p><p></p><ul> <li>Extensive experience in digital marketing, preferably in a client-facing consulting or specialist role within a digital agency or consultancy.</li> <li>A solid knowledge of HubSpot or equivalent CRM platforms such as Salesforce, Pardot, or Marketo.</li> <li>Exceptional communication and writing skills in English with the ability to articulate concepts clearly.</li> <li>A strong business acumen and the ability to conduct engaging presentations.</li> <li>Hands-on experience with online marketing tools, methodologies, and practices.</li> <li>Familiarity with agile marketing and the ability to adapt to changing processes.</li> <li>A solid understanding of Inbound Marketing and Customer Experience (CX) Marketing.</li> <li>Technical proficiency and the ability to quickly grasp our technology stack.</li> <li>Basic knowledge of HTML and CSS is a plus.</li> </ul><p></p><p>\u26a1\ufe0f\u00a0<strong>These personal qualities are key to your success</strong></p><p></p><ul> <li>Innovative and driven by an entrepreneurial spirit.</li> <li>Outstanding interpersonal skills, adept at working independently or collaboratively.</li> <li>Emotionally intelligent and displaying maturity.</li> <li>Exude enthusiasm and a deep passion for your work.</li> <li>Possess an impeccable attention to detail and meticulousness.</li> <li>Focused on delivering quality results at all times.</li> </ul><p></p><p><strong>\ud83d\udc65 Meet the Team</strong></p><p></p><p>You'll be an integral part of the team, collaborating closely with Amy Dwyer (Chief Strategy &amp; Solution Officer), Craig Johnston (Consulting Team Lead) and fellow consultants spread across various regions. </p><p></p><p></p><p>\ud83d\udee3\ufe0f\u00a0<strong>Interview Process</strong></p><p></p><ul> <li>1st Interview (30 min)</li> <li>Presentation Interview (60 min)</li> <li>Final Interview (30 min)</li> </ul><p><em>We aim to complete the process in under 15 working days (subject to availability).</em></p><p></p><p></p><p><strong>\ud83c\udf81 As part of the remuneration package, you will receive the following</strong></p><p></p><p>The salary range is between USD 90,000 - USD 80,000 per annum, depending on skills and experience, with the following benefits</p><ul> <li>\ud83c\udf0d <strong>Work from anywhere -</strong> Enjoy the freedom of remote work.</li> <li> <strong>\ud83c\udfe6 Pension scheme -</strong> Enjoy a discretionary 401K Match.</li> <li> <strong>\ud83c\udfe5 Healthcare benefits- </strong> Join our company healthcare scheme after just one full calendar month of service.</li> <li> <strong>\ud83e\ude91 Create your ideal workspace -</strong> Receive a budget to set up your home office with your preferred desk and chair.</li> <li> <strong>\ud83d\udcbb Choice of devices - </strong>Choose between a MacBook or Windows Laptop, complete with a monitor and mouse.</li> <li> <strong>\ud83c\udf34 Generous leave policy - </strong>Enjoy 19 annual leave days, in addition to Public and Banking Holidays, and receive 1 bonus day for special occasions like your Birthday.</li> <li> <strong>\ud83e\uddd8 Flexible working hours - </strong>Benefit from flexible working hours to accommodate your personal needs, whether it's for leisure or family commitments.</li> <li> <strong>\ud83d\udc55 Show your company pride - </strong>Get your hands on Huble Swag.</li> </ul><p></p><p><strong>\ud83e\udd1d Keen to Huble with us?</strong></p><p></p><p>If you are ready to take on this exciting opportunity and join our team, we would love to hear from you. Apply today and let's Huble together!</p><p></p><p></p><p><em><strong>NB - </strong></em><em>Please note that candidates must have the legal right to work in the USA.</em></p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "53708A4F56",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Chicago, Illinois, United States - Remote",
+          "published": "2025-08-15T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "90000",
+          "salary_min": "80000",
+          "states": [
+            {
+              "asciiname": "Illinois",
+              "code": "IL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4896861,
+              "name": "Illinois"
+            }
+          ],
+          "title": "Senior HubSpot CX Marketing Consultant (USA)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.kicksaw.com/careers?gh_jid=4597302005",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/kicksaw/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_kb2FHRL.png",
+            "name": "Kicksaw",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.kicksaw.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Who we are:</strong></p>\n<p>First impressions matter. Kicksaw is on a mission to transform the Salesforce consulting industry, putting employees and customers first. As a leader in the Salesforce ecosystem, we help companies manage their implementation processes, drive greater efficiencies, and create unmatched client relationships.</p><p><strong>About the role:</strong></p>\n<p>We\u2019re seeking an experienced Marketing Implementation Consultant with hands-on Marketing Cloud Account Engagement (Pardot) and HubSpot experience and a proven track record of implementing successful marketing automation projects for clients. The Marketing Implementation Consultant serves as our marketing clients\u2019 main point of contact to provide strategic recommendations, deploy marketing solutions, and manage projects to ensure a successful implementation is delivered on time and on target. This role is part of our Marketing Operations (MOPS) team and reports to the Delivery Manager. This is an exciting opportunity to drive Salesforce marketing automation implementations and drive successful client relationships in a consulting group looking to <a href=\"https://www.kicksaw.com/blog/how-kicksaw-killed-utilization\">rid the world of the utilization model for billing</a>!</p>\n<p>This is a <strong>3-month contract role</strong> with the potential to transition to full-time employment. The contract pays <strong>$53\u2013$60 USD/hour</strong>, equivalent to a base salary range of <strong>$110,000\u2013$125,000 USD</strong> on an annualized basis. This position is 100% remote for candidates based in the United States or Canada.</p>\n<p><strong>Key Responsibilities</strong></p>\n<ul>\n<li>Lead full project implementations that exploit the full capabilities (discover, design, implement, and optimize) of Salesforce, Marketing Cloud Account Engagement (Pardot), and HubSpot</li>\n<li>Collaborate with peers and marketing clients to build consensus</li>\n<li>Provide strategy and best practices to marketing clients</li>\n<li>Provide training and support to marketing clients</li>\n<li>Facilitate a smooth transition for new marketing clients from the time of sale through the implementation process</li>\n<li>Deliver exceptional value and client satisfaction by exhibiting accountability for all elements of your project(s) including scope, schedule, risks, dependencies, and issues</li>\n<li>Create and configure Salesforce campaigns</li>\n<li>Assist with internal training and onboarding, as needed</li>\n</ul>\n<p><strong>The Marketing Implementation Consultant is a critical position within the Kicksaw community! Our ideal candidate has experience in the following key areas:</strong></p>\n<p><strong>Technical experience:</strong></p>\n<ul>\n<li>2+ years of marketing automation implementation or admin experience (Marketing Cloud Account Engagement (Pardot) and HubSpot)</li>\n<li>2+ relevant certification(s): HubSpot Marketing Certification, HubSpot Admin Certification, Marketing Cloud Account Engagement (Pardot) Specialist, and Marketing Cloud Account Engagement (Pardot) Consultant</li>\n<li>2+ full project implementations of a B2B Marketing Automation Platform (Pardot, HubSpot, Marketing Cloud Account Engagement, Marketo, etc.) that exploit the full capabilities (discover, design, implement and optimize) of Salesforce</li>\n<li>Basic creation of HTML, CSS, and JavaScript</li>\n<li>Able to walk through technical logic at a detailed level</li>\n<li>Understands technical stories and technical debt</li>\n<li>Understands underlying technical architecture at a detailed level</li>\n<li>Sales Cloud knowledge and ability to set up marketing relevant features (Engagement History, Campaign Influence, etc.)</li>\n<li>Prior experience with project management, deploying marketing solutions, and Marketing Cloud Account Engagement (Pardot) and HubSpot solutions</li>\n<li>Prior experience integrating Marketing Automation Platforms with Salesforce</li>\n<li>Prior experience reporting and analyzing marketing data</li>\n</ul>\n<p><strong>Marketing automation experience:</strong></p>\n<ul>\n<li>Knowledge of Demand Generation functionalities including webinar setup, email campaigns, lead nurturing, paid media promotion, content syndication, and lead generation, etc.</li>\n<li>Familiarity with Campaign attribution and can explain first-touch, last-touch, and multi-touch attribution</li>\n</ul>\n<p><strong>Delivery experience:</strong></p>\n<ul>\n<li>2+ years of consultant and account management experience</li>\n<li>2+ years of SaaS project management experience, including gathering requirements from the client, tracking and planning projects, and working with business stakeholders within a cross-functional matrix environment</li>\n<li>Organized and disciplined about tracking projects, delivery, and timelines</li>\n<li>Comfortable challenging assumptions and pushing back on ideas or solutions that aren\u2019t best practices</li>\n<li>Proven track record of demonstrating and driving results and accountability of business needs</li>\n<li>Strong communication skills with a genuine interest in helping people and the ability to communicate clearly and succinctly via email, slack, or over the phone</li>\n<li>Flexible and able to easily pivot from one priority to another without missing a beat</li>\n<li>Strong task and client management skills and the ability to work with and manage multiple clients/projects simultaneously</li>\n<li>Ability to build and maintain relationships with clients, in any capacity</li>\n</ul>\n<p><strong>Nice to have:</strong></p>\n<ul>\n<li>Experience with 3rd party integrations\u00a0</li>\n<li>Experience with Salesforce Marketing Cloud Engagement\u00a0</li>\n</ul><p><strong>Why you\u2019ll love working at Kicksaw:</strong></p>\n<p>Join a growing company with a clear vision to scale! In addition to competitive compensation and benefits, you\u2019ll get to work with curious, knowledgeable, and adventurous team members who enjoy their work and are passionate about what they do.</p>\n<p>Kicksaw is made up of a diverse group of lifelong learners, pioneering spirits, and creative thinkers. We\u2019re all unique, but there are certain core values that we each adhere to. They\u2019re our guiding principles, our collective \u201cNorth Star,\u201d that we live by today and push to be better at tomorrow:</p>\n<ul>\n<li>Be You</li>\n<li>Own It</li>\n<li>Work Together</li>\n<li>Keep It Simple</li>\n</ul>\n<p>At Kicksaw, we\u2019re growing fast and are anticipating more growth to come in 2025. We need great leaders to get there! If this role speaks to you, and you want to work with a company that\u2019s fully remote, committed to supporting veterans, and focused on quality of life then please apply!\u00a0</p>\n<p><strong>About Kicksaw:</strong></p>\n<p>Salesforce implementations, minus the headache. We\u2019re all about forward-thinking, savvy solutions, done right the first time. It\u2019s innovation the way you always dreamed it could be.</p>\n<p><strong><span>Kicksaw is proud to be an Equal Opportunity Employer and provides equal employment opportunities to all employees and applicants regardless of race, color, religion, gender, gender identity, age, national origin, disability, parental or pregnancy status, marriage and civil partnership, sexual orientation, veteran status, or any other characteristic protected by law. Reasonable accommodations will be made to meet the requirements of the Americans with Disabilities Act and will be provided as requested by candidates taking part in all aspects of the selection process. All your information will be kept confidential according to EEO guidelines.</span></strong></p>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "4597302005",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-08-13T15:08:16Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "110000",
+          "salary_min": "106000",
+          "states": [],
+          "title": "Marketing Implementation Consultant (Hubspot/Pardot)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://vensure-employer-services.hiringthing.com/job/947622/hubspot-crm-administrator-az-on-site",
+          "cities": [
+            {
+              "asciiname": "Chandler",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5289282,
+              "latitude": "33.30616",
+              "longitude": "-111.84125",
+              "name": "Chandler",
+              "population": 260828,
+              "state": {
+                "asciiname": "Arizona",
+                "code": "AZ",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5551752,
+                "name": "Arizona"
+              },
+              "timezone": "America/Phoenix"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/vensurehr/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/logo_img_pduPtFf.png",
+            "name": "Vensure Employer Solutions",
+            "source_id": 42,
+            "twitter_handle": "VensureServices",
+            "website_url": "https://www.vensureinc.com"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>We are a proud work-from-office company. If you're ready to work on-site in a dynamic, global company, we'd love to hear from you</strong>.</p><p><strong>About Us</strong></p><p><strong>Vensure Employer Solutions</strong>\u00a0is the largest privately held organization in the HR technology and service sector, providing a comprehensive portfolio of solutions, including HR/HCM technology, managed services, and global business process outsourcing (BPO). The company and its service providers collectively serve over 95,000 businesses and process over $135B in annual payroll. As a \"One Employer Solution\u201d headquartered in Chandler, Arizona, Vensure helps thousands of businesses streamline and grow their operations with custom strategies that benefit both employers and employees. Find out more by visiting\u00a0<a href=\"http://www.vensure.com/\">www.vensure.com</a>\u00a0.</p><p><strong>Position Summary</strong></p><p>We are seeking a detail-oriented and strategic\u00a0<b>HubSpot CRM Administrator</b>\u00a0to manage, optimize, and support our CRM system. This role is responsible for the daily administration of HubSpot, ensuring data accuracy, enhancing user experience, and aligning the CRM with our business goals. You'll work closely with marketing, sales, revenue operations and customer service teams to ensure seamless operations and support revenue growth initiatives.</p><p><strong>Essential Duties and Responsibilities</strong></p><ul><li><strong>HubSpot CRM Management:</strong><ul><li>Administer day-to-day operations of HubSpot, including user management, workflows, data imports/exports, properties, and integrations.</li><li>Monitor system performance, troubleshoot issues, and ensure the CRM is functioning as intended.</li><li>Maintain database health through regular audits and deduplication processes.</li></ul></li><li><strong>Process Optimization:</strong><ul><li>Develop and refine sales, marketing, and customer service workflows, automations, and pipelines to improve efficiency.</li><li>Support lead management, deal tracking, and reporting processes aligned with business KPIs.</li></ul></li><li><strong>Training &amp; Support:</strong><ul><li>Provide training, support, and documentation for end-users across departments.</li><li>Serve as the primary point of contact for CRM-related questions and support tickets.</li></ul></li><li><strong>Reporting &amp; Analytics:</strong><ul><li>Build and maintain dashboards and reports for various stakeholders.</li><li>Provide insights and recommendations based on CRM data analysis.</li></ul></li><li><strong>Integrations &amp; Tools:</strong><ul><li>Manage integrations between HubSpot and third-party tools (e.g., Zoom)</li><li>Collaborate with IT or external vendors to implement technical solutions.</li></ul></li></ul><p><strong>Knowledge, Skills, and Abilities</strong></p><ul><li>Strong understanding of inbound marketing and sales operations.</li><li>Proficient in data management, segmentation, and reporting tools.</li><li>Excellent analytical, organizational, and problem-solving skills.</li><li>Ability to communicate technical concepts to non-technical users</li></ul><p><strong>Education &amp; Experience</strong></p><ul><li>Bachelor's degree in Marketing, Business, Information Systems, or related field preferred; an additional four years of work experience in lieu.</li><li>A minimum of 5 years of experience as a HubSpot administrator or similar CRM management role.</li><li>HubSpot certifications (e.g., HubSpot Marketing Software, HubSpot Sales Software) preferred.</li></ul>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "947622",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Chandler, AZ, US",
+          "published": "2025-08-12T22:00:13Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Arizona",
+              "code": "AZ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5551752,
+              "name": "Arizona"
+            }
+          ],
+          "title": "Hubspot CRM Administrator - AZ - On Site",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/inspiraeducation/jobs/4771046008",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/inspiraeducation/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/inspirafutures_logo.jpeg",
+            "name": "Inspira Education",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.inspiraeducationgroup.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>About Inspira Education</strong></p>\n<p>Inspira Education Group is one of the fastest-growing edtech startups in the US. We started with a simple mission to democratize access to high-quality coaching so that every student in the world has an equal opportunity to access the best opportunities.\u00a0</p>\n<p>As the world\u2019s leading network of top admissions coaches in medical, legal, business, and college studies, we\u2019re building software and services in one place\u2014disrupting long-entrenched application processes with products and experiences that strive to provide an equal platform for candidates from diverse backgrounds worldwide.\u00a0</p>\n<p>As one of the fastest-growing edtech firms in the world, we are backed by some of the leading venture capital firms and investors in the world, including Zeev Ventures, Quiet Capital, Craft Ventures, Jeff Fluhr (Founder of Stubhub), and David Sacks (Former COO of PayPal and Founder of Yammer).</p><p><strong>The Role</strong></p>\n<p>We're on the hunt for our very first CRM, operations, and process leader \u2013 a powerhouse role where you can truly make an impact. In this exciting position, you'll partner closely with our dynamic marketing, sales, and student success teams to supercharge our effectiveness on a global scale.<br/><br/>As a CRM operations and process visionary, you\u2019ll be at the forefront of driving productivity and creating scalable operations that empower our organization to reach new heights. If you love diving into DTC sales motions, have a knack for CRM systems (we use HubSpot), and are passionate about supporting a vibrant, growing team, we want to hear from you! The ideal candidate thrives in a fast-paced environment, relishes the challenge of creative problem-solving, and has a fierce bias for action and results. You\u2019ll play a vital role in scaling Inspira\u2019s revenue funnel by implementing efficient processes, enabling every role in our organization, utilizing the best tools, and delivering insightful business intelligence.<br/><br/><strong>This is a hybrid role that requires you to be in person in our NYC office a few days a week.</strong></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Collaborate with sales, marketing, and operations teams to enhance operational excellence and rigor in the business</li>\n<li>Define, develop, and implement sales, marketing, and student success support systems and scalable processes</li>\n<li>Work closely with key stakeholders/cross-functional teams to understand operational needs and improve existing workflows</li>\n<li>Educate the sales, marketing, and student success teams about process changes and system updates, keeping them informed about change management</li>\n<li>Assist the team in finding simple and scalable process solutions for day-to-day challenges</li>\n<li>Ensure data accuracy in <a href=\"https://www.hubspot.com/\">HubSpot CRM</a></li>\n<li>Lead all attribution infrastructure - UTM tracking, Google Analytics, Ad platforms</li>\n<li>Integrate all of our platforms, e.g., GTM, GA4, and HubSpot</li>\n<li>Integrate our third-party tools with GTM, GA4, and HubSpot (e.g., webinar tools, outgrow, etc.)</li>\n<li>Write and maintain documentation for operation processes</li>\n<li>Prepare ad hoc analyses and participate in special projects as needed</li>\n<li>Create and maintain reports and dashboards that facilitate quick decision-making at scale</li>\n<li>Drive process improvement, adoption, and effectiveness at all levels of the sales process</li>\n</ul>\n<p><strong>Qualifications</strong></p>\n<ul>\n<li>4+ years of experience in Business, Sales, Success Operations, or a similar role</li>\n<li>Proven experience collaborating with sales, marketing, and operations teams to drive strategic initiatives</li>\n<li>Bachelor\u2019s degree required, Masters degree preferred</li>\n<li>Experience in a startup environment and a demonstrated ability to work within a scaling team, ideally having been part of a team with less than 50 employees</li>\n<li>Strong knowledge and understanding of sales and customer success disciplines</li>\n<li>Solid functional understanding of<a href=\"https://www.hubspot.com/\"> HubSpot CRM</a>, with robust experience in creating and maintaining reports and dashboards</li>\n<li>Excellent analytical thinking skills, with the ability to break down ambiguous problems into clear, manageable components and identify optimal solutions</li>\n<li>Exceptional verbal and written communication skills, along with strong organizational abilities; experience in project or program management is a plus</li>\n<li>Strong problem-solving and troubleshooting skills, with the ability to escalate issues and roadblocks as necessary</li>\n<li>Commitment to drive actionable outcomes and results</li>\n<li>Ability to balance a sharp focus on measurable outcomes with genuine empathy for people, customers, and the business. Flexible team player with a proactive approach</li>\n<li>High energy, humility, and the capacity to work effectively with diverse personalities</li>\n<li>This is a hands-on position; the ideal candidate must be willing to \"roll up their sleeves\u201d</li>\n</ul>\n<p><strong>What we look for</strong></p>\n<ul>\n<li>A passion for cultivating authentic connections\u00a0</li>\n<li>Individuals who embody a winning attitude\u00a0</li>\n<li>A mindset fueled by curiosity\u00a0</li>\n<li>Determination to hustle and overcome challenges\u00a0</li>\n<li>An infectious enthusiasm and adaptability\u00a0</li>\n<li>Boundless energy and relentless tenacity</li>\n</ul>\n<p><em>The targeted pay range for this role is: $100,000-$130,000 (including performance bonus). Actual salary is dependent upon several factors, including the applicant's experience, knowledge, skills, and abilities, as well as internal equity among our team and geographic location. The pay ratio between base pay and target incentive will be finalized at the offer. The pay range is subject to the discretion of the Company.</em></p>\n<p><strong>Why you'll love Inspira</strong></p>\n<ul>\n<li>Amazing people with a great vision and values</li>\n<li>Ability to work directly with co-founders and drive impact super quickly</li>\n<li>Your work directly impacts the lives and careers of students across the globe</li>\n<li>100% coverage of health, vision, and dental benefits</li>\n<li>Flexible Paid-time Off</li>\n<li>Ownership - Significant Company Equity as part of a compensation package</li>\n<li>Learning and Development Budget\u00a0</li>\n<li>Retirement Savings Plans - 401k with matching</li>\n<li>Diversity and inclusion programs that promote employee resource groups like OWN (Outreach Women's Network), AAPI, Rainbow (LGBTQIA+), Gender+, LatinX, Black Excellence, Disability Community, and Veterans</li>\n<li><strong>Note: certain benefits are not provided to 1099 contract worker</strong></li>\n</ul>\n\n<p>Interested in learning more about Inspira Education, please visit <a href=\"https://www.inspiraeducationgroup.com/\">Inspira Education Group</a>. \u00a0</p>\n<p><em>Inspira Education Group does not discriminate based on race, sex, color, religion, age, national origin, marital status, disability, veteran status, genetic information, </em><em>sexual orientation, gender identity, or any other reason prohibited by law in providing employment opportunities and benefits.</em></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4771046008",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York City, New York",
+          "published": "2025-08-11T19:40:11Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "130000",
+          "salary_min": "100000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "HubSpot Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/inspiraeducation/jobs/4771047008",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/inspiraeducation/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/11/inspirafutures_logo.jpeg",
+            "name": "Inspira Education",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.inspiraeducationgroup.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>About Inspira Education</strong></p>\n<p>Inspira Education Group is one of the fastest-growing edtech startups in the US. We started with a simple mission to democratize access to high-quality coaching so that every student in the world has an equal opportunity to access the best opportunities.\u00a0</p>\n<p>As the world\u2019s leading network of top admissions coaches in medical, legal, business, and college studies, we\u2019re building software and services in one place\u2014disrupting long-entrenched application processes with products and experiences that strive to provide an equal platform for candidates from diverse backgrounds worldwide.\u00a0</p>\n<p>As one of the fastest-growing edtech firms in the world, we are backed by some of the leading venture capital firms and investors in the world, including Zeev Ventures, Quiet Capital, Craft Ventures, Jeff Fluhr (Founder of Stubhub), and David Sacks (Former COO of PayPal and Founder of Yammer).</p><p><strong>The Role</strong></p>\n<p>We're on the hunt for our very first CRM, operations, and process leader \u2013 a powerhouse role where you can truly make an impact. In this exciting position, you'll partner closely with our dynamic marketing, sales, and student success teams to supercharge our effectiveness on a global scale.<br/><br/>As a CRM operations and process visionary, you\u2019ll be at the forefront of driving productivity and creating scalable operations that empower our organization to reach new heights. If you love diving into DTC sales motions, have a knack for CRM systems (we use HubSpot), and are passionate about supporting a vibrant, growing team, we want to hear from you! The ideal candidate thrives in a fast-paced environment, relishes the challenge of creative problem-solving, and has a fierce bias for action and results. You\u2019ll play a vital role in scaling Inspira\u2019s revenue funnel by implementing efficient processes, enabling every role in our organization, utilizing the best tools, and delivering insightful business intelligence.<br/><br/><strong>This is a hybrid role that requires you to be in person in our NYC office a few days a week.</strong></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Collaborate with sales, marketing, and operations teams to enhance operational excellence and rigor in the business</li>\n<li>Define, develop, and implement sales, marketing, and student success support systems and scalable processes</li>\n<li>Work closely with key stakeholders/cross-functional teams to understand operational needs and improve existing workflows</li>\n<li>Educate the sales, marketing, and student success teams about process changes and system updates, keeping them informed about change management</li>\n<li>Assist the team in finding simple and scalable process solutions for day-to-day challenges</li>\n<li>Ensure data accuracy in <a href=\"https://www.hubspot.com/\">HubSpot CRM</a></li>\n<li>Lead all attribution infrastructure - UTM tracking, Google Analytics, Ad platforms</li>\n<li>Integrate all of our platforms, e.g., GTM, GA4, and HubSpot</li>\n<li>Integrate our third-party tools with GTM, GA4, and HubSpot (e.g., webinar tools, outgrow, etc.)</li>\n<li>Write and maintain documentation for operation processes</li>\n<li>Prepare ad hoc analyses and participate in special projects as needed</li>\n<li>Create and maintain reports and dashboards that facilitate quick decision-making at scale</li>\n<li>Drive process improvement, adoption, and effectiveness at all levels of the sales process</li>\n</ul>\n<p><strong>Qualifications</strong></p>\n<ul>\n<li>4+ years of experience in Business, Sales, Success Operations, or a similar role</li>\n<li>Proven experience collaborating with sales, marketing, and operations teams to drive strategic initiatives</li>\n<li>Bachelor\u2019s degree required, Masters degree preferred</li>\n<li>Experience in a startup environment and a demonstrated ability to work within a scaling team, ideally having been part of a team with less than 50 employees</li>\n<li>Strong knowledge and understanding of sales and customer success disciplines</li>\n<li>Solid functional understanding of<a href=\"https://www.hubspot.com/\"> HubSpot CRM</a>, with robust experience in creating and maintaining reports and dashboards</li>\n<li>Excellent analytical thinking skills, with the ability to break down ambiguous problems into clear, manageable components and identify optimal solutions</li>\n<li>Exceptional verbal and written communication skills, along with strong organizational abilities; experience in project or program management is a plus</li>\n<li>Strong problem-solving and troubleshooting skills, with the ability to escalate issues and roadblocks as necessary</li>\n<li>Commitment to drive actionable outcomes and results</li>\n<li>Ability to balance a sharp focus on measurable outcomes with genuine empathy for people, customers, and the business. Flexible team player with a proactive approach</li>\n<li>High energy, humility, and the capacity to work effectively with diverse personalities</li>\n<li>This is a hands-on position; the ideal candidate must be willing to \"roll up their sleeves\u201d</li>\n</ul>\n<p><strong>What we look for</strong></p>\n<ul>\n<li>A passion for cultivating authentic connections\u00a0</li>\n<li>Individuals who embody a winning attitude\u00a0</li>\n<li>A mindset fueled by curiosity\u00a0</li>\n<li>Determination to hustle and overcome challenges\u00a0</li>\n<li>An infectious enthusiasm and adaptability\u00a0</li>\n<li>Boundless energy and relentless tenacity</li>\n</ul>\n<p><em>The targeted pay range for this role is: $100,000-$130,000 (including performance bonus). Actual salary is dependent upon several factors, including the applicant's experience, knowledge, skills, and abilities, as well as internal equity among our team and geographic location. The pay ratio between base pay and target incentive will be finalized at the offer. The pay range is subject to the discretion of the Company.</em></p>\n<p><strong>Why you'll love Inspira</strong></p>\n<ul>\n<li>Amazing people with a great vision and values</li>\n<li>Ability to work directly with co-founders and drive impact super quickly</li>\n<li>Your work directly impacts the lives and careers of students across the globe</li>\n<li>100% coverage of health, vision, and dental benefits</li>\n<li>Flexible Paid-time Off</li>\n<li>Ownership - Significant Company Equity as part of a compensation package</li>\n<li>Learning and Development Budget\u00a0</li>\n<li>Retirement Savings Plans - 401k with matching</li>\n<li>Diversity and inclusion programs that promote employee resource groups like OWN (Outreach Women's Network), AAPI, Rainbow (LGBTQIA+), Gender+, LatinX, Black Excellence, Disability Community, and Veterans</li>\n<li><strong>Note: certain benefits are not provided to 1099 contract worker</strong></li>\n</ul>\n\n<p>Interested in learning more about Inspira Education, please visit <a href=\"https://www.inspiraeducationgroup.com/\">Inspira Education Group</a>. \u00a0</p>\n<p><em>Inspira Education Group does not discriminate based on race, sex, color, religion, age, national origin, marital status, disability, veteran status, genetic information, </em><em>sexual orientation, gender identity, or any other reason prohibited by law in providing employment opportunities and benefits.</em></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4771047008",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York City, New York",
+          "published": "2025-08-11T19:40:10Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "130000",
+          "salary_min": "100000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "HubSpot Administrator",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://doyouconvert.hire.trakstar.com/jobs/fk0pet1",
+          "cities": [
+            {
+              "asciiname": "Dallas",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4684888,
+              "latitude": "32.78306",
+              "longitude": "-96.80667",
+              "name": "Dallas",
+              "population": 1300092,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/doyouconvert/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_c1xIYGG.png",
+            "name": "Do You Convert",
+            "source_id": 9,
+            "twitter_handle": null,
+            "website_url": "https://doyouconvert.com/"
+          },
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2 id=\"job_meta\">\n<p>Location: Dallas,Texas,United States </p>\n</h2>\n\n<p dir=\"ltr\">Job Title: Hubspot CRM Implementation Specialist\u00a0</p><p dir=\"ltr\">Location: Remote (U.S.-based)</p><p dir=\"ltr\">About Us:<br/>Do You Convert is a leading online sales and marketing partner for the homebuilding industry, helping homebuilders streamline operations, enhance customer relationships, and improve sales performance. We are seeking a skilled Hubspot CRM Implementation Specialist to develop and optimize CRM solutions tailored explicitly for homebuilders, with a primary focus on HubSpot and secondary experience with other CRMs. If you have experience in CRM implementation and enjoy creating seamless customer engagement workflows, we\u2019d love to hear from you!</p><p dir=\"ltr\">Role Overview:<br/>As a Hubspot CRM Implementation Specialist, you will be responsible for designing, implementing, and optimizing CRM systems to support homebuilders in managing leads, sales pipelines, warranty tracking, and customer service. You will work closely with sales, marketing, and operations teams to ensure CRM solutions align with the unique needs of the homebuilding industry.</p><p dir=\"ltr\">Key Responsibilities:</p><ul><li dir=\"ltr\"><p dir=\"ltr\">Lead the implementation and optimization of HubSpot for homebuilders, focusing on lead management, sales tracking, and post-sale customer service.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Develop and automate workflows, pipelines, and lead-nurturing sequences specific to the homebuilding sales cycle.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Design and manage custom CRM dashboards, reports, and analytics tailored for sales teams, construction project managers, and customer service teams.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Ensure seamless integration between CRM and homebuilder-specific tools, such as ERP systems, warranty management software, and marketing automation platforms.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Provide training and documentation for internal teams on CRM best practices and functionality relevant to homebuilders.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Troubleshoot and resolve technical CRM issues, working with internal teams or external vendors as needed.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Maintain data integrity, compliance, and security within CRM systems, ensuring homebuilder client data is well-managed.</p></li></ul><p dir=\"ltr\">Qualifications &amp; Skills:</p><ul><li dir=\"ltr\"><p dir=\"ltr\">3+ years of experience in CRM implementation\u00a0</p></li><li dir=\"ltr\"><p dir=\"ltr\">HubSpot expertise is a must, with hands-on experience configuring workflows, automations, and integrations tailored to homebuilders.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Experience with Salesforce is a plus, including Sales Cloud, integrations, and reporting for homebuilder sales and operations teams.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Strong understanding of homebuilder sales processes, from lead generation to contract signing and post-sale customer service.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Experience with API integrations, webhooks, and CRM customizations.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Knowledge of CRM data structures, reporting, and analytics for homebuilder KPIs.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Ability to troubleshoot issues and optimize CRM performance.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Excellent communication skills, with the ability to train and support non-technical users in the homebuilding industry.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Strong problem-solving and project management skills.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Ability to work independently in a fully remote environment.</p></li></ul><p dir=\"ltr\">Preferred Qualifications:</p><ul><li dir=\"ltr\"><p dir=\"ltr\">Experience with HubSpot CMS, HubSpot Service Hub, and HubSpot Operations Hub for homebuilders.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Certifications in HubSpot and/or Salesforce (e.g., HubSpot Solutions Architect, Salesforce Administrator).</p></li></ul><p dir=\"ltr\">Why Join Us?</p><ul><li dir=\"ltr\"><p dir=\"ltr\">100% remote role\u00a0</p></li><li dir=\"ltr\"><p dir=\"ltr\">Opportunity to work with a growing team and make a real impact on the homebuilding industry.</p></li><li dir=\"ltr\"><p dir=\"ltr\">Professional development and certification reimbursement opportunities.</p></li></ul><p dir=\"ltr\">\u00a0</p>\n\n\n<a href=\"https://doyouconvert.recruiterbox.com/jobs/fk0pet1/?apply=true\">Apply to this job</a>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "fk0pet1",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Dallas, Texas, United States",
+          "published": "2025-08-08T18:30:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Hubspot CRM Implementation Specialist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 7,
+  "has_assertions": true,
+  "filters_tested": [
+    "country_code",
+    "exclude_expired",
+    "include_agencies",
+    "page_size",
+    "title"
+  ],
+  "enrichments_tested": [],
+  "filters_json": [
+    {
+      "name": "country_code",
+      "operator": "eq",
+      "value": "US"
+    },
+    {
+      "name": "exclude_expired",
+      "operator": "",
+      "value": true
+    },
+    {
+      "name": "include_agencies",
+      "operator": "eq",
+      "value": false
+    },
+    {
+      "name": "page_size",
+      "operator": "",
+      "value": 2
+    },
+    {
+      "name": "title",
+      "operator": "contains",
+      "value": "HubSpot"
+    }
+  ],
+  "quality_score": 4,
+  "reasoning": "The results are highly relevant to the query about companies hiring HubSpot experts, with multiple positions directly related to HubSpot. However, there is a minor gap as one job (Sales Administrator Hubspot) may not fully align with the expertise level implied in the query.",
+  "character_count": 32,
+  "processed_at": "2025-08-24T20:04:49.984255"
+}

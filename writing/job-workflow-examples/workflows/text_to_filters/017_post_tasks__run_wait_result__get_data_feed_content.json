@@ -1,0 +1,16 @@
+{
+  "assertions": [
+    {
+      "name": "status_code_check",
+      "operator": "eq",
+      "selector": "{{status_code}}",
+      "value": 200
+    }
+  ],
+  "json_input": {
+    "data_feed_id": "{{step_010.json_output.id}}",
+    "page_size": 10
+  },
+  "method": "POST",
+  "url": "/tasks/run-wait-result/get-data-feed-content/"
+}

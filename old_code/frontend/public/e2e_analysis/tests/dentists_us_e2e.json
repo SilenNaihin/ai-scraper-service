@@ -1,0 +1,2018 @@
+{
+  "collection_name": "dentists_us_e2e",
+  "user_input": "are posted by dentists in the USA",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 5
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://chcinc.rec.pro.ukg.net/CAR1502CAHC/JobBoard/16bb47ad-08af-49b1-a2f8-2f93c0184d8a/OpportunityDetail?opportunityId=87d2bba3-ead0-4fd2-87ca-3767482f46f6",
+          "cities": [
+            {
+              "asciiname": "Springfield",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4951788,
+              "latitude": "42.10148",
+              "longitude": "-72.58981",
+              "name": "Springfield",
+              "population": 154341,
+              "state": {
+                "asciiname": "Massachusetts",
+                "code": "MA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254926,
+                "name": "Massachusetts"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/caring-health-center-inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_9uFSdHe.png",
+            "name": "Caring Health Center",
+            "source_id": 17,
+            "twitter_handle": "caringhealthc",
+            "website_url": "https://caringhealth.org/"
+          },
+          "cosine_dist": 0.31028719429691665,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Reports to:</strong> Dental Director</p>\n<p><strong>Supervises:</strong> Dental Hygienists, Dental Assistants, Dental Students, and Externs.</p>\n<p><strong>Salary/Status:</strong> Exempt</p>\n<p><strong>Minimum Requirements:</strong><br/>1. Doctorate degree in Dental Surgery or Dental Medicine; at least one (1) year of directly related experience which may include completion of an accredited general practice residency program.<br/>2. Experienced with or having a strong interest in addressing the health care needs of low income, special needs or disadvantaged populations.<br/>3. Committed to community empowerment; sensitive to and respectful of cultural differences of the patient population.<br/>4. Able to work with a multi-disciplinary team.</p>\n<p><strong>Principle Responsibilities and Duties:</strong><br/>1. Provide and manage direct patient care, including examinations, evaluations, assessments, diagnoses and treatment for a specified patient population.<br/>2. Prescribe pharmaceuticals, other medications, and treatment regimens as appropriate to assessed medical conditions.<br/>3. Refer patients to specialists and to relevant patient care components as appropriate.<br/>4. Direct and coordinate the patient care activities of dental technical and support staff as required.<br/>5. Follow established departmental policies, procedures, and objectives, continuous quality improvement objectives, and safety, environmental, and/or infection control standards.<br/>6. As appropriate to the position, participates in specified health promotion, education and/or prevention programs.<br/>7. Performs miscellaneous job-related duties as assigned.</p>\n<p><strong>Knowledge, Skills, and Abilities Required:</strong><br/>1. Ability to foster a cooperative work environment.<br/>2. Ability to maintain quality, safety, and/or infection control standards.<br/>3. Ability to work both independently and in a team environment.<br/>4. Ability to supervise and train employees, to include organizing, prioritizing, and scheduling work assignments.<br/>5. Knowledge of related accreditation and certification requirements.<br/>6. Knowledge of community medical diagnostic and patient care services in area of medical expertise.<br/>7. Knowledge of current principles, methods and procedures for the delivery of medical evaluation, diagnosis and treatment in area of expertise.<br/>8. Effective verbal and written communication skills.<br/>9. Knowledge of legal and ethical standards for the delivery of dental surgical care.<br/>10. Ability to observe, assess, and record symptoms, reactions, and progress.<br/>11. Knowledge of relevant drugs and non-pharmaceutical patient care aids and ability to prescribe dosages and instruct patients in correct usage.</p>\n<p><strong>Working Conditions:</strong></p>\n<p>1. This position may require the ability to work long and arduous hours.<br/>2. Work environment involves exposure to potentially dangerous materials and situations that require following extensive safety precautions and may include the use of protective equipment.<br/>3. Will work with blood or blood-borne pathogens.<br/>4. This position requires the ability to use a computer workstation, viewing a CRT.</p>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "DENTI001057",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Springfield, Massachusetts, United States; Springfield, Massachusetts, United States",
+          "published": "2025-06-09T15:39:13Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Massachusetts",
+              "code": "MA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254926,
+              "name": "Massachusetts"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/4715584007",
+          "cities": [
+            {
+              "asciiname": "Carmel",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4255466,
+              "latitude": "39.97837",
+              "longitude": "-86.11804",
+              "name": "Carmel",
+              "population": 88713,
+              "state": {
+                "asciiname": "Indiana",
+                "code": "IN",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4921868,
+                "name": "Indiana"
+              },
+              "timezone": "America/Indiana/Indianapolis"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/elite-dentalpartners/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_tvN65u5.png",
+            "name": "Elite Dental Partners",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.elitedentalpartners.com/"
+          },
+          "cosine_dist": 0.31646105314863315,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>With complete clinical independence, you will lead our team to provide the best care possible for patients and help our communities be healthier, feel better, and smile with confidence.\u00a0</strong></p>\n<p><strong>We are seeking a Part-Time Dentist that shares our passion for quality patient care and education, as well as creating a welcoming environment.</strong></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Diagnose and provide the appropriate treatment for patients while holding to the highest standards for patient care</li>\n<li>Educate patients on the importance of maintaining proper oral health and outlining goals for both medical and dental health considerations</li>\n<li>Develop a supportive atmosphere for patients to help them feel comfortable with receiving treatment and encourage patient retention</li>\n<li>Partner with all team members in fostering a collaborative environment</li>\n<li>Available to work Fridays and Saturdays</li>\n</ul>\n<p><strong>Qualifications </strong></p>\n<ul>\n<li>DDS or DMD</li>\n<li>Dental licensure and certifications required by the State Dental Board, with no adverse actions</li>\n</ul>\n<p><strong>Benefits</strong></p>\n<p>As a valued team member, you\u2019ll enjoy a rewarding career with growth opportunities and a comprehensive benefits package. Benefits for Dentists include:</p>\n<ul>\n<li>Competitive compensation package</li>\n<li>Medical, Dental, and Vision Insurance</li>\n<li>Life Insurance, Short-Term and Long-Term Disability Insurance</li>\n<li>Company-provided occurrence coverage malpractice insurance</li>\n<li>Flexible Spending Accounts</li>\n<li>Wellness Program</li>\n<li>Robust continuing education, mentorship, and professional development</li>\n<li>Employee Referral Program Bonuses</li>\n<li>401k</li>\n<li>Career Growth Opportunities</li>\n</ul>\n<p>An equal opportunity employer and an advocate for diversity and inclusion</p>\n<p>\u00a0</p>Salaried Rate<span>$120,000</span><span>\u2014</span><span>$140,000 USD</span><p>We take great pride in helping our communities be healthier, feel better, and smile with confidence.\u00a0 Daily, we are driven by our vision to provide an elite patient experience tailored to their needs to receive the best care possible.</p>\n<p>Not only do our team members find it rewarding to help patients be healthier, but they also enjoy being part of an organization that supports their growth. Our commitment to professional development and promoting internally when appropriate allows for tremendous career opportunities.</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4715584007",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Carmel, Indiana, United States",
+          "published": "2025-04-23T13:37:12Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "140000",
+          "salary_min": "120000",
+          "states": [
+            {
+              "asciiname": "Indiana",
+              "code": "IN",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4921868,
+              "name": "Indiana"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://dentservdentalservices.applytojob.com/apply/8Gpo4nVNbo/Dentist",
+          "cities": [
+            {
+              "asciiname": "Saratoga Springs",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5136334,
+              "latitude": "43.08313",
+              "longitude": "-73.78457",
+              "name": "Saratoga Springs",
+              "population": 27765,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/dentserv/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_3929LEx.png",
+            "name": "Dentserv Dental Services",
+            "source_id": 26,
+            "twitter_handle": "Dentserv_PC",
+            "website_url": "https://www.dentserv.com"
+          },
+          "cosine_dist": 0.3176189136608203,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span><span><span><b><span><span><span>Job Title:</span></span></span></b><span><span><span> Part-Time Dentist<br/><b>Location:</b> \u00a0<br/><b>Company:</b> DentServ</span></span></span></span></span></span><br/><span><span><span><span><span><span>We are a growing multi-location dental practice looking for <b>Part-Time Dentists</b> to join our team! Enjoy flexible scheduling, no evenings or weekends, and a stress-free work environment. We handle the management side, so you can focus solely on practicing dentistry. All support staff, supplies, labs, and equipment are provided.</span></span></span></span></span></span><br/><span><span><span><b><span><span><span>Qualifications:</span></span></span></b></span></span></span></p><ul><li><span><span><span><span><span><span><span>DMD/DDS degree from an accredited dental program</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Current, unrestricted NYS dental license in good standing</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Strong chairside manner and excellent communication skills</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Ability to work effectively with the dental team</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Available to work 1-4 weekdays per month</span></span></span></span></span></span></span></li></ul><span><span><span><b><span><span><span>Responsibilities:</span></span></span></b></span></span></span><ul><li><span><span><span><span><span><span><span>Perform general dental procedures including examinations, treatment planning, x-rays, oral prophylaxis, scaling, fillings, extractions, and more</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Provide high-quality patient care and ensure patient comfort</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Maintain accurate EMR documentation</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Supervise and support the dental team</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Adhere to infection control protocols</span></span></span></span></span></span></span></li></ul><span><span><span><b><span><span><span>Benefits:</span></span></span></b></span></span></span><ul><li><span><span><span><span><span><span><span>Competitive pay ($175,000 - $225,000 per year)</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Flexible schedule to support work/life balance</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Sign-on bonus and colleague referral bonuses</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Friendly, supportive work environment</span></span></span></span></span></span></span></li></ul><p><span><span><span><span><span><span>If you're passionate about patient care and want a flexible part-time opportunity, apply today to join our growing team!</span></span></span></span></span></span><br/>\u00a0</p><p></p>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "8Gpo4nVNbo",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Saratoga Springs, NY",
+          "published": "2025-07-25T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "225000",
+          "salary_min": "160000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Part Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-concorde.icims.com/jobs/7409/clinical-dentist---part-time-%28thursdays%29/job?in_iframe=1",
+          "cities": [
+            {
+              "asciiname": "Memphis",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4641239,
+              "latitude": "35.14953",
+              "longitude": "-90.04898",
+              "name": "Memphis",
+              "population": 633104,
+              "state": {
+                "asciiname": "Tennessee",
+                "code": "TN",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4662168,
+                "name": "Tennessee"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/school/concorde-career-colleges/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/01/logo_img_tzRZYy8.png",
+            "name": "Concorde Career Colleges, Inc.",
+            "source_id": 16,
+            "twitter_handle": "ConcordeCareer",
+            "website_url": "https://www.concorde.edu/"
+          },
+          "cosine_dist": 0.32018506726085216,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Overview</h2>\n<p><em><strong></strong></em></p>\n<p>\u00a0</p>\n<p><em><strong>SUMMARY</strong></em></p>\n<p>The Dentist supervises, consults, refers and instructs Dental Hygiene Students.</p>\n<h2>Responsibilities</h2>\n<p><em><strong>KEY RESPONSIBILITIES</strong></em></p>\n<p>1. Oversee and be present in the clinic during all clinic session.</p>\n<p>2. Responsible for handling all medical emergencies that arise during clinic hours.</p>\n<p>3. Prescribe proper medication as the need arises.</p>\n<p>4. Administer local anesthesia when appropriate.</p>\n<p>5. Answer questions from both students and patients.</p>\n<p>6. Serve as authority to dental hygiene faculty/staff regarding dental matters.</p>\n<p>7. Identify treatments for those patients that are medically compromised.</p>\n<p>8. Identify pathologies and make appropriate referral\u2014medical and/or dental.</p>\n<p>9. Refer patients for follow up treatment.</p>\n<p>10. Prescribe pit and fissure sealants as needed.</p>\n<p>11. Identify and evaluate any lesion, anomaly or deviation from the normal.</p>\n<p>12. Review radiographs and make a subsequent diagnosis based on the review.</p>\n<p>13. Review health histories of the patients and make referrals to a physician as necessary.</p>\n<p>14. Evaluate students as they provide patient care\u2014through each process and end result.</p>\n<p>15. Provide consulting services to patients to suggest and review treatment plans.</p>\n<h2>Qualifications</h2>\n<p><em><strong>EXPERIENCE/EDUCATION:</strong></em></p>\n<p>\u00a0</p>\n<p>\u00b7 Minimum of five years experience as a dentist</p>\n<p>\u00b7 Must have appropriate state license</p>\n<p>\u00b7 Prefer prior experience in the Education industry</p>\n<p>\u00a0</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": null,
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Memphis, TN, United States",
+          "published": "2025-08-11T08:37:01Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Tennessee",
+              "code": "TN",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4662168,
+              "name": "Tennessee"
+            }
+          ],
+          "title": "Clinical Dentist - Part Time (Thursdays)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            },
+            {
+              "id": "{{MASKED}}",
+              "name": "Part Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-sonrava.icims.com/jobs/22278/ft-dentist-midfield-al--busy%2c-supportive%2c-friendly-children-focused-practice/job?in_iframe=1",
+          "cities": [
+            {
+              "asciiname": "Birmingham",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4049979,
+              "latitude": "33.52066",
+              "longitude": "-86.80249",
+              "name": "Birmingham",
+              "population": 212461,
+              "state": {
+                "asciiname": "Alabama",
+                "code": "AL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4829764,
+                "name": "Alabama"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/sonrava/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_YSg1yGk.png",
+            "name": "Sonrava Health",
+            "source_id": 16,
+            "twitter_handle": null,
+            "website_url": "https://www.sonrava.com/"
+          },
+          "cosine_dist": 0.3205770784913806,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Overview</h2>\n<p><strong><em>It\u2019s a new day for career opportunities at Sonrava - so join us and get on board</em></strong></p>\n<p><strong>Full-Time Pedo Dentist\u00a0</strong></p>\n<p>\u00a0</p>\n<p>This is a fantastic opportunity for the right clinician. Join a team of quality-orientated professionals that you will be proud to be affiliated with.\u00a0 </p>\n<p>\u00a0</p>\n<p>We are seeking a talented, experienced\u00a0<strong>Dentist</strong>\u00a0to provide quality dental care in a busy yet collaborative and supportive Dental Practice.</p>\n<p>\u00a0</p>\n<p>Our team perform a variety of preventative, restorative, endodontic, and surgical procedures that fall under the scope of general dentistry. We\u2019re big on teamwork, so you\u2019ll be working and growing with other dentists in your office and region to provide the best treatment for your patients. Plus, we bring the Board Specialists into your office to treat patients if they are referred for such treatment. We keep patients under our care while you get to work side-by-side with a Specialty Dentist</p>\n<p>\u00a0</p>\n<p>You will not have to worry about finding patients to grow your practice, ordering supplies, battling receivables, or any staffing issues. We provide you with experienced dental staff and wonderful patients that you will be proud to deliver excellent dental care through evidence-based dentistry. </p>\n<p>\u00a0</p>\n<p>The office\u00a0<strong>focuses on teamwork</strong>\u00a0so the day-to-day operations run smoothly for you\u2026 so you can focus on what matters:\u00a0<strong><em>your patients and their smiles.</em></strong></p>\n<p>\u00a0</p>\n<p><strong>Duties to include:</strong></p>\n<ul>\n<li>Delivering excellent personalized quality dental care to your patients</li>\n<li>Providing and educating patients on preventative care and good oral hygiene </li>\n<li>Communicate and build a foundation of trust and respect between clinician and patient</li>\n</ul>\n<p>\u00a0</p>\n<p>In return, you will receive these\u00a0<strong>Exceptional Benefits!</strong></p>\n<ul>\n<li>Competitive Compensation Package!</li>\n<li>Professional Liability/Malpractice Insurance -\u00a0<strong><em>Company PROVIDED</em></strong></li>\n<li>Preferred Labs -\u00a0<strong><em>Company PAID</em></strong></li>\n<li>Healthcare Benefits \u2013\u00a0<strong><em>Medical, Dental &amp; Vision</em></strong></li>\n<li><strong>401K</strong></li>\n<li>Access to more than\u00a0<strong><em>5K on-line CE\u2019s</em></strong></li>\n<li><strong><em>Visa Sponsorship Available</em></strong></li>\n</ul>\n<p><strong><em>Apply NOW\u00a0</em></strong><em>to learn how you can make your New Day full of New Possibilities!</em></p>\n<h2>Qualifications</h2>\n<p>Doctor of Dental Surgery (DDS) or Doctor of Dental Medicine (DMD)</p>\n<p>\u00a0</p>\n<p>\u00a0</p>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": null,
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Birmingham, AL, United States",
+          "published": "2025-08-14T04:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Alabama",
+              "code": "AL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4829764,
+              "name": "Alabama"
+            }
+          ],
+          "title": "FT Dentist-Midfield AL; Busy, Supportive, Friendly Children-Focused Practice",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/4716891007",
+          "cities": [
+            {
+              "asciiname": "Mahomet",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4900885,
+              "latitude": "40.19531",
+              "longitude": "-88.40422",
+              "name": "Mahomet",
+              "population": 8056,
+              "state": {
+                "asciiname": "Illinois",
+                "code": "IL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4896861,
+                "name": "Illinois"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/elite-dentalpartners/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_tvN65u5.png",
+            "name": "Elite Dental Partners",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.elitedentalpartners.com/"
+          },
+          "cosine_dist": 0.3249836482389248,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>With complete clinical independence, you will lead our team to provide the best care possible for patients and help our communities be healthier, feel better, and smile with confidence.\u00a0</strong></p>\n<p><strong>We are seeking a\u00a0Dentist\u00a0that shares our passion for quality patient care and education, as well as creating a welcoming environment.</strong></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Diagnose and provide the appropriate treatment for patients while holding to the highest standards for patient care</li>\n<li>Educate patients on the importance of maintaining proper oral health and outlining goals for both medical and dental health considerations</li>\n<li>Develop a supportive atmosphere for patients to help them feel comfortable with receiving treatment and encourage patient retention</li>\n<li>Partner with all team members in fostering a collaborative environment</li>\n</ul>\n<p><strong>Qualifications </strong></p>\n<ul>\n<li>DDS or DMD</li>\n<li>Dental licensure and certifications required by the State Dental Board, with no adverse actions</li>\n</ul>\n<p><strong>Benefits</strong></p>\n<p>As a valued team member, you\u2019ll enjoy a rewarding career with growth opportunities and a comprehensive benefits package. Benefits for Dentists include:</p>\n<ul>\n<li>Competitive compensation package</li>\n<li>Medical, Dental, and Vision Insurance</li>\n<li>Life Insurance, Short-Term and Long-Term Disability Insurance</li>\n<li>Company-provided occurrence coverage malpractice insurance</li>\n<li>Flexible Spending Accounts</li>\n<li>Wellness Program</li>\n<li>Robust continuing education, mentorship, and professional development</li>\n<li>Employee Referral Program Bonuses</li>\n<li>401k</li>\n<li>Career Growth Opportunities</li>\n</ul>\n<p>An equal opportunity employer and an advocate for diversity and inclusion</p>\n<p>\u00a0</p>Salaried Rate<span>$180,000</span><span>\u2014</span><span>$250,000 USD</span><p>We take great pride in helping our communities be healthier, feel better, and smile with confidence.\u00a0 Daily, we are driven by our vision to provide an elite patient experience tailored to their needs to receive the best care possible.</p>\n<p>Not only do our team members find it rewarding to help patients be healthier, but they also enjoy being part of an organization that supports their growth. Our commitment to professional development and promoting internally when appropriate allows for tremendous career opportunities.</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4716891007",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Mahomet, Illinois, United States",
+          "published": "2025-04-23T18:15:02Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "250000",
+          "salary_min": "180000",
+          "states": [
+            {
+              "asciiname": "Illinois",
+              "code": "IL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4896861,
+              "name": "Illinois"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/4711703007",
+          "cities": [
+            {
+              "asciiname": "Springboro",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4525304,
+              "latitude": "39.55228",
+              "longitude": "-84.23327",
+              "name": "Springboro",
+              "population": 18213,
+              "state": {
+                "asciiname": "Ohio",
+                "code": "OH",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5165418,
+                "name": "Ohio"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/elite-dentalpartners/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_tvN65u5.png",
+            "name": "Elite Dental Partners",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.elitedentalpartners.com/"
+          },
+          "cosine_dist": 0.3249836482389248,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>With complete clinical independence, you will lead our team to provide the best care possible for patients and help our communities be healthier, feel better, and smile with confidence.\u00a0</strong></p>\n<p><strong>We are seeking a\u00a0Dentist\u00a0that shares our passion for quality patient care and education, as well as creating a welcoming environment.</strong></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Diagnose and provide the appropriate treatment for patients while holding to the highest standards for patient care</li>\n<li>Educate patients on the importance of maintaining proper oral health and outlining goals for both medical and dental health considerations</li>\n<li>Develop a supportive atmosphere for patients to help them feel comfortable with receiving treatment and encourage patient retention</li>\n<li>Partner with all team members in fostering a collaborative environment</li>\n</ul>\n<p><strong>Qualifications </strong></p>\n<ul>\n<li>DDS or DMD</li>\n<li>Dental licensure and certifications required by the State Dental Board, with no adverse actions</li>\n</ul>\n<p><strong>Benefits</strong></p>\n<p>As a valued team member, you\u2019ll enjoy a rewarding career with growth opportunities and a comprehensive benefits package. Benefits for Dentists include:</p>\n<ul>\n<li>Competitive compensation package</li>\n<li>Medical, Dental, and Vision Insurance</li>\n<li>Life Insurance, Short-Term and Long-Term Disability Insurance</li>\n<li>Company-provided occurrence coverage malpractice insurance</li>\n<li>Flexible Spending Accounts</li>\n<li>Wellness Program</li>\n<li>Robust continuing education, mentorship, and professional development</li>\n<li>Employee Referral Program Bonuses</li>\n<li>401k</li>\n<li>Career Growth Opportunities</li>\n</ul>\n<p>An equal opportunity employer and an advocate for diversity and inclusion</p>\n<p>\u00a0</p>Salaried Rate<span>$180,000</span><span>\u2014</span><span>$250,000 USD</span><p>We take great pride in helping our communities be healthier, feel better, and smile with confidence.\u00a0 Daily, we are driven by our vision to provide an elite patient experience tailored to their needs to receive the best care possible.</p>\n<p>Not only do our team members find it rewarding to help patients be healthier, but they also enjoy being part of an organization that supports their growth. Our commitment to professional development and promoting internally when appropriate allows for tremendous career opportunities.</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4711703007",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Springboro, Ohio, United States",
+          "published": "2025-04-17T20:15:06Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "250000",
+          "salary_min": "180000",
+          "states": [
+            {
+              "asciiname": "Ohio",
+              "code": "OH",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5165418,
+              "name": "Ohio"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/4727721007",
+          "cities": [
+            {
+              "asciiname": "Milwaukee",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5263045,
+              "latitude": "43.03890",
+              "longitude": "-87.90647",
+              "name": "Milwaukee",
+              "population": 600155,
+              "state": {
+                "asciiname": "Wisconsin",
+                "code": "WI",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5279468,
+                "name": "Wisconsin"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/elite-dentalpartners/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_tvN65u5.png",
+            "name": "Elite Dental Partners",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.elitedentalpartners.com/"
+          },
+          "cosine_dist": 0.32503998781232646,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>With complete clinical independence, you will lead our team to provide the best care possible for patients and help our communities be healthier, feel better, and smile with confidence.\u00a0</strong></p>\n<p><strong>We are seeking a\u00a0Dentist\u00a0that shares our passion for quality patient care and education, as well as creating a welcoming environment.</strong></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Diagnose and provide the appropriate treatment for patients while holding to the highest standards for patient care</li>\n<li>Educate patients on the importance of maintaining proper oral health and outlining goals for both medical and dental health considerations</li>\n<li>Develop a supportive atmosphere for patients to help them feel comfortable with receiving treatment and encourage patient retention</li>\n<li>Partner with all team members in fostering a collaborative environment</li>\n</ul>\n<p><strong>Qualifications </strong></p>\n<ul>\n<li>DDS or DMD</li>\n<li>Dental licensure and certifications required by the State Dental Board, with no adverse actions</li>\n</ul>\n<p><strong>Benefits</strong></p>\n<p>As a valued team member, you\u2019ll enjoy a rewarding career with growth opportunities and a comprehensive benefits package. Benefits for Dentists include:</p>\n<ul>\n<li>Competitive compensation package</li>\n<li>Medical, Dental, and Vision Insurance</li>\n<li>Life Insurance, Short-Term and Long-Term Disability Insurance</li>\n<li>Company-provided occurrence coverage malpractice insurance</li>\n<li>Flexible Spending Accounts</li>\n<li>Wellness Program</li>\n<li>Robust continuing education, mentorship, and professional development</li>\n<li>Employee Referral Program Bonuses</li>\n<li>401k</li>\n<li>Career Growth Opportunities</li>\n</ul>\n<p>An equal opportunity employer and an advocate for diversity and inclusion</p>\n<p>\u00a0</p>Salaried Rate<span>$180,000</span><span>\u2014</span><span>$250,000 USD</span><p>We take great pride in helping our communities be healthier, feel better, and smile with confidence.\u00a0 Daily, we are driven by our vision to provide an elite patient experience tailored to their needs to receive the best care possible.</p>\n<p>Not only do our team members find it rewarding to help patients be healthier, but they also enjoy being part of an organization that supports their growth. Our commitment to professional development and promoting internally when appropriate allows for tremendous career opportunities.</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4727721007",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Milwaukee, Wisconsin, United States",
+          "published": "2025-05-07T17:07:16Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "250000",
+          "salary_min": "180000",
+          "states": [
+            {
+              "asciiname": "Wisconsin",
+              "code": "WI",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5279468,
+              "name": "Wisconsin"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/2981785",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/north-country-family-health-center/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/09/north_country_family_health_center_logo.jpeg",
+            "name": "North Country Family Health Center",
+            "source_id": 30,
+            "twitter_handle": null,
+            "website_url": "https://www.nocofamilyhealth.org/"
+          },
+          "cosine_dist": 0.3250673482870462,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Description</p><p>The Dentist is a professional who supports the mission, goals and objectives of North Country Family Health Center, Inc. by providing quality primary and restorative dental care to its patients.</p><p><br/></p><p><strong>Benefits</strong></p><p>Group health/dental/vision, agency funded voluntary life insurance, 403b available upon hire with employer match, and generous vacation and sick time.</p><p>Requirements</p><p>New York State Dental License with current registration with Board of Regents. Meets all criteria of North Country Family Health Center\u2019s Credentialing Policies and Procedures, current CPR certification, current professional liability coverage, meets health requirements for North Country Family Health Center employees and is eligible to participate as provider of services to patients covered by Medicaid. Prior experience in providing primary dental care and working with children and adults is needed, along with the ability to relate to patients of diverse backgrounds and ages and their families. Good organizational skills, the ability to work cooperatively with clinic staff and to provide supervision. Have a positive attitude and good communication skills.</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "2981785",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Lowville, NY, US",
+          "published": "2025-04-08T20:01:22Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/4791944007",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/elite-dentalpartners/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_tvN65u5.png",
+            "name": "Elite Dental Partners",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.elitedentalpartners.com/"
+          },
+          "cosine_dist": 0.3254208377505976,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>With complete clinical independence, you will lead our team to provide the best care possible for patients and help our communities be healthier, feel better, and smile with confidence.\u00a0</strong></p>\n<p><strong>We are seeking a\u00a0Dentist\u00a0that shares our passion for quality patient care and education, as well as creating a welcoming environment.</strong></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Diagnose and provide the appropriate treatment for patients while holding to the highest standards for patient care</li>\n<li>Educate patients on the importance of maintaining proper oral health and outlining goals for both medical and dental health considerations</li>\n<li>Develop a supportive atmosphere for patients to help them feel comfortable with receiving treatment and encourage patient retention</li>\n<li>Partner with all team members in fostering a collaborative environment</li>\n</ul>\n<p><strong>Qualifications </strong></p>\n<ul>\n<li>DDS or DMD</li>\n<li>Dental licensure and certifications required by the State Dental Board, with no adverse actions</li>\n</ul>\n<p><strong>Benefits</strong></p>\n<p>As a valued team member, you\u2019ll enjoy a rewarding career with growth opportunities and a comprehensive benefits package. Benefits for Dentists include:</p>\n<ul>\n<li>Competitive compensation package</li>\n<li>Medical, Dental, and Vision Insurance</li>\n<li>Life Insurance, Short-Term and Long-Term Disability Insurance</li>\n<li>Company-provided occurrence coverage malpractice insurance</li>\n<li>Flexible Spending Accounts</li>\n<li>Wellness Program</li>\n<li>Robust continuing education, mentorship, and professional development</li>\n<li>Employee Referral Program Bonuses</li>\n<li>401k</li>\n<li>Career Growth Opportunities</li>\n</ul>\n<p>An equal opportunity employer and an advocate for diversity and inclusion</p>\n<p>\u00a0</p>Salaried Rate<span>$180,000</span><span>\u2014</span><span>$360,000 USD</span><p>We take great pride in helping our communities be healthier, feel better, and smile with confidence.\u00a0 Daily, we are driven by our vision to provide an elite patient experience tailored to their needs to receive the best care possible.</p>\n<p>Not only do our team members find it rewarding to help patients be healthier, but they also enjoy being part of an organization that supports their growth. Our commitment to professional development and promoting internally when appropriate allows for tremendous career opportunities.</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4791944007",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Grantsburg, Wisconsin, United States",
+          "published": "2025-07-17T22:47:53Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "360000",
+          "salary_min": "180000",
+          "states": [
+            {
+              "asciiname": "Wisconsin",
+              "code": "WI",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5279468,
+              "name": "Wisconsin"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 5,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://chcinc.rec.pro.ukg.net/CAR1502CAHC/JobBoard/16bb47ad-08af-49b1-a2f8-2f93c0184d8a/OpportunityDetail?opportunityId=87d2bba3-ead0-4fd2-87ca-3767482f46f6",
+          "cities": [
+            {
+              "asciiname": "Springfield",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4951788,
+              "latitude": "42.10148",
+              "longitude": "-72.58981",
+              "name": "Springfield",
+              "population": 154341,
+              "state": {
+                "asciiname": "Massachusetts",
+                "code": "MA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254926,
+                "name": "Massachusetts"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/caring-health-center-inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_9uFSdHe.png",
+            "name": "Caring Health Center",
+            "source_id": 17,
+            "twitter_handle": "caringhealthc",
+            "website_url": "https://caringhealth.org/"
+          },
+          "cosine_dist": 0.31028719429691665,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Reports to:</strong> Dental Director</p>\n<p><strong>Supervises:</strong> Dental Hygienists, Dental Assistants, Dental Students, and Externs.</p>\n<p><strong>Salary/Status:</strong> Exempt</p>\n<p><strong>Minimum Requirements:</strong><br/>1. Doctorate degree in Dental Surgery or Dental Medicine; at least one (1) year of directly related experience which may include completion of an accredited general practice residency program.<br/>2. Experienced with or having a strong interest in addressing the health care needs of low income, special needs or disadvantaged populations.<br/>3. Committed to community empowerment; sensitive to and respectful of cultural differences of the patient population.<br/>4. Able to work with a multi-disciplinary team.</p>\n<p><strong>Principle Responsibilities and Duties:</strong><br/>1. Provide and manage direct patient care, including examinations, evaluations, assessments, diagnoses and treatment for a specified patient population.<br/>2. Prescribe pharmaceuticals, other medications, and treatment regimens as appropriate to assessed medical conditions.<br/>3. Refer patients to specialists and to relevant patient care components as appropriate.<br/>4. Direct and coordinate the patient care activities of dental technical and support staff as required.<br/>5. Follow established departmental policies, procedures, and objectives, continuous quality improvement objectives, and safety, environmental, and/or infection control standards.<br/>6. As appropriate to the position, participates in specified health promotion, education and/or prevention programs.<br/>7. Performs miscellaneous job-related duties as assigned.</p>\n<p><strong>Knowledge, Skills, and Abilities Required:</strong><br/>1. Ability to foster a cooperative work environment.<br/>2. Ability to maintain quality, safety, and/or infection control standards.<br/>3. Ability to work both independently and in a team environment.<br/>4. Ability to supervise and train employees, to include organizing, prioritizing, and scheduling work assignments.<br/>5. Knowledge of related accreditation and certification requirements.<br/>6. Knowledge of community medical diagnostic and patient care services in area of medical expertise.<br/>7. Knowledge of current principles, methods and procedures for the delivery of medical evaluation, diagnosis and treatment in area of expertise.<br/>8. Effective verbal and written communication skills.<br/>9. Knowledge of legal and ethical standards for the delivery of dental surgical care.<br/>10. Ability to observe, assess, and record symptoms, reactions, and progress.<br/>11. Knowledge of relevant drugs and non-pharmaceutical patient care aids and ability to prescribe dosages and instruct patients in correct usage.</p>\n<p><strong>Working Conditions:</strong></p>\n<p>1. This position may require the ability to work long and arduous hours.<br/>2. Work environment involves exposure to potentially dangerous materials and situations that require following extensive safety precautions and may include the use of protective equipment.<br/>3. Will work with blood or blood-borne pathogens.<br/>4. This position requires the ability to use a computer workstation, viewing a CRT.</p>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "DENTI001057",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Springfield, Massachusetts, United States; Springfield, Massachusetts, United States",
+          "published": "2025-06-09T15:39:13Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Massachusetts",
+              "code": "MA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254926,
+              "name": "Massachusetts"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/4715584007",
+          "cities": [
+            {
+              "asciiname": "Carmel",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4255466,
+              "latitude": "39.97837",
+              "longitude": "-86.11804",
+              "name": "Carmel",
+              "population": 88713,
+              "state": {
+                "asciiname": "Indiana",
+                "code": "IN",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4921868,
+                "name": "Indiana"
+              },
+              "timezone": "America/Indiana/Indianapolis"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/elite-dentalpartners/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_tvN65u5.png",
+            "name": "Elite Dental Partners",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.elitedentalpartners.com/"
+          },
+          "cosine_dist": 0.31646105314863315,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>With complete clinical independence, you will lead our team to provide the best care possible for patients and help our communities be healthier, feel better, and smile with confidence.\u00a0</strong></p>\n<p><strong>We are seeking a Part-Time Dentist that shares our passion for quality patient care and education, as well as creating a welcoming environment.</strong></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Diagnose and provide the appropriate treatment for patients while holding to the highest standards for patient care</li>\n<li>Educate patients on the importance of maintaining proper oral health and outlining goals for both medical and dental health considerations</li>\n<li>Develop a supportive atmosphere for patients to help them feel comfortable with receiving treatment and encourage patient retention</li>\n<li>Partner with all team members in fostering a collaborative environment</li>\n<li>Available to work Fridays and Saturdays</li>\n</ul>\n<p><strong>Qualifications </strong></p>\n<ul>\n<li>DDS or DMD</li>\n<li>Dental licensure and certifications required by the State Dental Board, with no adverse actions</li>\n</ul>\n<p><strong>Benefits</strong></p>\n<p>As a valued team member, you\u2019ll enjoy a rewarding career with growth opportunities and a comprehensive benefits package. Benefits for Dentists include:</p>\n<ul>\n<li>Competitive compensation package</li>\n<li>Medical, Dental, and Vision Insurance</li>\n<li>Life Insurance, Short-Term and Long-Term Disability Insurance</li>\n<li>Company-provided occurrence coverage malpractice insurance</li>\n<li>Flexible Spending Accounts</li>\n<li>Wellness Program</li>\n<li>Robust continuing education, mentorship, and professional development</li>\n<li>Employee Referral Program Bonuses</li>\n<li>401k</li>\n<li>Career Growth Opportunities</li>\n</ul>\n<p>An equal opportunity employer and an advocate for diversity and inclusion</p>\n<p>\u00a0</p>Salaried Rate<span>$120,000</span><span>\u2014</span><span>$140,000 USD</span><p>We take great pride in helping our communities be healthier, feel better, and smile with confidence.\u00a0 Daily, we are driven by our vision to provide an elite patient experience tailored to their needs to receive the best care possible.</p>\n<p>Not only do our team members find it rewarding to help patients be healthier, but they also enjoy being part of an organization that supports their growth. Our commitment to professional development and promoting internally when appropriate allows for tremendous career opportunities.</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4715584007",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Carmel, Indiana, United States",
+          "published": "2025-04-23T13:37:12Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "140000",
+          "salary_min": "120000",
+          "states": [
+            {
+              "asciiname": "Indiana",
+              "code": "IN",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4921868,
+              "name": "Indiana"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://dentservdentalservices.applytojob.com/apply/8Gpo4nVNbo/Dentist",
+          "cities": [
+            {
+              "asciiname": "Saratoga Springs",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5136334,
+              "latitude": "43.08313",
+              "longitude": "-73.78457",
+              "name": "Saratoga Springs",
+              "population": 27765,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/dentserv/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_3929LEx.png",
+            "name": "Dentserv Dental Services",
+            "source_id": 26,
+            "twitter_handle": "Dentserv_PC",
+            "website_url": "https://www.dentserv.com"
+          },
+          "cosine_dist": 0.3176189136608203,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span><span><span><b><span><span><span>Job Title:</span></span></span></b><span><span><span> Part-Time Dentist<br/><b>Location:</b> \u00a0<br/><b>Company:</b> DentServ</span></span></span></span></span></span><br/><span><span><span><span><span><span>We are a growing multi-location dental practice looking for <b>Part-Time Dentists</b> to join our team! Enjoy flexible scheduling, no evenings or weekends, and a stress-free work environment. We handle the management side, so you can focus solely on practicing dentistry. All support staff, supplies, labs, and equipment are provided.</span></span></span></span></span></span><br/><span><span><span><b><span><span><span>Qualifications:</span></span></span></b></span></span></span></p><ul><li><span><span><span><span><span><span><span>DMD/DDS degree from an accredited dental program</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Current, unrestricted NYS dental license in good standing</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Strong chairside manner and excellent communication skills</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Ability to work effectively with the dental team</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Available to work 1-4 weekdays per month</span></span></span></span></span></span></span></li></ul><span><span><span><b><span><span><span>Responsibilities:</span></span></span></b></span></span></span><ul><li><span><span><span><span><span><span><span>Perform general dental procedures including examinations, treatment planning, x-rays, oral prophylaxis, scaling, fillings, extractions, and more</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Provide high-quality patient care and ensure patient comfort</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Maintain accurate EMR documentation</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Supervise and support the dental team</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Adhere to infection control protocols</span></span></span></span></span></span></span></li></ul><span><span><span><b><span><span><span>Benefits:</span></span></span></b></span></span></span><ul><li><span><span><span><span><span><span><span>Competitive pay ($175,000 - $225,000 per year)</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Flexible schedule to support work/life balance</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Sign-on bonus and colleague referral bonuses</span></span></span></span></span></span></span></li><li><span><span><span><span><span><span><span>Friendly, supportive work environment</span></span></span></span></span></span></span></li></ul><p><span><span><span><span><span><span>If you're passionate about patient care and want a flexible part-time opportunity, apply today to join our growing team!</span></span></span></span></span></span><br/>\u00a0</p><p></p>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "8Gpo4nVNbo",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Saratoga Springs, NY",
+          "published": "2025-07-25T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "225000",
+          "salary_min": "160000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Part Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-concorde.icims.com/jobs/7409/clinical-dentist---part-time-%28thursdays%29/job?in_iframe=1",
+          "cities": [
+            {
+              "asciiname": "Memphis",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4641239,
+              "latitude": "35.14953",
+              "longitude": "-90.04898",
+              "name": "Memphis",
+              "population": 633104,
+              "state": {
+                "asciiname": "Tennessee",
+                "code": "TN",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4662168,
+                "name": "Tennessee"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/school/concorde-career-colleges/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/01/logo_img_tzRZYy8.png",
+            "name": "Concorde Career Colleges, Inc.",
+            "source_id": 16,
+            "twitter_handle": "ConcordeCareer",
+            "website_url": "https://www.concorde.edu/"
+          },
+          "cosine_dist": 0.32018506726085216,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Overview</h2>\n<p><em><strong></strong></em></p>\n<p>\u00a0</p>\n<p><em><strong>SUMMARY</strong></em></p>\n<p>The Dentist supervises, consults, refers and instructs Dental Hygiene Students.</p>\n<h2>Responsibilities</h2>\n<p><em><strong>KEY RESPONSIBILITIES</strong></em></p>\n<p>1. Oversee and be present in the clinic during all clinic session.</p>\n<p>2. Responsible for handling all medical emergencies that arise during clinic hours.</p>\n<p>3. Prescribe proper medication as the need arises.</p>\n<p>4. Administer local anesthesia when appropriate.</p>\n<p>5. Answer questions from both students and patients.</p>\n<p>6. Serve as authority to dental hygiene faculty/staff regarding dental matters.</p>\n<p>7. Identify treatments for those patients that are medically compromised.</p>\n<p>8. Identify pathologies and make appropriate referral\u2014medical and/or dental.</p>\n<p>9. Refer patients for follow up treatment.</p>\n<p>10. Prescribe pit and fissure sealants as needed.</p>\n<p>11. Identify and evaluate any lesion, anomaly or deviation from the normal.</p>\n<p>12. Review radiographs and make a subsequent diagnosis based on the review.</p>\n<p>13. Review health histories of the patients and make referrals to a physician as necessary.</p>\n<p>14. Evaluate students as they provide patient care\u2014through each process and end result.</p>\n<p>15. Provide consulting services to patients to suggest and review treatment plans.</p>\n<h2>Qualifications</h2>\n<p><em><strong>EXPERIENCE/EDUCATION:</strong></em></p>\n<p>\u00a0</p>\n<p>\u00b7 Minimum of five years experience as a dentist</p>\n<p>\u00b7 Must have appropriate state license</p>\n<p>\u00b7 Prefer prior experience in the Education industry</p>\n<p>\u00a0</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": null,
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Memphis, TN, United States",
+          "published": "2025-08-11T08:37:01Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Tennessee",
+              "code": "TN",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4662168,
+              "name": "Tennessee"
+            }
+          ],
+          "title": "Clinical Dentist - Part Time (Thursdays)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            },
+            {
+              "id": "{{MASKED}}",
+              "name": "Part Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-sonrava.icims.com/jobs/22278/ft-dentist-midfield-al--busy%2c-supportive%2c-friendly-children-focused-practice/job?in_iframe=1",
+          "cities": [
+            {
+              "asciiname": "Birmingham",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4049979,
+              "latitude": "33.52066",
+              "longitude": "-86.80249",
+              "name": "Birmingham",
+              "population": 212461,
+              "state": {
+                "asciiname": "Alabama",
+                "code": "AL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4829764,
+                "name": "Alabama"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/sonrava/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_YSg1yGk.png",
+            "name": "Sonrava Health",
+            "source_id": 16,
+            "twitter_handle": null,
+            "website_url": "https://www.sonrava.com/"
+          },
+          "cosine_dist": 0.3205770784913806,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Overview</h2>\n<p><strong><em>It\u2019s a new day for career opportunities at Sonrava - so join us and get on board</em></strong></p>\n<p><strong>Full-Time Pedo Dentist\u00a0</strong></p>\n<p>\u00a0</p>\n<p>This is a fantastic opportunity for the right clinician. Join a team of quality-orientated professionals that you will be proud to be affiliated with.\u00a0 </p>\n<p>\u00a0</p>\n<p>We are seeking a talented, experienced\u00a0<strong>Dentist</strong>\u00a0to provide quality dental care in a busy yet collaborative and supportive Dental Practice.</p>\n<p>\u00a0</p>\n<p>Our team perform a variety of preventative, restorative, endodontic, and surgical procedures that fall under the scope of general dentistry. We\u2019re big on teamwork, so you\u2019ll be working and growing with other dentists in your office and region to provide the best treatment for your patients. Plus, we bring the Board Specialists into your office to treat patients if they are referred for such treatment. We keep patients under our care while you get to work side-by-side with a Specialty Dentist</p>\n<p>\u00a0</p>\n<p>You will not have to worry about finding patients to grow your practice, ordering supplies, battling receivables, or any staffing issues. We provide you with experienced dental staff and wonderful patients that you will be proud to deliver excellent dental care through evidence-based dentistry. </p>\n<p>\u00a0</p>\n<p>The office\u00a0<strong>focuses on teamwork</strong>\u00a0so the day-to-day operations run smoothly for you\u2026 so you can focus on what matters:\u00a0<strong><em>your patients and their smiles.</em></strong></p>\n<p>\u00a0</p>\n<p><strong>Duties to include:</strong></p>\n<ul>\n<li>Delivering excellent personalized quality dental care to your patients</li>\n<li>Providing and educating patients on preventative care and good oral hygiene </li>\n<li>Communicate and build a foundation of trust and respect between clinician and patient</li>\n</ul>\n<p>\u00a0</p>\n<p>In return, you will receive these\u00a0<strong>Exceptional Benefits!</strong></p>\n<ul>\n<li>Competitive Compensation Package!</li>\n<li>Professional Liability/Malpractice Insurance -\u00a0<strong><em>Company PROVIDED</em></strong></li>\n<li>Preferred Labs -\u00a0<strong><em>Company PAID</em></strong></li>\n<li>Healthcare Benefits \u2013\u00a0<strong><em>Medical, Dental &amp; Vision</em></strong></li>\n<li><strong>401K</strong></li>\n<li>Access to more than\u00a0<strong><em>5K on-line CE\u2019s</em></strong></li>\n<li><strong><em>Visa Sponsorship Available</em></strong></li>\n</ul>\n<p><strong><em>Apply NOW\u00a0</em></strong><em>to learn how you can make your New Day full of New Possibilities!</em></p>\n<h2>Qualifications</h2>\n<p>Doctor of Dental Surgery (DDS) or Doctor of Dental Medicine (DMD)</p>\n<p>\u00a0</p>\n<p>\u00a0</p>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": null,
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Birmingham, AL, United States",
+          "published": "2025-08-14T04:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Alabama",
+              "code": "AL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4829764,
+              "name": "Alabama"
+            }
+          ],
+          "title": "FT Dentist-Midfield AL; Busy, Supportive, Friendly Children-Focused Practice",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/4716891007",
+          "cities": [
+            {
+              "asciiname": "Mahomet",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4900885,
+              "latitude": "40.19531",
+              "longitude": "-88.40422",
+              "name": "Mahomet",
+              "population": 8056,
+              "state": {
+                "asciiname": "Illinois",
+                "code": "IL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4896861,
+                "name": "Illinois"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/elite-dentalpartners/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_tvN65u5.png",
+            "name": "Elite Dental Partners",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.elitedentalpartners.com/"
+          },
+          "cosine_dist": 0.3249836482389248,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>With complete clinical independence, you will lead our team to provide the best care possible for patients and help our communities be healthier, feel better, and smile with confidence.\u00a0</strong></p>\n<p><strong>We are seeking a\u00a0Dentist\u00a0that shares our passion for quality patient care and education, as well as creating a welcoming environment.</strong></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Diagnose and provide the appropriate treatment for patients while holding to the highest standards for patient care</li>\n<li>Educate patients on the importance of maintaining proper oral health and outlining goals for both medical and dental health considerations</li>\n<li>Develop a supportive atmosphere for patients to help them feel comfortable with receiving treatment and encourage patient retention</li>\n<li>Partner with all team members in fostering a collaborative environment</li>\n</ul>\n<p><strong>Qualifications </strong></p>\n<ul>\n<li>DDS or DMD</li>\n<li>Dental licensure and certifications required by the State Dental Board, with no adverse actions</li>\n</ul>\n<p><strong>Benefits</strong></p>\n<p>As a valued team member, you\u2019ll enjoy a rewarding career with growth opportunities and a comprehensive benefits package. Benefits for Dentists include:</p>\n<ul>\n<li>Competitive compensation package</li>\n<li>Medical, Dental, and Vision Insurance</li>\n<li>Life Insurance, Short-Term and Long-Term Disability Insurance</li>\n<li>Company-provided occurrence coverage malpractice insurance</li>\n<li>Flexible Spending Accounts</li>\n<li>Wellness Program</li>\n<li>Robust continuing education, mentorship, and professional development</li>\n<li>Employee Referral Program Bonuses</li>\n<li>401k</li>\n<li>Career Growth Opportunities</li>\n</ul>\n<p>An equal opportunity employer and an advocate for diversity and inclusion</p>\n<p>\u00a0</p>Salaried Rate<span>$180,000</span><span>\u2014</span><span>$250,000 USD</span><p>We take great pride in helping our communities be healthier, feel better, and smile with confidence.\u00a0 Daily, we are driven by our vision to provide an elite patient experience tailored to their needs to receive the best care possible.</p>\n<p>Not only do our team members find it rewarding to help patients be healthier, but they also enjoy being part of an organization that supports their growth. Our commitment to professional development and promoting internally when appropriate allows for tremendous career opportunities.</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4716891007",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Mahomet, Illinois, United States",
+          "published": "2025-04-23T18:15:02Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "250000",
+          "salary_min": "180000",
+          "states": [
+            {
+              "asciiname": "Illinois",
+              "code": "IL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4896861,
+              "name": "Illinois"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/4711703007",
+          "cities": [
+            {
+              "asciiname": "Springboro",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4525304,
+              "latitude": "39.55228",
+              "longitude": "-84.23327",
+              "name": "Springboro",
+              "population": 18213,
+              "state": {
+                "asciiname": "Ohio",
+                "code": "OH",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5165418,
+                "name": "Ohio"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/elite-dentalpartners/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_tvN65u5.png",
+            "name": "Elite Dental Partners",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.elitedentalpartners.com/"
+          },
+          "cosine_dist": 0.3249836482389248,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>With complete clinical independence, you will lead our team to provide the best care possible for patients and help our communities be healthier, feel better, and smile with confidence.\u00a0</strong></p>\n<p><strong>We are seeking a\u00a0Dentist\u00a0that shares our passion for quality patient care and education, as well as creating a welcoming environment.</strong></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Diagnose and provide the appropriate treatment for patients while holding to the highest standards for patient care</li>\n<li>Educate patients on the importance of maintaining proper oral health and outlining goals for both medical and dental health considerations</li>\n<li>Develop a supportive atmosphere for patients to help them feel comfortable with receiving treatment and encourage patient retention</li>\n<li>Partner with all team members in fostering a collaborative environment</li>\n</ul>\n<p><strong>Qualifications </strong></p>\n<ul>\n<li>DDS or DMD</li>\n<li>Dental licensure and certifications required by the State Dental Board, with no adverse actions</li>\n</ul>\n<p><strong>Benefits</strong></p>\n<p>As a valued team member, you\u2019ll enjoy a rewarding career with growth opportunities and a comprehensive benefits package. Benefits for Dentists include:</p>\n<ul>\n<li>Competitive compensation package</li>\n<li>Medical, Dental, and Vision Insurance</li>\n<li>Life Insurance, Short-Term and Long-Term Disability Insurance</li>\n<li>Company-provided occurrence coverage malpractice insurance</li>\n<li>Flexible Spending Accounts</li>\n<li>Wellness Program</li>\n<li>Robust continuing education, mentorship, and professional development</li>\n<li>Employee Referral Program Bonuses</li>\n<li>401k</li>\n<li>Career Growth Opportunities</li>\n</ul>\n<p>An equal opportunity employer and an advocate for diversity and inclusion</p>\n<p>\u00a0</p>Salaried Rate<span>$180,000</span><span>\u2014</span><span>$250,000 USD</span><p>We take great pride in helping our communities be healthier, feel better, and smile with confidence.\u00a0 Daily, we are driven by our vision to provide an elite patient experience tailored to their needs to receive the best care possible.</p>\n<p>Not only do our team members find it rewarding to help patients be healthier, but they also enjoy being part of an organization that supports their growth. Our commitment to professional development and promoting internally when appropriate allows for tremendous career opportunities.</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4711703007",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Springboro, Ohio, United States",
+          "published": "2025-04-17T20:15:06Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "250000",
+          "salary_min": "180000",
+          "states": [
+            {
+              "asciiname": "Ohio",
+              "code": "OH",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5165418,
+              "name": "Ohio"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/4727721007",
+          "cities": [
+            {
+              "asciiname": "Milwaukee",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5263045,
+              "latitude": "43.03890",
+              "longitude": "-87.90647",
+              "name": "Milwaukee",
+              "population": 600155,
+              "state": {
+                "asciiname": "Wisconsin",
+                "code": "WI",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5279468,
+                "name": "Wisconsin"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/elite-dentalpartners/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_tvN65u5.png",
+            "name": "Elite Dental Partners",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.elitedentalpartners.com/"
+          },
+          "cosine_dist": 0.32503998781232646,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>With complete clinical independence, you will lead our team to provide the best care possible for patients and help our communities be healthier, feel better, and smile with confidence.\u00a0</strong></p>\n<p><strong>We are seeking a\u00a0Dentist\u00a0that shares our passion for quality patient care and education, as well as creating a welcoming environment.</strong></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Diagnose and provide the appropriate treatment for patients while holding to the highest standards for patient care</li>\n<li>Educate patients on the importance of maintaining proper oral health and outlining goals for both medical and dental health considerations</li>\n<li>Develop a supportive atmosphere for patients to help them feel comfortable with receiving treatment and encourage patient retention</li>\n<li>Partner with all team members in fostering a collaborative environment</li>\n</ul>\n<p><strong>Qualifications </strong></p>\n<ul>\n<li>DDS or DMD</li>\n<li>Dental licensure and certifications required by the State Dental Board, with no adverse actions</li>\n</ul>\n<p><strong>Benefits</strong></p>\n<p>As a valued team member, you\u2019ll enjoy a rewarding career with growth opportunities and a comprehensive benefits package. Benefits for Dentists include:</p>\n<ul>\n<li>Competitive compensation package</li>\n<li>Medical, Dental, and Vision Insurance</li>\n<li>Life Insurance, Short-Term and Long-Term Disability Insurance</li>\n<li>Company-provided occurrence coverage malpractice insurance</li>\n<li>Flexible Spending Accounts</li>\n<li>Wellness Program</li>\n<li>Robust continuing education, mentorship, and professional development</li>\n<li>Employee Referral Program Bonuses</li>\n<li>401k</li>\n<li>Career Growth Opportunities</li>\n</ul>\n<p>An equal opportunity employer and an advocate for diversity and inclusion</p>\n<p>\u00a0</p>Salaried Rate<span>$180,000</span><span>\u2014</span><span>$250,000 USD</span><p>We take great pride in helping our communities be healthier, feel better, and smile with confidence.\u00a0 Daily, we are driven by our vision to provide an elite patient experience tailored to their needs to receive the best care possible.</p>\n<p>Not only do our team members find it rewarding to help patients be healthier, but they also enjoy being part of an organization that supports their growth. Our commitment to professional development and promoting internally when appropriate allows for tremendous career opportunities.</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4727721007",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Milwaukee, Wisconsin, United States",
+          "published": "2025-05-07T17:07:16Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "250000",
+          "salary_min": "180000",
+          "states": [
+            {
+              "asciiname": "Wisconsin",
+              "code": "WI",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5279468,
+              "name": "Wisconsin"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/2981785",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/north-country-family-health-center/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/09/north_country_family_health_center_logo.jpeg",
+            "name": "North Country Family Health Center",
+            "source_id": 30,
+            "twitter_handle": null,
+            "website_url": "https://www.nocofamilyhealth.org/"
+          },
+          "cosine_dist": 0.3250673482870462,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Description</p><p>The Dentist is a professional who supports the mission, goals and objectives of North Country Family Health Center, Inc. by providing quality primary and restorative dental care to its patients.</p><p><br/></p><p><strong>Benefits</strong></p><p>Group health/dental/vision, agency funded voluntary life insurance, 403b available upon hire with employer match, and generous vacation and sick time.</p><p>Requirements</p><p>New York State Dental License with current registration with Board of Regents. Meets all criteria of North Country Family Health Center\u2019s Credentialing Policies and Procedures, current CPR certification, current professional liability coverage, meets health requirements for North Country Family Health Center employees and is eligible to participate as provider of services to patients covered by Medicaid. Prior experience in providing primary dental care and working with children and adults is needed, along with the ability to relate to patients of diverse backgrounds and ages and their families. Good organizational skills, the ability to work cooperatively with clinic staff and to provide supervision. Have a positive attitude and good communication skills.</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "2981785",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Lowville, NY, US",
+          "published": "2025-04-08T20:01:22Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/4791944007",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/elite-dentalpartners/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_tvN65u5.png",
+            "name": "Elite Dental Partners",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.elitedentalpartners.com/"
+          },
+          "cosine_dist": 0.3254208377505976,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>With complete clinical independence, you will lead our team to provide the best care possible for patients and help our communities be healthier, feel better, and smile with confidence.\u00a0</strong></p>\n<p><strong>We are seeking a\u00a0Dentist\u00a0that shares our passion for quality patient care and education, as well as creating a welcoming environment.</strong></p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Diagnose and provide the appropriate treatment for patients while holding to the highest standards for patient care</li>\n<li>Educate patients on the importance of maintaining proper oral health and outlining goals for both medical and dental health considerations</li>\n<li>Develop a supportive atmosphere for patients to help them feel comfortable with receiving treatment and encourage patient retention</li>\n<li>Partner with all team members in fostering a collaborative environment</li>\n</ul>\n<p><strong>Qualifications </strong></p>\n<ul>\n<li>DDS or DMD</li>\n<li>Dental licensure and certifications required by the State Dental Board, with no adverse actions</li>\n</ul>\n<p><strong>Benefits</strong></p>\n<p>As a valued team member, you\u2019ll enjoy a rewarding career with growth opportunities and a comprehensive benefits package. Benefits for Dentists include:</p>\n<ul>\n<li>Competitive compensation package</li>\n<li>Medical, Dental, and Vision Insurance</li>\n<li>Life Insurance, Short-Term and Long-Term Disability Insurance</li>\n<li>Company-provided occurrence coverage malpractice insurance</li>\n<li>Flexible Spending Accounts</li>\n<li>Wellness Program</li>\n<li>Robust continuing education, mentorship, and professional development</li>\n<li>Employee Referral Program Bonuses</li>\n<li>401k</li>\n<li>Career Growth Opportunities</li>\n</ul>\n<p>An equal opportunity employer and an advocate for diversity and inclusion</p>\n<p>\u00a0</p>Salaried Rate<span>$180,000</span><span>\u2014</span><span>$360,000 USD</span><p>We take great pride in helping our communities be healthier, feel better, and smile with confidence.\u00a0 Daily, we are driven by our vision to provide an elite patient experience tailored to their needs to receive the best care possible.</p>\n<p>Not only do our team members find it rewarding to help patients be healthier, but they also enjoy being part of an organization that supports their growth. Our commitment to professional development and promoting internally when appropriate allows for tremendous career opportunities.</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4791944007",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Grantsburg, Wisconsin, United States",
+          "published": "2025-07-17T22:47:53Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "360000",
+          "salary_min": "180000",
+          "states": [
+            {
+              "asciiname": "Wisconsin",
+              "code": "WI",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5279468,
+              "name": "Wisconsin"
+            }
+          ],
+          "title": "Dentist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "030_post_tasks__run_wait_result__define_enrichments.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/define-enrichments/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 6,
+  "has_assertions": true,
+  "filters_tested": [
+    "country_code",
+    "exclude_expired",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "quality_score": 5,
+  "reasoning": "All job results are relevant to the query about dentist positions in the USA, and there are no classification issues detected. The filters applied effectively narrowed down the results to meet the user's request.",
+  "character_count": 33,
+  "processed_at": "2025-08-20T21:39:52.736481"
+}

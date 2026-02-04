@@ -1,0 +1,1751 @@
+{
+  "collection_name": "founded_in_2000",
+  "user_input": "Find data analyst roles at companies founded in 2000.",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "012_post_tasks__route_request.json",
+      "method": "POST",
+      "url": "/tasks/route-request/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 2,
+      "filters_applied": 6
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://phg.tbe.taleo.net/phg03/ats/careers/requisition.jsp?org=ORBIS&cws=42&rid=2782",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/orbis-inc-/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_syURYVf.png",
+            "name": "ORBIS Inc",
+            "source_id": 34,
+            "twitter_handle": "Orbis_Inc",
+            "website_url": "https://www.orbisinc.net/"
+          },
+          "cosine_dist": 0.3025965405962906,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong><u>Job Description:</u></strong><br/><br/>\u00a0Create efficiencies and effectiveness of internal operations by discerning methods that will improve current frameworks, models and techniques, using research, data-driven analysis, and data modeling techniques to inform decision-making.<span>\u00a0 </span>Task automation, pattern recognition, and contextual reasoning.<span>\u00a0 </span>Shall have the capability to develop and implement Robotic Process Automation (RPA) of repetitive and routine manual transactional processes, employ data mining methods for structured and unstructured data, and configure large, complex data sets using sophisticated software and appropriate methods to uncover patterns in data, and establish hidden relationships. Have the capability to employ analytics, statistical methods and machine learning in building predictive models. Apply advanced knowledge of statistical and mathematical theories and techniques that relate to weighting, outlier and missing data adjustments, data analysis, projections, and variance estimation. Design and implement analytical opportunity projects that apply valid analytical techniques and use information obtained from baselines or historical data to structure uncompromised and efficient analyses. This work requires exploration and hypothesis development to gain insight or knowledge from the data.<span> </span>Implement troubleshooting and problem-solving capabilities and demonstrate proficient knowledge of Applied Predictive Technologies, Excel, Statistical Analysis Software (SAS), R Programming Language (R), SQL, Python, Tableau, UiPath, and other reporting and associated tools to harness data and turn it into insights to answer crucial business questions from internal and external data sources. Critical analysis of tasks to support the information products it produces. This may involve managing repositories of information to facilitate information access and reuse, such as data warehouses and knowledge management archives.</p><p><span>\u00a0 </span>Tasks may include:</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Analytics and Statistical Functions</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Modeling and Simulation</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Natural Language Machine Learning Algorithms</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Evidence-Based Testing and Evaluation</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Verification and Validation</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Applying Sampling Techniques</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Analyzing, Assessing, and Reporting Findings</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Identifying Improvement Opportunities and Solutions</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Management</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Visualization</p><ul><li>The salary for this position is 70,000 - 80,000</li></ul><p>\u00a0</p><p><strong><u>Skills and Experiences:</u></strong></p><ul><li>Must be a U.S. citizen</li><li>A secret security clearance</li></ul><p><br/><br/><br/><br/><strong><u>Degree Requirements: </u></strong><span ,=\"\" 12.0pt;\"=\"\" new=\"\" roman\"=\"\" serif;font-size:=\"\" times=\"\"><span>Bachelor's Degree</span></span></p>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "2782",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "CA, US",
+          "published": "2025-07-01T16:06:18Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "80000",
+          "salary_min": "70000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Data Analyst, DATABASE MANAGEMENT ANALYST I - AI",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://phg.tbe.taleo.net/phg03/ats/careers/requisition.jsp?org=ORBIS&cws=42&rid=2781",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/orbis-inc-/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_syURYVf.png",
+            "name": "ORBIS Inc",
+            "source_id": 34,
+            "twitter_handle": "Orbis_Inc",
+            "website_url": "https://www.orbisinc.net/"
+          },
+          "cosine_dist": 0.3029319527518336,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span><strong>\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0* MUST BE A U.S. Citizen*</strong></span></p><p><strong><u>Job Description:</u></strong></p><ul><li>Provide recommendations to the Government on how to strategically create efficiencies and effectiveness of production and installation operations, when possible, by discerning methods with the Government that will improve current frameworks, models and techniques, using research, data-driven analysis, and data modeling techniques to inform decision-making.<span>\u00a0\u00a0</span></li><li>Use pattern recognition, and contextual reasoning.<span>\u00a0\u00a0</span></li><li>Capability to mine data and configure large, complex data sets using sophisticated software and appropriate methods to uncover patterns in data and establish hidden relationships.\u00a0</li><li>Have the capability to employ analytics, statistical methods and machine learning in building predictive models.\u00a0</li><li>Apply advanced knowledge of statistical and mathematical theories and techniques that relate to weighting, outlier and missing data adjustments, data analysis, projections and variance estimation.\u00a0</li><li>Design analytical opportunity projects that apply valid scientific techniques and utilize information obtained from baselines or historical data to structure uncompromised and efficient analyses.\u00a0</li><li>This work requires exploration and hypothesis development to gain insight or knowledge from the data.<span>\u00a0</span></li><li>Implement troubleshooting and problem-solving capabilities and demonstrate proficient knowledge of Applied Predictive Technologies, Excel, SAS, R, SQL, Python, Tableau, UiPath, and other reporting and associated tools to harness data and turn it into insights to answer crucial business questions from internal and external data sources.\u00a0</li><li>Use critical analysis of tasks to support the information products it produces.\u00a0</li><li>This may involve managing repositories of information to facilitate information access and reuse, such as data warehouses and knowledge management archives.</li><li>The salary for this position is <strong>$56,200 -$66,200</strong></li></ul><p><br/>Tasks may include:</p><ul><li><p>Data Analytics and Statistical Functions</p></li><li><p>Modeling and Simulation</p></li><li><p><span>\u00a0</span>Natural Language Machine Learning Algorithms</p></li><li><p><span>\u00a0</span>Evidence-Based Testing and Evaluation</p></li><li><p><span>\u00a0</span>Verification and Validation</p></li><li><p>Applying Sampling Techniques</p></li><li><p><span>\u00a0</span>Analyzing, Assessing, and Reporting Findings</p></li><li><p>Identifying Improvement Opportunities and Solutions</p></li><li><p>Data Management</p></li><li><p>Data Visualization<br/>\u00a0</p></li></ul><p><strong><u>Skills and Experiences:</u></strong></p><ul><li>A secret security clearance</li></ul><p><br/><br/><br/><strong><u>Degree Requirements:\u00a0</u></strong></p><ul><li><span>Bachelor's Degree</span></li></ul>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "2781",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "CA, US",
+          "published": "2025-07-02T15:28:05Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "66200",
+          "salary_min": "56200",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Data Analyst, DATABASE MANAGEMENT ANALYST I - DATA",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.lever.co/cfgi/78a974a7-844b-4057-8a56-bbbed4969f38",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/thecorporatefinancegroup",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_QcGYkRw.png",
+            "name": "CFGI",
+            "source_id": 6,
+            "twitter_handle": null,
+            "website_url": "https://www.cfgi.com/"
+          },
+          "cosine_dist": 0.4006056195679889,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "CFGI is seeking an experienced data-driven team member to join the Data and Analytics team in Business Transformation as a Director. As a member of the team, you will be collaborating with clients by creating, developing, designing, and implementing processes and tools that will change how our clients use their most powerful resource \u2013 data. The Data and Analytics team helps clients define data strategies, build automation processes, and develop visualizations + predictive analytics tools to deliver impactful solutions and help our clients achieve business objectives using a data driven approach.\u00a0You will be responsible for managing various client projects, communicating business objectives to cross-functional stakeholders and providing input on both business process operations and data analytics tool specifications. You will be expected to work independently yet collaboratively with key stakeholders across a client\u2019s organization to oversee projects and drive transformation. Additional responsibilities include tasks specific to scope development, budget creation and monitoring, as well as development of internal tools and templates to help drive team development.\u00a0An effective team member can incorporate a strong CPA/Finance and technical background in building client solutions to address client\u2019s business needs using data analytics tools. The team is tool agnostic in building a customized solution for our clients and uses various tools such as Python or Alteryx for data business process automation and PowerBI or Tableau for dashboarding. Effective communication and organizational skills will be imperative to your success in this role. Requisite working knowledge gained through professional working experience on data analytics projects is foundational to successfully initiate, plan, execute, monitor, control, and close projects.\u00a0\u00a0<u><b>Roles and Responsibilities:</b></u><br/>\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Design, develop and implement data warehouse strategies that align with the client\u2019s goals and business objectives.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Integrate new data platforms with existing data warehouses. Develop and maintain extract, transform, and load (ETL) processes.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Build and maintain data warehouse objects and create support documentation.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Strong problem-solving skills with ability to work independently, owning and driving projects from requirements through execution by implementing various data analytics solutions.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Ensure accuracy, integrity, security, compliance, and backups of data warehouse and create disaster recovery plans.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Optimize data warehouses storage, scalability and performance to technical requirements.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Implement business logic for reporting and analysis.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Work closely with stakeholders to understand their business needs, developing and maintaining strong internal and client relationships to manage cross-functional projects/initiatives.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Director-level candidates must have project management experience in cross-functional engagements including accounting/finance, FP&amp;A, modeling, and/or tech implementation.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Must be able to effectively communicate complex, technical topics to a novice, non-technical audience with a passion for collaboration, learning new technologies, and client success.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Ability to manage individual and supporting staff workflows and task responsibilities.<br/><u><b>Skills and Competencies:</b></u><br/>\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Modeling and Analytics\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>ETL Design and Data Pipelines\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Architecture Design\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Relational / Non-relational Databases\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data warehouse schemas (star, snowflake, and hybrid)\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Restful APIs and Middleware\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Programming (e.g., SQL, Java, Python, R)\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>RDMS (relational database management systems) such as SQL Server, Oracle, AWS Redshift\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Exposure to data platforms (e.g., Snowflake, Databricks)\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Master Data Management and Data Governance\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Disaster Recovery, Security, and User Access\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data portioning, indexing, and query optimization\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Solution Architecture\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Workflow Automation\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Engineering\u00a0<u><b>Qualifications and Capabilities:</b></u><br/>We would like individuals to have a balanced breakdown of the following skills:\u00a01)<span>\u00a0\u00a0\u00a0\u00a0 </span>Must have: The candidate should have strong soft skills and general areas of technical competence, as this is the backbone of the candidate\u2019s day to day work in the Business Transformation group here at CFGI.2)<span>\u00a0\u00a0\u00a0\u00a0 </span>\u2018Major\u2019 concentration: At least one technical skill that the user is Certified in and has been using on a consistent basis for 4+ years; Considers themselves near \u2018fluent\u2019 or \u2018super-user\u2019.3)<span>\u00a0\u00a0\u00a0\u00a0 </span>\u2018Minor\u2019 concentrations: \u00a0At least 3+ technical skills that the individual has at the very least.\u00a0<u><b>Must Have (Core Experience):</b></u>\u00a0\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Bachelor\u2019s degree is required; educational backgrounds in quantitative fields like Accounting/Finance, Information Systems, Statistics, and Computer Science is preferred.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>CPA or other relevant designations are preferred.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Analytics background and experience, preferably in a client service environment.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Solid communication, teaming, presentation and project management skills.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Ability to research and generate ad-hoc solutions to problems.\u00a0<u><b>Major/Minor Competencies:</b></u><br/>\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Programming/Scripting: Python, Java (R acceptable but not preferred).\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Query: SQL Server, Oracle, PostgreSQL, MySQL, MongoDB, Cassandra.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Relational Data: Database syntax (Table Structure, Joins, Filters).\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Warehouses: Snowflake, AWS Redshift, Google BigQuery, Azure Synapse.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Pipeline: Apache Airflow, Luigi, Kafka.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Analytics: Apache Spark.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Automation: Kubernetes, Docker, Terraform.",
+          "experience_level": "EX",
+          "expired": null,
+          "ext_id": "78a974a7-844b-4057-8a56-bbbed4969f38",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-07-02T04:34:42Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Data & Analytics - Data Warehouse Director",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://sonicelectronix-talent.freshteam.com/jobs/PUOUV0kNQTf1/data-analyst-remote",
+          "cities": [
+            {
+              "asciiname": "Louisville",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4299276,
+              "latitude": "38.25424",
+              "longitude": "-85.75941",
+              "name": "Louisville",
+              "population": 243639,
+              "state": {
+                "asciiname": "Kentucky",
+                "code": "KY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254925,
+                "name": "Kentucky"
+              },
+              "timezone": "America/Kentucky/Louisville"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/sonic-electronix-inc./",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_lJ8QTqa.png",
+            "name": "Sonic Electronix",
+            "source_id": 49,
+            "twitter_handle": "sonicelectronix",
+            "website_url": "https://www.sonicelectronix.com/"
+          },
+          "cosine_dist": 0.4088771678301165,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<span>We are looking for a Data Analyst who will be responsible for developing, implementing, and optimizing programmatic advertising campaigns across multiple platforms.</span><span><br/></span><span><strong>Responsibilities</strong></span><ul><li>Effectively communicate digital strategies and rationale for tactical approaches of each campaign</li><li>Be a platform expert, familiar with all optimization levers and features of the DSP</li><li>Stay apprised of current and new DSP functionality and/or data offerings and successfully deploy on relevant campaigns</li><li>Keep up-to-date with industry trends and be a subject matter expert on programmatic media buying</li><li>Collaborate with IT, Ad Operations, and Media Planning Teams on site tagging, creative tag delivery, campaign strategy/execution, and reporting</li><li>Collaborate with Analytics and Database Teams to leverage DMP segments for specialized targeting</li><li>Spot opportunities for new tactics/improved ROI/forecast investment and return</li><li>Become a platform expert, familiar with all optimization levers and features of the DSP</li><li>Set up programmatic campaigns for launch (creative trafficking, testing, tag management, ad server campaign setup)</li><li>Help identify new opportunities, and present recommendations for growth</li></ul><span><br/></span><span><strong>Qualifications</strong></span><ul><li>Bachelor\u2019s degree in a technical or business discipline (Economics, Business, Engineering, Mathematics)</li><li>At least 1 year experience in an analytical capacity</li><li>Competitive monitoring tools, ComScore, Compete, Pathmatics, is preferred</li><li>Experience buying or selling media on an advertising platform (DSP, SSP, Google AdWords)</li><li>Proven technical knowledge to understand how to utilize our tech stack to design and optimize campaigns</li><li>Expert in Excel and/or Spreadsheets</li></ul><br/><span><strong>What We Offer</strong></span><span>You\u2019ll get sweet discounts on all the audio and electronics your ears and wallet can handle, but the fun doesn\u2019t stop there. A list of our perks include:</span><ul><li>Competitive compensation package, including salary, bonuses on hiring goals, and company merit-based bonuses</li><li>Entrepreneurial, can-do passionate team</li><li>Driven work environment that recognizes, respects and appreciates results</li><li>Discounts on all the gear we sell</li><li>No red tape or difficult access to management</li></ul><br/><span><strong>About Us</strong></span><span>We use the gear we sell and love spreading audio bliss! We\u2019re excited about our next chapter where we\u2019re looking to revolutionize online shopping for audio in the car and on the go. We\u2019re welcoming and excited to add super talented people to join this mission.</span><br/><span>We\u2019re a fun, energetic, successful dot-com with a great work environment and passion for audio. We have a casual dress code, plenty of products to geek out with, and growth in our future to get excited about.</span>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "PUOUV0kNQTf1",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Kentucky, Louisville, United States of America",
+          "published": "2025-04-12T12:28:44Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Kentucky",
+              "code": "KY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254925,
+              "name": "Kentucky"
+            }
+          ],
+          "title": "Data Analyst (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.lever.co/cfgi/577ef467-552d-4136-ac07-ed34630a5b78",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/thecorporatefinancegroup",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_QcGYkRw.png",
+            "name": "CFGI",
+            "source_id": 6,
+            "twitter_handle": null,
+            "website_url": "https://www.cfgi.com/"
+          },
+          "cosine_dist": 0.4139141607885105,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>OFFERING:</b>\u00a0Strategic Finance and Analytics\u00a0<b>LEVEL:</b>\u00a0Director\u00a0<b>MARKET LOCATION:</b>\u00a0Location Agnostic*\u00a0*Must be open to potential travel per client requirements.\u00a0<br/>CFGI is seeking a data driven team member to join the Data and Analytics team in Business Transformation as a Director. As a member of the team, you will be collaborating with clients by creating, developing, designing, and implementing processes and tools that will change how our clients use their most powerful resource \u2013 data. The Data and Analytics team helps clients define data strategies, build automation processes, and develop visualizations + predictive analytics tools to deliver impactful solutions and help our clients achieve business objectives using a data driven approach.\u00a0You will be responsible for managing various client projects, communicating business objectives to cross-functional stakeholders and providing input on both business process operations and data analytics tool specifications. You will be expected to work independently yet collaboratively with key stakeholders across a client\u2019s organization to oversee projects and drive transformation. Additional responsibilities include tasks specific to scope development, budget creation and monitoring, as well as development of internal tools and templates to help drive team development.\u00a0An effective team member can incorporate a strong CPA/Finance background in building client solutions to address client\u2019s business needs using data analytics tools. The team is tool agnostic in building a customized solution for our clients and uses various tools such as Python or Alteryx for data business process automation and PowerBI or Tableau for dashboarding. Effective communication and organizational skills will be imperative to your success in this role. Requisite working knowledge gained through professional working experience on data analytics projects is foundational to successfully initiate, plan, execute, monitor, control, and close projects.\u00a0\u00a0<b>Roles and Responsibilities:</b><br/>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Hands-on experience translating data and analytics into actionable insights with ability to create reports and present observations to clients in a clear and concise manner.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Able to design and execute the transformation and analysis of large structured and unstructured / quantitative and qualitative datasets.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Strong problem-solving skills with ability to work independently, owning and driving projects from requirements through execution by implementing various data analytics solutions.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Work closely with stakeholders to understand their business needs, developing and maintaining strong internal and client relationships to manage cross-functional projects/initiatives.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Director-level candidates must have project management experience in cross-functional engagements including accounting/finance, FP&amp;A, modeling, and/or tech implementation.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Must be able to effectively communicate complex, technical topics to a novice, non-technical audience with a passion for collaboration, learning new technologies, and client success.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Ability to manage individual and supporting staff workflows and task responsibilities.<br/><b>Skills and Competencies:</b><br/>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Alteryx\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Power Automate\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 PowerBI\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Tableau\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Data Architecture\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Data Modeling / Analytics\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Strong Excel skills\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Finance/Accounting background\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Data Science\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Data Visualization\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Solution Architecture\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Workflow Automation\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Programming (e.g., SQL, Java, Python, R)\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 RDMS (relational database management systems)\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Exposure to data platforms (e.g., Snowflake, Databricks)\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Data Engineering<br/><b>Qualifications and Capabilities:</b><br/>We would like individuals to have a balanced breakdown of the following skills:<br/>1) Must have: The candidate should have strong soft skills and general areas of technical competence, as this is the backbone of the candidate\u2019s day to day work in the Business Transformation group here at CFGI.2) \u2018Major\u2019 concentration: At least one technical skill that the user is Certified in and has been using on a consistent basis for 2+ years; Considers themselves near \u2018fluent\u2019 or \u2018super-user\u2019.3) \u2018Minor\u2019 concentrations: \u00a0At least 2+ technical skills that the individual has at the very least.<br/><b>Must Have (Core Experience):</b><br/>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Bachelor\u2019s degree is required; educational backgrounds in quantitative fields like Accounting/Finance, Information Systems, Statistics, and Computer Science is preferred.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 CPA or other relevant designations are preferred.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Analytics background and experience, preferably in a client service environment.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Solid communication, teaming, presentation and project management skills.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Ability to research and generate ad-hoc solutions to problems.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Strong Excel skills \u2013 Using formulas (VLOOKUP, SUMIF, IF statements, INDEX/MATCH etc.).<br/><b>Major/Minor Competencies:</b><br/>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 ETL Automation: Alteryx.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Visualization: Tableau / MSFT PowerBI.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Code-Based: Python (R acceptable but not preferred).\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Data Query: SQL (T-SQL) / (mySQL acceptable but not preferred).\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Relational Data: Understanding of Database syntax (Table Structure, Joins, Filters).",
+          "experience_level": "EX",
+          "expired": null,
+          "ext_id": "577ef467-552d-4136-ac07-ed34630a5b78",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-05-18T06:26:27Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Data & Analytics - Director",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-newmillennium.icims.com/jobs/5477/data-market-analyst/job?in_iframe=1",
+          "cities": [
+            {
+              "asciiname": "Fort Wayne",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4920423,
+              "latitude": "41.13060",
+              "longitude": "-85.12886",
+              "name": "Fort Wayne",
+              "population": 260326,
+              "state": {
+                "asciiname": "Indiana",
+                "code": "IN",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4921868,
+                "name": "Indiana"
+              },
+              "timezone": "America/Indiana/Indianapolis"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/new-millennium-steel-joists/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_D3Nr6M6.png",
+            "name": "New Millennium",
+            "source_id": 16,
+            "twitter_handle": null,
+            "website_url": "https://www.newmill.com/"
+          },
+          "cosine_dist": 0.41709431427369015,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Division</h2>New Millennium\n<h2>Overview</h2>\n<p>As an analyst, you will support the Lightning Platform within Salesforce for the New Millennium, specifically using your analytical and critical thinking skills for maintenance and development. Also, support future divisional integrations, analytics, data management and documentation. This could include T-CRM, Tableau, or Qlick. This role requires technical skills, diligence, the ability to create documentation, and an eagerness to learn. Previous experience with relational databases, data normalization, parent-child relationships, object structure, field mapping, and dataflows are necessary.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Admin. and T-CRM (Einstein Analytics) Tasks in Salesforce </li>\n<li>Admin. With Qlick and Tableau \u00a7 Review, analyze, troubleshoot, and resolve issues expressed by the sales team </li>\n<li>Collect, enter, and/or test data into analytics tools </li>\n<li>Test sandbox and production data against source ERP </li>\n<li>Support planned deployment activities </li>\n<li>Aid with defining scope and requirements </li>\n<li>Assist with testing of new functionalities and enhancements </li>\n<li>Aid with building and implementing Salesforce solutions </li>\n<li>Monitors function, data, and effectiveness of sales reporting tools and processes </li>\n<li>Extract data from various sources to create datasets </li>\n<li>Assist in various applications development, maintaining documentation, and analytics</li>\n</ul>\n<h2>Qualifications</h2>\n<p><strong>Required:\u00a0</strong></p>\n<ul>\n<li><p>Excellent listening skills, inquisitive, and self-motivated\u00a0</p></li>\n<li><p>Familiar with business intelligence (BI) tools</p></li>\n<li><p>Solid skills in Microsoft Excel and PowerPoint</p></li>\n<li><p>Strong attention to detail with analytical and problem-solving skills</p></li>\n<li><p>Continuous improvement mindset - Plans strategies to ensure error-free work and conveys this attitude in the daily performance</p></li>\n<li><p>Process and data driven</p></li>\n<li><p>Create and maintain documentation that is logical and structured</p></li>\n<li><p>Finds value rather than offense with product delivery evaluations</p></li>\n<li><p>Strong desire to learn and likes to take on a challenge</p></li>\n</ul>\n<p><strong>Preferred:\u00a0</strong></p>\n<ul>\n<li>Salesforce, CRM experience, PowerPoint skills</li>\n<li>Familiarity with business process automations including (but not limited to): Lightning Flow, workflow rules, advanced formulas, approval processes, and flow builder/process builder</li>\n<li>Salesforce SAQL, SQL</li>\n<li>Salesforce Admin. or Analytics Certifications</li>\n<li>Familiarity with incorporating data sources into Tableau or Qlick</li>\n<li>Knowledge of GitHub and Heroku Environments</li>\n<li>Steel industry experience</li>\n</ul>\n<p><strong><em>Steel Dynamics, Inc., and all affiliated entities are equal opportunity employers.</em></strong></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": null,
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Fort Wayne, IN, United States",
+          "published": "2025-08-12T06:51:26Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Indiana",
+              "code": "IN",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4921868,
+              "name": "Indiana"
+            }
+          ],
+          "title": "Data Market Analyst",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://evolverinc.applicantpro.com/jobs/3793305",
+          "cities": [
+            {
+              "asciiname": "Springfield",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4787117,
+              "latitude": "38.78928",
+              "longitude": "-77.18720",
+              "name": "Springfield",
+              "population": 30484,
+              "state": {
+                "asciiname": "Virginia",
+                "code": "VA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254928,
+                "name": "Virginia"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/evolver/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_HdRJczu.png",
+            "name": "Evolver",
+            "source_id": 25,
+            "twitter_handle": "evolverinc",
+            "website_url": "https://evolverinc.com/"
+          },
+          "cosine_dist": 0.418687189772434,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span>Evolver Federal is seeking a <strong>Data Analyst</strong> to support its Federal client in Springfield, VA in satisfying FISMA and OMB reporting requirements. The Data Analyst will lead data gathering efforts across a diverse stakeholder group, compile the data, conduct data analysis across all data collected, develop dashboards and data visualizations to show compliance trends and identify data anomalies. </span></p>\n<p><span>The successful candidate will possess a background in data analytics and cybersecurity with knowledge of FISMA Scorecard requirements and FISMA metrics. The candidate must have previous experience compiling data, building reports, developing dashboards and other data visualizations, performing data analysis and communicating outcomes of data analysis to stakeholders at varying levels across the organization.</span></p>\n<br/>\n<p><span><strong>Responsibilities:</strong></span></p>\n<ul>\n<li><span>Extract and integrate data from various data sources to support the creation of dashboards and visualizations that track FISMA metrics and cybersecurity performance indicators. </span></li>\n<li><span>Perform data analysis, build reports, develop dashboards. </span></li>\n<li><span>Lead data gathering efforts across a large and diverse stakeholder group in response to data calls. </span></li>\n<li><span>Build and develop presentations and develop and conduct training on FISMA metric collection requirements. </span></li>\n<li><span>Create draft and final FISMA scorecards and reports (monthly, quarterly, annual).</span></li>\n<li><span>Track changes, artifacts, and justifications for delivery to Federal Leads, HQ Leadership, Deputy CISO, OMB, and Congress.</span></li>\n<li><span>Revise reporting formats and data extracts as needed.</span></li>\n<li><span>Prepare/ document instructions to support data calls relating to FISMA requirements and distribute to stakeholders.</span></li>\n<li><span>Extract and consolidate data from independent submissions; analyze discrepancies in data and obtain justifications for discrepancies per OMB requirements.</span></li>\n<li><span>Generate quarterly and annual performance trend reports to support OMB requirements.</span></li>\n<li><span>Develop compliance dashboards using centralized security authorization data.</span></li>\n<li><span><span>Conduct exploratory data analysis on large datasets for cybersecurity insights</span><span>.</span></span></li>\n<li><span>Provide responses for cybersecurity-related audits based on requests for information received.</span></li>\n<li><span>Coordinate with SMEs to gather, validate, and finalize cybersecurity reports.</span></li>\n<li><span>Prepare executive summaries, talking points, and slide decks for CISO/CIO briefings.</span></li>\n<li><span>Provide training on performance plans/ compliance requirements, scorecard/compliance metrics, and reporting processes.</span></li>\n<li><span>Lead and engage in collaborative discussions with SMEs and stakeholders to ensure accurate and timely reporting.</span></li>\n<li><span>Perform other duties as assigned by the Government.</span></li>\n<li><span>Ability to work efficiently and effectively in a dynamic and fast-paced environment.</span></li>\n</ul>\n<br/>\n<p><span><strong>Basic Qualifications</strong></span></p>\n<ul>\n<li><span>5 years of related experience with a Bachelor's Degree or a total of 8 years of experience in a relevant field.</span></li>\n<li><span>1 year of experience as a Data Analyst.</span></li>\n<li><span>1 year of experience with FISMA Metrics and Reporting requirements.</span></li>\n<li><span>1 year of experience extracting data from multiple sources including but not limited to: Splunk, Elastic, Crystal Reports, Microsoft Power BI, Tableau, SQL Server, Oracle Business Intelligence Enterprise Edition (OBIEE), Oracle Data Visualizer, and Oracle Visual Analyzer. </span></li>\n<li><span>2 years of experience working to execute NIST 800-37, Risk Management Framework.</span></li>\n<li><span>A security -related certification such as Security +, CISA, Certified Authorization Professional (CAP), or Certified in Governance, Risk and Compliance (CGRC); and/or A certification relating to data analytics such as Certified Data Management Professional (CDMP) or Certified Analytics Professional (CAP).</span></li>\n<li><span>Other relevant certifications include: Microsoft Certified: Power BI Data Analyst Associate, Tableau Desktop Specialist or Certified Associate, Splunk Core Certified Power User, Splunk Certified Data Analyst, Elastic Certified Engineer, Elastic Certified Analyst</span></li>\n<li><span>Must have an Active DOD Secret clearance </span></li>\n</ul>\n<br/>\n<br/>\n<p><span><strong><span>Preferred Qualifications</span></strong></span></p>\n<ul>\n<li><span>2 years of experience as a Data Analyst.</span></li>\n<li><span>2 years of experience with FISMA Metrics and Reporting requirements.</span></li>\n<li><span>Ability to work independently to build dashboards and reports using related tools. </span></li>\n<li><span>Requires strong communication skills and ability to build presentations and conduct training on FISMA metric collection requirements.</span></li>\n<li><span>Knowledge of FISMA Metrics, including methods for measuring and reporting.</span></li>\n<li><span><span>Familiarity with the requirements of and tools used to support </span><span>CDM (Continuous Diagnostics and Mitigation) in the federal government.</span></span></li>\n<li><span>Ability to schedule and lead meetings with a diverse group of government and contractor stakeholders at various levels within the organization, including developing and maintaining agendas, meeting notes, and meeting records, including maintaining a repository of all meeting records.</span></li>\n<li><span>Ability to communicate clearly and effectively via written and verbal communication in both formal and informal situations, including but limited to presenting outcomes of data analysis to a diverse stakeholder group.</span></li>\n<li><span>Ability to adapt to frequent changes in priorities, follow project schedules, meet established deadlines, and proactively communicate risks and issues to the Contractor PM and/or Federal Leads.</span></li>\n<li><span>Possess good listening skills and the ability to detect explicit and implicit needs and wants of the client.</span></li>\n<li><span>Demonstrated ability to exercise good judgment, prioritize multiple tasks, and problem solve under pressure of deadlines and resource constraints.</span></li>\n<li><span>Possess strong analytical and critical thinking skills with the ability to apply them to the client/ contract workspace.</span></li>\n<li><span>Excellent organizational skills and attention to detail.</span></li>\n<li><span>Strong analytical, critical thinking, and problem-solving skills.</span></li>\n<li><span>Must have previous client-engagement experience.</span></li>\n<li><span>DHS HQ or Component- level experience preferred<span>.</span></span></li>\n</ul>\n<br/>\n<br/>\n<p><span>Evolver Federal is an equal opportunity employer and welcomes all job seekers. It is the policy of Evolver Federal not to discriminate based on race, color, ancestry, religion, gender, age, national origin, gender identity or expression, sexual orientation, genetic factors, pregnancy, physical or mental disability, military/veteran status, or any other factor protected by law.</span></p>\n<br/>\n<p><span>Actual salary will depend on factors such as skills, qualifications, experience, market and work location. Evolver Federal offers competitive benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies.</span></p>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "3793305",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Springfield, VA, USA",
+          "published": "2025-07-07T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Virginia",
+              "code": "VA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254928,
+              "name": "Virginia"
+            }
+          ],
+          "title": "Data Analyst",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://absolutecare.workgr8.com/jobs/2188/data-analyst-intern-medical-economics",
+          "cities": [
+            {
+              "asciiname": "Columbia",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4352053,
+              "latitude": "39.24038",
+              "longitude": "-76.83942",
+              "name": "Columbia",
+              "population": 99615,
+              "state": {
+                "asciiname": "Maryland",
+                "code": "MD",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4361885,
+                "name": "Maryland"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/absolutecare/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_JP1Khby.png",
+            "name": "AbsoluteCare",
+            "source_id": 33,
+            "twitter_handle": "absolutecaremed",
+            "website_url": "https://www.absolutecare.com"
+          },
+          "cosine_dist": 0.4245633821679431,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong><span>Job Summary</span></strong></p>\n<p><span>\u00a0</span></p>\n<p><span>This Medical Economics Data Analyst Intern will support the Medical Economics team to design and develop reports and analyze health care utilization, operational and financial data to measure and drive health care delivery and business outcomes through close collaboration with Clinical, Pharmacy, Operations, and Executive leadership.</span></p>\n<p><span>\u00a0</span></p>\n<p><span>The Medical Economics Data Analyst Intern will review, interpret, and analyze clinical and operational data from the Electronic Health Record (eClinicalWorks), pharmacy point of sale system (RX30), health information exchanges (HIE), population health management systems, and health plan payer data and deliver reports and analytics that respond to critical business needs. </span></p>\n<p><span>\u00a0</span></p>\n<p><strong><span>Duties and Responsibilities</span></strong></p>\n<p><span>\u00a0</span></p>\n<ul>\n<li><span>Analyze and regularly report upon clinical and operational care model data from EHR (eClinicalWorks), pharmacy point of sale system (RX30), health information exchanges (HIE), population health management systems, medical and pharmacy claims provided by health plan payers, and other internal and third-party data streams as necessary.</span></li>\n<li><span>Work collaboratively with leadership and stakeholders across the Integrated Clinical Team, Pharmacy, Finance, Medical Center Operations, Business Development, and Executive leadership to define, create, document and implement ad-hoc reports/analytics that support the AbsoluteCare clinical care model evolution and health plan partnerships. </span></li>\n<li><span>Be able to design reports/analytics with key performance metrics, actionability, clinicians, and members in mind; utilize data to not only identify potential impact, but also test and monitor performance of clinical metrics and members\u2019 outcomes</span></li>\n<li><span>Automate manual reporting and develop novel reporting through the use of the Microsoft BI stack and other reporting tools.</span></li>\n<li><span>Communicate analyses, results, and reports in a simple and clear fashion to all levels and functional areas of the organization.</span></li>\n<li><span>Conduct analyses using tools such as SQL, Excel, Power BI, and Python</span></li>\n<li><span>Conduct extensive data mining and analyses to identify trends, opportunities, and best practices.</span></li>\n<li><span>Organize, clarify, and translate business processes into reporting requirements from a diverse set of end users (e.g. executives, clinicians), </span></li>\n<li><span>Interpret medical data fields to understand the population\u2019s compliance with health care industry quality standards (e.g., HEDIS, NCQA).</span></li>\n<li><span>Promote a culture of high-quality reporting and analytics by acting as a peer reviewer for team members.</span></li>\n<li><span>Relate disparate data sets to extract actionable insights</span></li>\n<li><span>Support business needs through the development of ad-hoc and standardized reports as requested by the executive leadership team, as well as internal and external customers.</span></li>\n<li><span>Troubleshoot and align the reporting needs of end users to available data sets.</span></li>\n<li><span>Maintain the security and privacy of all information that is owned by AbsoluteCare or maintained on behalf of the company\u2019s patients, employees, and business partners.</span></li>\n</ul>\n<p><span>\u00a0</span></p>\n<p><span>\u00a0</span></p>\n<p><strong><span>Minimum Qualifications</span></strong></p>\n<p><span>\u00a0</span></p>\n<ul>\n<li><span>Presently enrolled and in good standing with a graduate or undergraduate degree in business, information technology, computer science/data science/data analytics, statistics, mathematics, health sciences, or related field or equivalent work experience required.</span></li>\n<li><span>Sustained excellence in academic performance</span></li>\n<li><span>Demonstrated understanding of health care data interpretation, analysis, and reporting strongly preferred</span></li>\n<li><span>Familiarity with healthcare terminology, health plan organizations, and government sponsored programs strongly preferred.</span></li>\n<li><span>Academic or equivalent exposure to/experience with the Microsoft BI stack, including SSMS, SSRS, SSIS, and Power BI, Power Query, or other Business Intelligence Tools strongly preferred</span></li>\n<li><span>Academic or equivalent advanced proficiency with Microsoft Excel required.</span></li>\n<li><span>Academic or equivalent exposure to relational databases (SQL server), querying, data warehouses, and decision support tools required.</span></li>\n<li><span>Academic or equivalent exposure to Python preferred, experience with machine learning and artificial intelligence libraries strongly preferred.</span></li>\n<li><span>Ability to work independently with limited direction and/or guidance.</span></li>\n<li><span>Capable of balancing numerous and competing priorities.</span></li>\n<li><span>Excellent communication skills with experience collaborating with executives strongly preferred.</span></li>\n<li><span>Insatiable curiosity.</span></li>\n<li><span>Highly organized with strong documentation skills.</span></li>\n<li><span>Passion for data and the act of transforming data to actionable insights.</span></li>\n<li><span>Unafraid to ask questions or for help when necessary.</span></li>\n</ul>\n<p><span>\u00a0</span></p>\n<p><span>\u00a0</span></p>\n<p><strong><span>Working conditions</span></strong></p>\n<p><span>\u00a0</span></p>\n<p><span>This job operates in a professional office environment.\u00a0 This role routinely uses general office equipment.</span></p>\n<p><span>\u00a0</span></p>\n<p><strong><span>Physical requirements</span></strong></p>\n<p><span>\u00a0</span></p>\n<ul>\n<li><span>Ability to communicate clearly and exchange accurate information constantly.</span></li>\n<li><span>Ability to remain stationary for long periods of time.</span></li>\n<li><span>Constantly operates computer, keyboard, copy and fax machine, phone, and other general office equipment.</span></li>\n</ul>\n<p><span>\u00a0</span></p>\n<p><strong><span>Direct reports</span></strong></p>\n<p><span>None.</span></p>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "2188",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Columbia, Maryland, United States",
+          "published": "2025-05-14T16:49:50Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Maryland",
+              "code": "MD",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4361885,
+              "name": "Maryland"
+            }
+          ],
+          "title": "Data Analyst Intern, Medical Economics",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Internship"
+            }
+          ]
+        },
+        {
+          "application_url": "https://absolutecare.workgr8.com/jobs/2238/data-engineer",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/absolutecare/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_JP1Khby.png",
+            "name": "AbsoluteCare",
+            "source_id": 33,
+            "twitter_handle": "absolutecaremed",
+            "website_url": "https://www.absolutecare.com"
+          },
+          "cosine_dist": 0.4274766774293338,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong><span>Job Summary</span></strong></p>\n<p><span>\u00a0</span></p>\n<p><span>This role will help shape AbsoluteCare\u2019s Data Warehouse and Data Strategy for current and future implementations. The Data Engineer with work in close collaboration with AbsoluteCare Leaders to translate Business asks into IT solutions. This role will work on identifying the right solution for both existing and new requirements by enhancing / converting existing systems or creating newer solutions.</span></p>\n<p><span>\u00a0</span></p>\n<p><strong><span>Duties and Responsibilities</span></strong></p>\n<p><span>\u00a0</span></p>\n<ul>\n<li><span>Design and build robust healthcare platform on MS SQL Server.</span></li>\n<li><span>Analyze and integrate healthcare payer data and Clinical EHR data. </span></li>\n<li><span>Follow best SDLC practices for developing IT solutions.</span></li>\n<li><span>Document and communicate strategy used for Design and Development.</span></li>\n<li><span>Develop and deliver on key milestones on roadmap for Data Warehouse.</span></li>\n<li><span>Automate manual reporting and develop novel reporting using the Microsoft BI stack and other reporting tools.</span></li>\n<li><span>Work collaboratively with our MedEcon team, Infrastructure team and Integrated Clinical Team to define, create, document, and implement ad-hoc reports/analytics that support the AbsoluteCare clinical care model and strategy.</span></li>\n<li><span>Conduct analyses using tools such as SQL and Microsoft Excel.</span></li>\n<li><span>Organize, clarify, and translate business processes into reporting requirements from a diverse set of end users (e.g. executives, clinicians).</span></li>\n<li><span>Interpret healthcare data to translate requirements into IT solutions.</span></li>\n<li><span>Relate disparate data sets to extract actionable insights.</span></li>\n<li><span>Support business needs through the development of ad-hoc and standardized reports as requested by the executive leadership team, as well as internal and external customers.</span></li>\n<li><span>Troubleshoot and align the reporting needs of end users to available data sets.</span></li>\n<li><span>Limited/occasional travel for onsite team meetings etc.</span></li>\n</ul>\n<p><span>\u00a0</span></p>\n<p><strong><span>Minimum Qualifications</span></strong></p>\n<p><span>\u00a0</span></p>\n<ul>\n<li><span>Bachelor\u2019s degree in business, information technology, statistics, mathematics, health sciences, or related field or equivalent work experience required.</span></li>\n<li><span>2+ years of combined working experience on Microsoft stack including SSIS, SSMS, .NET <strong>OR</strong> C#</span></li>\n<li><span>Preferred 1-3 years of developing ASP.NET Core Application</span></li>\n<li><span>Preferred 1-3 years of C# Development</span></li>\n<li><span>Preferred 3 years of health care data experience</span></li>\n<li><span>Preferred 1 year of Python experience</span></li>\n<li><span>Intermediate proficiency with Microsoft Excel required.</span></li>\n<li><span>Technical knowledge of relational databases (SQL server), querying, data warehouses, and decision support tools required.</span></li>\n<li><span>Ability to work independently with limited direction and/or guidance.</span></li>\n<li><span>Capable of successfully balancing numerous and competing priorities.</span></li>\n<li><span>Excellent written and verbal communication skills with experience collaborating with executives strongly preferred.</span></li>\n<li><span>Insatiable curiosity.</span></li>\n<li><span>Highly organized with strong documentation skills.</span></li>\n<li><span>Passion for data and the act of transforming data to achieve results.</span></li>\n<li><span>Ability and willingness to travel occasionally.</span></li>\n</ul>\n<p><span>\u00a0</span></p>\n<p><strong><span>Working conditions</span></strong></p>\n<p><span>\u00a0</span></p>\n<p><span>This job operates in a professional office environment and/or in a remote capacity.\u00a0 This role routinely uses general office equipment. </span></p>\n<p><span>\u00a0</span></p>\n<p><strong><span>Physical requirements</span></strong></p>\n<p><span>\u00a0</span></p>\n<ul>\n<li><span>Ability to communicate clearly and exchange accurate information constantly.</span></li>\n<li><span>Ability to remain stationary for long periods of time.</span></li>\n<li><span>Constantly operates computer, keyboard, copy and fax machine, phone, and other general office equipment.</span></li>\n</ul>\n<ul>\n<li><span>Ability to occasionally move objects up to 20 lbs.</span></li>\n</ul>\n<p><span>\u00a0</span></p>\n<p><strong><span>Direct reports</span></strong></p>\n<p><span>\u00a0</span></p>\n<p><span>None.</span></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "2238",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-06-04T21:08:01Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Data Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://axos.wd5.myworkdayjobs.com/en-US/Axos/job/HQ---San-Diego-CA/Data-Analytics-Engineer_JR2668",
+          "cities": [
+            {
+              "asciiname": "San Diego",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391811,
+              "latitude": "32.71571",
+              "longitude": "-117.16472",
+              "name": "San Diego",
+              "population": 1394928,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/axosbank/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_5ZUi5hL.png",
+            "name": "Axos Bank",
+            "source_id": 14,
+            "twitter_handle": "axosbank",
+            "website_url": "https://www.axosbank.com/"
+          },
+          "cosine_dist": 0.429506468144508,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Axos Bank<p></p><p></p><p><b>Target Range:</b></p>$80,000.00/Yr. - $100,000.00/Yr.<p><span>Actual starting pay will vary based on factors including, but not limited to, geographic location, experience, skills, specialty, and education.</span></p><p></p><p></p>Eligible for an Annual Discretionary Cash Bonus Target: 10%<p></p><p></p>Eligible for an Annual Discretionary Restricted Stock Units Bonus Target: 10%<p></p><p></p><p><span>These discretionary target bonuses may be awarded semi-annually based upon your achievement of performance goals and targets.</span></p><p></p><p></p><p><b>About This Job</b></p>Analytics Engineers are tasked with designing, constructing, and maintaining the robust technical infrastructure needed for data analysis. Analytics engineers work closely with business professionals, data scientists, and analysts to collect and organize data, as well as, develop data visualization tools. This role also performs production support and Change Management functions.<p></p><p></p><p>Responsibilities:</p><ul><li>Partner with Stakeholders and Enterprise Data Warehouse to create best-in-class Data Analytics solutions for the Consumer Bank</li><li>Collaborate with and support data scientists, data engineers, business and data analysts</li><li>Designing, building, testing, and deploying logical and physical data models across on-premise and AWS solutions</li><li>Use business intelligence, data science, and visualization tools to build data products</li><li>Build, and document automated and scalable data pipelines</li><li>Participate in the design, building, and maintenance of data driven engines</li><li>Provide insight and recommendations to the data team and stakeholders</li><li>Performs code reviews, continuous integration and delivery, release management, testing activities, DevOps, and version control</li></ul><p></p><p>Requirements:</p><ul><li>Bachelors degree</li><li>1 + years experience in Data Engineering, BI Engineering and similar role</li><li>Experience in SQL programming and data transformation skills</li><li>Experience in DBT programming</li><li>Experience making sense of data for analytical insights</li><li><span>Experience building multi-step ETL jobs/data pipelines </span></li></ul><p></p><p></p><p><b>Axos Employee Benefits May Include:</b></p><ul><li><p><span>Medical, Dental, Vision, and Life Insurance</span></p></li><li><p><span>Paid Sick Leave, 3 weeks\u2019 Vacation, and Holidays (about 11 a year)</span></p></li><li><p><span>HSA or FSA account and other voluntary benefits</span></p></li><li><p><span>401(k) Retirement Saving Plan with Employer Match Program and 529 Savings Plan</span></p></li><li><p><span>Employee Mortgage Loan Program and free access to an Axos Bank Account with Self-Directed Trading</span></p></li></ul><p></p><p></p><p><b>About Axos</b></p><p></p><p>Born digital-first, Axos delivers financial tools and services that allow individuals, small businesses, and companies to access and manage their money how, when, and where they want. We\u2019re a diverse team of dynamic, insightful, and independent innovators who are excited to provide technology-driven solutions that offer unbeatable value to our customers.</p><p></p><p></p><p>Axos Financial is our holding company and is publicly traded on the New York Stock Exchange under the symbol \"AX\" (NYSE: AX).</p><p></p><p><a href=\"https://www.axosbank.com/Careers\" rel=\"noopener noreferrer\" target=\"_blank\">Learn more about working at Axos</a></p><p></p><p></p><p><b>Pre-Employment Background Check and Drug Test:</b></p><p></p><p>All offers are contingent upon the candidate successfully passing a credit check, criminal background check, and pre-employment drug screening, which includes screening for marijuana. Axos Bank is a federally regulated banking institution. At the federal level, marijuana is an illegal schedule 1 drug; therefore, we will not employ any person who tests positive for marijuana, regardless of state legalization.</p><p></p><p></p><p><b>Equal Employment Opportunity:</b></p><p></p><p>Axos is an Equal Opportunity employer. We are committed to providing equal employment opportunities to all employees and applicants without regard to race, religious creed, color, sex (including pregnancy, breast feeding and related medical conditions), gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship status, military and veteran status, marital status, age, protected medical condition, genetic information, physical disability, mental disability, or any other protected status in accordance with all applicable federal, state, and local laws.</p><p></p><p></p><p><b>Job Functions and Work Environment:</b></p><p></p><p>While performing the duties of this position, the employee is required to sit for extended periods of time. Manual dexterity and coordination are required while operating standard office equipment such as computer keyboard and mouse, calculator, telephone, copiers, etc.</p><p></p><p></p><p><span>The work environment characteristics described here are representative of those an employee may encounter while performing the essential functions of this position. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions of this position.</span></p>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "JR2668",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Diego HQ 4350, United States",
+          "published": "2025-05-07T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "100000",
+          "salary_min": "80000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Data Analytics Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 2,
+      "filters_applied": 6,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://phg.tbe.taleo.net/phg03/ats/careers/requisition.jsp?org=ORBIS&cws=42&rid=2782",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/orbis-inc-/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_syURYVf.png",
+            "name": "ORBIS Inc",
+            "source_id": 34,
+            "twitter_handle": "Orbis_Inc",
+            "website_url": "https://www.orbisinc.net/"
+          },
+          "cosine_dist": 0.3025965405962906,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong><u>Job Description:</u></strong><br/><br/>\u00a0Create efficiencies and effectiveness of internal operations by discerning methods that will improve current frameworks, models and techniques, using research, data-driven analysis, and data modeling techniques to inform decision-making.<span>\u00a0 </span>Task automation, pattern recognition, and contextual reasoning.<span>\u00a0 </span>Shall have the capability to develop and implement Robotic Process Automation (RPA) of repetitive and routine manual transactional processes, employ data mining methods for structured and unstructured data, and configure large, complex data sets using sophisticated software and appropriate methods to uncover patterns in data, and establish hidden relationships. Have the capability to employ analytics, statistical methods and machine learning in building predictive models. Apply advanced knowledge of statistical and mathematical theories and techniques that relate to weighting, outlier and missing data adjustments, data analysis, projections, and variance estimation. Design and implement analytical opportunity projects that apply valid analytical techniques and use information obtained from baselines or historical data to structure uncompromised and efficient analyses. This work requires exploration and hypothesis development to gain insight or knowledge from the data.<span> </span>Implement troubleshooting and problem-solving capabilities and demonstrate proficient knowledge of Applied Predictive Technologies, Excel, Statistical Analysis Software (SAS), R Programming Language (R), SQL, Python, Tableau, UiPath, and other reporting and associated tools to harness data and turn it into insights to answer crucial business questions from internal and external data sources. Critical analysis of tasks to support the information products it produces. This may involve managing repositories of information to facilitate information access and reuse, such as data warehouses and knowledge management archives.</p><p><span>\u00a0 </span>Tasks may include:</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Analytics and Statistical Functions</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Modeling and Simulation</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Natural Language Machine Learning Algorithms</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Evidence-Based Testing and Evaluation</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Verification and Validation</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Applying Sampling Techniques</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Analyzing, Assessing, and Reporting Findings</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Identifying Improvement Opportunities and Solutions</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Management</p><p>\u2022<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Visualization</p><ul><li>The salary for this position is 70,000 - 80,000</li></ul><p>\u00a0</p><p><strong><u>Skills and Experiences:</u></strong></p><ul><li>Must be a U.S. citizen</li><li>A secret security clearance</li></ul><p><br/><br/><br/><br/><strong><u>Degree Requirements: </u></strong><span ,=\"\" 12.0pt;\"=\"\" new=\"\" roman\"=\"\" serif;font-size:=\"\" times=\"\"><span>Bachelor's Degree</span></span></p>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "2782",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "CA, US",
+          "published": "2025-07-01T16:06:18Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "80000",
+          "salary_min": "70000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Data Analyst, DATABASE MANAGEMENT ANALYST I - AI",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://phg.tbe.taleo.net/phg03/ats/careers/requisition.jsp?org=ORBIS&cws=42&rid=2781",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/orbis-inc-/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_syURYVf.png",
+            "name": "ORBIS Inc",
+            "source_id": 34,
+            "twitter_handle": "Orbis_Inc",
+            "website_url": "https://www.orbisinc.net/"
+          },
+          "cosine_dist": 0.3029319527518336,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span><strong>\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0* MUST BE A U.S. Citizen*</strong></span></p><p><strong><u>Job Description:</u></strong></p><ul><li>Provide recommendations to the Government on how to strategically create efficiencies and effectiveness of production and installation operations, when possible, by discerning methods with the Government that will improve current frameworks, models and techniques, using research, data-driven analysis, and data modeling techniques to inform decision-making.<span>\u00a0\u00a0</span></li><li>Use pattern recognition, and contextual reasoning.<span>\u00a0\u00a0</span></li><li>Capability to mine data and configure large, complex data sets using sophisticated software and appropriate methods to uncover patterns in data and establish hidden relationships.\u00a0</li><li>Have the capability to employ analytics, statistical methods and machine learning in building predictive models.\u00a0</li><li>Apply advanced knowledge of statistical and mathematical theories and techniques that relate to weighting, outlier and missing data adjustments, data analysis, projections and variance estimation.\u00a0</li><li>Design analytical opportunity projects that apply valid scientific techniques and utilize information obtained from baselines or historical data to structure uncompromised and efficient analyses.\u00a0</li><li>This work requires exploration and hypothesis development to gain insight or knowledge from the data.<span>\u00a0</span></li><li>Implement troubleshooting and problem-solving capabilities and demonstrate proficient knowledge of Applied Predictive Technologies, Excel, SAS, R, SQL, Python, Tableau, UiPath, and other reporting and associated tools to harness data and turn it into insights to answer crucial business questions from internal and external data sources.\u00a0</li><li>Use critical analysis of tasks to support the information products it produces.\u00a0</li><li>This may involve managing repositories of information to facilitate information access and reuse, such as data warehouses and knowledge management archives.</li><li>The salary for this position is <strong>$56,200 -$66,200</strong></li></ul><p><br/>Tasks may include:</p><ul><li><p>Data Analytics and Statistical Functions</p></li><li><p>Modeling and Simulation</p></li><li><p><span>\u00a0</span>Natural Language Machine Learning Algorithms</p></li><li><p><span>\u00a0</span>Evidence-Based Testing and Evaluation</p></li><li><p><span>\u00a0</span>Verification and Validation</p></li><li><p>Applying Sampling Techniques</p></li><li><p><span>\u00a0</span>Analyzing, Assessing, and Reporting Findings</p></li><li><p>Identifying Improvement Opportunities and Solutions</p></li><li><p>Data Management</p></li><li><p>Data Visualization<br/>\u00a0</p></li></ul><p><strong><u>Skills and Experiences:</u></strong></p><ul><li>A secret security clearance</li></ul><p><br/><br/><br/><strong><u>Degree Requirements:\u00a0</u></strong></p><ul><li><span>Bachelor's Degree</span></li></ul>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "2781",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "CA, US",
+          "published": "2025-07-02T15:28:05Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "66200",
+          "salary_min": "56200",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Data Analyst, DATABASE MANAGEMENT ANALYST I - DATA",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.lever.co/cfgi/78a974a7-844b-4057-8a56-bbbed4969f38",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/thecorporatefinancegroup",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_QcGYkRw.png",
+            "name": "CFGI",
+            "source_id": 6,
+            "twitter_handle": null,
+            "website_url": "https://www.cfgi.com/"
+          },
+          "cosine_dist": 0.4006056195679889,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "CFGI is seeking an experienced data-driven team member to join the Data and Analytics team in Business Transformation as a Director. As a member of the team, you will be collaborating with clients by creating, developing, designing, and implementing processes and tools that will change how our clients use their most powerful resource \u2013 data. The Data and Analytics team helps clients define data strategies, build automation processes, and develop visualizations + predictive analytics tools to deliver impactful solutions and help our clients achieve business objectives using a data driven approach.\u00a0You will be responsible for managing various client projects, communicating business objectives to cross-functional stakeholders and providing input on both business process operations and data analytics tool specifications. You will be expected to work independently yet collaboratively with key stakeholders across a client\u2019s organization to oversee projects and drive transformation. Additional responsibilities include tasks specific to scope development, budget creation and monitoring, as well as development of internal tools and templates to help drive team development.\u00a0An effective team member can incorporate a strong CPA/Finance and technical background in building client solutions to address client\u2019s business needs using data analytics tools. The team is tool agnostic in building a customized solution for our clients and uses various tools such as Python or Alteryx for data business process automation and PowerBI or Tableau for dashboarding. Effective communication and organizational skills will be imperative to your success in this role. Requisite working knowledge gained through professional working experience on data analytics projects is foundational to successfully initiate, plan, execute, monitor, control, and close projects.\u00a0\u00a0<u><b>Roles and Responsibilities:</b></u><br/>\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Design, develop and implement data warehouse strategies that align with the client\u2019s goals and business objectives.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Integrate new data platforms with existing data warehouses. Develop and maintain extract, transform, and load (ETL) processes.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Build and maintain data warehouse objects and create support documentation.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Strong problem-solving skills with ability to work independently, owning and driving projects from requirements through execution by implementing various data analytics solutions.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Ensure accuracy, integrity, security, compliance, and backups of data warehouse and create disaster recovery plans.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Optimize data warehouses storage, scalability and performance to technical requirements.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Implement business logic for reporting and analysis.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Work closely with stakeholders to understand their business needs, developing and maintaining strong internal and client relationships to manage cross-functional projects/initiatives.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Director-level candidates must have project management experience in cross-functional engagements including accounting/finance, FP&amp;A, modeling, and/or tech implementation.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Must be able to effectively communicate complex, technical topics to a novice, non-technical audience with a passion for collaboration, learning new technologies, and client success.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Ability to manage individual and supporting staff workflows and task responsibilities.<br/><u><b>Skills and Competencies:</b></u><br/>\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Modeling and Analytics\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>ETL Design and Data Pipelines\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Architecture Design\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Relational / Non-relational Databases\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data warehouse schemas (star, snowflake, and hybrid)\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Restful APIs and Middleware\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Programming (e.g., SQL, Java, Python, R)\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>RDMS (relational database management systems) such as SQL Server, Oracle, AWS Redshift\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Exposure to data platforms (e.g., Snowflake, Databricks)\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Master Data Management and Data Governance\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Disaster Recovery, Security, and User Access\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data portioning, indexing, and query optimization\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Solution Architecture\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Workflow Automation\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Engineering\u00a0<u><b>Qualifications and Capabilities:</b></u><br/>We would like individuals to have a balanced breakdown of the following skills:\u00a01)<span>\u00a0\u00a0\u00a0\u00a0 </span>Must have: The candidate should have strong soft skills and general areas of technical competence, as this is the backbone of the candidate\u2019s day to day work in the Business Transformation group here at CFGI.2)<span>\u00a0\u00a0\u00a0\u00a0 </span>\u2018Major\u2019 concentration: At least one technical skill that the user is Certified in and has been using on a consistent basis for 4+ years; Considers themselves near \u2018fluent\u2019 or \u2018super-user\u2019.3)<span>\u00a0\u00a0\u00a0\u00a0 </span>\u2018Minor\u2019 concentrations: \u00a0At least 3+ technical skills that the individual has at the very least.\u00a0<u><b>Must Have (Core Experience):</b></u>\u00a0\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Bachelor\u2019s degree is required; educational backgrounds in quantitative fields like Accounting/Finance, Information Systems, Statistics, and Computer Science is preferred.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>CPA or other relevant designations are preferred.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Analytics background and experience, preferably in a client service environment.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Solid communication, teaming, presentation and project management skills.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Ability to research and generate ad-hoc solutions to problems.\u00a0<u><b>Major/Minor Competencies:</b></u><br/>\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Programming/Scripting: Python, Java (R acceptable but not preferred).\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Query: SQL Server, Oracle, PostgreSQL, MySQL, MongoDB, Cassandra.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Relational Data: Database syntax (Table Structure, Joins, Filters).\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Warehouses: Snowflake, AWS Redshift, Google BigQuery, Azure Synapse.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Data Pipeline: Apache Airflow, Luigi, Kafka.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Analytics: Apache Spark.\u00b7<span>\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 </span>Automation: Kubernetes, Docker, Terraform.",
+          "enrichments": {},
+          "experience_level": "EX",
+          "expired": null,
+          "ext_id": "78a974a7-844b-4057-8a56-bbbed4969f38",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-07-02T04:34:42Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Data & Analytics - Data Warehouse Director",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://sonicelectronix-talent.freshteam.com/jobs/PUOUV0kNQTf1/data-analyst-remote",
+          "cities": [
+            {
+              "asciiname": "Louisville",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4299276,
+              "latitude": "38.25424",
+              "longitude": "-85.75941",
+              "name": "Louisville",
+              "population": 243639,
+              "state": {
+                "asciiname": "Kentucky",
+                "code": "KY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254925,
+                "name": "Kentucky"
+              },
+              "timezone": "America/Kentucky/Louisville"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/sonic-electronix-inc./",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_lJ8QTqa.png",
+            "name": "Sonic Electronix",
+            "source_id": 49,
+            "twitter_handle": "sonicelectronix",
+            "website_url": "https://www.sonicelectronix.com/"
+          },
+          "cosine_dist": 0.4088771678301165,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<span>We are looking for a Data Analyst who will be responsible for developing, implementing, and optimizing programmatic advertising campaigns across multiple platforms.</span><span><br/></span><span><strong>Responsibilities</strong></span><ul><li>Effectively communicate digital strategies and rationale for tactical approaches of each campaign</li><li>Be a platform expert, familiar with all optimization levers and features of the DSP</li><li>Stay apprised of current and new DSP functionality and/or data offerings and successfully deploy on relevant campaigns</li><li>Keep up-to-date with industry trends and be a subject matter expert on programmatic media buying</li><li>Collaborate with IT, Ad Operations, and Media Planning Teams on site tagging, creative tag delivery, campaign strategy/execution, and reporting</li><li>Collaborate with Analytics and Database Teams to leverage DMP segments for specialized targeting</li><li>Spot opportunities for new tactics/improved ROI/forecast investment and return</li><li>Become a platform expert, familiar with all optimization levers and features of the DSP</li><li>Set up programmatic campaigns for launch (creative trafficking, testing, tag management, ad server campaign setup)</li><li>Help identify new opportunities, and present recommendations for growth</li></ul><span><br/></span><span><strong>Qualifications</strong></span><ul><li>Bachelor\u2019s degree in a technical or business discipline (Economics, Business, Engineering, Mathematics)</li><li>At least 1 year experience in an analytical capacity</li><li>Competitive monitoring tools, ComScore, Compete, Pathmatics, is preferred</li><li>Experience buying or selling media on an advertising platform (DSP, SSP, Google AdWords)</li><li>Proven technical knowledge to understand how to utilize our tech stack to design and optimize campaigns</li><li>Expert in Excel and/or Spreadsheets</li></ul><br/><span><strong>What We Offer</strong></span><span>You\u2019ll get sweet discounts on all the audio and electronics your ears and wallet can handle, but the fun doesn\u2019t stop there. A list of our perks include:</span><ul><li>Competitive compensation package, including salary, bonuses on hiring goals, and company merit-based bonuses</li><li>Entrepreneurial, can-do passionate team</li><li>Driven work environment that recognizes, respects and appreciates results</li><li>Discounts on all the gear we sell</li><li>No red tape or difficult access to management</li></ul><br/><span><strong>About Us</strong></span><span>We use the gear we sell and love spreading audio bliss! We\u2019re excited about our next chapter where we\u2019re looking to revolutionize online shopping for audio in the car and on the go. We\u2019re welcoming and excited to add super talented people to join this mission.</span><br/><span>We\u2019re a fun, energetic, successful dot-com with a great work environment and passion for audio. We have a casual dress code, plenty of products to geek out with, and growth in our future to get excited about.</span>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "PUOUV0kNQTf1",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Kentucky, Louisville, United States of America",
+          "published": "2025-04-12T12:28:44Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Kentucky",
+              "code": "KY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254925,
+              "name": "Kentucky"
+            }
+          ],
+          "title": "Data Analyst (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.lever.co/cfgi/577ef467-552d-4136-ac07-ed34630a5b78",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/thecorporatefinancegroup",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_QcGYkRw.png",
+            "name": "CFGI",
+            "source_id": 6,
+            "twitter_handle": null,
+            "website_url": "https://www.cfgi.com/"
+          },
+          "cosine_dist": 0.4139141607885105,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>OFFERING:</b>\u00a0Strategic Finance and Analytics\u00a0<b>LEVEL:</b>\u00a0Director\u00a0<b>MARKET LOCATION:</b>\u00a0Location Agnostic*\u00a0*Must be open to potential travel per client requirements.\u00a0<br/>CFGI is seeking a data driven team member to join the Data and Analytics team in Business Transformation as a Director. As a member of the team, you will be collaborating with clients by creating, developing, designing, and implementing processes and tools that will change how our clients use their most powerful resource \u2013 data. The Data and Analytics team helps clients define data strategies, build automation processes, and develop visualizations + predictive analytics tools to deliver impactful solutions and help our clients achieve business objectives using a data driven approach.\u00a0You will be responsible for managing various client projects, communicating business objectives to cross-functional stakeholders and providing input on both business process operations and data analytics tool specifications. You will be expected to work independently yet collaboratively with key stakeholders across a client\u2019s organization to oversee projects and drive transformation. Additional responsibilities include tasks specific to scope development, budget creation and monitoring, as well as development of internal tools and templates to help drive team development.\u00a0An effective team member can incorporate a strong CPA/Finance background in building client solutions to address client\u2019s business needs using data analytics tools. The team is tool agnostic in building a customized solution for our clients and uses various tools such as Python or Alteryx for data business process automation and PowerBI or Tableau for dashboarding. Effective communication and organizational skills will be imperative to your success in this role. Requisite working knowledge gained through professional working experience on data analytics projects is foundational to successfully initiate, plan, execute, monitor, control, and close projects.\u00a0\u00a0<b>Roles and Responsibilities:</b><br/>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Hands-on experience translating data and analytics into actionable insights with ability to create reports and present observations to clients in a clear and concise manner.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Able to design and execute the transformation and analysis of large structured and unstructured / quantitative and qualitative datasets.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Strong problem-solving skills with ability to work independently, owning and driving projects from requirements through execution by implementing various data analytics solutions.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Work closely with stakeholders to understand their business needs, developing and maintaining strong internal and client relationships to manage cross-functional projects/initiatives.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Director-level candidates must have project management experience in cross-functional engagements including accounting/finance, FP&amp;A, modeling, and/or tech implementation.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Must be able to effectively communicate complex, technical topics to a novice, non-technical audience with a passion for collaboration, learning new technologies, and client success.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Ability to manage individual and supporting staff workflows and task responsibilities.<br/><b>Skills and Competencies:</b><br/>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Alteryx\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Power Automate\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 PowerBI\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Tableau\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Data Architecture\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Data Modeling / Analytics\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Strong Excel skills\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Finance/Accounting background\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Data Science\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Data Visualization\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Solution Architecture\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Workflow Automation\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Programming (e.g., SQL, Java, Python, R)\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 RDMS (relational database management systems)\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Exposure to data platforms (e.g., Snowflake, Databricks)\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Data Engineering<br/><b>Qualifications and Capabilities:</b><br/>We would like individuals to have a balanced breakdown of the following skills:<br/>1) Must have: The candidate should have strong soft skills and general areas of technical competence, as this is the backbone of the candidate\u2019s day to day work in the Business Transformation group here at CFGI.2) \u2018Major\u2019 concentration: At least one technical skill that the user is Certified in and has been using on a consistent basis for 2+ years; Considers themselves near \u2018fluent\u2019 or \u2018super-user\u2019.3) \u2018Minor\u2019 concentrations: \u00a0At least 2+ technical skills that the individual has at the very least.<br/><b>Must Have (Core Experience):</b><br/>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Bachelor\u2019s degree is required; educational backgrounds in quantitative fields like Accounting/Finance, Information Systems, Statistics, and Computer Science is preferred.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 CPA or other relevant designations are preferred.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Analytics background and experience, preferably in a client service environment.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Solid communication, teaming, presentation and project management skills.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Ability to research and generate ad-hoc solutions to problems.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Strong Excel skills \u2013 Using formulas (VLOOKUP, SUMIF, IF statements, INDEX/MATCH etc.).<br/><b>Major/Minor Competencies:</b><br/>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 ETL Automation: Alteryx.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Visualization: Tableau / MSFT PowerBI.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Code-Based: Python (R acceptable but not preferred).\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Data Query: SQL (T-SQL) / (mySQL acceptable but not preferred).\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Relational Data: Understanding of Database syntax (Table Structure, Joins, Filters).",
+          "enrichments": {},
+          "experience_level": "EX",
+          "expired": null,
+          "ext_id": "577ef467-552d-4136-ac07-ed34630a5b78",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-05-18T06:26:27Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Data & Analytics - Director",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers-newmillennium.icims.com/jobs/5477/data-market-analyst/job?in_iframe=1",
+          "cities": [
+            {
+              "asciiname": "Fort Wayne",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4920423,
+              "latitude": "41.13060",
+              "longitude": "-85.12886",
+              "name": "Fort Wayne",
+              "population": 260326,
+              "state": {
+                "asciiname": "Indiana",
+                "code": "IN",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4921868,
+                "name": "Indiana"
+              },
+              "timezone": "America/Indiana/Indianapolis"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/new-millennium-steel-joists/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_D3Nr6M6.png",
+            "name": "New Millennium",
+            "source_id": 16,
+            "twitter_handle": null,
+            "website_url": "https://www.newmill.com/"
+          },
+          "cosine_dist": 0.41709431427369015,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2>Division</h2>New Millennium\n<h2>Overview</h2>\n<p>As an analyst, you will support the Lightning Platform within Salesforce for the New Millennium, specifically using your analytical and critical thinking skills for maintenance and development. Also, support future divisional integrations, analytics, data management and documentation. This could include T-CRM, Tableau, or Qlick. This role requires technical skills, diligence, the ability to create documentation, and an eagerness to learn. Previous experience with relational databases, data normalization, parent-child relationships, object structure, field mapping, and dataflows are necessary.</p>\n<h2>Responsibilities</h2>\n<ul>\n<li>Admin. and T-CRM (Einstein Analytics) Tasks in Salesforce </li>\n<li>Admin. With Qlick and Tableau \u00a7 Review, analyze, troubleshoot, and resolve issues expressed by the sales team </li>\n<li>Collect, enter, and/or test data into analytics tools </li>\n<li>Test sandbox and production data against source ERP </li>\n<li>Support planned deployment activities </li>\n<li>Aid with defining scope and requirements </li>\n<li>Assist with testing of new functionalities and enhancements </li>\n<li>Aid with building and implementing Salesforce solutions </li>\n<li>Monitors function, data, and effectiveness of sales reporting tools and processes </li>\n<li>Extract data from various sources to create datasets </li>\n<li>Assist in various applications development, maintaining documentation, and analytics</li>\n</ul>\n<h2>Qualifications</h2>\n<p><strong>Required:\u00a0</strong></p>\n<ul>\n<li><p>Excellent listening skills, inquisitive, and self-motivated\u00a0</p></li>\n<li><p>Familiar with business intelligence (BI) tools</p></li>\n<li><p>Solid skills in Microsoft Excel and PowerPoint</p></li>\n<li><p>Strong attention to detail with analytical and problem-solving skills</p></li>\n<li><p>Continuous improvement mindset - Plans strategies to ensure error-free work and conveys this attitude in the daily performance</p></li>\n<li><p>Process and data driven</p></li>\n<li><p>Create and maintain documentation that is logical and structured</p></li>\n<li><p>Finds value rather than offense with product delivery evaluations</p></li>\n<li><p>Strong desire to learn and likes to take on a challenge</p></li>\n</ul>\n<p><strong>Preferred:\u00a0</strong></p>\n<ul>\n<li>Salesforce, CRM experience, PowerPoint skills</li>\n<li>Familiarity with business process automations including (but not limited to): Lightning Flow, workflow rules, advanced formulas, approval processes, and flow builder/process builder</li>\n<li>Salesforce SAQL, SQL</li>\n<li>Salesforce Admin. or Analytics Certifications</li>\n<li>Familiarity with incorporating data sources into Tableau or Qlick</li>\n<li>Knowledge of GitHub and Heroku Environments</li>\n<li>Steel industry experience</li>\n</ul>\n<p><strong><em>Steel Dynamics, Inc., and all affiliated entities are equal opportunity employers.</em></strong></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": null,
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Fort Wayne, IN, United States",
+          "published": "2025-08-12T06:51:26Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Indiana",
+              "code": "IN",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4921868,
+              "name": "Indiana"
+            }
+          ],
+          "title": "Data Market Analyst",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://evolverinc.applicantpro.com/jobs/3793305",
+          "cities": [
+            {
+              "asciiname": "Springfield",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4787117,
+              "latitude": "38.78928",
+              "longitude": "-77.18720",
+              "name": "Springfield",
+              "population": 30484,
+              "state": {
+                "asciiname": "Virginia",
+                "code": "VA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254928,
+                "name": "Virginia"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/evolver/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_HdRJczu.png",
+            "name": "Evolver",
+            "source_id": 25,
+            "twitter_handle": "evolverinc",
+            "website_url": "https://evolverinc.com/"
+          },
+          "cosine_dist": 0.418687189772434,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span>Evolver Federal is seeking a <strong>Data Analyst</strong> to support its Federal client in Springfield, VA in satisfying FISMA and OMB reporting requirements. The Data Analyst will lead data gathering efforts across a diverse stakeholder group, compile the data, conduct data analysis across all data collected, develop dashboards and data visualizations to show compliance trends and identify data anomalies. </span></p>\n<p><span>The successful candidate will possess a background in data analytics and cybersecurity with knowledge of FISMA Scorecard requirements and FISMA metrics. The candidate must have previous experience compiling data, building reports, developing dashboards and other data visualizations, performing data analysis and communicating outcomes of data analysis to stakeholders at varying levels across the organization.</span></p>\n<br/>\n<p><span><strong>Responsibilities:</strong></span></p>\n<ul>\n<li><span>Extract and integrate data from various data sources to support the creation of dashboards and visualizations that track FISMA metrics and cybersecurity performance indicators. </span></li>\n<li><span>Perform data analysis, build reports, develop dashboards. </span></li>\n<li><span>Lead data gathering efforts across a large and diverse stakeholder group in response to data calls. </span></li>\n<li><span>Build and develop presentations and develop and conduct training on FISMA metric collection requirements. </span></li>\n<li><span>Create draft and final FISMA scorecards and reports (monthly, quarterly, annual).</span></li>\n<li><span>Track changes, artifacts, and justifications for delivery to Federal Leads, HQ Leadership, Deputy CISO, OMB, and Congress.</span></li>\n<li><span>Revise reporting formats and data extracts as needed.</span></li>\n<li><span>Prepare/ document instructions to support data calls relating to FISMA requirements and distribute to stakeholders.</span></li>\n<li><span>Extract and consolidate data from independent submissions; analyze discrepancies in data and obtain justifications for discrepancies per OMB requirements.</span></li>\n<li><span>Generate quarterly and annual performance trend reports to support OMB requirements.</span></li>\n<li><span>Develop compliance dashboards using centralized security authorization data.</span></li>\n<li><span><span>Conduct exploratory data analysis on large datasets for cybersecurity insights</span><span>.</span></span></li>\n<li><span>Provide responses for cybersecurity-related audits based on requests for information received.</span></li>\n<li><span>Coordinate with SMEs to gather, validate, and finalize cybersecurity reports.</span></li>\n<li><span>Prepare executive summaries, talking points, and slide decks for CISO/CIO briefings.</span></li>\n<li><span>Provide training on performance plans/ compliance requirements, scorecard/compliance metrics, and reporting processes.</span></li>\n<li><span>Lead and engage in collaborative discussions with SMEs and stakeholders to ensure accurate and timely reporting.</span></li>\n<li><span>Perform other duties as assigned by the Government.</span></li>\n<li><span>Ability to work efficiently and effectively in a dynamic and fast-paced environment.</span></li>\n</ul>\n<br/>\n<p><span><strong>Basic Qualifications</strong></span></p>\n<ul>\n<li><span>5 years of related experience with a Bachelor's Degree or a total of 8 years of experience in a relevant field.</span></li>\n<li><span>1 year of experience as a Data Analyst.</span></li>\n<li><span>1 year of experience with FISMA Metrics and Reporting requirements.</span></li>\n<li><span>1 year of experience extracting data from multiple sources including but not limited to: Splunk, Elastic, Crystal Reports, Microsoft Power BI, Tableau, SQL Server, Oracle Business Intelligence Enterprise Edition (OBIEE), Oracle Data Visualizer, and Oracle Visual Analyzer. </span></li>\n<li><span>2 years of experience working to execute NIST 800-37, Risk Management Framework.</span></li>\n<li><span>A security -related certification such as Security +, CISA, Certified Authorization Professional (CAP), or Certified in Governance, Risk and Compliance (CGRC); and/or A certification relating to data analytics such as Certified Data Management Professional (CDMP) or Certified Analytics Professional (CAP).</span></li>\n<li><span>Other relevant certifications include: Microsoft Certified: Power BI Data Analyst Associate, Tableau Desktop Specialist or Certified Associate, Splunk Core Certified Power User, Splunk Certified Data Analyst, Elastic Certified Engineer, Elastic Certified Analyst</span></li>\n<li><span>Must have an Active DOD Secret clearance </span></li>\n</ul>\n<br/>\n<br/>\n<p><span><strong><span>Preferred Qualifications</span></strong></span></p>\n<ul>\n<li><span>2 years of experience as a Data Analyst.</span></li>\n<li><span>2 years of experience with FISMA Metrics and Reporting requirements.</span></li>\n<li><span>Ability to work independently to build dashboards and reports using related tools. </span></li>\n<li><span>Requires strong communication skills and ability to build presentations and conduct training on FISMA metric collection requirements.</span></li>\n<li><span>Knowledge of FISMA Metrics, including methods for measuring and reporting.</span></li>\n<li><span><span>Familiarity with the requirements of and tools used to support </span><span>CDM (Continuous Diagnostics and Mitigation) in the federal government.</span></span></li>\n<li><span>Ability to schedule and lead meetings with a diverse group of government and contractor stakeholders at various levels within the organization, including developing and maintaining agendas, meeting notes, and meeting records, including maintaining a repository of all meeting records.</span></li>\n<li><span>Ability to communicate clearly and effectively via written and verbal communication in both formal and informal situations, including but limited to presenting outcomes of data analysis to a diverse stakeholder group.</span></li>\n<li><span>Ability to adapt to frequent changes in priorities, follow project schedules, meet established deadlines, and proactively communicate risks and issues to the Contractor PM and/or Federal Leads.</span></li>\n<li><span>Possess good listening skills and the ability to detect explicit and implicit needs and wants of the client.</span></li>\n<li><span>Demonstrated ability to exercise good judgment, prioritize multiple tasks, and problem solve under pressure of deadlines and resource constraints.</span></li>\n<li><span>Possess strong analytical and critical thinking skills with the ability to apply them to the client/ contract workspace.</span></li>\n<li><span>Excellent organizational skills and attention to detail.</span></li>\n<li><span>Strong analytical, critical thinking, and problem-solving skills.</span></li>\n<li><span>Must have previous client-engagement experience.</span></li>\n<li><span>DHS HQ or Component- level experience preferred<span>.</span></span></li>\n</ul>\n<br/>\n<br/>\n<p><span>Evolver Federal is an equal opportunity employer and welcomes all job seekers. It is the policy of Evolver Federal not to discriminate based on race, color, ancestry, religion, gender, age, national origin, gender identity or expression, sexual orientation, genetic factors, pregnancy, physical or mental disability, military/veteran status, or any other factor protected by law.</span></p>\n<br/>\n<p><span>Actual salary will depend on factors such as skills, qualifications, experience, market and work location. Evolver Federal offers competitive benefits, including health, dental and vision insurance, 401(k), flexible spending account, and paid leave (including PTO and parental leave) in accordance with our applicable plans and policies.</span></p>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "3793305",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Springfield, VA, USA",
+          "published": "2025-07-07T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Virginia",
+              "code": "VA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254928,
+              "name": "Virginia"
+            }
+          ],
+          "title": "Data Analyst",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://absolutecare.workgr8.com/jobs/2188/data-analyst-intern-medical-economics",
+          "cities": [
+            {
+              "asciiname": "Columbia",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4352053,
+              "latitude": "39.24038",
+              "longitude": "-76.83942",
+              "name": "Columbia",
+              "population": 99615,
+              "state": {
+                "asciiname": "Maryland",
+                "code": "MD",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4361885,
+                "name": "Maryland"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/absolutecare/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_JP1Khby.png",
+            "name": "AbsoluteCare",
+            "source_id": 33,
+            "twitter_handle": "absolutecaremed",
+            "website_url": "https://www.absolutecare.com"
+          },
+          "cosine_dist": 0.4245633821679431,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong><span>Job Summary</span></strong></p>\n<p><span>\u00a0</span></p>\n<p><span>This Medical Economics Data Analyst Intern will support the Medical Economics team to design and develop reports and analyze health care utilization, operational and financial data to measure and drive health care delivery and business outcomes through close collaboration with Clinical, Pharmacy, Operations, and Executive leadership.</span></p>\n<p><span>\u00a0</span></p>\n<p><span>The Medical Economics Data Analyst Intern will review, interpret, and analyze clinical and operational data from the Electronic Health Record (eClinicalWorks), pharmacy point of sale system (RX30), health information exchanges (HIE), population health management systems, and health plan payer data and deliver reports and analytics that respond to critical business needs. </span></p>\n<p><span>\u00a0</span></p>\n<p><strong><span>Duties and Responsibilities</span></strong></p>\n<p><span>\u00a0</span></p>\n<ul>\n<li><span>Analyze and regularly report upon clinical and operational care model data from EHR (eClinicalWorks), pharmacy point of sale system (RX30), health information exchanges (HIE), population health management systems, medical and pharmacy claims provided by health plan payers, and other internal and third-party data streams as necessary.</span></li>\n<li><span>Work collaboratively with leadership and stakeholders across the Integrated Clinical Team, Pharmacy, Finance, Medical Center Operations, Business Development, and Executive leadership to define, create, document and implement ad-hoc reports/analytics that support the AbsoluteCare clinical care model evolution and health plan partnerships. </span></li>\n<li><span>Be able to design reports/analytics with key performance metrics, actionability, clinicians, and members in mind; utilize data to not only identify potential impact, but also test and monitor performance of clinical metrics and members\u2019 outcomes</span></li>\n<li><span>Automate manual reporting and develop novel reporting through the use of the Microsoft BI stack and other reporting tools.</span></li>\n<li><span>Communicate analyses, results, and reports in a simple and clear fashion to all levels and functional areas of the organization.</span></li>\n<li><span>Conduct analyses using tools such as SQL, Excel, Power BI, and Python</span></li>\n<li><span>Conduct extensive data mining and analyses to identify trends, opportunities, and best practices.</span></li>\n<li><span>Organize, clarify, and translate business processes into reporting requirements from a diverse set of end users (e.g. executives, clinicians), </span></li>\n<li><span>Interpret medical data fields to understand the population\u2019s compliance with health care industry quality standards (e.g., HEDIS, NCQA).</span></li>\n<li><span>Promote a culture of high-quality reporting and analytics by acting as a peer reviewer for team members.</span></li>\n<li><span>Relate disparate data sets to extract actionable insights</span></li>\n<li><span>Support business needs through the development of ad-hoc and standardized reports as requested by the executive leadership team, as well as internal and external customers.</span></li>\n<li><span>Troubleshoot and align the reporting needs of end users to available data sets.</span></li>\n<li><span>Maintain the security and privacy of all information that is owned by AbsoluteCare or maintained on behalf of the company\u2019s patients, employees, and business partners.</span></li>\n</ul>\n<p><span>\u00a0</span></p>\n<p><span>\u00a0</span></p>\n<p><strong><span>Minimum Qualifications</span></strong></p>\n<p><span>\u00a0</span></p>\n<ul>\n<li><span>Presently enrolled and in good standing with a graduate or undergraduate degree in business, information technology, computer science/data science/data analytics, statistics, mathematics, health sciences, or related field or equivalent work experience required.</span></li>\n<li><span>Sustained excellence in academic performance</span></li>\n<li><span>Demonstrated understanding of health care data interpretation, analysis, and reporting strongly preferred</span></li>\n<li><span>Familiarity with healthcare terminology, health plan organizations, and government sponsored programs strongly preferred.</span></li>\n<li><span>Academic or equivalent exposure to/experience with the Microsoft BI stack, including SSMS, SSRS, SSIS, and Power BI, Power Query, or other Business Intelligence Tools strongly preferred</span></li>\n<li><span>Academic or equivalent advanced proficiency with Microsoft Excel required.</span></li>\n<li><span>Academic or equivalent exposure to relational databases (SQL server), querying, data warehouses, and decision support tools required.</span></li>\n<li><span>Academic or equivalent exposure to Python preferred, experience with machine learning and artificial intelligence libraries strongly preferred.</span></li>\n<li><span>Ability to work independently with limited direction and/or guidance.</span></li>\n<li><span>Capable of balancing numerous and competing priorities.</span></li>\n<li><span>Excellent communication skills with experience collaborating with executives strongly preferred.</span></li>\n<li><span>Insatiable curiosity.</span></li>\n<li><span>Highly organized with strong documentation skills.</span></li>\n<li><span>Passion for data and the act of transforming data to actionable insights.</span></li>\n<li><span>Unafraid to ask questions or for help when necessary.</span></li>\n</ul>\n<p><span>\u00a0</span></p>\n<p><span>\u00a0</span></p>\n<p><strong><span>Working conditions</span></strong></p>\n<p><span>\u00a0</span></p>\n<p><span>This job operates in a professional office environment.\u00a0 This role routinely uses general office equipment.</span></p>\n<p><span>\u00a0</span></p>\n<p><strong><span>Physical requirements</span></strong></p>\n<p><span>\u00a0</span></p>\n<ul>\n<li><span>Ability to communicate clearly and exchange accurate information constantly.</span></li>\n<li><span>Ability to remain stationary for long periods of time.</span></li>\n<li><span>Constantly operates computer, keyboard, copy and fax machine, phone, and other general office equipment.</span></li>\n</ul>\n<p><span>\u00a0</span></p>\n<p><strong><span>Direct reports</span></strong></p>\n<p><span>None.</span></p>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "2188",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Columbia, Maryland, United States",
+          "published": "2025-05-14T16:49:50Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Maryland",
+              "code": "MD",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4361885,
+              "name": "Maryland"
+            }
+          ],
+          "title": "Data Analyst Intern, Medical Economics",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Internship"
+            }
+          ]
+        },
+        {
+          "application_url": "https://absolutecare.workgr8.com/jobs/2238/data-engineer",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/absolutecare/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_JP1Khby.png",
+            "name": "AbsoluteCare",
+            "source_id": 33,
+            "twitter_handle": "absolutecaremed",
+            "website_url": "https://www.absolutecare.com"
+          },
+          "cosine_dist": 0.4274766774293338,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong><span>Job Summary</span></strong></p>\n<p><span>\u00a0</span></p>\n<p><span>This role will help shape AbsoluteCare\u2019s Data Warehouse and Data Strategy for current and future implementations. The Data Engineer with work in close collaboration with AbsoluteCare Leaders to translate Business asks into IT solutions. This role will work on identifying the right solution for both existing and new requirements by enhancing / converting existing systems or creating newer solutions.</span></p>\n<p><span>\u00a0</span></p>\n<p><strong><span>Duties and Responsibilities</span></strong></p>\n<p><span>\u00a0</span></p>\n<ul>\n<li><span>Design and build robust healthcare platform on MS SQL Server.</span></li>\n<li><span>Analyze and integrate healthcare payer data and Clinical EHR data. </span></li>\n<li><span>Follow best SDLC practices for developing IT solutions.</span></li>\n<li><span>Document and communicate strategy used for Design and Development.</span></li>\n<li><span>Develop and deliver on key milestones on roadmap for Data Warehouse.</span></li>\n<li><span>Automate manual reporting and develop novel reporting using the Microsoft BI stack and other reporting tools.</span></li>\n<li><span>Work collaboratively with our MedEcon team, Infrastructure team and Integrated Clinical Team to define, create, document, and implement ad-hoc reports/analytics that support the AbsoluteCare clinical care model and strategy.</span></li>\n<li><span>Conduct analyses using tools such as SQL and Microsoft Excel.</span></li>\n<li><span>Organize, clarify, and translate business processes into reporting requirements from a diverse set of end users (e.g. executives, clinicians).</span></li>\n<li><span>Interpret healthcare data to translate requirements into IT solutions.</span></li>\n<li><span>Relate disparate data sets to extract actionable insights.</span></li>\n<li><span>Support business needs through the development of ad-hoc and standardized reports as requested by the executive leadership team, as well as internal and external customers.</span></li>\n<li><span>Troubleshoot and align the reporting needs of end users to available data sets.</span></li>\n<li><span>Limited/occasional travel for onsite team meetings etc.</span></li>\n</ul>\n<p><span>\u00a0</span></p>\n<p><strong><span>Minimum Qualifications</span></strong></p>\n<p><span>\u00a0</span></p>\n<ul>\n<li><span>Bachelor\u2019s degree in business, information technology, statistics, mathematics, health sciences, or related field or equivalent work experience required.</span></li>\n<li><span>2+ years of combined working experience on Microsoft stack including SSIS, SSMS, .NET <strong>OR</strong> C#</span></li>\n<li><span>Preferred 1-3 years of developing ASP.NET Core Application</span></li>\n<li><span>Preferred 1-3 years of C# Development</span></li>\n<li><span>Preferred 3 years of health care data experience</span></li>\n<li><span>Preferred 1 year of Python experience</span></li>\n<li><span>Intermediate proficiency with Microsoft Excel required.</span></li>\n<li><span>Technical knowledge of relational databases (SQL server), querying, data warehouses, and decision support tools required.</span></li>\n<li><span>Ability to work independently with limited direction and/or guidance.</span></li>\n<li><span>Capable of successfully balancing numerous and competing priorities.</span></li>\n<li><span>Excellent written and verbal communication skills with experience collaborating with executives strongly preferred.</span></li>\n<li><span>Insatiable curiosity.</span></li>\n<li><span>Highly organized with strong documentation skills.</span></li>\n<li><span>Passion for data and the act of transforming data to achieve results.</span></li>\n<li><span>Ability and willingness to travel occasionally.</span></li>\n</ul>\n<p><span>\u00a0</span></p>\n<p><strong><span>Working conditions</span></strong></p>\n<p><span>\u00a0</span></p>\n<p><span>This job operates in a professional office environment and/or in a remote capacity.\u00a0 This role routinely uses general office equipment. </span></p>\n<p><span>\u00a0</span></p>\n<p><strong><span>Physical requirements</span></strong></p>\n<p><span>\u00a0</span></p>\n<ul>\n<li><span>Ability to communicate clearly and exchange accurate information constantly.</span></li>\n<li><span>Ability to remain stationary for long periods of time.</span></li>\n<li><span>Constantly operates computer, keyboard, copy and fax machine, phone, and other general office equipment.</span></li>\n</ul>\n<ul>\n<li><span>Ability to occasionally move objects up to 20 lbs.</span></li>\n</ul>\n<p><span>\u00a0</span></p>\n<p><strong><span>Direct reports</span></strong></p>\n<p><span>\u00a0</span></p>\n<p><span>None.</span></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "2238",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-06-04T21:08:01Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [],
+          "title": "Data Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://axos.wd5.myworkdayjobs.com/en-US/Axos/job/HQ---San-Diego-CA/Data-Analytics-Engineer_JR2668",
+          "cities": [
+            {
+              "asciiname": "San Diego",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391811,
+              "latitude": "32.71571",
+              "longitude": "-117.16472",
+              "name": "San Diego",
+              "population": 1394928,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/axosbank/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_5ZUi5hL.png",
+            "name": "Axos Bank",
+            "source_id": 14,
+            "twitter_handle": "axosbank",
+            "website_url": "https://www.axosbank.com/"
+          },
+          "cosine_dist": 0.429506468144508,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Axos Bank<p></p><p></p><p><b>Target Range:</b></p>$80,000.00/Yr. - $100,000.00/Yr.<p><span>Actual starting pay will vary based on factors including, but not limited to, geographic location, experience, skills, specialty, and education.</span></p><p></p><p></p>Eligible for an Annual Discretionary Cash Bonus Target: 10%<p></p><p></p>Eligible for an Annual Discretionary Restricted Stock Units Bonus Target: 10%<p></p><p></p><p><span>These discretionary target bonuses may be awarded semi-annually based upon your achievement of performance goals and targets.</span></p><p></p><p></p><p><b>About This Job</b></p>Analytics Engineers are tasked with designing, constructing, and maintaining the robust technical infrastructure needed for data analysis. Analytics engineers work closely with business professionals, data scientists, and analysts to collect and organize data, as well as, develop data visualization tools. This role also performs production support and Change Management functions.<p></p><p></p><p>Responsibilities:</p><ul><li>Partner with Stakeholders and Enterprise Data Warehouse to create best-in-class Data Analytics solutions for the Consumer Bank</li><li>Collaborate with and support data scientists, data engineers, business and data analysts</li><li>Designing, building, testing, and deploying logical and physical data models across on-premise and AWS solutions</li><li>Use business intelligence, data science, and visualization tools to build data products</li><li>Build, and document automated and scalable data pipelines</li><li>Participate in the design, building, and maintenance of data driven engines</li><li>Provide insight and recommendations to the data team and stakeholders</li><li>Performs code reviews, continuous integration and delivery, release management, testing activities, DevOps, and version control</li></ul><p></p><p>Requirements:</p><ul><li>Bachelors degree</li><li>1 + years experience in Data Engineering, BI Engineering and similar role</li><li>Experience in SQL programming and data transformation skills</li><li>Experience in DBT programming</li><li>Experience making sense of data for analytical insights</li><li><span>Experience building multi-step ETL jobs/data pipelines </span></li></ul><p></p><p></p><p><b>Axos Employee Benefits May Include:</b></p><ul><li><p><span>Medical, Dental, Vision, and Life Insurance</span></p></li><li><p><span>Paid Sick Leave, 3 weeks\u2019 Vacation, and Holidays (about 11 a year)</span></p></li><li><p><span>HSA or FSA account and other voluntary benefits</span></p></li><li><p><span>401(k) Retirement Saving Plan with Employer Match Program and 529 Savings Plan</span></p></li><li><p><span>Employee Mortgage Loan Program and free access to an Axos Bank Account with Self-Directed Trading</span></p></li></ul><p></p><p></p><p><b>About Axos</b></p><p></p><p>Born digital-first, Axos delivers financial tools and services that allow individuals, small businesses, and companies to access and manage their money how, when, and where they want. We\u2019re a diverse team of dynamic, insightful, and independent innovators who are excited to provide technology-driven solutions that offer unbeatable value to our customers.</p><p></p><p></p><p>Axos Financial is our holding company and is publicly traded on the New York Stock Exchange under the symbol \"AX\" (NYSE: AX).</p><p></p><p><a href=\"https://www.axosbank.com/Careers\" rel=\"noopener noreferrer\" target=\"_blank\">Learn more about working at Axos</a></p><p></p><p></p><p><b>Pre-Employment Background Check and Drug Test:</b></p><p></p><p>All offers are contingent upon the candidate successfully passing a credit check, criminal background check, and pre-employment drug screening, which includes screening for marijuana. Axos Bank is a federally regulated banking institution. At the federal level, marijuana is an illegal schedule 1 drug; therefore, we will not employ any person who tests positive for marijuana, regardless of state legalization.</p><p></p><p></p><p><b>Equal Employment Opportunity:</b></p><p></p><p>Axos is an Equal Opportunity employer. We are committed to providing equal employment opportunities to all employees and applicants without regard to race, religious creed, color, sex (including pregnancy, breast feeding and related medical conditions), gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship status, military and veteran status, marital status, age, protected medical condition, genetic information, physical disability, mental disability, or any other protected status in accordance with all applicable federal, state, and local laws.</p><p></p><p></p><p><b>Job Functions and Work Environment:</b></p><p></p><p>While performing the duties of this position, the employee is required to sit for extended periods of time. Manual dexterity and coordination are required while operating standard office equipment such as computer keyboard and mouse, calculator, telephone, copiers, etc.</p><p></p><p></p><p><span>The work environment characteristics described here are representative of those an employee may encounter while performing the essential functions of this position. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions of this position.</span></p>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "JR2668",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Diego HQ 4350, United States",
+          "published": "2025-05-07T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "100000",
+          "salary_min": "80000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Data Analytics Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 7,
+  "has_assertions": true,
+  "filters_tested": [
+    "company_founded_in",
+    "country_code",
+    "exclude_expired",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "filters_json": [
+    {
+      "name": "company_founded_in",
+      "operator": "eq",
+      "value": 2000
+    },
+    {
+      "name": "country_code",
+      "operator": "eq",
+      "value": "US"
+    },
+    {
+      "name": "exclude_expired",
+      "operator": "",
+      "value": true
+    },
+    {
+      "name": "include_agencies",
+      "operator": "eq",
+      "value": false
+    },
+    {
+      "name": "page_size",
+      "operator": "",
+      "value": 2
+    },
+    {
+      "name": "vec_text",
+      "operator": "contains",
+      "value": "Data Analyst Position"
+    }
+  ],
+  "quality_score": 2,
+  "reasoning": "The results primarily feature roles that do not align with the specified query for data analyst positions at companies founded in 2000, indicating poor relevance. Additionally, while there are no classification issues detected, the lack of relevant job matches suggests a major filter misclassification.",
+  "character_count": 53,
+  "processed_at": "2025-08-24T20:04:37.577796"
+}

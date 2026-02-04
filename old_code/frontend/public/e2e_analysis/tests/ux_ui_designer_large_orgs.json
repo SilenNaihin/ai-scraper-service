@@ -1,0 +1,1451 @@
+{
+  "collection_name": "ux_ui_designer_large_orgs",
+  "user_input": "UX/UI Designer roles across large organizations",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "012_post_tasks__route_request.json",
+      "method": "POST",
+      "url": "/tasks/route-request/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 2,
+      "filters_applied": 6
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/23391",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.26996849243491705,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Greetings Everyone\n\n\n<br/><strong>About the Role</strong>\n\n<p>We are seeking a talented and creative <strong>UI/UX Designer</strong> who is passionate about crafting intuitive, elegant, and impactful digital experiences. In this role, you will bridge the gap between visual design and user experience\u2014creating engaging, user-centered designs that delight customers and drive business outcomes.</p>\n<p>As a core member of our product design team, you\u2019ll collaborate with cross-functional teams to transform complex requirements into seamless, user-friendly interfaces across web and mobile platforms.</p>\n<p><strong>Key Responsibilities</strong> <strong>User Interface (UI) Design</strong></p>\n<p>Design polished, pixel-perfect, responsive UI components, layouts, and interactions</p>\n<p>Develop consistent visual styles and design systems across all digital platforms</p>\n<p>Ensure designs align with brand guidelines, accessibility standards (WCAG), and usability best practices</p>\n<p><strong>User Experience (UX) Design</strong></p>\n<p>Create wireframes, prototypes, user flows, and journey maps based on research and requirements</p>\n<p>Participate in user research and usability testing to uncover insights and validate design decisions</p>\n<p>Collaborate with product managers and engineers to ensure a cohesive end-to-end experience</p>\n<p><strong>Cross-functional Collaboration</strong></p>\n<p>Work closely with developers to bring designs to life with attention to detail</p>\n<p>Communicate design rationale and advocate for user-centered design thinking</p>\n<p>Iterate designs based on user feedback, business goals, and technical feasibility</p>\n<p><strong>Qualifications</strong> <strong>Experience &amp; Education</strong></p>\n<p>3\u20136 years of experience as a UI/UX Designer or in a similar role</p>\n<p>Bachelor\u2019s degree in Design, Human-Computer Interaction, Visual Arts, or related field</p>\n<p>Strong portfolio showcasing UI/UX work across web and/or mobile products</p>\n<p><strong>Design Skills &amp; Tools</strong></p>\n<p>Proficiency in design tools such as <strong>Figma, Sketch, Adobe XD, or InVision</strong></p>\n<p>Understanding of HTML, CSS, and responsive frameworks (e.g., Bootstrap, Tailwind) is a plus</p>\n<p>Experience with user research methods and usability testing</p>\n<p>Knowledge of accessibility principles and design systems</p>\n<p><strong>What We\u2019re Looking For</strong></p>\n<p>A strong eye for detail, color, typography, and layout</p>\n<p>A user-first mindset with a passion for solving problems through design</p>\n<p>The ability to balance creativity with functional, data-driven decisions</p>\n<p>Excellent communication and collaboration skills</p>\n\n \u00a0\n\n\n<p><strong>Who are we?\u00a0</strong></p>\n\n<p>For the past 20 years, we have powered many Digital Experiences for the Fortune 500. Since 1999, we have grown from a few people to more than 4000 team members across the globe that are engaged in various Digital Modernization. For a brief 1 minute video about us, you can check\u00a0<a href=\"https://youtu.be/uJWBWQZEA6o\" target=\"_blank\">https://youtu.be/uJWBWQZEA6o</a>.</p>\n<p>\u00a0</p>\n\n\n\n<br/>\u00a0\n\n<p><strong>What will you do?</strong> \u00a0 \u00a0\u00a0</p>\n\n<ul>\n<li>List out the Instructions<br/><br/>\u00a0</li>\n</ul>\n\n<strong>What are we looking for?</strong>\u00a0\n \n\n<br/>\u00a0\n \n\n<ul>\n<li>List out the Instructions</li>\n</ul>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 43,000<br/>Maximum Compensation: USD 151,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "23391",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-07-25T04:20:02Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "151000",
+          "salary_min": "43000",
+          "states": [],
+          "title": "UI/UX Designer - Onsite",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/23653",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.2767911119505503,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We are seeking a talented and creative UI/UX Designer to join our team. The ideal candidate will be responsible for designing intuitive, engaging, and user-centered digital experiences. You will work closely with product managers, developers, and other stakeholders to translate user needs and business goals into elegant and functional designs.</p>\n<p><strong>Key Responsibilities:</strong></p>\n<ul>\n<li>Conduct user research and analyze user behavior to inform design decisions.</li>\n<li>Create wireframes, prototypes, and high-fidelity mockups for web and mobile applications.</li>\n<li>Collaborate with cross-functional teams to define and implement innovative solutions for product direction, visuals, and experience.</li>\n<li>Design user interfaces that are visually appealing and consistent with brand guidelines.</li>\n<li>Conduct usability testing and iterate designs based on feedback.</li>\n<li>Stay up-to-date with industry trends, tools, and best practices in UI/UX design.</li>\n<li>Ensure designs are accessible and responsive across different devices and platforms.</li>\n</ul>\n<p><strong>Requirements:</strong></p>\n<ul>\n<li>Proven experience as a UI/UX Designer or similar role.</li>\n<li>Proficiency in design tools such as Figma, Adobe XD, Sketch, or similar.</li>\n<li>Strong portfolio showcasing UI/UX design work.</li>\n<li>Understanding of HTML, CSS, and JavaScript is a plus.</li>\n<li>Excellent communication and collaboration skills.</li>\n<li>Attention to detail and a passion for creating great user experiences.</li>\n</ul>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 48,000<br/>Maximum Compensation: USD 168,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "23653",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-08-20T00:05:01Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "168000",
+          "salary_min": "48000",
+          "states": [],
+          "title": "UI/UX Designer - Jersey City - US",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/23479",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.27891908205770644,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>\u00a0</p>\n\n<p><strong>Key Responsibilities:</strong>\u00a0</p>\n\n\n<p>Translate concepts and business requirements into user flows, wireframes, mockups, and interactive prototypes.\u00a0</p>\n\n\n<p>Design UI elements and experiences that are user-friendly, accessible, and visually appealing.\u00a0</p>\n\n\n<p>Conduct user research, usability testing, and competitor analysis to inform design decisions.\u00a0</p>\n\n\n<p>Collaborate with product managers, developers, and other stakeholders throughout the product lifecycle.\u00a0</p>\n\n\n<p>Maintain and evolve design systems, style guides, and component libraries.\u00a0</p>\n\n\n<p>Ensure consistency in brand identity and UI standards across all digital touchpoints.\u00a0</p>\n\n\n<p>Gather and evaluate user feedback to improve overall product usability.</p>\n\n\n<p><strong>Required Qualifications:</strong>\u00a0</p>\n\n\n<p>5 years of experience in UX/UI design\u00a0</p>\n\n\n<p>Proficiency in design and prototyping tools such as Figma, Adobe XD, Sketch, InVision, or similar.\u00a0</p>\n\n\n<p>Solid understanding of user-centered design principles and best practices.\u00a0</p>\n\n\n<p>Strong visual design skills with an eye for typography, color, spacing, and layout.\u00a0</p>\n\n\n<p>Excellent communication and collaboration skills.\u00a0</p>\n\n\n<p><strong>Preferred Qualifications:</strong>\u00a0</p>\n\n\n<p>Experience working in Agile/Scrum environments.\u00a0</p>\n\n\n<p>Familiarity with HTML, CSS, or front-end frameworks (not mandatory, but a plus).\u00a0</p>\n\n\n<p>Experience with design systems and accessibility standards (WCAG).\u00a0</p>\n\n\n<p>Strong portfolio showcasing UX/UI design work on real-world applications.\u00a0</p>\n<p>\u00a0</p>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 48,000<br/>Maximum Compensation: USD 168,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "23479",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-07-31T23:57:24Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "168000",
+          "salary_min": "48000",
+          "states": [],
+          "title": "UI/UX Designer | Onsite",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/23414",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.28153771000225336,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Job Summary:</strong></p>\n<p>We are seeking a highly skilled <strong>Senior UI/UX Designer</strong> to join our dynamic design team. In this role, you will be responsible for creating intuitive, engaging, and elegant digital experiences that solve real user problems and support business goals. You will work collaboratively with cross-functional teams, including product managers, engineers, and other designers, to shape the user experience across web and mobile platforms.</p>\n<p><strong>Key Responsibilities:</strong></p>\n<p>Translate complex product requirements into wireframes, mockups, and interactive prototypes.</p>\n<p>Design intuitive and aesthetically pleasing interfaces using industry best practices.</p>\n<p>Conduct and apply user research, usability testing, and data-driven insights to inform design decisions.</p>\n<p>Collaborate with Product Managers and Engineers to ensure the technical feasibility and consistent implementation of designs.</p>\n<p>Own the end-to-end design process from discovery to delivery for multiple projects simultaneously.</p>\n<p>Maintain and evolve design systems and style guides to ensure consistency across products.</p>\n<p>Mentor junior designers and contribute to design critiques and team reviews.</p>\n<p>Stay current on emerging UI/UX trends, tools, and technologies to continuously improve the user experience.</p>\n<p><strong>Requirements:</strong></p>\n<p>5+ years of professional experience in UI/UX design or product design.</p>\n<p>A strong portfolio showcasing a range of responsive web and mobile design work.</p>\n<p>Proficiency in design and prototyping tools such as Figma, Adobe XD, Sketch, InVision, etc.</p>\n<p>Solid understanding of user-centered design, accessibility standards, and responsive design principles.</p>\n<p>Experience with usability testing, user research methods, and incorporating feedback into design iteration.</p>\n<p>Strong communication and collaboration skills with the ability to clearly articulate design decisions.</p>\n<p>Understanding of front-end development (HTML/CSS/JS) is a plus.</p>\n<p>Bachelor's or Master\u2019s degree in Design, Human-Computer Interaction (HCI), or a related field.</p>\n<p><strong>Preferred Qualifications:</strong></p>\n<p>Experience working in agile or lean product development environments.</p>\n<p>Familiarity with tools like Jira, Confluence, and analytics platforms (e.g., Google Analytics, Hotjar).</p>\n<p>Exposure to enterprise applications or SaaS product environments.</p>\n<p>Design leadership or mentoring experience.</p>\n<p>\u00a0</p>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 48,000<br/>Maximum Compensation: USD 168,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "23414",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-07-25T22:31:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "168000",
+          "salary_min": "48000",
+          "states": [],
+          "title": "Sr UI/UX - Onsite - United States",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/22912",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.2839295120198875,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We\u2019re looking for a detail-oriented and creative <strong>UI Designer</strong> to craft beautiful, functional, and consistent user interfaces across our digital platforms. As part of our design team, you'll translate user needs and product requirements into elegant visual designs that enhance user experience and reinforce our brand identity.</p>\n<p><strong>Key Responsibilities:</strong></p>\n<p>Design intuitive and aesthetically pleasing user interfaces for web and mobile products.</p>\n<p>Create wireframes, mockups, and high-fidelity visual designs based on user needs and business goals.</p>\n<p>Collaborate with UX designers, developers, and product managers to ensure seamless implementation.</p>\n<p>Maintain and evolve our design system and UI component libraries.</p>\n<p>Ensure brand consistency and accessibility standards across all visual touchpoints.</p>\n<p>Prepare and deliver production-ready design assets with clear specifications.</p>\n<p>Stay updated on UI trends, tools, and best practices.</p>\n<p><strong>Qualifications:</strong></p>\n<p>2\u20135 years of experience as a UI Designer or similar role.</p>\n<p>Strong portfolio showcasing visual design skills across responsive web and mobile interfaces.</p>\n<p>Proficiency in design tools like Figma, Sketch, Adobe XD, or similar.</p>\n<p>Solid understanding of design systems, layout, typography, color theory, and responsive design.</p>\n<p>Basic knowledge of UX principles and how design supports user behavior.</p>\n<p>Experience working in agile, collaborative environments.</p>\n<p>Attention to detail and passion for pixel-perfect design</p>\n<p>\u00a0</p>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 44,000<br/>Maximum Compensation: USD 154,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "22912",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "NY, United States",
+          "published": "2025-06-17T05:11:44Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "154000",
+          "salary_min": "44000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "UI Designer | New York",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/22647",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.2842374077886832,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Key Responsibilities:</strong>\u00a0</p>\n<p>Translate concepts and business requirements into user flows, wireframes, mockups, and interactive prototypes.\u00a0</p>\n<p>Design UI elements and experiences that are user-friendly, accessible, and visually appealing.\u00a0</p>\n<p>Conduct user research, usability testing, and competitor analysis to inform design decisions.\u00a0</p>\n<p>Collaborate with product managers, developers, and other stakeholders throughout the product lifecycle.\u00a0</p>\n<p>Maintain and evolve design systems, style guides, and component libraries.\u00a0</p>\n<p>Ensure consistency in brand identity and UI standards across all digital touchpoints.\u00a0</p>\n<p>Gather and evaluate user feedback to improve overall product usability.\u00a0</p>\n<p><strong>Required Qualifications:</strong>\u00a0</p>\n<p>5 years of experience in UX/UI design\u00a0</p>\n<p>Proficiency in design and prototyping tools such as Figma, Adobe XD, Sketch, InVision, or similar.\u00a0</p>\n<p>Solid understanding of user-centered design principles and best practices.\u00a0</p>\n<p>Strong visual design skills with an eye for typography, color, spacing, and layout.\u00a0</p>\n<p>Excellent communication and collaboration skills.\u00a0</p>\n<p>\u00a0</p>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 44,000<br/>Maximum Compensation: USD 154,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "22647",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-05-21T18:16:15Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "154000",
+          "salary_min": "44000",
+          "states": [],
+          "title": "UI/UX Designer | Onsite |",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/22102",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.2875611347678906,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Job Summary:</strong></p>\n<p>We are seeking a talented and creative UI Designer to join our dynamic design team. The UI Designer will be responsible for crafting visually engaging and user-friendly interfaces that deliver an exceptional user experience across digital platforms. You will collaborate with product managers, UX designers, and developers to create intuitive designs that meet business goals and user needs.</p>\n<p><strong>Responsibilities:</strong></p>\n<ul>\n<li><strong>Design User Interfaces:</strong> Create visually appealing, user-friendly, and functional designs for web and mobile applications.</li>\n<li><strong>Collaborate with UX Designers:</strong> Work closely with UX designers to ensure seamless integration of user experience and interface design.</li>\n<li><strong>Prototyping &amp; Wireframing:</strong> Develop interactive prototypes and wireframes to demonstrate design concepts and ideas effectively.</li>\n<li><strong>Design Systems:</strong> Contribute to the creation and maintenance of design systems to ensure consistency across all platforms.</li>\n<li><strong>Cross-Functional Collaboration:</strong> Collaborate with developers to ensure accurate implementation of designs and that the final product meets design standards.</li>\n<li><strong>User-Centered Design:</strong> Ensure designs are aligned with user needs, goals, and behaviors through research, testing, and feedback.</li>\n<li><strong>Iterate Designs:</strong> Continuously refine designs based on user feedback, performance data, and testing results.</li>\n<li><strong>Stay Current with Trends:</strong> Keep up-to-date with the latest UI/UX trends, techniques, and technologies to ensure designs remain relevant and innovative.</li>\n</ul>\n<p><strong>Qualifications:</strong></p>\n<ul>\n<li>Proven experience as a UI Designer, with a strong portfolio demonstrating experience in designing intuitive and aesthetically pleasing user interfaces.</li>\n<li>Proficiency in design tools such as Sketch, Figma, Adobe XD, or similar.</li>\n<li>Strong understanding of user-centered design principles, color theory, typography, and visual hierarchy.</li>\n<li>Experience working with cross-functional teams, including UX designers, product managers, and developers.</li>\n<li>Knowledge of front-end development (HTML, CSS, JavaScript) is a plus but not required.</li>\n<li>Strong communication and presentation skills, with the ability to explain design decisions clearly.</li>\n<li>A keen eye for detail and a passion for delivering high-quality, polished designs.</li>\n<li>Bachelor\u2019s degree in Design, Computer Science, or a related field, or equivalent work experience.</li>\n</ul>\n<p><strong>Preferred Skills:</strong></p>\n<ul>\n<li>Experience with animation and motion design.</li>\n<li>Familiarity with design handoff tools like Zeplin or similar.</li>\n<li>Experience in designing for responsive or adaptive web applications.</li>\n<li>Experience with conducting user research or usability testing.</li>\n</ul>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 38,000<br/>Maximum Compensation: USD 135,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is not available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "22102",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "TX, United States",
+          "published": "2025-03-19T02:45:47Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "135000",
+          "salary_min": "38000",
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Sr UI Designer - NJ/NY",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/23530",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.29845010689930496,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>\u00a0</p>\n\n<p><strong>Key Responsibilities:</strong>\u00a0</p>\n\n<p>\u00a0</p>\n\n\n<p>Design end-to-end user experiences for web platforms, from user flows and wireframes to final UI mockups and prototypes.\u00a0</p>\n\n\n<p>Translate business and user requirements into intuitive, scalable web interfaces using responsive and accessible design principles.\u00a0</p>\n\n\n<p>Collaborate with cross-functional teams including product owners, frontend/back-end developers, and QA to ensure design feasibility and consistency.\u00a0</p>\n\n\n<p>Conduct user research, usability testing, and competitive analysis to validate and iterate design decisions.\u00a0</p>\n\n\n<p>Leverage data insights (e.g., <strong>heatmaps</strong>, <strong>analytics</strong>, <strong>A/B testing</strong>) to refine user interfaces and optimize engagement.\u00a0</p>\n\n\n<p>Advocate for the user throughout the design and development process; maintain high standards for usability and visual design.\u00a0</p>\n\n\n<p>Maintain and contribute to the design system or component libraries to ensure consistent visual language across digital products.\u00a0</p>\n\n\n<p>Deliver design specifications and assets to development teams and support them during implementation to ensure pixel-perfect delivery.\u00a0</p>\n\n\n<p><strong>Required Skills &amp; Experience:</strong>\u00a0</p>\n\n\n<p>5+ years of experience in <strong>UX/UI design</strong> for <strong>web-based products</strong> or digital platforms.\u00a0</p>\n\n\n<p>Proficiency in design and prototyping tools such as <strong>Figma</strong>, <strong>Adobe XD</strong>, <strong>Sketch</strong>, <strong>InVision</strong>, etc.\u00a0</p>\n\n\n<p>Strong understanding of <strong>responsive web design</strong>, <strong>accessibility (WCAG standards)</strong>, and modern UI trends.\u00a0</p>\n\n\n<p>Ability to create <strong>personas</strong>, <strong>journey maps</strong>, <strong>wireframes</strong>, <strong>prototypes</strong>, and <strong>design documentation</strong>.\u00a0</p>\n\n\n<p>Experience working closely with product teams and developers in <strong>Agile/Scrum</strong> environments.\u00a0</p>\n\n\n<p>Familiarity with <strong>HTML/CSS</strong> concepts to communicate effectively with developers (coding not required).\u00a0</p>\n\n\n<p>Strong portfolio demonstrating user-centric design thinking and web implementation experience.\u00a0</p>\n\n\n<p>Excellent <strong>visual communication</strong>, attention to detail, and a passion for clean, usable design.\u00a0</p>\n<p>\u00a0</p>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 48,000<br/>Maximum Compensation: USD 168,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is not available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "23530",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-08-07T00:07:33Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "168000",
+          "salary_min": "48000",
+          "states": [],
+          "title": "UI UX Designer | Onsite| Virginia",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/22875",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.30052747771940247,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We\u2019re looking for a creative and user-focused <strong>UI/UX Designer</strong> to join our product/design team. In this role, you\u2019ll be responsible for crafting engaging, intuitive, and scalable digital experiences. You\u2019ll work closely with product managers, developers, and stakeholders to understand user needs and translate them into seamless interfaces and user journeys.\u00a0</p>\n\n\n<p>\u00a0</p>\n\n\n<p><strong>Key Responsibilities:</strong>\u00a0</p>\n\n\n<p>Design and iterate on user interfaces for web and mobile applications using tools like <strong>Figma</strong>, <strong>Sketch</strong>, or <strong>Adobe XD</strong>.\u00a0</p>\n\n\n<p>Conduct user research, gather feedback, and analyze usage data to inform design decisions.\u00a0</p>\n\n\n<p>Create wireframes, user flows, prototypes, and high-fidelity mockups.\u00a0</p>\n\n\n<p>Collaborate closely with developers to ensure designs are implemented accurately and consistently.\u00a0</p>\n\n\n<p>Advocate for user-centric design and accessibility best practices.\u00a0</p>\n\n\n<p>Maintain and evolve design systems, component libraries, and UI guidelines.\u00a0</p>\n\n\n<p>Participate in design critiques, usability testing, and continuous improvement of product experiences.\u00a0</p>\n\n\n<p>\u00a0</p>\n\n\n<p><strong>Required Skills and Qualifications:</strong>\u00a0</p>\n\n\n<p>2\u20135+ years of experience as a <strong>UI/UX Designer</strong>, <strong>Product Designer</strong>, or similar role.\u00a0</p>\n\n\n<p>Strong portfolio demonstrating user-centered design across various digital products.\u00a0</p>\n\n\n<p>Proficiency with design and prototyping tools like <strong>Figma</strong>, <strong>Sketch</strong>, <strong>Adobe XD</strong>, <strong>InVision</strong>, or <strong>Framer</strong>.\u00a0</p>\n\n\n<p>Solid understanding of UX principles, usability heuristics, and interaction design.\u00a0</p>\n\n\n<p>Experience in responsive and mobile-first design.\u00a0</p>\n\n\n<p>Strong communication and collaboration skills, especially working with cross-functional teams.\u00a0</p>\n\n\n<p>Familiarity with Agile/Scrum development environments.\u00a0</p>\n<p>\u00a0</p>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 44,000<br/>Maximum Compensation: USD 154,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "22875",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "NY, United States",
+          "published": "2025-06-10T23:47:17Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "154000",
+          "salary_min": "44000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "UI/UX Designer | New York",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting2.ultipro.com/MON1009MECY/JobBoard/0fafc71f-58c9-483c-8d6e-f05afa05c2cf/OpportunityDetail?opportunityId=395968d7-4bd4-4d4e-a043-15c5fd00d346",
+          "cities": [
+            {
+              "asciiname": "Corona",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5339631,
+              "latitude": "33.87529",
+              "longitude": "-117.56644",
+              "name": "Corona",
+              "population": 164226,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/monsterenergy/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_KbZIfAr.png",
+            "name": "Monster Energy",
+            "source_id": 17,
+            "twitter_handle": "monsterenergych",
+            "website_url": "https://www.monsterenergy.com"
+          },
+          "cosine_dist": 0.30367623331642046,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Position Summary:</strong></p>\n<p>In the position of UI/UX Designer II, you will create user-friendly, visually appealing interfaces for mobile and desktop users. Aesthetically pleasing branding strategies help effectively reach more customers. Ensure the end-to-end journey with their products or services meets desired outcomes.</p>\n<p><strong>Essential Job Functions:</strong></p>\n<ul>\n<li>Create mobile and desktop designs in Figma using best practices. Ensure accessibility and inclusivity with designs. Gather user requirements, design graphic elements and build navigation component.</li>\n<li>Create and implement design systems, conduct wireframing and quality assurance within the systems. Adhere to style standards on fonts, colors and images.</li>\n<li>Create original graphic designs (e.g. images, sketches and tables). Prepare and present rough drafts to internal teams and key stakeholders</li>\n<li>Conduct competitor and customer analysis. Test and measure the user experience. Conduct usability testing, including understanding user concerns, observing user interactions, and improving product designs based on feedback.</li>\n<li>Stay up-to-date with design application changes and industry development, latest trends, technologies, and best practices.</li>\n<li>Collaborate with front-end developers to ensure that the design is translated correctly into code and work with back-end developers to integrate the design with the necessary functionalities</li>\n<li>Effective communication and collaboration with development teams are crucial to ensure a smooth and successful implementation</li>\n</ul>\n<p><strong>Position Requirements:</strong></p>\n<ul>\n<li>Prefer a Bachelor's Degree in the field of --Graphic Design, UI/UX Design, IT, or related field of study</li>\n<li>Additional Experience Desired: Between 3-5 years of experience in working on various UI_UX design projects</li>\n<li>Additional Experience Desired: Between 3-5 years of experience in Adobe Creative Suite, Figma</li>\n<li>Computer Skills Desired: Microsoft Office, Project Management Tools, Adobe Creative Suite, Figma</li>\n<li>Preferred Certifications: N/A</li>\n<li>Additional Knowledge or Skills to be Successful in this role: Strong background in digital design (Prototyping, wireframing, user flows, mockups), and a solid understanding of these programs: Figma, Adobe Creative Suite, and Microsoft Office.</li>\n</ul>\n<p>Base Salary Range:\u00a0 $67,500 - $90,000</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "UIUXD010380",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Corona, California, United States",
+          "published": "2025-05-01T20:33:06Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "67500",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "UI/UX Designer II",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 6,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/23391",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.26996849243491705,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Greetings Everyone\n\n\n<br/><strong>About the Role</strong>\n\n<p>We are seeking a talented and creative <strong>UI/UX Designer</strong> who is passionate about crafting intuitive, elegant, and impactful digital experiences. In this role, you will bridge the gap between visual design and user experience\u2014creating engaging, user-centered designs that delight customers and drive business outcomes.</p>\n<p>As a core member of our product design team, you\u2019ll collaborate with cross-functional teams to transform complex requirements into seamless, user-friendly interfaces across web and mobile platforms.</p>\n<p><strong>Key Responsibilities</strong> <strong>User Interface (UI) Design</strong></p>\n<p>Design polished, pixel-perfect, responsive UI components, layouts, and interactions</p>\n<p>Develop consistent visual styles and design systems across all digital platforms</p>\n<p>Ensure designs align with brand guidelines, accessibility standards (WCAG), and usability best practices</p>\n<p><strong>User Experience (UX) Design</strong></p>\n<p>Create wireframes, prototypes, user flows, and journey maps based on research and requirements</p>\n<p>Participate in user research and usability testing to uncover insights and validate design decisions</p>\n<p>Collaborate with product managers and engineers to ensure a cohesive end-to-end experience</p>\n<p><strong>Cross-functional Collaboration</strong></p>\n<p>Work closely with developers to bring designs to life with attention to detail</p>\n<p>Communicate design rationale and advocate for user-centered design thinking</p>\n<p>Iterate designs based on user feedback, business goals, and technical feasibility</p>\n<p><strong>Qualifications</strong> <strong>Experience &amp; Education</strong></p>\n<p>3\u20136 years of experience as a UI/UX Designer or in a similar role</p>\n<p>Bachelor\u2019s degree in Design, Human-Computer Interaction, Visual Arts, or related field</p>\n<p>Strong portfolio showcasing UI/UX work across web and/or mobile products</p>\n<p><strong>Design Skills &amp; Tools</strong></p>\n<p>Proficiency in design tools such as <strong>Figma, Sketch, Adobe XD, or InVision</strong></p>\n<p>Understanding of HTML, CSS, and responsive frameworks (e.g., Bootstrap, Tailwind) is a plus</p>\n<p>Experience with user research methods and usability testing</p>\n<p>Knowledge of accessibility principles and design systems</p>\n<p><strong>What We\u2019re Looking For</strong></p>\n<p>A strong eye for detail, color, typography, and layout</p>\n<p>A user-first mindset with a passion for solving problems through design</p>\n<p>The ability to balance creativity with functional, data-driven decisions</p>\n<p>Excellent communication and collaboration skills</p>\n\n \u00a0\n\n\n<p><strong>Who are we?\u00a0</strong></p>\n\n<p>For the past 20 years, we have powered many Digital Experiences for the Fortune 500. Since 1999, we have grown from a few people to more than 4000 team members across the globe that are engaged in various Digital Modernization. For a brief 1 minute video about us, you can check\u00a0<a href=\"https://youtu.be/uJWBWQZEA6o\" target=\"_blank\">https://youtu.be/uJWBWQZEA6o</a>.</p>\n<p>\u00a0</p>\n\n\n\n<br/>\u00a0\n\n<p><strong>What will you do?</strong> \u00a0 \u00a0\u00a0</p>\n\n<ul>\n<li>List out the Instructions<br/><br/>\u00a0</li>\n</ul>\n\n<strong>What are we looking for?</strong>\u00a0\n \n\n<br/>\u00a0\n \n\n<ul>\n<li>List out the Instructions</li>\n</ul>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 43,000<br/>Maximum Compensation: USD 151,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "23391",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-07-25T04:20:02Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "151000",
+          "salary_min": "43000",
+          "states": [],
+          "title": "UI/UX Designer - Onsite",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/23653",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.2767911119505503,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We are seeking a talented and creative UI/UX Designer to join our team. The ideal candidate will be responsible for designing intuitive, engaging, and user-centered digital experiences. You will work closely with product managers, developers, and other stakeholders to translate user needs and business goals into elegant and functional designs.</p>\n<p><strong>Key Responsibilities:</strong></p>\n<ul>\n<li>Conduct user research and analyze user behavior to inform design decisions.</li>\n<li>Create wireframes, prototypes, and high-fidelity mockups for web and mobile applications.</li>\n<li>Collaborate with cross-functional teams to define and implement innovative solutions for product direction, visuals, and experience.</li>\n<li>Design user interfaces that are visually appealing and consistent with brand guidelines.</li>\n<li>Conduct usability testing and iterate designs based on feedback.</li>\n<li>Stay up-to-date with industry trends, tools, and best practices in UI/UX design.</li>\n<li>Ensure designs are accessible and responsive across different devices and platforms.</li>\n</ul>\n<p><strong>Requirements:</strong></p>\n<ul>\n<li>Proven experience as a UI/UX Designer or similar role.</li>\n<li>Proficiency in design tools such as Figma, Adobe XD, Sketch, or similar.</li>\n<li>Strong portfolio showcasing UI/UX design work.</li>\n<li>Understanding of HTML, CSS, and JavaScript is a plus.</li>\n<li>Excellent communication and collaboration skills.</li>\n<li>Attention to detail and a passion for creating great user experiences.</li>\n</ul>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 48,000<br/>Maximum Compensation: USD 168,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "23653",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-08-20T00:05:01Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "168000",
+          "salary_min": "48000",
+          "states": [],
+          "title": "UI/UX Designer - Jersey City - US",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/23479",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.27891908205770644,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>\u00a0</p>\n\n<p><strong>Key Responsibilities:</strong>\u00a0</p>\n\n\n<p>Translate concepts and business requirements into user flows, wireframes, mockups, and interactive prototypes.\u00a0</p>\n\n\n<p>Design UI elements and experiences that are user-friendly, accessible, and visually appealing.\u00a0</p>\n\n\n<p>Conduct user research, usability testing, and competitor analysis to inform design decisions.\u00a0</p>\n\n\n<p>Collaborate with product managers, developers, and other stakeholders throughout the product lifecycle.\u00a0</p>\n\n\n<p>Maintain and evolve design systems, style guides, and component libraries.\u00a0</p>\n\n\n<p>Ensure consistency in brand identity and UI standards across all digital touchpoints.\u00a0</p>\n\n\n<p>Gather and evaluate user feedback to improve overall product usability.</p>\n\n\n<p><strong>Required Qualifications:</strong>\u00a0</p>\n\n\n<p>5 years of experience in UX/UI design\u00a0</p>\n\n\n<p>Proficiency in design and prototyping tools such as Figma, Adobe XD, Sketch, InVision, or similar.\u00a0</p>\n\n\n<p>Solid understanding of user-centered design principles and best practices.\u00a0</p>\n\n\n<p>Strong visual design skills with an eye for typography, color, spacing, and layout.\u00a0</p>\n\n\n<p>Excellent communication and collaboration skills.\u00a0</p>\n\n\n<p><strong>Preferred Qualifications:</strong>\u00a0</p>\n\n\n<p>Experience working in Agile/Scrum environments.\u00a0</p>\n\n\n<p>Familiarity with HTML, CSS, or front-end frameworks (not mandatory, but a plus).\u00a0</p>\n\n\n<p>Experience with design systems and accessibility standards (WCAG).\u00a0</p>\n\n\n<p>Strong portfolio showcasing UX/UI design work on real-world applications.\u00a0</p>\n<p>\u00a0</p>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 48,000<br/>Maximum Compensation: USD 168,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "23479",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-07-31T23:57:24Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "168000",
+          "salary_min": "48000",
+          "states": [],
+          "title": "UI/UX Designer | Onsite",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/23414",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.28153771000225336,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Job Summary:</strong></p>\n<p>We are seeking a highly skilled <strong>Senior UI/UX Designer</strong> to join our dynamic design team. In this role, you will be responsible for creating intuitive, engaging, and elegant digital experiences that solve real user problems and support business goals. You will work collaboratively with cross-functional teams, including product managers, engineers, and other designers, to shape the user experience across web and mobile platforms.</p>\n<p><strong>Key Responsibilities:</strong></p>\n<p>Translate complex product requirements into wireframes, mockups, and interactive prototypes.</p>\n<p>Design intuitive and aesthetically pleasing interfaces using industry best practices.</p>\n<p>Conduct and apply user research, usability testing, and data-driven insights to inform design decisions.</p>\n<p>Collaborate with Product Managers and Engineers to ensure the technical feasibility and consistent implementation of designs.</p>\n<p>Own the end-to-end design process from discovery to delivery for multiple projects simultaneously.</p>\n<p>Maintain and evolve design systems and style guides to ensure consistency across products.</p>\n<p>Mentor junior designers and contribute to design critiques and team reviews.</p>\n<p>Stay current on emerging UI/UX trends, tools, and technologies to continuously improve the user experience.</p>\n<p><strong>Requirements:</strong></p>\n<p>5+ years of professional experience in UI/UX design or product design.</p>\n<p>A strong portfolio showcasing a range of responsive web and mobile design work.</p>\n<p>Proficiency in design and prototyping tools such as Figma, Adobe XD, Sketch, InVision, etc.</p>\n<p>Solid understanding of user-centered design, accessibility standards, and responsive design principles.</p>\n<p>Experience with usability testing, user research methods, and incorporating feedback into design iteration.</p>\n<p>Strong communication and collaboration skills with the ability to clearly articulate design decisions.</p>\n<p>Understanding of front-end development (HTML/CSS/JS) is a plus.</p>\n<p>Bachelor's or Master\u2019s degree in Design, Human-Computer Interaction (HCI), or a related field.</p>\n<p><strong>Preferred Qualifications:</strong></p>\n<p>Experience working in agile or lean product development environments.</p>\n<p>Familiarity with tools like Jira, Confluence, and analytics platforms (e.g., Google Analytics, Hotjar).</p>\n<p>Exposure to enterprise applications or SaaS product environments.</p>\n<p>Design leadership or mentoring experience.</p>\n<p>\u00a0</p>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 48,000<br/>Maximum Compensation: USD 168,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "23414",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-07-25T22:31:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "168000",
+          "salary_min": "48000",
+          "states": [],
+          "title": "Sr UI/UX - Onsite - United States",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/22912",
+          "cities": [
+            {
+              "asciiname": "New York City",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128581,
+              "latitude": "40.71427",
+              "longitude": "-74.00597",
+              "name": "New York City",
+              "population": 8804190,
+              "state": {
+                "asciiname": "New York",
+                "code": "NY",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5128638,
+                "name": "New York"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.2839295120198875,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We\u2019re looking for a detail-oriented and creative <strong>UI Designer</strong> to craft beautiful, functional, and consistent user interfaces across our digital platforms. As part of our design team, you'll translate user needs and product requirements into elegant visual designs that enhance user experience and reinforce our brand identity.</p>\n<p><strong>Key Responsibilities:</strong></p>\n<p>Design intuitive and aesthetically pleasing user interfaces for web and mobile products.</p>\n<p>Create wireframes, mockups, and high-fidelity visual designs based on user needs and business goals.</p>\n<p>Collaborate with UX designers, developers, and product managers to ensure seamless implementation.</p>\n<p>Maintain and evolve our design system and UI component libraries.</p>\n<p>Ensure brand consistency and accessibility standards across all visual touchpoints.</p>\n<p>Prepare and deliver production-ready design assets with clear specifications.</p>\n<p>Stay updated on UI trends, tools, and best practices.</p>\n<p><strong>Qualifications:</strong></p>\n<p>2\u20135 years of experience as a UI Designer or similar role.</p>\n<p>Strong portfolio showcasing visual design skills across responsive web and mobile interfaces.</p>\n<p>Proficiency in design tools like Figma, Sketch, Adobe XD, or similar.</p>\n<p>Solid understanding of design systems, layout, typography, color theory, and responsive design.</p>\n<p>Basic knowledge of UX principles and how design supports user behavior.</p>\n<p>Experience working in agile, collaborative environments.</p>\n<p>Attention to detail and passion for pixel-perfect design</p>\n<p>\u00a0</p>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 44,000<br/>Maximum Compensation: USD 154,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "22912",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "NY, United States",
+          "published": "2025-06-17T05:11:44Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "154000",
+          "salary_min": "44000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "UI Designer | New York",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/22647",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.2842374077886832,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Key Responsibilities:</strong>\u00a0</p>\n<p>Translate concepts and business requirements into user flows, wireframes, mockups, and interactive prototypes.\u00a0</p>\n<p>Design UI elements and experiences that are user-friendly, accessible, and visually appealing.\u00a0</p>\n<p>Conduct user research, usability testing, and competitor analysis to inform design decisions.\u00a0</p>\n<p>Collaborate with product managers, developers, and other stakeholders throughout the product lifecycle.\u00a0</p>\n<p>Maintain and evolve design systems, style guides, and component libraries.\u00a0</p>\n<p>Ensure consistency in brand identity and UI standards across all digital touchpoints.\u00a0</p>\n<p>Gather and evaluate user feedback to improve overall product usability.\u00a0</p>\n<p><strong>Required Qualifications:</strong>\u00a0</p>\n<p>5 years of experience in UX/UI design\u00a0</p>\n<p>Proficiency in design and prototyping tools such as Figma, Adobe XD, Sketch, InVision, or similar.\u00a0</p>\n<p>Solid understanding of user-centered design principles and best practices.\u00a0</p>\n<p>Strong visual design skills with an eye for typography, color, spacing, and layout.\u00a0</p>\n<p>Excellent communication and collaboration skills.\u00a0</p>\n<p>\u00a0</p>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 44,000<br/>Maximum Compensation: USD 154,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "22647",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-05-21T18:16:15Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "154000",
+          "salary_min": "44000",
+          "states": [],
+          "title": "UI/UX Designer | Onsite |",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/22102",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.2875611347678906,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Job Summary:</strong></p>\n<p>We are seeking a talented and creative UI Designer to join our dynamic design team. The UI Designer will be responsible for crafting visually engaging and user-friendly interfaces that deliver an exceptional user experience across digital platforms. You will collaborate with product managers, UX designers, and developers to create intuitive designs that meet business goals and user needs.</p>\n<p><strong>Responsibilities:</strong></p>\n<ul>\n<li><strong>Design User Interfaces:</strong> Create visually appealing, user-friendly, and functional designs for web and mobile applications.</li>\n<li><strong>Collaborate with UX Designers:</strong> Work closely with UX designers to ensure seamless integration of user experience and interface design.</li>\n<li><strong>Prototyping &amp; Wireframing:</strong> Develop interactive prototypes and wireframes to demonstrate design concepts and ideas effectively.</li>\n<li><strong>Design Systems:</strong> Contribute to the creation and maintenance of design systems to ensure consistency across all platforms.</li>\n<li><strong>Cross-Functional Collaboration:</strong> Collaborate with developers to ensure accurate implementation of designs and that the final product meets design standards.</li>\n<li><strong>User-Centered Design:</strong> Ensure designs are aligned with user needs, goals, and behaviors through research, testing, and feedback.</li>\n<li><strong>Iterate Designs:</strong> Continuously refine designs based on user feedback, performance data, and testing results.</li>\n<li><strong>Stay Current with Trends:</strong> Keep up-to-date with the latest UI/UX trends, techniques, and technologies to ensure designs remain relevant and innovative.</li>\n</ul>\n<p><strong>Qualifications:</strong></p>\n<ul>\n<li>Proven experience as a UI Designer, with a strong portfolio demonstrating experience in designing intuitive and aesthetically pleasing user interfaces.</li>\n<li>Proficiency in design tools such as Sketch, Figma, Adobe XD, or similar.</li>\n<li>Strong understanding of user-centered design principles, color theory, typography, and visual hierarchy.</li>\n<li>Experience working with cross-functional teams, including UX designers, product managers, and developers.</li>\n<li>Knowledge of front-end development (HTML, CSS, JavaScript) is a plus but not required.</li>\n<li>Strong communication and presentation skills, with the ability to explain design decisions clearly.</li>\n<li>A keen eye for detail and a passion for delivering high-quality, polished designs.</li>\n<li>Bachelor\u2019s degree in Design, Computer Science, or a related field, or equivalent work experience.</li>\n</ul>\n<p><strong>Preferred Skills:</strong></p>\n<ul>\n<li>Experience with animation and motion design.</li>\n<li>Familiarity with design handoff tools like Zeplin or similar.</li>\n<li>Experience in designing for responsive or adaptive web applications.</li>\n<li>Experience with conducting user research or usability testing.</li>\n</ul>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 38,000<br/>Maximum Compensation: USD 135,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is not available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "22102",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "TX, United States",
+          "published": "2025-03-19T02:45:47Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "135000",
+          "salary_min": "38000",
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Sr UI Designer - NJ/NY",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/23530",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.29845010689930496,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>\u00a0</p>\n\n<p><strong>Key Responsibilities:</strong>\u00a0</p>\n\n<p>\u00a0</p>\n\n\n<p>Design end-to-end user experiences for web platforms, from user flows and wireframes to final UI mockups and prototypes.\u00a0</p>\n\n\n<p>Translate business and user requirements into intuitive, scalable web interfaces using responsive and accessible design principles.\u00a0</p>\n\n\n<p>Collaborate with cross-functional teams including product owners, frontend/back-end developers, and QA to ensure design feasibility and consistency.\u00a0</p>\n\n\n<p>Conduct user research, usability testing, and competitive analysis to validate and iterate design decisions.\u00a0</p>\n\n\n<p>Leverage data insights (e.g., <strong>heatmaps</strong>, <strong>analytics</strong>, <strong>A/B testing</strong>) to refine user interfaces and optimize engagement.\u00a0</p>\n\n\n<p>Advocate for the user throughout the design and development process; maintain high standards for usability and visual design.\u00a0</p>\n\n\n<p>Maintain and contribute to the design system or component libraries to ensure consistent visual language across digital products.\u00a0</p>\n\n\n<p>Deliver design specifications and assets to development teams and support them during implementation to ensure pixel-perfect delivery.\u00a0</p>\n\n\n<p><strong>Required Skills &amp; Experience:</strong>\u00a0</p>\n\n\n<p>5+ years of experience in <strong>UX/UI design</strong> for <strong>web-based products</strong> or digital platforms.\u00a0</p>\n\n\n<p>Proficiency in design and prototyping tools such as <strong>Figma</strong>, <strong>Adobe XD</strong>, <strong>Sketch</strong>, <strong>InVision</strong>, etc.\u00a0</p>\n\n\n<p>Strong understanding of <strong>responsive web design</strong>, <strong>accessibility (WCAG standards)</strong>, and modern UI trends.\u00a0</p>\n\n\n<p>Ability to create <strong>personas</strong>, <strong>journey maps</strong>, <strong>wireframes</strong>, <strong>prototypes</strong>, and <strong>design documentation</strong>.\u00a0</p>\n\n\n<p>Experience working closely with product teams and developers in <strong>Agile/Scrum</strong> environments.\u00a0</p>\n\n\n<p>Familiarity with <strong>HTML/CSS</strong> concepts to communicate effectively with developers (coding not required).\u00a0</p>\n\n\n<p>Strong portfolio demonstrating user-centric design thinking and web implementation experience.\u00a0</p>\n\n\n<p>Excellent <strong>visual communication</strong>, attention to detail, and a passion for clean, usable design.\u00a0</p>\n<p>\u00a0</p>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 48,000<br/>Maximum Compensation: USD 168,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is not available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "23530",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "United States",
+          "published": "2025-08-07T00:07:33Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "168000",
+          "salary_min": "48000",
+          "states": [],
+          "title": "UI UX Designer | Onsite| Virginia",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/22875",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/photon-interactive/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_bfZtPyn.png",
+            "name": "Photon",
+            "source_id": 24,
+            "twitter_handle": "photoninfotech",
+            "website_url": "https://www.photon.com/"
+          },
+          "cosine_dist": 0.30052747771940247,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We\u2019re looking for a creative and user-focused <strong>UI/UX Designer</strong> to join our product/design team. In this role, you\u2019ll be responsible for crafting engaging, intuitive, and scalable digital experiences. You\u2019ll work closely with product managers, developers, and stakeholders to understand user needs and translate them into seamless interfaces and user journeys.\u00a0</p>\n\n\n<p>\u00a0</p>\n\n\n<p><strong>Key Responsibilities:</strong>\u00a0</p>\n\n\n<p>Design and iterate on user interfaces for web and mobile applications using tools like <strong>Figma</strong>, <strong>Sketch</strong>, or <strong>Adobe XD</strong>.\u00a0</p>\n\n\n<p>Conduct user research, gather feedback, and analyze usage data to inform design decisions.\u00a0</p>\n\n\n<p>Create wireframes, user flows, prototypes, and high-fidelity mockups.\u00a0</p>\n\n\n<p>Collaborate closely with developers to ensure designs are implemented accurately and consistently.\u00a0</p>\n\n\n<p>Advocate for user-centric design and accessibility best practices.\u00a0</p>\n\n\n<p>Maintain and evolve design systems, component libraries, and UI guidelines.\u00a0</p>\n\n\n<p>Participate in design critiques, usability testing, and continuous improvement of product experiences.\u00a0</p>\n\n\n<p>\u00a0</p>\n\n\n<p><strong>Required Skills and Qualifications:</strong>\u00a0</p>\n\n\n<p>2\u20135+ years of experience as a <strong>UI/UX Designer</strong>, <strong>Product Designer</strong>, or similar role.\u00a0</p>\n\n\n<p>Strong portfolio demonstrating user-centered design across various digital products.\u00a0</p>\n\n\n<p>Proficiency with design and prototyping tools like <strong>Figma</strong>, <strong>Sketch</strong>, <strong>Adobe XD</strong>, <strong>InVision</strong>, or <strong>Framer</strong>.\u00a0</p>\n\n\n<p>Solid understanding of UX principles, usability heuristics, and interaction design.\u00a0</p>\n\n\n<p>Experience in responsive and mobile-first design.\u00a0</p>\n\n\n<p>Strong communication and collaboration skills, especially working with cross-functional teams.\u00a0</p>\n\n\n<p>Familiarity with Agile/Scrum development environments.\u00a0</p>\n<p>\u00a0</p>\n<p><strong>Compensation, Benefits and Duration</strong></p>\n<p>Minimum Compensation: USD 44,000<br/>Maximum Compensation: USD 154,000<br/>Compensation is based on actual experience and qualifications of the candidate. The above is a reasonable and a good faith estimate for the role.<br/>Medical, vision, and dental benefits, 401k retirement plan, variable pay/incentives, paid time off, and paid holidays are available for full time employees.<br/>This position is available for independent contractors<br/>No applications will be considered if received more than 120 days after the date of this post</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "22875",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "NY, United States",
+          "published": "2025-06-10T23:47:17Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "154000",
+          "salary_min": "44000",
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            }
+          ],
+          "title": "UI/UX Designer | New York",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting2.ultipro.com/MON1009MECY/JobBoard/0fafc71f-58c9-483c-8d6e-f05afa05c2cf/OpportunityDetail?opportunityId=395968d7-4bd4-4d4e-a043-15c5fd00d346",
+          "cities": [
+            {
+              "asciiname": "Corona",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5339631,
+              "latitude": "33.87529",
+              "longitude": "-117.56644",
+              "name": "Corona",
+              "population": 164226,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/monsterenergy/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_KbZIfAr.png",
+            "name": "Monster Energy",
+            "source_id": 17,
+            "twitter_handle": "monsterenergych",
+            "website_url": "https://www.monsterenergy.com"
+          },
+          "cosine_dist": 0.30367623331642046,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Position Summary:</strong></p>\n<p>In the position of UI/UX Designer II, you will create user-friendly, visually appealing interfaces for mobile and desktop users. Aesthetically pleasing branding strategies help effectively reach more customers. Ensure the end-to-end journey with their products or services meets desired outcomes.</p>\n<p><strong>Essential Job Functions:</strong></p>\n<ul>\n<li>Create mobile and desktop designs in Figma using best practices. Ensure accessibility and inclusivity with designs. Gather user requirements, design graphic elements and build navigation component.</li>\n<li>Create and implement design systems, conduct wireframing and quality assurance within the systems. Adhere to style standards on fonts, colors and images.</li>\n<li>Create original graphic designs (e.g. images, sketches and tables). Prepare and present rough drafts to internal teams and key stakeholders</li>\n<li>Conduct competitor and customer analysis. Test and measure the user experience. Conduct usability testing, including understanding user concerns, observing user interactions, and improving product designs based on feedback.</li>\n<li>Stay up-to-date with design application changes and industry development, latest trends, technologies, and best practices.</li>\n<li>Collaborate with front-end developers to ensure that the design is translated correctly into code and work with back-end developers to integrate the design with the necessary functionalities</li>\n<li>Effective communication and collaboration with development teams are crucial to ensure a smooth and successful implementation</li>\n</ul>\n<p><strong>Position Requirements:</strong></p>\n<ul>\n<li>Prefer a Bachelor's Degree in the field of --Graphic Design, UI/UX Design, IT, or related field of study</li>\n<li>Additional Experience Desired: Between 3-5 years of experience in working on various UI_UX design projects</li>\n<li>Additional Experience Desired: Between 3-5 years of experience in Adobe Creative Suite, Figma</li>\n<li>Computer Skills Desired: Microsoft Office, Project Management Tools, Adobe Creative Suite, Figma</li>\n<li>Preferred Certifications: N/A</li>\n<li>Additional Knowledge or Skills to be Successful in this role: Strong background in digital design (Prototyping, wireframing, user flows, mockups), and a solid understanding of these programs: Figma, Adobe Creative Suite, and Microsoft Office.</li>\n</ul>\n<p>Base Salary Range:\u00a0 $67,500 - $90,000</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "UIUXD010380",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Corona, California, United States",
+          "published": "2025-05-01T20:33:06Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "67500",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "UI/UX Designer II",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 7,
+  "has_assertions": true,
+  "filters_tested": [
+    "company_min_size",
+    "country_code",
+    "exclude_expired",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "filters_json": [
+    {
+      "name": "company_min_size",
+      "operator": "gte",
+      "value": 1000
+    },
+    {
+      "name": "country_code",
+      "operator": "eq",
+      "value": "US"
+    },
+    {
+      "name": "exclude_expired",
+      "operator": "",
+      "value": true
+    },
+    {
+      "name": "include_agencies",
+      "operator": "eq",
+      "value": false
+    },
+    {
+      "name": "page_size",
+      "operator": "",
+      "value": 2
+    },
+    {
+      "name": "vec_text",
+      "operator": "contains",
+      "value": "UX/UI Designer Position"
+    }
+  ],
+  "quality_score": 2,
+  "reasoning": "The results are all from the same company (Photon) and do not reflect a variety of large organizations as requested. Additionally, there is no indication of company size in the results, which is a critical aspect of the user's query.",
+  "character_count": 47,
+  "processed_at": "2025-08-24T20:04:46.035016"
+}

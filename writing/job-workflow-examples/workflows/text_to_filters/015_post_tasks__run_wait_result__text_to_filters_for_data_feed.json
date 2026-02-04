@@ -1,0 +1,22 @@
+{
+  "assertions": [
+    {
+      "name": "status_code_check",
+      "operator": "eq",
+      "selector": "{{status_code}}",
+      "value": 200
+    },
+    {
+      "name": "filters_array_length_check",
+      "operator": "gt",
+      "selector": "{{json_output.filters|length}}",
+      "value": 0
+    }
+  ],
+  "json_input": {
+    "data_feed_id": "{{step_010.json_output.id}}"
+  },
+  "method": "POST",
+  "run_if": "not {{step_012.json_output.rejection_text}}",
+  "url": "/tasks/run-wait-result/text-to-filters-for-data-feed/"
+}

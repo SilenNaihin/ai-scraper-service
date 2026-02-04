@@ -1,0 +1,7 @@
+{
+  "json_input": {
+    "user_input": "{{$user_input}}"
+  },
+  "method": "POST",
+  "url": "/data-feeds/"
+}

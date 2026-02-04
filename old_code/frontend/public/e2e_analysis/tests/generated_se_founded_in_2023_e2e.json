@@ -1,0 +1,2405 @@
+{
+  "collection_name": "generated_se_founded_in_2023_e2e",
+  "user_input": "Find software engineering jobs at companies founded in 2023.",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "012_post_tasks__route_request.json",
+      "method": "POST",
+      "url": "/tasks/route-request/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 2,
+      "filters_applied": 6
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://www.careers-page.com/key/job/4RXXX4W7",
+          "cities": [
+            {
+              "asciiname": "Palo Alto",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5380748,
+              "latitude": "37.44188",
+              "longitude": "-122.14302",
+              "name": "Palo Alto",
+              "population": 66853,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/key-ai/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_gahDxo8.png",
+            "name": "Key",
+            "source_id": 28,
+            "twitter_handle": null,
+            "website_url": "https://key.ai/"
+          },
+          "cosine_dist": 0.30743343650276345,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Job brief</h3>\n<p>We are seeking a Software Engineer to execute the full lifecycle of the product development, by programming well-designed, efficient, and testable code that meets specifications.</p>\n<h3>Responsibilities</h3>\n<ul><li>Develop new capabilities and re-architect parts of an existing system.</li><li>Take part in test-driven, iterative development, prototyping, and reviews with a team of developers.</li><li>Design and code middle and back-end in a clean and efficient way.</li><li>Implement scalable and robust services.</li><li>Develop external and internal APIs.</li><li>Develop and run unit and performance tests to ensure scalability and reliability.</li><li>Review and debug code.</li><li>Develops documentation, flowcharts, layouts, diagrams, charts, code comments, and clean code to explain and show solutions.</li><li>Determines and designs system specifications, standards, and programming to prepare and install solutions.</li></ul>\n<h3>Requirements</h3>\n<ul><li>Bachelor\u2019s degree in Software Engineering, Information Technology or related field</li><li>Between 1 and 3 years of experience in software engineering</li><li>Experience developing server-side web applications in Java</li><li>Experience developing Java Web Services with public API (e.g. REST, SOAP)</li><li>Experience with relational (e.g. MySQL, PostgreSQL) and NoSQL databases (e.g. MongoDB)</li><li>Proficient in object-oriented development</li><li>Able to effectively and quickly adopt new technology</li><li>Knowledge of Java frameworks, architecture, and design patterns</li><li>Good communication skills</li></ul>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "2986818",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Palo Alto, California, United States",
+          "published": "2025-07-31T08:53:18Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/factory/90629486-0281-4746-bb4c-5e614dd5cec8",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/factory-hq/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_b5cZMXQ.png",
+            "name": "Factory",
+            "source_id": 13,
+            "twitter_handle": null,
+            "website_url": "https://factory.ai"
+          },
+          "cosine_dist": 0.3857460620598082,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Factory is looking for highly capable engineers to own and lead engineering projects across our product suite. You will work closely with our design, research, engineering, and GTM teams to build a platform that delivers tremendous value to our customers.</p><p></p><h2><strong>What you will do and achieve:</strong></h2><ul><li><p>Design, develop, and maintain critical platform features from the ground up, ensuring they meet our high standards for scalability, performance, and user experience.</p></li><li><p>Ship highly secure and fault-tolerant code, building for large enterprise customers that require high reliability.</p></li><li><p>Work closely with the engineering, research, design, and GTM teams to refine and implement new features, taking them from concept to live features that drive significant value for our users.</p></li></ul><p></p><h2><strong>Qualifications:</strong></h2><ul><li><p>A strong technical background with a degree in Computer Science, Engineering, or a related field, coupled with 3+ years of experience in full-stack development roles. Strong frontend expertise is required.</p></li><li><p>Proficiency in a diverse set of programming languages and frameworks, including but not limited to JavaScript, React, Node.js, Python. Experience with TypeScript and Next.js is a plus.</p></li><li><p>Demonstrable experience with both frontend and backend development, including API design, database management, and crafting user interfaces that delight users.</p></li><li><p>Familiarity with cloud services (e.g., AWS, GCP, Azure) that support scalable application deployment.</p></li><li><p><strong>The team goes into the office 5 days a week in San Francisco (walking distance to Caltrain).</strong></p></li></ul>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "90629486-0281-4746-bb4c-5e614dd5cec8",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA",
+          "published": "2025-05-06T06:19:45Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Product Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.careers-page.com/talentfyseek/job/QYX4RXWV",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/talentfyseek/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_Um7JVMa.png",
+            "name": "Talentfyseek",
+            "source_id": 28,
+            "twitter_handle": "talentfyseek",
+            "website_url": "https://talentfyseek.com/"
+          },
+          "cosine_dist": 0.39298338874031413,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h1>Software Architect</h1>\n<p><strong>Location:</strong> San Francisco, CA (Hybrid)<br/>\n<strong>Employment Type:</strong> Full-time<br/>\n<strong>Salary Range:</strong> $160,000 - $220,000 per year</p>\n<h2>About the Role</h2>\n<p>We are seeking an experienced Software Architect to join our client's engineering team in San Francisco. The ideal candidate will be responsible for designing and overseeing the technical vision of complex software systems while leading development teams in building scalable, resilient, and maintainable applications.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Design and architect scalable, high-performance software systems</li>\n<li>Lead technical decision-making processes and establish architectural principles</li>\n<li>Create and maintain technical roadmaps aligned with business objectives</li>\n<li>Mentor development teams and promote best practices</li>\n<li>Evaluate and recommend new technologies and frameworks</li>\n<li>Collaborate with stakeholders to translate business requirements into technical solutions</li>\n<li>Define coding, testing, and architectural standards</li>\n<li>Lead architecture reviews and technical design sessions</li>\n<li>Ensure system security, performance, and reliability</li>\n<li>Drive innovation and technical excellence across engineering teams</li>\n</ul>\n<h2>Required Qualifications</h2>\n<ul>\n<li>Bachelor's degree in Computer Science, Software Engineering, or related field</li>\n<li>10+ years of software development experience</li>\n<li>5+ years of architecture experience in enterprise-level applications</li>\n<li>Strong experience with cloud platforms (AWS, Azure, or GCP)</li>\n<li>Expertise in multiple programming languages (e.g., Java, Python, C#, JavaScript)</li>\n<li>Deep understanding of software design patterns and principles</li>\n<li>Experience with microservices architecture and distributed systems</li>\n<li>Strong background in API design and integration patterns</li>\n<li>Proven track record of delivering large-scale software projects</li>\n<li>Experience with DevOps practices and CI/CD pipelines</li>\n</ul>\n<h2>Technical Skills</h2>\n<h3>Core Technologies</h3>\n<ul>\n<li>Cloud Platforms (AWS/Azure/GCP)</li>\n<li>Containerization (Docker, Kubernetes)</li>\n<li>Microservices Architecture</li>\n<li>RESTful APIs and GraphQL</li>\n<li>Database Design (SQL and NoSQL)</li>\n<li>Message Queuing Systems</li>\n<li>Distributed Systems</li>\n<li>Security Protocols and Best Practices</li>\n</ul>\n<h3>Architecture &amp; Design</h3>\n<ul>\n<li>System Design Patterns</li>\n<li>Enterprise Architecture Frameworks</li>\n<li>Performance Optimization</li>\n<li>Scalability Planning</li>\n<li>High Availability Design</li>\n<li>Disaster Recovery</li>\n<li>Cost Optimization</li>\n</ul>\n<h2>Soft Skills</h2>\n<ul>\n<li>Excellent communication and presentation abilities</li>\n<li>Strong leadership and mentoring capabilities</li>\n<li>Strategic thinking and problem-solving skills</li>\n<li>Ability to influence and drive consensus</li>\n<li>Project and time management expertise</li>\n<li>Strong documentation and diagramming skills</li>\n</ul>\n<h2>What We Offer</h2>\n<ul>\n<li>Competitive base salary ($160,000 - $220,000)</li>\n<li>Annual performance bonus</li>\n<li>Comprehensive health, dental, and vision insurance</li>\n<li>401(k) with generous company match</li>\n<li>Stock options</li>\n<li>Unlimited PTO</li>\n<li>Professional development allowance</li>\n<li>Home office setup allowance</li>\n<li>Wellness benefits</li>\n<li>Flexible work arrangements</li>\n</ul>\n<h2>Work Environment</h2>\n<ul>\n<li>Hybrid work model (2-3 days in office)</li>\n<li>Collaborative team environment</li>\n<li>Modern tech stack</li>\n<li>Opportunity to work on cutting-edge technologies</li>\n<li>Regular architecture forums and tech talks</li>\n</ul>\n<h2>Growth Opportunities</h2>\n<ul>\n<li>Lead enterprise-wide architectural initiatives</li>\n<li>Mentor and develop junior architects</li>\n<li>Participate in technology selection and strategic planning</li>\n<li>Contribute to open-source projects</li>\n<li>Speak at industry conferences</li>\n</ul>\n<h2>Requirements</h2>\n<ul>\n<li>Must be authorized to work in the United States</li>\n<li>Ability to occasionally travel to other office locations (10%)</li>\n<li>Available for occasional on-call duties</li>\n<li>Based in or willing to relocate to San Francisco Bay Area</li></ul>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "2391252",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-04-01T21:59:08Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "220000",
+          "salary_min": "160000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Architect",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/roboforce/jobs/4613907008",
+          "cities": [
+            {
+              "asciiname": "Milpitas",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5373327,
+              "latitude": "37.42827",
+              "longitude": "-121.90662",
+              "name": "Milpitas",
+              "population": 77604,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/roboforce-ai/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_8GOtCOa.png",
+            "name": "RoboForce",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.roboforce.ai/"
+          },
+          "cosine_dist": 0.4041163296642635,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We are seeking a <span>highly skilled Senior Embedded Software Engineer</span> to join our team. In this <span>full-time, onsite role</span>, you will contribute to the development of <span>cutting-edge robotic applications</span>, integrating <span>sensors, actuators, motion controllers</span>, and <span>AI models</span> to advance next-generation humanoid robotic systems.</p>\n<p><strong>Responsibilities:</strong></p>\n<ul>\n<li>Develop and maintain software in C++ and Python on Linux and Real-Time Operating Systems (RTOS) platforms.</li>\n<li>Collaborate in software-hardware co-design to ensure seamless integration and performance.</li>\n<li>Design and implement drivers and middleware for communication protocols such as CAN, RS485, EtherCAT, and Ethernet to facilitate real-time robotic control.</li>\n<li>Develop and maintain cross-compilation toolchains</li>\n<li>Interface with and optimize sensor systems including LIDAR, cameras, radar, IMUs, and force-torque sensors for real-time perception and control.</li>\n<li>Develop and enhance ROS 2 applications for robotic locomotion, manipulation, and AI-driven decision-making processes.</li>\n<li>Optimize data pipelines for perception, SLAM, and robotic intelligence.</li>\n</ul>\n<p><strong>Qualifications:</strong></p>\n<ul>\n<li>BS or MS degree in EE, ECE, or CS with 5+ years of industrial experience in embedded software development. Or PHD with 2+ years of industrial experience.</li>\n<li>Expertise in at least two of the following areas, with a solid foundational knowledge in most of them:\n<ul>\n<li>Actuator interfacing, control, and parameter tuning.</li>\n<li>Perception sensor integration (e.g., Cameras, LIDAR) and real-time data processing.</li>\n<li>Linux cross-compilation toolchain development.</li>\n<li>Camera data to GPU data pipeline optimization.</li>\n<li>Production-level PCB design and bring-up.</li>\n<li>DSP development for sensors.</li>\n<li>Wireless communication systems including Wi-Fi, LTE, 5G, and IoT system design and development.</li>\n</ul>\n</li>\n<li>Hands-on experience with embedded system design utilizing Real-Time Operating Systems (RTOS).</li>\n<li>Familiarity with industrial microcontrollers such as STM, NXP, PIC, TI, etc.</li>\n<li>Must be on-site with no remote work option.</li>\n</ul>\n<p><strong>Preferred Skills:</strong></p>\n<ul>\n<li>Experience interfacing with Battery Management Systems (BMS), power monitors, and Power Control Modules (PCM).</li>\n<li>Expertise in Linux Real-Time Kernel development.</li>\n</ul>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "4613907008",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Milpitas, CA",
+          "published": "2025-04-01T22:40:52Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Senior Embedded Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/botauto/jobs/4794803008",
+          "cities": [
+            {
+              "asciiname": "Houston",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4699066,
+              "latitude": "29.76328",
+              "longitude": "-95.36327",
+              "name": "Houston",
+              "population": 2304580,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bot-auto/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_x7twpC0.png",
+            "name": "Bot Auto",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://bot.auto/"
+          },
+          "cosine_dist": 0.41854066384451627,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3><strong>About Us</strong></h3>\n<p>We are a fast-growing autonomous trucking company, building the future of safe and efficient freight transportation. Our Platform Team develops and maintains the core systems that power our self-driving truck technology\u2014including simulation engines, metric systems, cloud computing platforms, operational schedulers, and HMI solutions. We\u2019re looking for a versatile software engineer with solid engineering fundamentals to join us in building scalable tools and infrastructure for autonomous driving.</p>\n<h3><strong>Position Overview</strong></h3>\n<p>As a Software Engineer on the Platform Team, you will contribute to the design, development, and integration of testing tools, backend services, front-end interfaces, and cloud infrastructure. You\u2019ll work closely with senior engineers and cross-functional partners to deliver production-ready systems and internal tools that support the broader autonomous vehicle stack.</p>\n<h3><strong>Key Responsibilities</strong></h3>\n<h4>System Development &amp; Integration</h4>\n<ul>\n<li>Contribute to the development of simulation systems, testing tools, metric pipelines, cloud infrastructure, and HMI modules</li>\n<li>Write production-quality code in C++, Python, or Go to support core platform features</li>\n<li>Write unit/integration tests, conduct code reviews, and maintain clear technical documentation<br/><strong><br/></strong></li>\n</ul>\n<h4><strong>Cloud &amp; DevOps Support</strong></h4>\n<ul>\n<li>Assist in building and maintaining CI/CD pipelines (e.g., GitHub Actions, Jenkins)</li>\n<li>Support containerization and deployment processes using Docker and Kubernetes</li>\n<li>Help manage and scale services on AWS, GCP, or Azure<strong><br/><br/></strong></li>\n</ul>\n<h4><strong>Cross-functional Collaboration</strong></h4>\n<ul>\n<li>Partner with product managers, operations teams, and engineers from Perception, Planning, and Control</li>\n<li>Help define and clarify requirements and ensure smooth integration with the autonomous driving system<strong><br/><br/></strong></li>\n</ul>\n<h3><strong>Required Qualifications</strong></h3>\n<h4><strong>Education &amp; Experience</strong></h4>\n<ul>\n<li>Bachelor\u2019s or Master\u2019s degree in Computer Science or related field</li>\n<li>3+ years of professional software development experience</li>\n<li>Solid programming skills in C++, Python, or Go</li>\n<li>End-to-end experience delivering features or services within a collaborative engineering team<strong><br/><br/></strong></li>\n</ul>\n<h4><strong>Technical Skills</strong></h4>\n<ul>\n<li>C++: Familiarity with modern C++ (C++11 and beyond), memory management, and concurrency</li>\n<li>Cloud &amp; DevOps: Basic understanding of CI/CD, containerization, and cloud platforms</li>\n<li>Data Tools: Comfort working with structured data, APIs, and developer tooling<strong><br/><br/></strong></li>\n</ul>\n<h3><strong>Bonus Qualifications</strong></h3>\n<ul>\n<li>Experience with autonomous driving simulation tools such as Carla, LGSVL, or similar</li>\n<li>Familiarity with ROS or robotics software systems</li>\n<li>Background in OpenGL, OpenCV, or other graphics/image processing libraries</li>\n<li>Exposure to real-time systems, fleet scheduling, or HMI design</li>\n<li>Experience working on cross-platform systems or integrating complex multi-component software stacks<strong><br/><br/></strong></li>\n</ul>\n<h3><strong>Soft Skills</strong></h3>\n<ul>\n<li>Eagerness to learn and take ownership of challenging problems</li>\n<li>Strong communication and collaboration skills</li>\n<li>A commitment to engineering excellence, clean code, and team success</li>\n</ul>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4794803008",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Houston, TX",
+          "published": "2025-07-03T21:58:58Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Software Engineer, Autonomous Driving Platform",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4136373008",
+          "cities": [
+            {
+              "asciiname": "Bengaluru",
+              "country": {
+                "code": "IN",
+                "id": "{{MASKED}}",
+                "name": "India",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "Asia/Pacific"
+                }
+              },
+              "geonameid": 1277333,
+              "latitude": "12.97194",
+              "longitude": "77.59369",
+              "name": "Bengaluru",
+              "population": 8443675,
+              "state": {
+                "asciiname": "Karnataka",
+                "code": "19",
+                "country": {
+                  "code": "IN",
+                  "id": "{{MASKED}}",
+                  "name": "India",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "Asia/Pacific"
+                  }
+                },
+                "geonameid": 1267701,
+                "name": "Karnataka"
+              },
+              "timezone": "Asia/Kolkata"
+            },
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            },
+            {
+              "asciiname": "Pittsburgh",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5206379,
+              "latitude": "40.44062",
+              "longitude": "-79.99589",
+              "name": "Pittsburgh",
+              "population": 304391,
+              "state": {
+                "asciiname": "Pennsylvania",
+                "code": "PA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254927,
+                "name": "Pennsylvania"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/skildai/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_is0jnc1.png",
+            "name": "Skild AI",
+            "source_id": 1,
+            "twitter_handle": "SkildAI",
+            "website_url": "https://www.skild.ai/"
+          },
+          "cosine_dist": 0.41953455385058813,
+          "countries": [
+            {
+              "code": "IN",
+              "id": "{{MASKED}}",
+              "name": "India",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "Asia/Pacific"
+              }
+            },
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2><strong>Company Overview</strong></h2>\n<p>At Skild AI, we are building the world's first general purpose robotic intelligence that is robust and adapts to unseen scenarios without failing. We believe massive scale through data-driven machine learning is the key to unlocking these capabilities for the widespread deployment of robots within society. Our team consists of individuals with varying levels of experience and backgrounds, from new graduates to domain experts. Relevant industry experience is important, but ultimately less so than your demonstrated abilities and attitude. We are looking for passionate individuals who are eager to explore uncharted waters and contribute to our innovative projects.</p><h2><strong>Position Overview</strong></h2>\n<p>We are seeking a versatile Robotics Software Engineer to develop and implement software solutions for our robotic systems. Your work will entail building systems for navigation, planning and controls, SLAM, manipulation, and/or perception. You should be comfortable working with both general-purpose and specialized robotics applications. This role involves close collaboration with research scientists and machine learning engineers to integrate state-of-the-art machine learning models into our robots.</p>\n<h2><strong>Responsibilities</strong></h2>\n<ul>\n<li>Design, implement, and test software to bring our robots to life, focusing on navigation, planning and control, SLAM, perception, manipulation, and/or high-level behaviors.</li>\n<li>Write and maintain production-level C++ and Python code for our robotic platforms.</li>\n<li>Collaborate with machine learning engineers and researchers to deploy state-of-the-art models on our robots.</li>\n<li>Work with deployment and test engineers to deploy and monitor robotic solutions at various sites, ensuring robust performance and reliability.</li>\n<li>Continuously improve and optimize robotic software for performance, reliability, and scalability.</li>\n</ul>\n<h2><strong>Preferred Qualifications</strong></h2>\n<ul>\n<li>BS, MS or higher degree in Computer Science, Robotics, Engineering or a related field, or equivalent practical experience.</li>\n<li>Proficiency developing in C++ or Python.</li>\n<li>Prior experience developing and deploying software on real robots.</li>\n<li>Strong systems-level understanding of the various software modules and their interfaces in a robotic application Strong technical experience in at least one of the following: navigation, motion planning and controls, SLAM, perception/computer vision, or manipulation.</li>\n<li>Experience with ROS/ROS2 or other robotics middleware platforms.</li>\n<li>Deep understanding and practical experience with software engineering principles, including algorithms, data structures, and system design.</li>\n<li>Familiarity with machine learning integration and deployment in robotic systems.</li>\n</ul>Base Salary Range<span>$100,000</span><span>\u2014</span><span>$300,000 USD</span>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "4136373008",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Pittsburgh, San Francisco, Bengaluru",
+          "published": "2025-07-08T22:36:38Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Asia/Pacific"
+            },
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "100000",
+          "states": [
+            {
+              "asciiname": "Karnataka",
+              "code": "19",
+              "country": {
+                "code": "IN",
+                "id": "{{MASKED}}",
+                "name": "India",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "Asia/Pacific"
+                }
+              },
+              "geonameid": 1267701,
+              "name": "Karnataka"
+            },
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            },
+            {
+              "asciiname": "Pennsylvania",
+              "code": "PA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254927,
+              "name": "Pennsylvania"
+            }
+          ],
+          "title": "Robotics Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.lever.co/woven-by-toyota/8420bb3c-2737-471e-a41b-9fc8bdcd1d0a",
+          "cities": [
+            {
+              "asciiname": "Sunnyvale",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5400075,
+              "latitude": "37.36883",
+              "longitude": "-122.03635",
+              "name": "Sunnyvale",
+              "population": 155805,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/wovenbytoyota/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_CAGnVp8.png",
+            "name": "Woven by Toyota",
+            "source_id": 6,
+            "twitter_handle": "Woven_Toyota",
+            "website_url": "https://woven.toyota/"
+          },
+          "cosine_dist": 0.4254349986272443,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<a href=\"https://woven.toyota/en\">Woven by Toyota</a>\u00a0<span>is enabling Toyota\u2019s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation \u2014 expanding what \u201cmobility\u201d means and how it serves society.</span><br/><span>Our work centers on four pillars: AD/ADAS, our autonomous driving and advanced driver assist technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud &amp; AI, the digital infrastructure powering our collaborative foundation. Business-critical functions empower these teams to execute, and together, we\u2019re working toward one bold goal: a world with zero accidents and enhanced well-being for all.</span><br/><b>ABOUT THE TEAM</b>You will be an integral part of a team responsible for developing next-generation in-vehicle user experiences for future Toyota and Lexus vehicles. The experiences are built on and demonstrate new user value powered by Arene, Woven Planet\u2019s flagship programmable automotive software system that integrates on-vehicle OS and data collection services with the cloud.\u00a0<br/>This team will deliver concept hardware and software solutions driven by high-quality UX research that defines an end-to-end product definition for Toyota\u2019s next-generation vehicles. This concept work will produce a full-stack solution starting with the digital services, the programmable software system, and the underlying compute and electrical architecture of the vehicle.\u00a0\u00a0<br/>This team represents the cutting edge of software and hardware development at Toyota. Your work will marry the speed and agility of Silicon Valley software development with the standards of functional safety, craftsmanship, and time-tested quality of Toyota products in a fast-paced and collaborative prototyping environment.<br/><b>WHO ARE WE LOOKING FOR?</b>As a member of the Arene Advanced Development team, you will plan, manage and oversee and review software deliverables from contract engineers and engineering partners.<br/>\n<h3>RESPONSIBILITIES</h3>\n<ul>\n<li>We design, develop and deploy software that delivers new and novel end-user experiences in the automotive and mobility spaces</li><li>We provide solutions and software deliverables to support new sensors, hardware and user interfaces for automotive products</li><li>Identify technical solutions and create development plans for complex features that utilize cutting edge technologies</li><li>Develop applications and software for both x86 and aarch64 system architectures</li><li>Definition, review and tracking of project SoWs</li><li>Decomposition of product requirements into technical deliverables, acceptance criteria and milestones</li><li>Manage contract engineers/teams across differing time zones/locales</li><li>Oversee execution of SoWs with on-time deliverables\u00a0</li><li>Assess developer effectiveness and provide continue/stop decision data\u00a0</li><li>Travel to SoW providers (go &amp; see) on a regular basis</li><li>Efficiently communicate execution status to management and escalate issues appropriately</li><li>Review and sign off on deliverables from remote teams</li></ul>\n<h3>QUALIFICATIONS</h3>\n<ul>\n<li>B.S., M.S. in Computer Science, Electrical Engineering, or a related field</li><li>Strong C++ programming skills</li><li>Strong experience in technical project management and project management tools (e.g. Jira)</li><li>Strong experience in requirements decomposition into tasks and deliverables</li><li>Strong communication skills, ability to summarize project progress</li><li>Ability to assess and challenge development status</li><li>Experience managing SoW contracts and working with contract engineering resources</li><li>Passionately motivated to take ideas from R&amp;D phase to a product</li><li>Good team player with great communication skills (making presentations)</li><li>Experience in software development for automotive applications</li><li>Experience in software development on embedded systems (Qualcomm, Nvidia, Renesas, etc.)</li><li>Experience with communications protocols such as CAN, Some/IP, DDS or similar is a plus</li></ul>For positions based in Palo Alto, CA, the base pay for this position ranges from $140,000- $230,000 a year.<br/>Your base salary is one part of your total compensation. We offer a base salary, short term and long term incentives, and a comprehensive benefits package. The total compensation offered to an employee will be dependent upon the individual's skills, experience, qualifications, location, and level.<br/><b>WHAT WE OFFER</b>We are committed to creating a modern work environment that supports our employees and their loved ones. We offer many options of the best programs to allow you to do your most meaningful work and to help you shape the future of mobility.\u30fbExcellent health, wellness, dental and vision coverage\u30fbA rewarding 401k program\u30fbFlexible vacation policy\u30fbFamily planning and care benefits<br/><b>Our Commitment</b>\u30fbWe are an equal opportunity employer and value diversity.\u30fbAny information we receive from you will be used only in the hiring and onboarding process. Please see our <a href=\"https://woven.toyota/en/applicant-privacy-notice\">privacy notice</a> for more details.",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "8420bb3c-2737-471e-a41b-9fc8bdcd1d0a",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Sunnyvale, CA",
+          "published": "2025-08-07T23:11:30Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "230000",
+          "salary_min": "140000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Senior Engineering Project Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3370810",
+          "cities": [
+            {
+              "asciiname": "Plano",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4719457,
+              "latitude": "33.01984",
+              "longitude": "-96.69889",
+              "name": "Plano",
+              "population": 283558,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/synapse-its/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_LA39SFo.png",
+            "name": "Synapse ITS",
+            "source_id": 30,
+            "twitter_handle": null,
+            "website_url": "https://synapse-its.com/"
+          },
+          "cosine_dist": 0.4271891708797858,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Description</p><p>Acting as a subject matter expert across Synapse ITS's detection, sensing, and traffic safety technologies, these individual supports both internal teams and external customers with in-depth technical guidance. This role is ideal for someone with a foundation in engineering and an aptitude for customer engagement, capable of speaking the language of both product developers and city engineers or transportation planners.\u00a0</p><p>They will work alongside sales and product teams to ensure customers fully understand product capabilities, while also translating customer needs and field experiences back to engineering and product development. This role supports our mission of delivering industry-leading ITS solutions that make communities safer and smarter.\u00a0</p><p><br/></p><p>\u00a0</p><p><strong>Key Responsibilities:</strong>\u00a0</p><ul><li>Develop deep expertise in Synapse ITS\u2019s detection, sensing, and intelligent transportation technologies.\u00a0</li><li>Support customer engagement by providing technical insights during pre-sales consultations, product evaluations, and pilot discussions.\u00a0</li><li>Act as a strategic liaison between Engineering, Product Management, and Sales\u2014ensuring field use cases and customer feedback influence product direction.\u00a0</li><li>Translate complex technical information for both engineering stakeholders and non-technical audiences such as city agencies and traffic professionals.\u00a0</li><li>Partner with Sales to deliver application-specific insights, ROI discussions, and use-case validation to support closing efforts.\u00a0</li><li>Serve as a subject matter expert during customer conversations to clarify functionality, value, and appropriate applications of the technology.\u00a0</li><li>Analyze customer feedback, market trends, and usage data to identify and recommend product enhancements to Engineering.\u00a0</li><li>Collaborate closely with Engineering to ensure upgrades and new features align with real-world operational needs.\u00a0</li><li>Help identify future product opportunities and gaps based on evolving customer and market demands.\u00a0</li></ul><p>Requirements</p><p>\u00a0</p><p>The requirements listed below are representative of the knowledge, skill, and/or ability required.\u00a0\u00a0\u00a0</p><p><strong>Education:</strong> Bachelor\u2019s degree in Electrical Engineering, Systems Engineering, Mechatronics, or a related technical field\u00a0</p><p>Skills and Experience:\u00a0</p><p>.\u00a0</p><ul><li>3\u20137 years of experience in a technical customer-facing role such as Applications Engineer, Field Applications Engineer, Systems Engineer, or similar.\u00a0</li><li>Excellent written and verbal communication skills with a strong ability to present complex technical content in clear, accessible language.\u00a0</li><li>Strong problem-solving abilities and a consultative mindset.\u00a0</li><li>Familiarity with transportation infrastructure, traffic detection systems, embedded electronics, or smart city technologies preferred.\u00a0</li><li>Willingness to travel for customer visits, field deployments, and industry events as needed.\u00a0</li><li>Understanding of ITS standards, ADA compliance, or Vision Zero initiatives.\u00a0</li><li>Familiarity with IoT ecosystems, wireless communication protocols, or solar-powered systems.\u00a0</li><li>Experience working with municipalities, DOTs, or traffic engineers.\u00a0</li><li>Hands-on experience with testing, diagnostics, or field integration of electronic systems</li></ul>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "3370810",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Plano, TX, US",
+          "published": "2025-08-02T03:26:35Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Applications Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/finalroundai/c0cb1a96-be45-4e3c-99e0-8783178ad59a",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/finalroundai/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/08/logo_img_zylMNca.png",
+            "name": "Final Round AI",
+            "source_id": 13,
+            "twitter_handle": "finalround_ai",
+            "website_url": "https://www.finalroundai.com/"
+          },
+          "cosine_dist": 0.4294115084748066,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h1><strong>Responsibilities</strong></h1><ul><li><p>Core</p><ul><li><p>Write business logic in our cloud native backend service at scale.</p></li><li><p>Drive and implement frontend solution.</p></li><li><p>Partner with design, product, frontend and backend teams to build end-to-end functionality</p></li><li><p>Apply and adapt new knowledge / tech stack in a rapid speed. (coming out of your comfort zone is our day to day work)</p></li></ul></li><li><p>Eng Citizenship</p><ul><li><p>Maintain, refactor, migration of our existed service.</p></li><li><p>Code Review.</p></li><li><p>Oncall &amp; Incident Handling.</p></li><li><p>Day to day DevOps on AWS, GCP and Azure (optional)</p></li><li><p>Actively work to improve the developer process and experience in all phases from coding to operation.</p></li></ul></li><li><p>Technical Leadership</p><ul><li><p>Write technical design and drive discussions on emerging new product.</p></li><li><p>Drive technical initiatives based on business context, conduct research and technical design to support long term business OKR.</p></li><li><p>Contribute to and lead each step of the product development process, from ideation to implementation to release; from rapidly prototyping, running A/B tests, to architecting and building solutions that can scale.</p></li></ul></li><li><p>Technical Quality</p><ul><li><p>Employ automated testing to build features with a high degree of technical quality, taking responsibility for the components and features you develop</p></li><li><p>Implement a rigorous release process that includes code reviews, continuous integration, and deployment pipelines to ensure high-quality software delivery</p></li></ul></li><li><p>Autonomy</p><ul><li><p>Enable to drive project without Tech Lead/CTO\u2019s guidance with independent technical decisions.</p></li><li><p>Able to <strong>communicate technical design choices and decisions</strong> in both online (meeting) and offline (slack, design doc, daily reports, etc)</p></li></ul></li></ul><h1>Required Qualification</h1><p>What we are looking for</p><ul><li><p>Strong Vibe Coder -</p><ul><li><p>Able to generate 5k lines of code per day with a breeze.</p></li><li><p>Have the taste - <a href=\"https://www.thewayofcode.com/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">https://www.thewayofcode.com/</a></p></li></ul></li><li><p>1+ years of industry full stack development experience, building consumer or business facing products</p></li><li><p>Language: Typescript, Python, Go (optional) and a willingness to learn</p></li><li><p>Experience with: Supabase, Postgres, Firebase</p></li><li><p>Experience in developing micro-services in NodeJS, Python and Go</p></li><li><p>Expertise with technologies such as React, NextJS, Electron(optional)</p></li><li><p>Large scale infra experience</p><ul><li><p>Experienced with multi tenant system with LB, sticky session, cache, MQ</p></li></ul></li><li><p>Experience in Opentelemetry, Grafana / Datadog</p></li><li><p>Experience in experiment / analytics platform: posthog / amplitude / optimizely etc</p></li><li><p>Containerized Service: Docker, ECS, k8s</p></li><li><p>Bullet proof production level code - edge case handling, unit tests, E2E tests</p></li></ul><h1>Preferred Qualification:</h1><ul><li><p>Hackathon winner</p></li><li><p>Hands on experience with k8s and AWS</p></li><li><p>Dev ops experience, hands-down experience in building CICD pipeline for automative testing and software releasing.</p></li><li><p>Experienced with Websocket &amp; SSE</p></li><li><p>Experience with crawler, browser / mobile automation like selenium, appium etc. Had scraped sites at scale.</p></li><li><p>Data Wrangling with</p><ul><li><p>BigQuery to drive business insights + data mining</p></li><li><p>Writing Data Pipeline with Spark, Apache Beam, DBT, Apache Airflow</p></li></ul></li><li><p>Experience with building data lake solutions / data warehouse.</p></li></ul>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "c0cb1a96-be45-4e3c-99e0-8783178ad59a",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco HQ",
+          "published": "2025-06-12T06:17:56Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Founding Fullstack Engineer - Core",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/factory/9b4262d3-4468-4e74-9d47-6ac3ae2804ec",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/factory-hq/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_b5cZMXQ.png",
+            "name": "Factory",
+            "source_id": 13,
+            "twitter_handle": null,
+            "website_url": "https://factory.ai"
+          },
+          "cosine_dist": 0.4296576645017395,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Factory is on the cutting edge of software development. We create and deploy AI solutions to accelerate engineering workflows across the world\u2019s most innovative companies. We are actively looking for a Field Engineer to ensure our customers have seamless experiences with Factory\u2019s technology, optimizing integration to drive meaningful results\u2014from improved developer efficiency to accelerated product delivery. </p><p>As our customer base rapidly grows, you\u2019ll report directly to the CEO and lead Factory\u2019s highest-impact customer implementations and special engineering projects. This role sits at the intersection of engineering, product strategy, customer success, and go-to-market, offering you the deepest exposure across multiple aspects of our business.</p><p></p><h2>What you will do and achieve:</h2><ul><li><p>Lead end-to-end implementation and integration of Factory\u2019s platform into customer engineering environments, directly partnering with customer teams to design robust, optimized workflows and build successful, long-term partnerships</p></li><li><p>Act as the CEO's primary technical lead on customer engagements, frequently traveling on-site to champion rapid product adoption, solve complex engineering challenges, and reduce customer time-to-value</p></li><li><p>Lead special engineering projects that expand Factory\u2019s product capabilities, directly influencing the product roadmap and ensuring alignment with customer needs</p></li><li><p>Respond rapidly to customer needs, which may include integrating with new systems, troubleshooting and fixing critical issues in diverse codebases, or innovating on the fly to leverage Factory in novel ways that solve customers' specific problems.</p></li><li><p>Deeply understand our customers\u2019 use cases and develop the tooling and documentation necessary to support their growth at scale</p></li><li><p>Work closely with Product, Engineering, Sales and Operations, acting as a bridge between our customers and our internal teams, translating customer feedback into actionable product improvements and collaborating closely with internal teams to implement these enhancements swiftly and efficiently</p></li><li><p>Continuously learn and stay updated on the latest in software development practices, tools, and technologies to ensure Factory remains at the forefront of automation and AI in engineering</p></li></ul><h2>Qualifications</h2><ul><li><p>Ideal candidates will have 2-3 years of experience, preferably with a background in companies known for their innovation in AI and software engineering, such as Palantir, OpenAI, Hugging Face, Applied Intuition, and Glean</p></li><li><p>Demonstrable capability to quickly grasp new technologies, programming languages, and software development practices. Proficiency across a broad tech stack is highly valued, as is the ability to make code changes across various parts of the Factory codebase</p></li><li><p>Strong problem-solving abilities, including quickly diagnosing, debugging, and resolving technical challenges in customer-facing roles</p></li><li><p>Excellent communication and interpersonal skills, with proven experience building positive relationships and effectively collaborating with technical and non-technical stakeholders</p></li><li><p>A hunger for learning and a drive to continuously improve, both in terms of personal skills and the product's value to customers. Must be motivated, proactive, and capable of thriving in a fast-paced, evolving startup environment</p></li><li><p><strong>The team goes into the office 5 days a week in San Francisco (walking distance to Caltrain)</strong></p></li></ul>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "9b4262d3-4468-4e74-9d47-6ac3ae2804ec",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA",
+          "published": "2025-04-27T06:20:12Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Field Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 2,
+      "filters_applied": 6,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://www.careers-page.com/key/job/4RXXX4W7",
+          "cities": [
+            {
+              "asciiname": "Palo Alto",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5380748,
+              "latitude": "37.44188",
+              "longitude": "-122.14302",
+              "name": "Palo Alto",
+              "population": 66853,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/key-ai/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_gahDxo8.png",
+            "name": "Key",
+            "source_id": 28,
+            "twitter_handle": null,
+            "website_url": "https://key.ai/"
+          },
+          "cosine_dist": 0.30743343650276345,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Job brief</h3>\n<p>We are seeking a Software Engineer to execute the full lifecycle of the product development, by programming well-designed, efficient, and testable code that meets specifications.</p>\n<h3>Responsibilities</h3>\n<ul><li>Develop new capabilities and re-architect parts of an existing system.</li><li>Take part in test-driven, iterative development, prototyping, and reviews with a team of developers.</li><li>Design and code middle and back-end in a clean and efficient way.</li><li>Implement scalable and robust services.</li><li>Develop external and internal APIs.</li><li>Develop and run unit and performance tests to ensure scalability and reliability.</li><li>Review and debug code.</li><li>Develops documentation, flowcharts, layouts, diagrams, charts, code comments, and clean code to explain and show solutions.</li><li>Determines and designs system specifications, standards, and programming to prepare and install solutions.</li></ul>\n<h3>Requirements</h3>\n<ul><li>Bachelor\u2019s degree in Software Engineering, Information Technology or related field</li><li>Between 1 and 3 years of experience in software engineering</li><li>Experience developing server-side web applications in Java</li><li>Experience developing Java Web Services with public API (e.g. REST, SOAP)</li><li>Experience with relational (e.g. MySQL, PostgreSQL) and NoSQL databases (e.g. MongoDB)</li><li>Proficient in object-oriented development</li><li>Able to effectively and quickly adopt new technology</li><li>Knowledge of Java frameworks, architecture, and design patterns</li><li>Good communication skills</li></ul>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "2986818",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Palo Alto, California, United States",
+          "published": "2025-07-31T08:53:18Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/factory/90629486-0281-4746-bb4c-5e614dd5cec8",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/factory-hq/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_b5cZMXQ.png",
+            "name": "Factory",
+            "source_id": 13,
+            "twitter_handle": null,
+            "website_url": "https://factory.ai"
+          },
+          "cosine_dist": 0.3857460620598082,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Factory is looking for highly capable engineers to own and lead engineering projects across our product suite. You will work closely with our design, research, engineering, and GTM teams to build a platform that delivers tremendous value to our customers.</p><p></p><h2><strong>What you will do and achieve:</strong></h2><ul><li><p>Design, develop, and maintain critical platform features from the ground up, ensuring they meet our high standards for scalability, performance, and user experience.</p></li><li><p>Ship highly secure and fault-tolerant code, building for large enterprise customers that require high reliability.</p></li><li><p>Work closely with the engineering, research, design, and GTM teams to refine and implement new features, taking them from concept to live features that drive significant value for our users.</p></li></ul><p></p><h2><strong>Qualifications:</strong></h2><ul><li><p>A strong technical background with a degree in Computer Science, Engineering, or a related field, coupled with 3+ years of experience in full-stack development roles. Strong frontend expertise is required.</p></li><li><p>Proficiency in a diverse set of programming languages and frameworks, including but not limited to JavaScript, React, Node.js, Python. Experience with TypeScript and Next.js is a plus.</p></li><li><p>Demonstrable experience with both frontend and backend development, including API design, database management, and crafting user interfaces that delight users.</p></li><li><p>Familiarity with cloud services (e.g., AWS, GCP, Azure) that support scalable application deployment.</p></li><li><p><strong>The team goes into the office 5 days a week in San Francisco (walking distance to Caltrain).</strong></p></li></ul>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "90629486-0281-4746-bb4c-5e614dd5cec8",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA",
+          "published": "2025-05-06T06:19:45Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Product Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.careers-page.com/talentfyseek/job/QYX4RXWV",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/talentfyseek/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_Um7JVMa.png",
+            "name": "Talentfyseek",
+            "source_id": 28,
+            "twitter_handle": "talentfyseek",
+            "website_url": "https://talentfyseek.com/"
+          },
+          "cosine_dist": 0.39298338874031413,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h1>Software Architect</h1>\n<p><strong>Location:</strong> San Francisco, CA (Hybrid)<br/>\n<strong>Employment Type:</strong> Full-time<br/>\n<strong>Salary Range:</strong> $160,000 - $220,000 per year</p>\n<h2>About the Role</h2>\n<p>We are seeking an experienced Software Architect to join our client's engineering team in San Francisco. The ideal candidate will be responsible for designing and overseeing the technical vision of complex software systems while leading development teams in building scalable, resilient, and maintainable applications.</p>\n<h2>Key Responsibilities</h2>\n<ul>\n<li>Design and architect scalable, high-performance software systems</li>\n<li>Lead technical decision-making processes and establish architectural principles</li>\n<li>Create and maintain technical roadmaps aligned with business objectives</li>\n<li>Mentor development teams and promote best practices</li>\n<li>Evaluate and recommend new technologies and frameworks</li>\n<li>Collaborate with stakeholders to translate business requirements into technical solutions</li>\n<li>Define coding, testing, and architectural standards</li>\n<li>Lead architecture reviews and technical design sessions</li>\n<li>Ensure system security, performance, and reliability</li>\n<li>Drive innovation and technical excellence across engineering teams</li>\n</ul>\n<h2>Required Qualifications</h2>\n<ul>\n<li>Bachelor's degree in Computer Science, Software Engineering, or related field</li>\n<li>10+ years of software development experience</li>\n<li>5+ years of architecture experience in enterprise-level applications</li>\n<li>Strong experience with cloud platforms (AWS, Azure, or GCP)</li>\n<li>Expertise in multiple programming languages (e.g., Java, Python, C#, JavaScript)</li>\n<li>Deep understanding of software design patterns and principles</li>\n<li>Experience with microservices architecture and distributed systems</li>\n<li>Strong background in API design and integration patterns</li>\n<li>Proven track record of delivering large-scale software projects</li>\n<li>Experience with DevOps practices and CI/CD pipelines</li>\n</ul>\n<h2>Technical Skills</h2>\n<h3>Core Technologies</h3>\n<ul>\n<li>Cloud Platforms (AWS/Azure/GCP)</li>\n<li>Containerization (Docker, Kubernetes)</li>\n<li>Microservices Architecture</li>\n<li>RESTful APIs and GraphQL</li>\n<li>Database Design (SQL and NoSQL)</li>\n<li>Message Queuing Systems</li>\n<li>Distributed Systems</li>\n<li>Security Protocols and Best Practices</li>\n</ul>\n<h3>Architecture &amp; Design</h3>\n<ul>\n<li>System Design Patterns</li>\n<li>Enterprise Architecture Frameworks</li>\n<li>Performance Optimization</li>\n<li>Scalability Planning</li>\n<li>High Availability Design</li>\n<li>Disaster Recovery</li>\n<li>Cost Optimization</li>\n</ul>\n<h2>Soft Skills</h2>\n<ul>\n<li>Excellent communication and presentation abilities</li>\n<li>Strong leadership and mentoring capabilities</li>\n<li>Strategic thinking and problem-solving skills</li>\n<li>Ability to influence and drive consensus</li>\n<li>Project and time management expertise</li>\n<li>Strong documentation and diagramming skills</li>\n</ul>\n<h2>What We Offer</h2>\n<ul>\n<li>Competitive base salary ($160,000 - $220,000)</li>\n<li>Annual performance bonus</li>\n<li>Comprehensive health, dental, and vision insurance</li>\n<li>401(k) with generous company match</li>\n<li>Stock options</li>\n<li>Unlimited PTO</li>\n<li>Professional development allowance</li>\n<li>Home office setup allowance</li>\n<li>Wellness benefits</li>\n<li>Flexible work arrangements</li>\n</ul>\n<h2>Work Environment</h2>\n<ul>\n<li>Hybrid work model (2-3 days in office)</li>\n<li>Collaborative team environment</li>\n<li>Modern tech stack</li>\n<li>Opportunity to work on cutting-edge technologies</li>\n<li>Regular architecture forums and tech talks</li>\n</ul>\n<h2>Growth Opportunities</h2>\n<ul>\n<li>Lead enterprise-wide architectural initiatives</li>\n<li>Mentor and develop junior architects</li>\n<li>Participate in technology selection and strategic planning</li>\n<li>Contribute to open-source projects</li>\n<li>Speak at industry conferences</li>\n</ul>\n<h2>Requirements</h2>\n<ul>\n<li>Must be authorized to work in the United States</li>\n<li>Ability to occasionally travel to other office locations (10%)</li>\n<li>Available for occasional on-call duties</li>\n<li>Based in or willing to relocate to San Francisco Bay Area</li></ul>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "2391252",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-04-01T21:59:08Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "220000",
+          "salary_min": "160000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Architect",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/roboforce/jobs/4613907008",
+          "cities": [
+            {
+              "asciiname": "Milpitas",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5373327,
+              "latitude": "37.42827",
+              "longitude": "-121.90662",
+              "name": "Milpitas",
+              "population": 77604,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/roboforce-ai/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_8GOtCOa.png",
+            "name": "RoboForce",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://www.roboforce.ai/"
+          },
+          "cosine_dist": 0.4041163296642635,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We are seeking a <span>highly skilled Senior Embedded Software Engineer</span> to join our team. In this <span>full-time, onsite role</span>, you will contribute to the development of <span>cutting-edge robotic applications</span>, integrating <span>sensors, actuators, motion controllers</span>, and <span>AI models</span> to advance next-generation humanoid robotic systems.</p>\n<p><strong>Responsibilities:</strong></p>\n<ul>\n<li>Develop and maintain software in C++ and Python on Linux and Real-Time Operating Systems (RTOS) platforms.</li>\n<li>Collaborate in software-hardware co-design to ensure seamless integration and performance.</li>\n<li>Design and implement drivers and middleware for communication protocols such as CAN, RS485, EtherCAT, and Ethernet to facilitate real-time robotic control.</li>\n<li>Develop and maintain cross-compilation toolchains</li>\n<li>Interface with and optimize sensor systems including LIDAR, cameras, radar, IMUs, and force-torque sensors for real-time perception and control.</li>\n<li>Develop and enhance ROS 2 applications for robotic locomotion, manipulation, and AI-driven decision-making processes.</li>\n<li>Optimize data pipelines for perception, SLAM, and robotic intelligence.</li>\n</ul>\n<p><strong>Qualifications:</strong></p>\n<ul>\n<li>BS or MS degree in EE, ECE, or CS with 5+ years of industrial experience in embedded software development. Or PHD with 2+ years of industrial experience.</li>\n<li>Expertise in at least two of the following areas, with a solid foundational knowledge in most of them:\n<ul>\n<li>Actuator interfacing, control, and parameter tuning.</li>\n<li>Perception sensor integration (e.g., Cameras, LIDAR) and real-time data processing.</li>\n<li>Linux cross-compilation toolchain development.</li>\n<li>Camera data to GPU data pipeline optimization.</li>\n<li>Production-level PCB design and bring-up.</li>\n<li>DSP development for sensors.</li>\n<li>Wireless communication systems including Wi-Fi, LTE, 5G, and IoT system design and development.</li>\n</ul>\n</li>\n<li>Hands-on experience with embedded system design utilizing Real-Time Operating Systems (RTOS).</li>\n<li>Familiarity with industrial microcontrollers such as STM, NXP, PIC, TI, etc.</li>\n<li>Must be on-site with no remote work option.</li>\n</ul>\n<p><strong>Preferred Skills:</strong></p>\n<ul>\n<li>Experience interfacing with Battery Management Systems (BMS), power monitors, and Power Control Modules (PCM).</li>\n<li>Expertise in Linux Real-Time Kernel development.</li>\n</ul>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "4613907008",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Milpitas, CA",
+          "published": "2025-04-01T22:40:52Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Senior Embedded Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/botauto/jobs/4794803008",
+          "cities": [
+            {
+              "asciiname": "Houston",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4699066,
+              "latitude": "29.76328",
+              "longitude": "-95.36327",
+              "name": "Houston",
+              "population": 2304580,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/bot-auto/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_x7twpC0.png",
+            "name": "Bot Auto",
+            "source_id": 1,
+            "twitter_handle": null,
+            "website_url": "https://bot.auto/"
+          },
+          "cosine_dist": 0.41854066384451627,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3><strong>About Us</strong></h3>\n<p>We are a fast-growing autonomous trucking company, building the future of safe and efficient freight transportation. Our Platform Team develops and maintains the core systems that power our self-driving truck technology\u2014including simulation engines, metric systems, cloud computing platforms, operational schedulers, and HMI solutions. We\u2019re looking for a versatile software engineer with solid engineering fundamentals to join us in building scalable tools and infrastructure for autonomous driving.</p>\n<h3><strong>Position Overview</strong></h3>\n<p>As a Software Engineer on the Platform Team, you will contribute to the design, development, and integration of testing tools, backend services, front-end interfaces, and cloud infrastructure. You\u2019ll work closely with senior engineers and cross-functional partners to deliver production-ready systems and internal tools that support the broader autonomous vehicle stack.</p>\n<h3><strong>Key Responsibilities</strong></h3>\n<h4>System Development &amp; Integration</h4>\n<ul>\n<li>Contribute to the development of simulation systems, testing tools, metric pipelines, cloud infrastructure, and HMI modules</li>\n<li>Write production-quality code in C++, Python, or Go to support core platform features</li>\n<li>Write unit/integration tests, conduct code reviews, and maintain clear technical documentation<br/><strong><br/></strong></li>\n</ul>\n<h4><strong>Cloud &amp; DevOps Support</strong></h4>\n<ul>\n<li>Assist in building and maintaining CI/CD pipelines (e.g., GitHub Actions, Jenkins)</li>\n<li>Support containerization and deployment processes using Docker and Kubernetes</li>\n<li>Help manage and scale services on AWS, GCP, or Azure<strong><br/><br/></strong></li>\n</ul>\n<h4><strong>Cross-functional Collaboration</strong></h4>\n<ul>\n<li>Partner with product managers, operations teams, and engineers from Perception, Planning, and Control</li>\n<li>Help define and clarify requirements and ensure smooth integration with the autonomous driving system<strong><br/><br/></strong></li>\n</ul>\n<h3><strong>Required Qualifications</strong></h3>\n<h4><strong>Education &amp; Experience</strong></h4>\n<ul>\n<li>Bachelor\u2019s or Master\u2019s degree in Computer Science or related field</li>\n<li>3+ years of professional software development experience</li>\n<li>Solid programming skills in C++, Python, or Go</li>\n<li>End-to-end experience delivering features or services within a collaborative engineering team<strong><br/><br/></strong></li>\n</ul>\n<h4><strong>Technical Skills</strong></h4>\n<ul>\n<li>C++: Familiarity with modern C++ (C++11 and beyond), memory management, and concurrency</li>\n<li>Cloud &amp; DevOps: Basic understanding of CI/CD, containerization, and cloud platforms</li>\n<li>Data Tools: Comfort working with structured data, APIs, and developer tooling<strong><br/><br/></strong></li>\n</ul>\n<h3><strong>Bonus Qualifications</strong></h3>\n<ul>\n<li>Experience with autonomous driving simulation tools such as Carla, LGSVL, or similar</li>\n<li>Familiarity with ROS or robotics software systems</li>\n<li>Background in OpenGL, OpenCV, or other graphics/image processing libraries</li>\n<li>Exposure to real-time systems, fleet scheduling, or HMI design</li>\n<li>Experience working on cross-platform systems or integrating complex multi-component software stacks<strong><br/><br/></strong></li>\n</ul>\n<h3><strong>Soft Skills</strong></h3>\n<ul>\n<li>Eagerness to learn and take ownership of challenging problems</li>\n<li>Strong communication and collaboration skills</li>\n<li>A commitment to engineering excellence, clean code, and team success</li>\n</ul>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "4794803008",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Houston, TX",
+          "published": "2025-07-03T21:58:58Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Software Engineer, Autonomous Driving Platform",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4136373008",
+          "cities": [
+            {
+              "asciiname": "Bengaluru",
+              "country": {
+                "code": "IN",
+                "id": "{{MASKED}}",
+                "name": "India",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "Asia/Pacific"
+                }
+              },
+              "geonameid": 1277333,
+              "latitude": "12.97194",
+              "longitude": "77.59369",
+              "name": "Bengaluru",
+              "population": 8443675,
+              "state": {
+                "asciiname": "Karnataka",
+                "code": "19",
+                "country": {
+                  "code": "IN",
+                  "id": "{{MASKED}}",
+                  "name": "India",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "Asia/Pacific"
+                  }
+                },
+                "geonameid": 1267701,
+                "name": "Karnataka"
+              },
+              "timezone": "Asia/Kolkata"
+            },
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            },
+            {
+              "asciiname": "Pittsburgh",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5206379,
+              "latitude": "40.44062",
+              "longitude": "-79.99589",
+              "name": "Pittsburgh",
+              "population": 304391,
+              "state": {
+                "asciiname": "Pennsylvania",
+                "code": "PA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254927,
+                "name": "Pennsylvania"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/skildai/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_is0jnc1.png",
+            "name": "Skild AI",
+            "source_id": 1,
+            "twitter_handle": "SkildAI",
+            "website_url": "https://www.skild.ai/"
+          },
+          "cosine_dist": 0.41953455385058813,
+          "countries": [
+            {
+              "code": "IN",
+              "id": "{{MASKED}}",
+              "name": "India",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "Asia/Pacific"
+              }
+            },
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2><strong>Company Overview</strong></h2>\n<p>At Skild AI, we are building the world's first general purpose robotic intelligence that is robust and adapts to unseen scenarios without failing. We believe massive scale through data-driven machine learning is the key to unlocking these capabilities for the widespread deployment of robots within society. Our team consists of individuals with varying levels of experience and backgrounds, from new graduates to domain experts. Relevant industry experience is important, but ultimately less so than your demonstrated abilities and attitude. We are looking for passionate individuals who are eager to explore uncharted waters and contribute to our innovative projects.</p><h2><strong>Position Overview</strong></h2>\n<p>We are seeking a versatile Robotics Software Engineer to develop and implement software solutions for our robotic systems. Your work will entail building systems for navigation, planning and controls, SLAM, manipulation, and/or perception. You should be comfortable working with both general-purpose and specialized robotics applications. This role involves close collaboration with research scientists and machine learning engineers to integrate state-of-the-art machine learning models into our robots.</p>\n<h2><strong>Responsibilities</strong></h2>\n<ul>\n<li>Design, implement, and test software to bring our robots to life, focusing on navigation, planning and control, SLAM, perception, manipulation, and/or high-level behaviors.</li>\n<li>Write and maintain production-level C++ and Python code for our robotic platforms.</li>\n<li>Collaborate with machine learning engineers and researchers to deploy state-of-the-art models on our robots.</li>\n<li>Work with deployment and test engineers to deploy and monitor robotic solutions at various sites, ensuring robust performance and reliability.</li>\n<li>Continuously improve and optimize robotic software for performance, reliability, and scalability.</li>\n</ul>\n<h2><strong>Preferred Qualifications</strong></h2>\n<ul>\n<li>BS, MS or higher degree in Computer Science, Robotics, Engineering or a related field, or equivalent practical experience.</li>\n<li>Proficiency developing in C++ or Python.</li>\n<li>Prior experience developing and deploying software on real robots.</li>\n<li>Strong systems-level understanding of the various software modules and their interfaces in a robotic application Strong technical experience in at least one of the following: navigation, motion planning and controls, SLAM, perception/computer vision, or manipulation.</li>\n<li>Experience with ROS/ROS2 or other robotics middleware platforms.</li>\n<li>Deep understanding and practical experience with software engineering principles, including algorithms, data structures, and system design.</li>\n<li>Familiarity with machine learning integration and deployment in robotic systems.</li>\n</ul>Base Salary Range<span>$100,000</span><span>\u2014</span><span>$300,000 USD</span>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "4136373008",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Pittsburgh, San Francisco, Bengaluru",
+          "published": "2025-07-08T22:36:38Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Asia/Pacific"
+            },
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "100000",
+          "states": [
+            {
+              "asciiname": "Karnataka",
+              "code": "19",
+              "country": {
+                "code": "IN",
+                "id": "{{MASKED}}",
+                "name": "India",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "Asia/Pacific"
+                }
+              },
+              "geonameid": 1267701,
+              "name": "Karnataka"
+            },
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            },
+            {
+              "asciiname": "Pennsylvania",
+              "code": "PA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254927,
+              "name": "Pennsylvania"
+            }
+          ],
+          "title": "Robotics Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.lever.co/woven-by-toyota/8420bb3c-2737-471e-a41b-9fc8bdcd1d0a",
+          "cities": [
+            {
+              "asciiname": "Sunnyvale",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5400075,
+              "latitude": "37.36883",
+              "longitude": "-122.03635",
+              "name": "Sunnyvale",
+              "population": 155805,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/wovenbytoyota/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_CAGnVp8.png",
+            "name": "Woven by Toyota",
+            "source_id": 6,
+            "twitter_handle": "Woven_Toyota",
+            "website_url": "https://woven.toyota/"
+          },
+          "cosine_dist": 0.4254349986272443,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<a href=\"https://woven.toyota/en\">Woven by Toyota</a>\u00a0<span>is enabling Toyota\u2019s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation \u2014 expanding what \u201cmobility\u201d means and how it serves society.</span><br/><span>Our work centers on four pillars: AD/ADAS, our autonomous driving and advanced driver assist technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud &amp; AI, the digital infrastructure powering our collaborative foundation. Business-critical functions empower these teams to execute, and together, we\u2019re working toward one bold goal: a world with zero accidents and enhanced well-being for all.</span><br/><b>ABOUT THE TEAM</b>You will be an integral part of a team responsible for developing next-generation in-vehicle user experiences for future Toyota and Lexus vehicles. The experiences are built on and demonstrate new user value powered by Arene, Woven Planet\u2019s flagship programmable automotive software system that integrates on-vehicle OS and data collection services with the cloud.\u00a0<br/>This team will deliver concept hardware and software solutions driven by high-quality UX research that defines an end-to-end product definition for Toyota\u2019s next-generation vehicles. This concept work will produce a full-stack solution starting with the digital services, the programmable software system, and the underlying compute and electrical architecture of the vehicle.\u00a0\u00a0<br/>This team represents the cutting edge of software and hardware development at Toyota. Your work will marry the speed and agility of Silicon Valley software development with the standards of functional safety, craftsmanship, and time-tested quality of Toyota products in a fast-paced and collaborative prototyping environment.<br/><b>WHO ARE WE LOOKING FOR?</b>As a member of the Arene Advanced Development team, you will plan, manage and oversee and review software deliverables from contract engineers and engineering partners.<br/>\n<h3>RESPONSIBILITIES</h3>\n<ul>\n<li>We design, develop and deploy software that delivers new and novel end-user experiences in the automotive and mobility spaces</li><li>We provide solutions and software deliverables to support new sensors, hardware and user interfaces for automotive products</li><li>Identify technical solutions and create development plans for complex features that utilize cutting edge technologies</li><li>Develop applications and software for both x86 and aarch64 system architectures</li><li>Definition, review and tracking of project SoWs</li><li>Decomposition of product requirements into technical deliverables, acceptance criteria and milestones</li><li>Manage contract engineers/teams across differing time zones/locales</li><li>Oversee execution of SoWs with on-time deliverables\u00a0</li><li>Assess developer effectiveness and provide continue/stop decision data\u00a0</li><li>Travel to SoW providers (go &amp; see) on a regular basis</li><li>Efficiently communicate execution status to management and escalate issues appropriately</li><li>Review and sign off on deliverables from remote teams</li></ul>\n<h3>QUALIFICATIONS</h3>\n<ul>\n<li>B.S., M.S. in Computer Science, Electrical Engineering, or a related field</li><li>Strong C++ programming skills</li><li>Strong experience in technical project management and project management tools (e.g. Jira)</li><li>Strong experience in requirements decomposition into tasks and deliverables</li><li>Strong communication skills, ability to summarize project progress</li><li>Ability to assess and challenge development status</li><li>Experience managing SoW contracts and working with contract engineering resources</li><li>Passionately motivated to take ideas from R&amp;D phase to a product</li><li>Good team player with great communication skills (making presentations)</li><li>Experience in software development for automotive applications</li><li>Experience in software development on embedded systems (Qualcomm, Nvidia, Renesas, etc.)</li><li>Experience with communications protocols such as CAN, Some/IP, DDS or similar is a plus</li></ul>For positions based in Palo Alto, CA, the base pay for this position ranges from $140,000- $230,000 a year.<br/>Your base salary is one part of your total compensation. We offer a base salary, short term and long term incentives, and a comprehensive benefits package. The total compensation offered to an employee will be dependent upon the individual's skills, experience, qualifications, location, and level.<br/><b>WHAT WE OFFER</b>We are committed to creating a modern work environment that supports our employees and their loved ones. We offer many options of the best programs to allow you to do your most meaningful work and to help you shape the future of mobility.\u30fbExcellent health, wellness, dental and vision coverage\u30fbA rewarding 401k program\u30fbFlexible vacation policy\u30fbFamily planning and care benefits<br/><b>Our Commitment</b>\u30fbWe are an equal opportunity employer and value diversity.\u30fbAny information we receive from you will be used only in the hiring and onboarding process. Please see our <a href=\"https://woven.toyota/en/applicant-privacy-notice\">privacy notice</a> for more details.",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "8420bb3c-2737-471e-a41b-9fc8bdcd1d0a",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Sunnyvale, CA",
+          "published": "2025-08-07T23:11:30Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "230000",
+          "salary_min": "140000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Senior Engineering Project Manager",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3370810",
+          "cities": [
+            {
+              "asciiname": "Plano",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4719457,
+              "latitude": "33.01984",
+              "longitude": "-96.69889",
+              "name": "Plano",
+              "population": 283558,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/synapse-its/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_LA39SFo.png",
+            "name": "Synapse ITS",
+            "source_id": 30,
+            "twitter_handle": null,
+            "website_url": "https://synapse-its.com/"
+          },
+          "cosine_dist": 0.4271891708797858,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Description</p><p>Acting as a subject matter expert across Synapse ITS's detection, sensing, and traffic safety technologies, these individual supports both internal teams and external customers with in-depth technical guidance. This role is ideal for someone with a foundation in engineering and an aptitude for customer engagement, capable of speaking the language of both product developers and city engineers or transportation planners.\u00a0</p><p>They will work alongside sales and product teams to ensure customers fully understand product capabilities, while also translating customer needs and field experiences back to engineering and product development. This role supports our mission of delivering industry-leading ITS solutions that make communities safer and smarter.\u00a0</p><p><br/></p><p>\u00a0</p><p><strong>Key Responsibilities:</strong>\u00a0</p><ul><li>Develop deep expertise in Synapse ITS\u2019s detection, sensing, and intelligent transportation technologies.\u00a0</li><li>Support customer engagement by providing technical insights during pre-sales consultations, product evaluations, and pilot discussions.\u00a0</li><li>Act as a strategic liaison between Engineering, Product Management, and Sales\u2014ensuring field use cases and customer feedback influence product direction.\u00a0</li><li>Translate complex technical information for both engineering stakeholders and non-technical audiences such as city agencies and traffic professionals.\u00a0</li><li>Partner with Sales to deliver application-specific insights, ROI discussions, and use-case validation to support closing efforts.\u00a0</li><li>Serve as a subject matter expert during customer conversations to clarify functionality, value, and appropriate applications of the technology.\u00a0</li><li>Analyze customer feedback, market trends, and usage data to identify and recommend product enhancements to Engineering.\u00a0</li><li>Collaborate closely with Engineering to ensure upgrades and new features align with real-world operational needs.\u00a0</li><li>Help identify future product opportunities and gaps based on evolving customer and market demands.\u00a0</li></ul><p>Requirements</p><p>\u00a0</p><p>The requirements listed below are representative of the knowledge, skill, and/or ability required.\u00a0\u00a0\u00a0</p><p><strong>Education:</strong> Bachelor\u2019s degree in Electrical Engineering, Systems Engineering, Mechatronics, or a related technical field\u00a0</p><p>Skills and Experience:\u00a0</p><p>.\u00a0</p><ul><li>3\u20137 years of experience in a technical customer-facing role such as Applications Engineer, Field Applications Engineer, Systems Engineer, or similar.\u00a0</li><li>Excellent written and verbal communication skills with a strong ability to present complex technical content in clear, accessible language.\u00a0</li><li>Strong problem-solving abilities and a consultative mindset.\u00a0</li><li>Familiarity with transportation infrastructure, traffic detection systems, embedded electronics, or smart city technologies preferred.\u00a0</li><li>Willingness to travel for customer visits, field deployments, and industry events as needed.\u00a0</li><li>Understanding of ITS standards, ADA compliance, or Vision Zero initiatives.\u00a0</li><li>Familiarity with IoT ecosystems, wireless communication protocols, or solar-powered systems.\u00a0</li><li>Experience working with municipalities, DOTs, or traffic engineers.\u00a0</li><li>Hands-on experience with testing, diagnostics, or field integration of electronic systems</li></ul>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "3370810",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Plano, TX, US",
+          "published": "2025-08-02T03:26:35Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Applications Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/finalroundai/c0cb1a96-be45-4e3c-99e0-8783178ad59a",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/finalroundai/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/08/logo_img_zylMNca.png",
+            "name": "Final Round AI",
+            "source_id": 13,
+            "twitter_handle": "finalround_ai",
+            "website_url": "https://www.finalroundai.com/"
+          },
+          "cosine_dist": 0.4294115084748066,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h1><strong>Responsibilities</strong></h1><ul><li><p>Core</p><ul><li><p>Write business logic in our cloud native backend service at scale.</p></li><li><p>Drive and implement frontend solution.</p></li><li><p>Partner with design, product, frontend and backend teams to build end-to-end functionality</p></li><li><p>Apply and adapt new knowledge / tech stack in a rapid speed. (coming out of your comfort zone is our day to day work)</p></li></ul></li><li><p>Eng Citizenship</p><ul><li><p>Maintain, refactor, migration of our existed service.</p></li><li><p>Code Review.</p></li><li><p>Oncall &amp; Incident Handling.</p></li><li><p>Day to day DevOps on AWS, GCP and Azure (optional)</p></li><li><p>Actively work to improve the developer process and experience in all phases from coding to operation.</p></li></ul></li><li><p>Technical Leadership</p><ul><li><p>Write technical design and drive discussions on emerging new product.</p></li><li><p>Drive technical initiatives based on business context, conduct research and technical design to support long term business OKR.</p></li><li><p>Contribute to and lead each step of the product development process, from ideation to implementation to release; from rapidly prototyping, running A/B tests, to architecting and building solutions that can scale.</p></li></ul></li><li><p>Technical Quality</p><ul><li><p>Employ automated testing to build features with a high degree of technical quality, taking responsibility for the components and features you develop</p></li><li><p>Implement a rigorous release process that includes code reviews, continuous integration, and deployment pipelines to ensure high-quality software delivery</p></li></ul></li><li><p>Autonomy</p><ul><li><p>Enable to drive project without Tech Lead/CTO\u2019s guidance with independent technical decisions.</p></li><li><p>Able to <strong>communicate technical design choices and decisions</strong> in both online (meeting) and offline (slack, design doc, daily reports, etc)</p></li></ul></li></ul><h1>Required Qualification</h1><p>What we are looking for</p><ul><li><p>Strong Vibe Coder -</p><ul><li><p>Able to generate 5k lines of code per day with a breeze.</p></li><li><p>Have the taste - <a href=\"https://www.thewayofcode.com/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">https://www.thewayofcode.com/</a></p></li></ul></li><li><p>1+ years of industry full stack development experience, building consumer or business facing products</p></li><li><p>Language: Typescript, Python, Go (optional) and a willingness to learn</p></li><li><p>Experience with: Supabase, Postgres, Firebase</p></li><li><p>Experience in developing micro-services in NodeJS, Python and Go</p></li><li><p>Expertise with technologies such as React, NextJS, Electron(optional)</p></li><li><p>Large scale infra experience</p><ul><li><p>Experienced with multi tenant system with LB, sticky session, cache, MQ</p></li></ul></li><li><p>Experience in Opentelemetry, Grafana / Datadog</p></li><li><p>Experience in experiment / analytics platform: posthog / amplitude / optimizely etc</p></li><li><p>Containerized Service: Docker, ECS, k8s</p></li><li><p>Bullet proof production level code - edge case handling, unit tests, E2E tests</p></li></ul><h1>Preferred Qualification:</h1><ul><li><p>Hackathon winner</p></li><li><p>Hands on experience with k8s and AWS</p></li><li><p>Dev ops experience, hands-down experience in building CICD pipeline for automative testing and software releasing.</p></li><li><p>Experienced with Websocket &amp; SSE</p></li><li><p>Experience with crawler, browser / mobile automation like selenium, appium etc. Had scraped sites at scale.</p></li><li><p>Data Wrangling with</p><ul><li><p>BigQuery to drive business insights + data mining</p></li><li><p>Writing Data Pipeline with Spark, Apache Beam, DBT, Apache Airflow</p></li></ul></li><li><p>Experience with building data lake solutions / data warehouse.</p></li></ul>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "c0cb1a96-be45-4e3c-99e0-8783178ad59a",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco HQ",
+          "published": "2025-06-12T06:17:56Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Founding Fullstack Engineer - Core",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/factory/9b4262d3-4468-4e74-9d47-6ac3ae2804ec",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/factory-hq/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_b5cZMXQ.png",
+            "name": "Factory",
+            "source_id": 13,
+            "twitter_handle": null,
+            "website_url": "https://factory.ai"
+          },
+          "cosine_dist": 0.4296576645017395,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Factory is on the cutting edge of software development. We create and deploy AI solutions to accelerate engineering workflows across the world\u2019s most innovative companies. We are actively looking for a Field Engineer to ensure our customers have seamless experiences with Factory\u2019s technology, optimizing integration to drive meaningful results\u2014from improved developer efficiency to accelerated product delivery. </p><p>As our customer base rapidly grows, you\u2019ll report directly to the CEO and lead Factory\u2019s highest-impact customer implementations and special engineering projects. This role sits at the intersection of engineering, product strategy, customer success, and go-to-market, offering you the deepest exposure across multiple aspects of our business.</p><p></p><h2>What you will do and achieve:</h2><ul><li><p>Lead end-to-end implementation and integration of Factory\u2019s platform into customer engineering environments, directly partnering with customer teams to design robust, optimized workflows and build successful, long-term partnerships</p></li><li><p>Act as the CEO's primary technical lead on customer engagements, frequently traveling on-site to champion rapid product adoption, solve complex engineering challenges, and reduce customer time-to-value</p></li><li><p>Lead special engineering projects that expand Factory\u2019s product capabilities, directly influencing the product roadmap and ensuring alignment with customer needs</p></li><li><p>Respond rapidly to customer needs, which may include integrating with new systems, troubleshooting and fixing critical issues in diverse codebases, or innovating on the fly to leverage Factory in novel ways that solve customers' specific problems.</p></li><li><p>Deeply understand our customers\u2019 use cases and develop the tooling and documentation necessary to support their growth at scale</p></li><li><p>Work closely with Product, Engineering, Sales and Operations, acting as a bridge between our customers and our internal teams, translating customer feedback into actionable product improvements and collaborating closely with internal teams to implement these enhancements swiftly and efficiently</p></li><li><p>Continuously learn and stay updated on the latest in software development practices, tools, and technologies to ensure Factory remains at the forefront of automation and AI in engineering</p></li></ul><h2>Qualifications</h2><ul><li><p>Ideal candidates will have 2-3 years of experience, preferably with a background in companies known for their innovation in AI and software engineering, such as Palantir, OpenAI, Hugging Face, Applied Intuition, and Glean</p></li><li><p>Demonstrable capability to quickly grasp new technologies, programming languages, and software development practices. Proficiency across a broad tech stack is highly valued, as is the ability to make code changes across various parts of the Factory codebase</p></li><li><p>Strong problem-solving abilities, including quickly diagnosing, debugging, and resolving technical challenges in customer-facing roles</p></li><li><p>Excellent communication and interpersonal skills, with proven experience building positive relationships and effectively collaborating with technical and non-technical stakeholders</p></li><li><p>A hunger for learning and a drive to continuously improve, both in terms of personal skills and the product's value to customers. Must be motivated, proactive, and capable of thriving in a fast-paced, evolving startup environment</p></li><li><p><strong>The team goes into the office 5 days a week in San Francisco (walking distance to Caltrain)</strong></p></li></ul>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "9b4262d3-4468-4e74-9d47-6ac3ae2804ec",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA",
+          "published": "2025-04-27T06:20:12Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Field Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 7,
+  "has_assertions": true,
+  "filters_tested": [
+    "company_founded_in",
+    "country_code",
+    "exclude_expired",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "filters_json": [
+    {
+      "name": "company_founded_in",
+      "operator": "eq",
+      "value": 2023
+    },
+    {
+      "name": "country_code",
+      "operator": "eq",
+      "value": "US"
+    },
+    {
+      "name": "exclude_expired",
+      "operator": "",
+      "value": true
+    },
+    {
+      "name": "include_agencies",
+      "operator": "eq",
+      "value": false
+    },
+    {
+      "name": "page_size",
+      "operator": "",
+      "value": 2
+    },
+    {
+      "name": "vec_text",
+      "operator": "contains",
+      "value": "Software Engineering Position"
+    }
+  ],
+  "quality_score": 1,
+  "reasoning": "All job results returned are from companies that do not meet the specified filter of being founded in 2023, indicating a severe misclassification of results. Additionally, the absence of relevant enrichments further diminishes the quality of the search results.",
+  "character_count": 60,
+  "processed_at": "2025-08-24T04:07:16.046173"
+}

@@ -1,0 +1,491 @@
+{
+  "collection_name": "xano_companies_remote_e2e",
+  "user_input": "Companies hiring Xano developers for remote roles\n",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 6
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 2,
+      "data": [
+        {
+          "application_url": "https://axos.wd5.myworkdayjobs.com/en-US/Axos/job/HQ---San-Diego-CA/Software-Development-Manager_JR1956",
+          "cities": [
+            {
+              "asciiname": "San Diego",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391811,
+              "latitude": "32.71571",
+              "longitude": "-117.16472",
+              "name": "San Diego",
+              "population": 1394928,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/axosbank/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_5ZUi5hL.png",
+            "name": "Axos Bank",
+            "source_id": 14,
+            "twitter_handle": "axosbank",
+            "website_url": "https://www.axosbank.com/"
+          },
+          "cosine_dist": 0.4925281416023167,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Axos Clearing LLC<p></p><p></p><p><b>Target Range:</b></p>$160,000.00 /Yr. - $180,000.00 /Yr.<p><span>Actual starting pay will vary based on factors including, but not limited to, geographic location, experience, skills, specialty, and education.</span></p><p></p><p></p>Eligible for an Annual Discretionary Cash Bonus Target: 10%<p></p><p></p>Eligible for an Annual Discretionary Restricted Stock Units Bonus Target: 10%<p></p><p></p><p><span>These discretionary target bonuses may be awarded semi-annually based upon your achievement of performance goals and targets.</span></p><p></p><p></p><p><b>About This Job</b></p>Axos Clearing is looking for an experienced, product-oriented Software Developer - Technical Lead to join our software engineering team. This development group is focused on building the next generation of Axos Core Settlement System. Our goal is to create a seamless, all-in-one experience for our customers, and provide a platform that gives customers a full, 360-degree view of their financials. This includes everything from banking, investing/trading, wealth management/planning, etc. You will lead a team of developers focused on both building out new capabilities as well as enhancing existing products within the platform. Our roadmap also includes migrating the platform to microservices-based containers running on AWS. Clearing experience is a must have. <br/><br/>This position may be 100% remote, depending upon your location OR on-site at any of our office locations (depending upon your location) to include: San Diego, Los Angeles, Irvine, Las Vegas, KC, and Omaha.<p></p><p></p><p><b>Responsibilities:</b></p><ul><li>Work with IT leadership to define and build functional and non-functional requirements across the enterprise portfolio</li><li>Lead one or more development teams of near-shore or local developers</li><li>Design and prototype enterprise-wide solutions with a focus on security, performance, continuous integration and code quality (unit and integration tests)</li><li>Communicate and collaborate with other leads, development teams and development managers</li><li>Identify and implement opportunities to continuously improve Axos\u2019 development capabilities</li><li>Refactor codebase to realize just-in-time design within the contextual design</li><li>Work closely and communicate proactively and effectively with stakeholders at all levels of the organization</li><li>Monitors all development activity, costs, quality and client requirements; delivers plans and reports to senior management.</li><li>Ensures infrastructure and resource support to development groups and teams.</li><li>Assures continuous alignment of development plans and activity with company goals and objectives. Coordinates with marketing and development in product introductions and launches.</li><li>Directs, motivates and develops managers and teams. Supports the culture and values of the organization. Facilitates smooth workflow; ensures high standards and quality of technical work.</li><li>Maintain Bank Security Standards; Comply with Audit, regulatory and compliance requirements</li></ul><p></p><p><b>Requirements</b>:</p><ul><li>Bachelor\u2019s degree in computer science or related field</li><li>10+ years of development; designing interactive web applications with either Angular and/or react, developing web services (REST/SOAP), and integrating with vendor APIs</li><li>10+ year's managing or leading technical resources</li><li>Experience working with geographically dispersed teams</li><li>Proficiency with the following technologies: .NET framework, C#, Java, JavaScript, MVC, Angular 10, TypeScript, jQuery, SQL Server, RabbitMQ, Swagger Docs</li><li>Strong understanding of Agile methodology/concepts</li><li>Financial service, knowledge in clearing applications is preferred</li><li>Excellent verbal and written communication skills, both technical and non-technical</li><li>Possess an exceptional work ethic, be comfortable working in a fast-paced and dynamic environment, and can independently manage a workload with multiple priorities</li></ul><p>Possess a solid understanding of OOP concepts and design patterns</p><p></p><p></p><p><b>Axos Employee Benefits May Include:</b></p><ul><li><p><span>Medical, Dental, Vision, and Life Insurance</span></p></li><li><p><span>Paid Sick Leave, 3 weeks\u2019 Vacation, and Holidays (about 11 a year)</span></p></li><li><p><span>HSA or FSA account and other voluntary benefits</span></p></li><li><p><span>401(k) Retirement Saving Plan with Employer Match Program and 529 Savings Plan</span></p></li><li><p><span>Employee Mortgage Loan Program and free access to an Axos Bank Account with Self-Directed Trading</span></p></li></ul><p></p><p></p><p><b>About Axos</b></p><p></p><p>Born digital-first, Axos delivers financial tools and services that allow individuals, small businesses, and companies to access and manage their money how, when, and where they want. We\u2019re a diverse team of dynamic, insightful, and independent innovators who are excited to provide technology-driven solutions that offer unbeatable value to our customers.</p><p></p><p></p><p>Axos Financial is our holding company and is publicly traded on the New York Stock Exchange under the symbol \"AX\" (NYSE: AX).</p><p></p><p><a href=\"https://www.axosbank.com/Careers\" rel=\"noopener noreferrer\" target=\"_blank\">Learn more about working at Axos</a></p><p></p><p></p><p><b>Pre-Employment Background Check and Drug Test:</b></p><p></p><p>All offers are contingent upon the candidate successfully passing a credit check, criminal background check, and pre-employment drug screening, which includes screening for marijuana. Axos Bank is a federally regulated banking institution. At the federal level, marijuana is an illegal schedule 1 drug; therefore, we will not employ any person who tests positive for marijuana, regardless of state legalization.</p><p></p><p></p><p><b>Equal Employment Opportunity:</b></p><p></p><p>Axos is an Equal Opportunity employer. We are committed to providing equal employment opportunities to all employees and applicants without regard to race, religious creed, color, sex (including pregnancy, breast feeding and related medical conditions), gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship status, military and veteran status, marital status, age, protected medical condition, genetic information, physical disability, mental disability, or any other protected status in accordance with all applicable federal, state, and local laws.</p><p></p><p></p><p><b>Job Functions and Work Environment:</b></p><p></p><p>While performing the duties of this position, the employee is required to sit for extended periods of time. Manual dexterity and coordination are required while operating standard office equipment such as computer keyboard and mouse, calculator, telephone, copiers, etc.</p><p></p><p></p><p><span>The work environment characteristics described here are representative of those an employee may encounter while performing the essential functions of this position. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions of this position.</span></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "JR1956",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Diego HQ 4350, United States",
+          "published": "2025-04-30T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "180000",
+          "salary_min": "160000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Development Manager - Clearing",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://axos.wd5.myworkdayjobs.com/en-US/Axos/job/HQ---San-Diego-CA/VP--Software-Development-Manager---Clearing_JR2855",
+          "cities": [
+            {
+              "asciiname": "San Diego",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391811,
+              "latitude": "32.71571",
+              "longitude": "-117.16472",
+              "name": "San Diego",
+              "population": 1394928,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/axosbank/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_5ZUi5hL.png",
+            "name": "Axos Bank",
+            "source_id": 14,
+            "twitter_handle": "axosbank",
+            "website_url": "https://www.axosbank.com/"
+          },
+          "cosine_dist": 0.4995078014892308,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Axos Clearing LLC<p></p><p></p><p><b>Target Range:</b></p>$125,000.00 /Yr. - $180,000.00 /Yr.<p><span>Actual starting pay will vary based on factors including, but not limited to, geographic location, experience, skills, specialty, and education.</span></p><p></p><p></p>Eligible for an Annual Discretionary Cash Bonus Target:<p></p><p></p>Eligible for an Annual Discretionary Restricted Stock Units Bonus Target:<p></p><p></p><p><span>These discretionary target bonuses may be awarded semi-annually based upon your achievement of performance goals and targets.</span></p><p></p><p></p><p><b>About This Job</b></p>Axos Clearing is looking for an experienced, product-oriented Software Developer - Technical Lead to join our software engineering team. This development group is focused on building the next generation of Axos Core Settlement System. Our goal is to create a seamless, all-in-one experience for our customers, and provide a platform that gives customers a full, 360-degree view of their financials. This includes everything from banking, investing/trading, wealth management/planning, etc. You will lead a team of developers focused on both building out new capabilities as well as enhancing existing products within the platform. Our roadmap also includes migrating the platform to microservices-based containers running on AWS. Clearing experience is a must have. <br/><br/>This position may be 100% remote, depending upon your location OR on-site at any of our office locations (depending upon your location) to include: San Diego, Los Angeles, Irvine, Las Vegas, KC, and Omaha.<br/><br/>Target Range:<br/><br/>$125,000.00 /Yr. - $180,000.00 /Yr.<br/>Actual starting pay will vary based on factors including, but not limited to, geographic location, experience, skills, specialty, and education.<br/><br/>Eligible for an Annual Discretionary Cash Bonus Target: 10%<br/>Eligible for an Annual Discretionary Restricted Stock Units Bonus Target: 10%<br/>These discretionary target bonuses may be awarded semi-annually based upon your achievement of performance goals and targets.<p></p><p></p><p><b>Responsibilities:</b></p><ul><li>Work with IT leadership to define and build functional and non-functional requirements across the enterprise portfolio</li><li>Lead one or more development teams of near-shore or local developers</li><li>Design and prototype enterprise-wide solutions with a focus on security, performance, continuous integration and code quality (unit and integration tests)</li><li>Communicate and collaborate with other leads, development teams and development managers</li><li>Identify and implement opportunities to continuously improve Axos\u2019 development capabilities</li><li>Refactor codebase to realize just-in-time design within the contextual design</li><li>Work closely and communicate proactively and effectively with stakeholders at all levels of the organization</li><li>Monitors all development activity, costs, quality and client requirements; delivers plans and reports to senior management.</li><li>Ensures infrastructure and resource support to development groups and teams.</li><li>Assures continuous alignment of development plans and activity with company goals and objectives. Coordinates with marketing and development in product introductions and launches.</li><li>Directs, motivates and develops managers and teams. Supports the culture and values of the organization. Facilitates smooth workflow; ensures high standards and quality of technical work.</li><li>Maintain Bank Security Standards; Comply with Audit, regulatory and compliance requirements</li></ul><p></p><p><b>Requirements</b>:</p><ul><li>Bachelor\u2019s degree in computer science or related field</li><li>Clearing technology experience is a must</li><li>10+ years of development; designing interactive web applications with either Angular and/or react, developing web services (REST/SOAP), and integrating with vendor APIs</li><li>10+ year's managing or leading technical resources</li><li>Experience working with geographically dispersed teams</li><li>Proficiency with the following technologies: .NET framework, C#, Java, JavaScript, MVC, Angular 10, TypeScript, jQuery, SQL Server, RabbitMQ, Swagger Docs</li><li>Strong understanding of Agile methodology/concepts</li><li>Financial service, knowledge in clearing applications is preferred</li><li>Excellent verbal and written communication skills, both technical and non-technical</li><li>Possess an exceptional work ethic, be comfortable working in a fast-paced and dynamic environment, and can independently manage a workload with multiple priorities</li><li>Possess a solid understanding of OOP concepts and design patterns</li></ul><p></p><p></p><p><b>Axos Employee Benefits May Include:</b></p><ul><li><p><span>Medical, Dental, Vision, and Life Insurance</span></p></li><li><p><span>Paid Sick Leave, 3 weeks\u2019 Vacation, and Holidays (about 11 a year)</span></p></li><li><p><span>HSA or FSA account and other voluntary benefits</span></p></li><li><p><span>401(k) Retirement Saving Plan with Employer Match Program and 529 Savings Plan</span></p></li><li><p><span>Employee Mortgage Loan Program and free access to an Axos Bank Account with Self-Directed Trading</span></p></li></ul><p></p><p></p><p><b>About Axos</b></p><p></p><p>Born digital-first, Axos delivers financial tools and services that allow individuals, small businesses, and companies to access and manage their money how, when, and where they want. We\u2019re a diverse team of dynamic, insightful, and independent innovators who are excited to provide technology-driven solutions that offer unbeatable value to our customers.</p><p></p><p></p><p>Axos Financial is our holding company and is publicly traded on the New York Stock Exchange under the symbol \"AX\" (NYSE: AX).</p><p></p><p><a href=\"https://www.axosbank.com/Careers\" rel=\"noopener noreferrer\" target=\"_blank\">Learn more about working at Axos</a></p><p></p><p></p><p><b>Pre-Employment Background Check and Drug Test:</b></p><p></p><p>All offers are contingent upon the candidate successfully passing a credit check, criminal background check, and pre-employment drug screening, which includes screening for marijuana. Axos Bank is a federally regulated banking institution. At the federal level, marijuana is an illegal schedule 1 drug; therefore, we will not employ any person who tests positive for marijuana, regardless of state legalization.</p><p></p><p></p><p><b>Equal Employment Opportunity:</b></p><p></p><p>Axos is an Equal Opportunity employer. We are committed to providing equal employment opportunities to all employees and applicants without regard to race, religious creed, color, sex (including pregnancy, breast feeding and related medical conditions), gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship status, military and veteran status, marital status, age, protected medical condition, genetic information, physical disability, mental disability, or any other protected status in accordance with all applicable federal, state, and local laws.</p><p></p><p></p><p><b>Job Functions and Work Environment:</b></p><p></p><p>While performing the duties of this position, the employee is required to sit for extended periods of time. Manual dexterity and coordination are required while operating standard office equipment such as computer keyboard and mouse, calculator, telephone, copiers, etc.</p><p></p><p></p><p><span>The work environment characteristics described here are representative of those an employee may encounter while performing the essential functions of this position. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions of this position.</span></p>",
+          "experience_level": "EX",
+          "expired": null,
+          "ext_id": "JR2855",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Diego HQ 4350, United States",
+          "published": "2025-05-14T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "180000",
+          "salary_min": "125000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "VP, Software Development Manager - Clearing",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 6,
+      "results_count": 2,
+      "data": [
+        {
+          "application_url": "https://axos.wd5.myworkdayjobs.com/en-US/Axos/job/HQ---San-Diego-CA/Software-Development-Manager_JR1956",
+          "cities": [
+            {
+              "asciiname": "San Diego",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391811,
+              "latitude": "32.71571",
+              "longitude": "-117.16472",
+              "name": "San Diego",
+              "population": 1394928,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/axosbank/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_5ZUi5hL.png",
+            "name": "Axos Bank",
+            "source_id": 14,
+            "twitter_handle": "axosbank",
+            "website_url": "https://www.axosbank.com/"
+          },
+          "cosine_dist": 0.4925281416023167,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Axos Clearing LLC<p></p><p></p><p><b>Target Range:</b></p>$160,000.00 /Yr. - $180,000.00 /Yr.<p><span>Actual starting pay will vary based on factors including, but not limited to, geographic location, experience, skills, specialty, and education.</span></p><p></p><p></p>Eligible for an Annual Discretionary Cash Bonus Target: 10%<p></p><p></p>Eligible for an Annual Discretionary Restricted Stock Units Bonus Target: 10%<p></p><p></p><p><span>These discretionary target bonuses may be awarded semi-annually based upon your achievement of performance goals and targets.</span></p><p></p><p></p><p><b>About This Job</b></p>Axos Clearing is looking for an experienced, product-oriented Software Developer - Technical Lead to join our software engineering team. This development group is focused on building the next generation of Axos Core Settlement System. Our goal is to create a seamless, all-in-one experience for our customers, and provide a platform that gives customers a full, 360-degree view of their financials. This includes everything from banking, investing/trading, wealth management/planning, etc. You will lead a team of developers focused on both building out new capabilities as well as enhancing existing products within the platform. Our roadmap also includes migrating the platform to microservices-based containers running on AWS. Clearing experience is a must have. <br/><br/>This position may be 100% remote, depending upon your location OR on-site at any of our office locations (depending upon your location) to include: San Diego, Los Angeles, Irvine, Las Vegas, KC, and Omaha.<p></p><p></p><p><b>Responsibilities:</b></p><ul><li>Work with IT leadership to define and build functional and non-functional requirements across the enterprise portfolio</li><li>Lead one or more development teams of near-shore or local developers</li><li>Design and prototype enterprise-wide solutions with a focus on security, performance, continuous integration and code quality (unit and integration tests)</li><li>Communicate and collaborate with other leads, development teams and development managers</li><li>Identify and implement opportunities to continuously improve Axos\u2019 development capabilities</li><li>Refactor codebase to realize just-in-time design within the contextual design</li><li>Work closely and communicate proactively and effectively with stakeholders at all levels of the organization</li><li>Monitors all development activity, costs, quality and client requirements; delivers plans and reports to senior management.</li><li>Ensures infrastructure and resource support to development groups and teams.</li><li>Assures continuous alignment of development plans and activity with company goals and objectives. Coordinates with marketing and development in product introductions and launches.</li><li>Directs, motivates and develops managers and teams. Supports the culture and values of the organization. Facilitates smooth workflow; ensures high standards and quality of technical work.</li><li>Maintain Bank Security Standards; Comply with Audit, regulatory and compliance requirements</li></ul><p></p><p><b>Requirements</b>:</p><ul><li>Bachelor\u2019s degree in computer science or related field</li><li>10+ years of development; designing interactive web applications with either Angular and/or react, developing web services (REST/SOAP), and integrating with vendor APIs</li><li>10+ year's managing or leading technical resources</li><li>Experience working with geographically dispersed teams</li><li>Proficiency with the following technologies: .NET framework, C#, Java, JavaScript, MVC, Angular 10, TypeScript, jQuery, SQL Server, RabbitMQ, Swagger Docs</li><li>Strong understanding of Agile methodology/concepts</li><li>Financial service, knowledge in clearing applications is preferred</li><li>Excellent verbal and written communication skills, both technical and non-technical</li><li>Possess an exceptional work ethic, be comfortable working in a fast-paced and dynamic environment, and can independently manage a workload with multiple priorities</li></ul><p>Possess a solid understanding of OOP concepts and design patterns</p><p></p><p></p><p><b>Axos Employee Benefits May Include:</b></p><ul><li><p><span>Medical, Dental, Vision, and Life Insurance</span></p></li><li><p><span>Paid Sick Leave, 3 weeks\u2019 Vacation, and Holidays (about 11 a year)</span></p></li><li><p><span>HSA or FSA account and other voluntary benefits</span></p></li><li><p><span>401(k) Retirement Saving Plan with Employer Match Program and 529 Savings Plan</span></p></li><li><p><span>Employee Mortgage Loan Program and free access to an Axos Bank Account with Self-Directed Trading</span></p></li></ul><p></p><p></p><p><b>About Axos</b></p><p></p><p>Born digital-first, Axos delivers financial tools and services that allow individuals, small businesses, and companies to access and manage their money how, when, and where they want. We\u2019re a diverse team of dynamic, insightful, and independent innovators who are excited to provide technology-driven solutions that offer unbeatable value to our customers.</p><p></p><p></p><p>Axos Financial is our holding company and is publicly traded on the New York Stock Exchange under the symbol \"AX\" (NYSE: AX).</p><p></p><p><a href=\"https://www.axosbank.com/Careers\" rel=\"noopener noreferrer\" target=\"_blank\">Learn more about working at Axos</a></p><p></p><p></p><p><b>Pre-Employment Background Check and Drug Test:</b></p><p></p><p>All offers are contingent upon the candidate successfully passing a credit check, criminal background check, and pre-employment drug screening, which includes screening for marijuana. Axos Bank is a federally regulated banking institution. At the federal level, marijuana is an illegal schedule 1 drug; therefore, we will not employ any person who tests positive for marijuana, regardless of state legalization.</p><p></p><p></p><p><b>Equal Employment Opportunity:</b></p><p></p><p>Axos is an Equal Opportunity employer. We are committed to providing equal employment opportunities to all employees and applicants without regard to race, religious creed, color, sex (including pregnancy, breast feeding and related medical conditions), gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship status, military and veteran status, marital status, age, protected medical condition, genetic information, physical disability, mental disability, or any other protected status in accordance with all applicable federal, state, and local laws.</p><p></p><p></p><p><b>Job Functions and Work Environment:</b></p><p></p><p>While performing the duties of this position, the employee is required to sit for extended periods of time. Manual dexterity and coordination are required while operating standard office equipment such as computer keyboard and mouse, calculator, telephone, copiers, etc.</p><p></p><p></p><p><span>The work environment characteristics described here are representative of those an employee may encounter while performing the essential functions of this position. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions of this position.</span></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "JR1956",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Diego HQ 4350, United States",
+          "published": "2025-04-30T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "180000",
+          "salary_min": "160000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Development Manager - Clearing",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://axos.wd5.myworkdayjobs.com/en-US/Axos/job/HQ---San-Diego-CA/VP--Software-Development-Manager---Clearing_JR2855",
+          "cities": [
+            {
+              "asciiname": "San Diego",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391811,
+              "latitude": "32.71571",
+              "longitude": "-117.16472",
+              "name": "San Diego",
+              "population": 1394928,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/axosbank/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_5ZUi5hL.png",
+            "name": "Axos Bank",
+            "source_id": 14,
+            "twitter_handle": "axosbank",
+            "website_url": "https://www.axosbank.com/"
+          },
+          "cosine_dist": 0.4995078014892308,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "Axos Clearing LLC<p></p><p></p><p><b>Target Range:</b></p>$125,000.00 /Yr. - $180,000.00 /Yr.<p><span>Actual starting pay will vary based on factors including, but not limited to, geographic location, experience, skills, specialty, and education.</span></p><p></p><p></p>Eligible for an Annual Discretionary Cash Bonus Target:<p></p><p></p>Eligible for an Annual Discretionary Restricted Stock Units Bonus Target:<p></p><p></p><p><span>These discretionary target bonuses may be awarded semi-annually based upon your achievement of performance goals and targets.</span></p><p></p><p></p><p><b>About This Job</b></p>Axos Clearing is looking for an experienced, product-oriented Software Developer - Technical Lead to join our software engineering team. This development group is focused on building the next generation of Axos Core Settlement System. Our goal is to create a seamless, all-in-one experience for our customers, and provide a platform that gives customers a full, 360-degree view of their financials. This includes everything from banking, investing/trading, wealth management/planning, etc. You will lead a team of developers focused on both building out new capabilities as well as enhancing existing products within the platform. Our roadmap also includes migrating the platform to microservices-based containers running on AWS. Clearing experience is a must have. <br/><br/>This position may be 100% remote, depending upon your location OR on-site at any of our office locations (depending upon your location) to include: San Diego, Los Angeles, Irvine, Las Vegas, KC, and Omaha.<br/><br/>Target Range:<br/><br/>$125,000.00 /Yr. - $180,000.00 /Yr.<br/>Actual starting pay will vary based on factors including, but not limited to, geographic location, experience, skills, specialty, and education.<br/><br/>Eligible for an Annual Discretionary Cash Bonus Target: 10%<br/>Eligible for an Annual Discretionary Restricted Stock Units Bonus Target: 10%<br/>These discretionary target bonuses may be awarded semi-annually based upon your achievement of performance goals and targets.<p></p><p></p><p><b>Responsibilities:</b></p><ul><li>Work with IT leadership to define and build functional and non-functional requirements across the enterprise portfolio</li><li>Lead one or more development teams of near-shore or local developers</li><li>Design and prototype enterprise-wide solutions with a focus on security, performance, continuous integration and code quality (unit and integration tests)</li><li>Communicate and collaborate with other leads, development teams and development managers</li><li>Identify and implement opportunities to continuously improve Axos\u2019 development capabilities</li><li>Refactor codebase to realize just-in-time design within the contextual design</li><li>Work closely and communicate proactively and effectively with stakeholders at all levels of the organization</li><li>Monitors all development activity, costs, quality and client requirements; delivers plans and reports to senior management.</li><li>Ensures infrastructure and resource support to development groups and teams.</li><li>Assures continuous alignment of development plans and activity with company goals and objectives. Coordinates with marketing and development in product introductions and launches.</li><li>Directs, motivates and develops managers and teams. Supports the culture and values of the organization. Facilitates smooth workflow; ensures high standards and quality of technical work.</li><li>Maintain Bank Security Standards; Comply with Audit, regulatory and compliance requirements</li></ul><p></p><p><b>Requirements</b>:</p><ul><li>Bachelor\u2019s degree in computer science or related field</li><li>Clearing technology experience is a must</li><li>10+ years of development; designing interactive web applications with either Angular and/or react, developing web services (REST/SOAP), and integrating with vendor APIs</li><li>10+ year's managing or leading technical resources</li><li>Experience working with geographically dispersed teams</li><li>Proficiency with the following technologies: .NET framework, C#, Java, JavaScript, MVC, Angular 10, TypeScript, jQuery, SQL Server, RabbitMQ, Swagger Docs</li><li>Strong understanding of Agile methodology/concepts</li><li>Financial service, knowledge in clearing applications is preferred</li><li>Excellent verbal and written communication skills, both technical and non-technical</li><li>Possess an exceptional work ethic, be comfortable working in a fast-paced and dynamic environment, and can independently manage a workload with multiple priorities</li><li>Possess a solid understanding of OOP concepts and design patterns</li></ul><p></p><p></p><p><b>Axos Employee Benefits May Include:</b></p><ul><li><p><span>Medical, Dental, Vision, and Life Insurance</span></p></li><li><p><span>Paid Sick Leave, 3 weeks\u2019 Vacation, and Holidays (about 11 a year)</span></p></li><li><p><span>HSA or FSA account and other voluntary benefits</span></p></li><li><p><span>401(k) Retirement Saving Plan with Employer Match Program and 529 Savings Plan</span></p></li><li><p><span>Employee Mortgage Loan Program and free access to an Axos Bank Account with Self-Directed Trading</span></p></li></ul><p></p><p></p><p><b>About Axos</b></p><p></p><p>Born digital-first, Axos delivers financial tools and services that allow individuals, small businesses, and companies to access and manage their money how, when, and where they want. We\u2019re a diverse team of dynamic, insightful, and independent innovators who are excited to provide technology-driven solutions that offer unbeatable value to our customers.</p><p></p><p></p><p>Axos Financial is our holding company and is publicly traded on the New York Stock Exchange under the symbol \"AX\" (NYSE: AX).</p><p></p><p><a href=\"https://www.axosbank.com/Careers\" rel=\"noopener noreferrer\" target=\"_blank\">Learn more about working at Axos</a></p><p></p><p></p><p><b>Pre-Employment Background Check and Drug Test:</b></p><p></p><p>All offers are contingent upon the candidate successfully passing a credit check, criminal background check, and pre-employment drug screening, which includes screening for marijuana. Axos Bank is a federally regulated banking institution. At the federal level, marijuana is an illegal schedule 1 drug; therefore, we will not employ any person who tests positive for marijuana, regardless of state legalization.</p><p></p><p></p><p><b>Equal Employment Opportunity:</b></p><p></p><p>Axos is an Equal Opportunity employer. We are committed to providing equal employment opportunities to all employees and applicants without regard to race, religious creed, color, sex (including pregnancy, breast feeding and related medical conditions), gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship status, military and veteran status, marital status, age, protected medical condition, genetic information, physical disability, mental disability, or any other protected status in accordance with all applicable federal, state, and local laws.</p><p></p><p></p><p><b>Job Functions and Work Environment:</b></p><p></p><p>While performing the duties of this position, the employee is required to sit for extended periods of time. Manual dexterity and coordination are required while operating standard office equipment such as computer keyboard and mouse, calculator, telephone, copiers, etc.</p><p></p><p></p><p><span>The work environment characteristics described here are representative of those an employee may encounter while performing the essential functions of this position. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions of this position.</span></p>",
+          "enrichments": {},
+          "experience_level": "EX",
+          "expired": null,
+          "ext_id": "JR2855",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Diego HQ 4350, United States",
+          "published": "2025-05-14T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "180000",
+          "salary_min": "125000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "VP, Software Development Manager - Clearing",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "030_post_tasks__run_wait_result__define_enrichments.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/define-enrichments/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 6,
+  "has_assertions": true,
+  "filters_tested": [
+    "country_code",
+    "exclude_expired",
+    "has_remote",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "quality_score": 2,
+  "reasoning": "The results provided are not relevant to the user's query for 'Xano developers', as both jobs listed are for Software Development Manager positions at Axos Bank, which do not specify Xano development skills. Additionally, while the remote filter was correctly applied, the overall relevance of the results is poor.",
+  "character_count": 50,
+  "processed_at": "2025-08-20T21:40:02.087435"
+}

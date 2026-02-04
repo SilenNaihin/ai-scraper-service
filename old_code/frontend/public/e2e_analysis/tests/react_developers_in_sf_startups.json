@@ -1,0 +1,2223 @@
+{
+  "collection_name": "react_developers_in_sf_startups",
+  "user_input": "React developers in San Francisco startups",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "012_post_tasks__route_request.json",
+      "method": "POST",
+      "url": "/tasks/route-request/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 2,
+      "filters_applied": 7
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://spatial.zohorecruit.com/jobs/Careers/758428000000905001",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/spatial-systems/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_yfzCKOS.png",
+            "name": "Spatial",
+            "source_id": 44,
+            "twitter_handle": "Spatial_io",
+            "website_url": "https://www.spatial.io/"
+          },
+          "cosine_dist": 0.3636270379975107,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<span id=\"spandesc\">Spatial is looking for a skilled React UI Engineer to join our dynamic team. As a React UI Engineer, you will be responsible for designing, implementing, and optimizing our user interface to provide a seamless and efficient experience for our users.<br/><br/>## Responsibilities<br/><br/>- Develop and maintain responsive user interfaces using React.<br/>- Collaborate with designers and back-end developers to create a seamless user experience.<br/>- Optimize applications for maximum speed and scalability.<br/>- Write clean, maintainable, and well-documented code.<br/>- Conduct code reviews and provide constructive feedback.<br/>- Troubleshoot and debug applications to ensure optimal performance.<br/>- Stay up-to-date with the latest industry trends and technologies.<br/><br/></span><br/><span id=\"spanreq\"><h3>Requirements</h3>## Qualifications<br/><br/>- Proven experience as a React UI Engineer or similar role.<br/>- Proficiency in JavaScript, including DOM manipulation and the JavaScript object model.<br/>- Thorough understanding of React.js and its core principles.<br/>- Experience with popular React.js workflows (such as Flux or Redux).<br/>- Familiarity with RESTful APIs and modern front-end build pipelines and tools.<br/>- Strong problem-solving skills and attention to detail.<br/>- Excellent communication and teamwork skills.<br/>- BSc in Computer Science or relevant field (or equivalent work experience).<br/></span><br/><span id=\"spanben\"><h3>Benefits</h3><ul><li><span>Medical</span><br/></li><li><span>Dental</span><br/></li><li><span>Vision</span><br/></li><li><span>FSA</span><br/></li><li><span>401k</span><br/></li><li><span>Short-term Disability</span><br/></li><li><span>Long-term Disability</span><br/></li><li><span>Life &amp; ADD Insurance</span><br/></li><li><span>Commuter Benefits</span><br/></li><li>Wellness Benefits</li></ul><br/></span><br/>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "758428000000905001",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, San Francisco, or Remote, United States",
+          "published": "2025-03-27T12:20:18Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            },
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "React UI Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://simera-talent.freshteam.com/jobs/aUxxTZUPDEVv/fullstack-developer-remote",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/simera-talent/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_nNMDiT3.png",
+            "name": "Simera",
+            "source_id": 49,
+            "twitter_handle": null,
+            "website_url": "https://simera.io/"
+          },
+          "cosine_dist": 0.3638744486870843,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "We are seeking a highly skilled <strong>Full-Stack Developer</strong> to join our team. You will be responsible for designing, developing, and maintaining both the front-end and back-end components of our applications. This role requires a balance of technical expertise, problem-solving ability, and collaboration with cross-functional teams to deliver scalable and high-quality software solutions.<br/><br/><br/><h3><strong>Responsibilities</strong></h3><br/><br/><ul><li>Develop, test, and maintain web applications across the full stack (front-end, back-end, databases, and cloud infrastructure).</li><li>Build responsive and user-friendly front-end interfaces using modern frameworks (e.g., React, Angular, Vue).</li><li>Design and implement RESTful APIs or GraphQL endpoints.</li><li>Work with databases (SQL and NoSQL) to design schemas, write queries, and optimize performance.</li><li>Collaborate with designers, product managers, and other engineers to deliver features end-to-end.</li><li>Write clean, maintainable, and well-documented code following best practices.</li><li>Ensure application security, performance, and scalability.</li><li>Troubleshoot, debug, and upgrade existing applications.</li><li>Participate in code reviews, architecture discussions, and agile ceremonies.</li></ul>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "aUxxTZUPDEVv",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, United States of America",
+          "published": "2025-08-19T20:50:01Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Fullstack Developer (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://simera-talent.freshteam.com/jobs/WmkLRDt7-pZ1/web-developer-remote",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/simera-talent/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_nNMDiT3.png",
+            "name": "Simera",
+            "source_id": 49,
+            "twitter_handle": null,
+            "website_url": "https://simera.io/"
+          },
+          "cosine_dist": 0.3748502050038076,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "We are seeking a detail-oriented and creative Web Developer to design, build, and maintain our web applications. The ideal candidate has strong coding skills, an eye for design, and a passion for creating seamless digital experiences.<br/><strong>Responsibilities</strong><br/><ul><li>Develop, test, and deploy responsive websites and web applications.</li><li>Write clean, maintainable, and efficient code (HTML, CSS, JavaScript, etc.).</li><li>Collaborate with designers, product managers, and other developers to deliver high-quality solutions.</li><li>Optimize websites for speed, scalability, SEO, and accessibility.</li><li>Debug issues, troubleshoot errors, and implement fixes promptly.</li><li>Stay updated with emerging web technologies, frameworks, and best practices.</li><li>Integrate APIs, third-party services, and back-end systems when needed.</li><li>Maintain documentation and ensure version control with Git.</li></ul><br/><br/><strong>Requirements</strong><br/><ul><li>Proven experience as a Web Developer (portfolio or projects required).</li><li>Strong knowledge of front-end technologies: HTML5, CSS3, JavaScript (and frameworks like React, Vue, or Angular).</li><li>Familiarity with back-end technologies such as Node.js, Python, PHP, or Ruby (depending on role).</li><li>Experience with databases (SQL/NoSQL) and RESTful APIs.</li><li>Understanding of UI/UX principles and responsive design.</li><li>Knowledge of cloud hosting platforms (AWS, Vercel, Netlify, etc.) is a plus.</li><li>Excellent problem-solving and communication skills.</li><li>Bachelor\u2019s degree in Computer Science, Engineering, or equivalent practical experience.</li></ul><br/>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "WmkLRDt7-pZ1",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, United States of America",
+          "published": "2025-08-21T14:20:07Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Web Developer (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://simera-talent.freshteam.com/jobs/7L9dG4kNqDhm/front-end-developer-remote",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/simera-talent/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_nNMDiT3.png",
+            "name": "Simera",
+            "source_id": 49,
+            "twitter_handle": null,
+            "website_url": "https://simera.io/"
+          },
+          "cosine_dist": 0.3831309456481029,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p dir=\"ltr\"><strong>Job Role:</strong></p><p dir=\"ltr\">We are looking for a seasoned frontend developer to join our product team. This role requires you to be a tech-savvy contributor in translating the customer needs and user expectation into interactive web apps. You\u2019ll be an exceptional problem solver and take responsible actions in ensuring the application is optimized both in technology and in delivering best user experience.</p><p><br/></p><p dir=\"ltr\"><strong>Responsibilities:</strong></p><ul><li dir=\"ltr\">Work closely with design, product management and development teams to create elegant, usable, responsive and interactive interfaces across multiple devices.</li><li dir=\"ltr\">Turning UI/UX designs into prototypes, creating awesome interactions from designs, writing reusable content modules and maintainability of the code.</li><li dir=\"ltr\">Implement UI development principles to ensure that the product client-side serves at scale.</li><li dir=\"ltr\">Review and optimize the app usage by monitoring key metrics and rectifying the issues proactively.</li><li dir=\"ltr\">An ability to perform well in a fast-paced environment and bring in optimal flow for rapidly changing design/ technology.</li></ul><p dir=\"ltr\"><strong>Requirements:</strong></p><ul><li dir=\"ltr\">3 to 5 years of relevant work experience as a web developer, UI developer, JavaScript expert or frontend engineer</li><li dir=\"ltr\">Sound knowledge in HTML and CSS</li><li dir=\"ltr\">Familiar with UI layouts, SASS, bootstrap and the CSS GRID system</li><li dir=\"ltr\">Proficient with JavaScript frameworks such as jQuery, Angular et al</li><li dir=\"ltr\">Experience debugging using popular JavaScript-based tools like Chrome Developer Console</li><li dir=\"ltr\">Passionate to create good design and usability</li><li dir=\"ltr\">A team player with good communication skills</li><li dir=\"ltr\">Knowledge of Ember &amp; Ruby will be a plus</li></ul><br/>* By applying to this position, we\u2019ll create your Simera Professional Key (SPK) \u2014 a unique key that helps you connect with employers, stand out, and secure the right match.",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "7L9dG4kNqDhm",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, United States of America",
+          "published": "2025-08-22T14:20:38Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Front End Developer (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/0DCCFF576F/apply",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/rainesdev/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/rainesdev_logo.jpeg",
+            "name": "RainesDev",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://www.rainesdev.com"
+          },
+          "cosine_dist": 0.4167656574131515,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Our client is on a mission to equip people with the right tools to excel in their work. Their digital assistants seamlessly help companies find and manage tools. Whether it\u2019s collaborating on renewals, locating misplaced contracts, intelligently negotiating, or automating compliance reviews, their assistants empower buyers and streamline processes.</p><p>This is a pivotal moment for their team, with an ambitious roadmap full of exciting opportunities. They\u2019re seeking a <strong>Senior Software Engineer</strong> to not only strengthen their development capabilities but also drive critical projects forward with precision and impact, taking end-to-end ownership.</p><p><strong>Requirements</strong></p><p>As a Senior Software Engineer, you will:</p><ul> <li>Contribute to designing and building cloud-native applications with a focus on scalability and reliability.</li> <li>Develop and optimize database schemas for PostgreSQL and Redis.</li> <li>Participate in code reviews, providing feedback to ensure high-quality code standards.</li> <li>Lead projects from design to deployment with minimal oversight.</li> <li>Leverage expertise in TypeScript, NodeJS, and containerization technologies like Docker.</li> <li>Solve complex customer problems while focusing on delivering value through shipped code.</li> <li>Collaborate with cross-functional teams to design and implement solutions that drive operational success.</li> </ul><p></p><h3><strong>Job Requirements</strong></h3><ul> <li>Expert-level experience with <strong>TypeScript</strong>, <strong>NodeJS</strong>, and at least one cloud service provider (e.g., GCP).</li> <li>Deep understanding of <strong>cloud-native architectures</strong> and services.</li> <li>8+ years of engineering experience within high-performing teams at a B2B SaaS company.</li> <li>Strong knowledge of <strong>PostgreSQL</strong> and <strong>Redis</strong>, including database design and optimization.</li> <li>Experience with containerization technologies (e.g., <strong>Docker</strong>) and orchestration platforms like <strong>Google Cloud Run</strong> or <strong>Kubernetes</strong>.</li> <li>Familiarity with <strong>React</strong> or similar single-page web app frameworks.</li> <li>Track record of shipping high-quality code in a fast-paced, dynamic environment (startup experience highly preferred).</li> <li>Strong operational mindset, with a habit of documenting decisions and sharing context.</li> </ul><p></p><h3><strong>Nice to Have</strong></h3><ul><li>Previous experience being part of the <strong>early team </strong>of a reputable company.</li></ul><p>If you\u2019re passionate about building scalable systems, solving real customer problems, and being part of a growing team making a meaningful impact, this could be the role for you.</p><p></p><p></p><p></p><p></p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "0DCCFF576F",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-06-17T15:08:25Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Senior Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/ECAE55064D/apply",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/rainesdev/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/rainesdev_logo.jpeg",
+            "name": "RainesDev",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://www.rainesdev.com"
+          },
+          "cosine_dist": 0.41911753923908435,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We are looking for a talented <strong>Frontend Engineer</strong> to join our team and contribute to building cutting-edge, user-facing products. You will work on applications that handle and display large volumes of data efficiently while ensuring optimal performance, security, and user experience. If you have a strong foundation in modern web technologies and a passion for delivering exceptional frontend solutions, this role is for you.</p><p><strong>Requirements</strong></p><h3><strong>Responsibilities</strong></h3><ul> <li>Develop and maintain highly responsive and data-driven frontend applications using <strong>React/Redux</strong> and <strong>TypeScript</strong>.</li> <li>Build and optimize user interfaces that handle and display large datasets effectively.</li> <li>Work with REST APIs to integrate backend services seamlessly into the frontend.</li> <li>Configure secure <strong>Content Delivery Networks (CDNs)</strong>, browser caching, and implement content delivery optimizations.</li> <li>Implement <strong>server-side rendering (SSR)</strong> to improve performance and SEO.</li> <li>Ensure secure account session management for users and maintain compliance with best practices.</li> <li>Collaborate with UX/UI designers and backend engineers to create cohesive and engaging user experiences.</li> </ul><p></p><h3><strong>Qualifications</strong></h3><ul> <li><strong>Technical Expertise:</strong></li> <ul> <li>Proficiency in modern frontend frameworks and libraries such as <strong>React/Redux</strong> and <strong>TypeScript</strong>.</li> <li>Experience building user-facing products, especially those that display and interact with large volumes of data.</li> <li>Strong understanding of web optimization techniques, including configuring <strong>CDNs</strong>, browser caching, and SSR.</li> <li>Familiarity with secure account session management practices.</li> <li>Experience integrating with <strong>REST APIs</strong> to enable dynamic user experiences.</li> </ul> <li><strong>Nice-to-Have Skills:</strong></li> <ul> <li>Experience with <strong>Cornerstone JS</strong> or similar libraries for medical imaging or other specialized domains.</li> <li>Knowledge of <strong>WebAssembly (WASM)</strong> and its integration into web applications.</li> </ul> </ul><p></p><h3><strong>Preferred Qualifications</strong></h3><ul> <li>Prior experience in building scalable, secure, and data-intensive frontend applications.</li> <li>A strong understanding of frontend security best practices.</li> <li>Experience with visualization tools or libraries for rendering complex datasets.</li> </ul>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "ECAE55064D",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-06-15T10:45:46Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Frontend Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/upboundext/jobs/5568747004",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/upbound-io",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_LYXxZmr.png",
+            "name": "UpBound",
+            "source_id": 1,
+            "twitter_handle": "upbound_io",
+            "website_url": "https://www.upbound.io/"
+          },
+          "cosine_dist": 0.42674536499090854,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>As a Staff Full Stack Engineer on Upbound Console, you\u2019ll be responsible for building the user experiences that customers of Upbound directly interact with. As the face and first touch-point for users of the product, you will be tasked with building the experience that will delight and impress them, thereby contributing meaningfully and tangibly to the overall business and product.</p>\n<p><strong>In this role, you will be\u2026</strong></p>\n<ul>\n<li>Designing and building the end user facing experiences of Upbound Console</li>\n<li>Designing and developing backend declarative, RESTful, and GraphQL APIs to retrieve application data and build dynamic visualizations and experiences</li>\n<li>Optimizing and troubleshooting Single Page Applications (SPA) across a diverse variety of environments (browsers, etc.)</li>\n<li>Reporting and fixing bugs in private and public projects</li>\n<li>Designing and authoring test plans, unit testing, and integration testing to ensure high quality code that is free of regressions</li>\n<li>Mentoring more junior members of the team and providing high quality constructive feedback on pull requests and design documents</li>\n<li>Partnering with other disciplines and roles on a shared mission, demonstrating highly effective communication and collaboration skills</li>\n<li>Supporting the full project lifecycle - discovery, analysis, architecture, design, documentation, building, migration, automation, and production-readiness</li>\n</ul>\n<p><strong>You are a good fit if you have...</strong></p>\n<ul>\n<li>Written lots of responsive and performant User Interfaces (UIs - TypeScript preferred)</li>\n<li>Developed interfaces solving for cloud computing infrastructure management or Kubernetes management concerns</li>\n<li>Designed reliable, beautiful, and delightful to use Single Page Applications (SPA) with a variety of frameworks (React is ideal)</li>\n<li>Designed and developed APIs and services that are tuned for performance, observability, security, scalability, and high reliability</li>\n<li>Written test plans and implemented test cases to keep your code to a high standard of quality, using libraries such as Jest and react-testing-library, as well as end-to-end testing frameworks like Cypress</li>\n<li>Followed CSS best practices for designing responsive user interfaces, such as Flex and Grid</li>\n<li>Managed application state with libraries such as Redux</li>\n<li>Optimized the packaging and deployment of your applications with bundling tools like Webpack</li>\n<li>Internalized how important owning the \u201cface\u201d of the product is and the effect it has on customer experience</li>\n<li>Architected and deployed highly scaled and reliable applications in multiple environments</li>\n<li>Incorporated modern operational and application delivery tools and methodologies into your production deployment workflows, like CI/CD, IaC, and GitOps</li>\n</ul>\n<p><strong>It is a plus if\u2026</strong></p>\n<ul>\n<li>You have worked in a startup and distributed/remote team before, and understand the unique challenges of a startup environment</li>\n<li>You have built or contributed to backend services written in the Go programming language</li>\n<li>You have have been responsible for deploying/managing workloads running on Kubernetes in production</li>\n<li>You have a history of speaking at technology conferences, blogging/writing technical articles, and/or contributing to a popular open source project</li>\n</ul>\n<p><span>#LI-REMOTE</span></p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "5568747004",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-06-19T02:33:35Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Staff Full Stack Engineer (REMOTE)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/45867",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/teamaden/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_Pf1LbRQ.png",
+            "name": "Aden",
+            "source_id": 52,
+            "twitter_handle": null,
+            "website_url": "https://adenhq.com/"
+          },
+          "cosine_dist": 0.4277938156262222,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>Skills:</b> Vue.js, MySQL, Node.js, React, React Native, Linux, Next.js, MongoDB, PostgreSQL\n<h3><strong>Overview</strong></h3>\n<p>Aden is an AI-native, multi-agent ERP platform designed for operations leaders to unify their business systems, streamline processes, and automate mission-critical workflows and tasks. Highly customizable and rapidly deployable, Aden enhances operational performance and expands team capacity through declarative tooling, services, and intelligent AI agents.</p>\n<p>Currently, Aden helps over 100 operationally-focused businesses, including supply chain control towers of major global corporations, IT departments of major financial institutions, and other high-impact companies, elevate their efficiency, automate workflows, and scale beyond manual operations.</p>\n<p>As an engineer, you'll work on a variety of products and problems all across our company. You'll generate great product ideas, as well as architect, implement, and release them.</p>\n<p>We love engineers owning projects, from start to finish. For example, new features often start off as customer ideas. So it could be your responsibility to talk to the customer and scope out what a solution might look like, in addition to actually building it, testing it, documenting it, and iterating on it with the customer.</p>\n<h3><strong>Qualification</strong></h3>\n<ul>\n<li>BS or Master's degree in Computer Science</li>\n<li>1-3 years of experience in Frontend Development</li>\n<li>You are passionate about technology and thrive in a dynamic environment with a focus on creative innovation over absolute perfection</li>\n<li>Architecting, building, and maintaining web applications</li>\n<li>Proficient in modern web client-side technologies and frameworks (Experience with Vue.js is preferred)</li>\n<li>Excellent communication skills in verbal and written English</li>\n</ul>\n<p>### <strong>Necessary Skills</strong>\n* HTML, CSS\n* Modern JavaScript Framework (Experience with Vue.js is preferred)\n* Experience with SSR is a must\n* SEO Optimization\n* Webpack\n* API Design\n* Database (MySQL, MongoDB, etc.)</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "45867",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-05-26T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "175000",
+          "salary_min": "75000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Development Engineer (Product) - Vue.js, Vuex, Node.js",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/factory/7db3e048-8e2f-48e9-9794-da30c8a4c7c9",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/factory-hq/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_b5cZMXQ.png",
+            "name": "Factory",
+            "source_id": 13,
+            "twitter_handle": null,
+            "website_url": "https://factory.ai"
+          },
+          "cosine_dist": 0.4300073005096462,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Factory is seeking talented frontend engineers to help build out the human-AI interaction patterns that define our core platform, enabling our enterprise customers to seamlessly collaborate with advanced AI systems.</p><p></p><h2><strong>What you will do and achieve:</strong></h2><ul><li><p>Collaborate with product designers and backend engineers to create elegant, high-impact user-facing features from within a modern React and TypeScript codebase.</p></li><li><p>Develop intuitive and engaging user interfaces that deliver significant value to users, ensuring smooth functionality and a beautiful design.</p></li><li><p>Design, build, and maintain key platform features from the ground up, focusing on scalability, performance, and an exceptional user experience.</p></li><li><p>Innovate on novel AI-native human-computer interaction patterns and build the future\u00a0of interfaces for developing software.</p></li><li><p>Oversee the entirety of your features from concept to deployment and beyond, ensuring ongoing excellence and improvement.</p><p></p></li></ul><h2><strong>Qualifications:</strong></h2><ul><li><p>A strong technical background with a degree in Computer Science, Engineering, or a related field, coupled with 3+ years of experience in frontend development roles.</p></li><li><p>Proficiency in a diverse set of programming languages and frameworks, including but not limited to TypeScript, React, Next.js, Redux, CSS, Styled Component and Tailwind.</p></li><li><p>4+ years experience building a highly scalable consumer grade web application with React or similar framework.</p></li><li><p><strong>The team goes into the office 5 days a week in San Francisco (walking distance to Caltrain).</strong></p></li></ul>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "7db3e048-8e2f-48e9-9794-da30c8a4c7c9",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA",
+          "published": "2025-04-09T06:28:39Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Frontend Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/71655",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/mintlify",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/mintlify/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_1rMnGB3.png",
+            "name": "Mintlify",
+            "source_id": 52,
+            "twitter_handle": "mintlify",
+            "website_url": "https://mintlify.com/"
+          },
+          "cosine_dist": 0.43044598897348885,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>Skills:</b> Next.js, CSS, HTML, React\n<h1>Why Mintlify?</h1>\n<p>We're on a mission to empower builders.</p>\n<ul>\n<li>\n<p><strong>Massive reach:</strong> Our docs platform serves 70 million+ developers every year and powers documentation for 8,000+ companies, including Anthropic, Cursor, Windsurf, Scale AI, X, and over 20 % of the last YC batch.</p>\n</li>\n<li>\n<p><strong>Small team, huge impact:</strong> We\u2019re only <strong>20 people</strong> today, backed by <strong>$18.5 million</strong> in funding, each new hire shapes the company\u2019s trajectory.</p>\n</li>\n<li>\n<p><strong>Culture of</strong> <a href=\"https://mattrickard.com/hire-slope-not-intercept\"><strong>slope over y-intercept</strong></a> <strong>:</strong> We value learning velocity, grit, and unapologetically unique personalities.</p>\n</li>\n</ul>\n<p>We grew in value faster than headcount and we\u2019re looking to align the two in the coming year.</p>\n<h1>Who is an engineer at Mintlify?</h1>\n<p>Engineers at Mintlify appreciate a high degree of ownership, are passionate about a tasteful user experience and come to work ready to contribute to a small-but-mighty team.\u00a0</p>\n<p>Small Team. Big Dreams.</p>\n<p>You\u2019ll have daily stand ups and plenty of heads down builder time. We believe in the power of strong teams to drive change - and have created an environment where the best ideas win and we can acknowledge when we\u2019re wrong.</p>\n<h1>Joining the team</h1>\n<p>We\u2019ll learn where your strengths lie and put you in position. You\u2019ll jump into new territory and learn something new. You\u2019ll own projects and features. You\u2019ll ship.\u00a0</p>\n<p>Move Fast. Big Swings.</p>\n<h1>About this role</h1>\n<p>Our ideal candidate bridges the gap between design and development: crafting beautiful, responsive interfaces while maintaining excellent code quality and performance.</p>\n<h1><strong>Requirements:</strong></h1>\n<ul>\n<li>\n<p>You've built and deployed Next.js applications in production environments</p>\n</li>\n<li>\n<p>You've got a good looking portfolio. No broken links!</p>\n</li>\n<li>\n<p>You excel at creating component-based design systems</p>\n</li>\n<li>\n<p>Strong eye for design, typography, spacing, and visual hierarchy</p>\n</li>\n</ul>\n<h1>Nice to have:</h1>\n<ul>\n<li>\n<p>Familiarity with UI/UX design tools (Figma, Adobe XD)</p>\n</li>\n<li>\n<p>Experience with testing frameworks (Jest, React Testing Library)</p>\n</li>\n</ul>\n<h1>Company Benefits:</h1>\n<p>Competitive compensation and equity <strong>|</strong> Flexible work culture</p>\n<p>20 days paid time off every year <strong>|</strong> Health, dental, vision</p>\n<p>401k or RRSP <strong>|</strong> Free lunch and dinners</p>\n<p>$420/mo. wellness stipend <strong>|</strong> Annual team offsite</p>",
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "71655",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco",
+          "published": "2025-06-28T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "200000",
+          "salary_min": "150000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Design Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 7,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://spatial.zohorecruit.com/jobs/Careers/758428000000905001",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/spatial-systems/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_yfzCKOS.png",
+            "name": "Spatial",
+            "source_id": 44,
+            "twitter_handle": "Spatial_io",
+            "website_url": "https://www.spatial.io/"
+          },
+          "cosine_dist": 0.3636270379975107,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<span id=\"spandesc\">Spatial is looking for a skilled React UI Engineer to join our dynamic team. As a React UI Engineer, you will be responsible for designing, implementing, and optimizing our user interface to provide a seamless and efficient experience for our users.<br/><br/>## Responsibilities<br/><br/>- Develop and maintain responsive user interfaces using React.<br/>- Collaborate with designers and back-end developers to create a seamless user experience.<br/>- Optimize applications for maximum speed and scalability.<br/>- Write clean, maintainable, and well-documented code.<br/>- Conduct code reviews and provide constructive feedback.<br/>- Troubleshoot and debug applications to ensure optimal performance.<br/>- Stay up-to-date with the latest industry trends and technologies.<br/><br/></span><br/><span id=\"spanreq\"><h3>Requirements</h3>## Qualifications<br/><br/>- Proven experience as a React UI Engineer or similar role.<br/>- Proficiency in JavaScript, including DOM manipulation and the JavaScript object model.<br/>- Thorough understanding of React.js and its core principles.<br/>- Experience with popular React.js workflows (such as Flux or Redux).<br/>- Familiarity with RESTful APIs and modern front-end build pipelines and tools.<br/>- Strong problem-solving skills and attention to detail.<br/>- Excellent communication and teamwork skills.<br/>- BSc in Computer Science or relevant field (or equivalent work experience).<br/></span><br/><span id=\"spanben\"><h3>Benefits</h3><ul><li><span>Medical</span><br/></li><li><span>Dental</span><br/></li><li><span>Vision</span><br/></li><li><span>FSA</span><br/></li><li><span>401k</span><br/></li><li><span>Short-term Disability</span><br/></li><li><span>Long-term Disability</span><br/></li><li><span>Life &amp; ADD Insurance</span><br/></li><li><span>Commuter Benefits</span><br/></li><li>Wellness Benefits</li></ul><br/></span><br/>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "758428000000905001",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "New York, San Francisco, or Remote, United States",
+          "published": "2025-03-27T12:20:18Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New York",
+              "code": "NY",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5128638,
+              "name": "New York"
+            },
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "React UI Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://simera-talent.freshteam.com/jobs/aUxxTZUPDEVv/fullstack-developer-remote",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/simera-talent/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_nNMDiT3.png",
+            "name": "Simera",
+            "source_id": 49,
+            "twitter_handle": null,
+            "website_url": "https://simera.io/"
+          },
+          "cosine_dist": 0.3638744486870843,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "We are seeking a highly skilled <strong>Full-Stack Developer</strong> to join our team. You will be responsible for designing, developing, and maintaining both the front-end and back-end components of our applications. This role requires a balance of technical expertise, problem-solving ability, and collaboration with cross-functional teams to deliver scalable and high-quality software solutions.<br/><br/><br/><h3><strong>Responsibilities</strong></h3><br/><br/><ul><li>Develop, test, and maintain web applications across the full stack (front-end, back-end, databases, and cloud infrastructure).</li><li>Build responsive and user-friendly front-end interfaces using modern frameworks (e.g., React, Angular, Vue).</li><li>Design and implement RESTful APIs or GraphQL endpoints.</li><li>Work with databases (SQL and NoSQL) to design schemas, write queries, and optimize performance.</li><li>Collaborate with designers, product managers, and other engineers to deliver features end-to-end.</li><li>Write clean, maintainable, and well-documented code following best practices.</li><li>Ensure application security, performance, and scalability.</li><li>Troubleshoot, debug, and upgrade existing applications.</li><li>Participate in code reviews, architecture discussions, and agile ceremonies.</li></ul>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "aUxxTZUPDEVv",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, United States of America",
+          "published": "2025-08-19T20:50:01Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Fullstack Developer (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://simera-talent.freshteam.com/jobs/WmkLRDt7-pZ1/web-developer-remote",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/simera-talent/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_nNMDiT3.png",
+            "name": "Simera",
+            "source_id": 49,
+            "twitter_handle": null,
+            "website_url": "https://simera.io/"
+          },
+          "cosine_dist": 0.3748502050038076,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "We are seeking a detail-oriented and creative Web Developer to design, build, and maintain our web applications. The ideal candidate has strong coding skills, an eye for design, and a passion for creating seamless digital experiences.<br/><strong>Responsibilities</strong><br/><ul><li>Develop, test, and deploy responsive websites and web applications.</li><li>Write clean, maintainable, and efficient code (HTML, CSS, JavaScript, etc.).</li><li>Collaborate with designers, product managers, and other developers to deliver high-quality solutions.</li><li>Optimize websites for speed, scalability, SEO, and accessibility.</li><li>Debug issues, troubleshoot errors, and implement fixes promptly.</li><li>Stay updated with emerging web technologies, frameworks, and best practices.</li><li>Integrate APIs, third-party services, and back-end systems when needed.</li><li>Maintain documentation and ensure version control with Git.</li></ul><br/><br/><strong>Requirements</strong><br/><ul><li>Proven experience as a Web Developer (portfolio or projects required).</li><li>Strong knowledge of front-end technologies: HTML5, CSS3, JavaScript (and frameworks like React, Vue, or Angular).</li><li>Familiarity with back-end technologies such as Node.js, Python, PHP, or Ruby (depending on role).</li><li>Experience with databases (SQL/NoSQL) and RESTful APIs.</li><li>Understanding of UI/UX principles and responsive design.</li><li>Knowledge of cloud hosting platforms (AWS, Vercel, Netlify, etc.) is a plus.</li><li>Excellent problem-solving and communication skills.</li><li>Bachelor\u2019s degree in Computer Science, Engineering, or equivalent practical experience.</li></ul><br/>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "WmkLRDt7-pZ1",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, United States of America",
+          "published": "2025-08-21T14:20:07Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Web Developer (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://simera-talent.freshteam.com/jobs/7L9dG4kNqDhm/front-end-developer-remote",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/simera-talent/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_nNMDiT3.png",
+            "name": "Simera",
+            "source_id": 49,
+            "twitter_handle": null,
+            "website_url": "https://simera.io/"
+          },
+          "cosine_dist": 0.3831309456481029,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p dir=\"ltr\"><strong>Job Role:</strong></p><p dir=\"ltr\">We are looking for a seasoned frontend developer to join our product team. This role requires you to be a tech-savvy contributor in translating the customer needs and user expectation into interactive web apps. You\u2019ll be an exceptional problem solver and take responsible actions in ensuring the application is optimized both in technology and in delivering best user experience.</p><p><br/></p><p dir=\"ltr\"><strong>Responsibilities:</strong></p><ul><li dir=\"ltr\">Work closely with design, product management and development teams to create elegant, usable, responsive and interactive interfaces across multiple devices.</li><li dir=\"ltr\">Turning UI/UX designs into prototypes, creating awesome interactions from designs, writing reusable content modules and maintainability of the code.</li><li dir=\"ltr\">Implement UI development principles to ensure that the product client-side serves at scale.</li><li dir=\"ltr\">Review and optimize the app usage by monitoring key metrics and rectifying the issues proactively.</li><li dir=\"ltr\">An ability to perform well in a fast-paced environment and bring in optimal flow for rapidly changing design/ technology.</li></ul><p dir=\"ltr\"><strong>Requirements:</strong></p><ul><li dir=\"ltr\">3 to 5 years of relevant work experience as a web developer, UI developer, JavaScript expert or frontend engineer</li><li dir=\"ltr\">Sound knowledge in HTML and CSS</li><li dir=\"ltr\">Familiar with UI layouts, SASS, bootstrap and the CSS GRID system</li><li dir=\"ltr\">Proficient with JavaScript frameworks such as jQuery, Angular et al</li><li dir=\"ltr\">Experience debugging using popular JavaScript-based tools like Chrome Developer Console</li><li dir=\"ltr\">Passionate to create good design and usability</li><li dir=\"ltr\">A team player with good communication skills</li><li dir=\"ltr\">Knowledge of Ember &amp; Ruby will be a plus</li></ul><br/>* By applying to this position, we\u2019ll create your Simera Professional Key (SPK) \u2014 a unique key that helps you connect with employers, stand out, and secure the right match.",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "7L9dG4kNqDhm",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, United States of America",
+          "published": "2025-08-22T14:20:38Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Front End Developer (Remote)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/0DCCFF576F/apply",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/rainesdev/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/rainesdev_logo.jpeg",
+            "name": "RainesDev",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://www.rainesdev.com"
+          },
+          "cosine_dist": 0.4167656574131515,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Our client is on a mission to equip people with the right tools to excel in their work. Their digital assistants seamlessly help companies find and manage tools. Whether it\u2019s collaborating on renewals, locating misplaced contracts, intelligently negotiating, or automating compliance reviews, their assistants empower buyers and streamline processes.</p><p>This is a pivotal moment for their team, with an ambitious roadmap full of exciting opportunities. They\u2019re seeking a <strong>Senior Software Engineer</strong> to not only strengthen their development capabilities but also drive critical projects forward with precision and impact, taking end-to-end ownership.</p><p><strong>Requirements</strong></p><p>As a Senior Software Engineer, you will:</p><ul> <li>Contribute to designing and building cloud-native applications with a focus on scalability and reliability.</li> <li>Develop and optimize database schemas for PostgreSQL and Redis.</li> <li>Participate in code reviews, providing feedback to ensure high-quality code standards.</li> <li>Lead projects from design to deployment with minimal oversight.</li> <li>Leverage expertise in TypeScript, NodeJS, and containerization technologies like Docker.</li> <li>Solve complex customer problems while focusing on delivering value through shipped code.</li> <li>Collaborate with cross-functional teams to design and implement solutions that drive operational success.</li> </ul><p></p><h3><strong>Job Requirements</strong></h3><ul> <li>Expert-level experience with <strong>TypeScript</strong>, <strong>NodeJS</strong>, and at least one cloud service provider (e.g., GCP).</li> <li>Deep understanding of <strong>cloud-native architectures</strong> and services.</li> <li>8+ years of engineering experience within high-performing teams at a B2B SaaS company.</li> <li>Strong knowledge of <strong>PostgreSQL</strong> and <strong>Redis</strong>, including database design and optimization.</li> <li>Experience with containerization technologies (e.g., <strong>Docker</strong>) and orchestration platforms like <strong>Google Cloud Run</strong> or <strong>Kubernetes</strong>.</li> <li>Familiarity with <strong>React</strong> or similar single-page web app frameworks.</li> <li>Track record of shipping high-quality code in a fast-paced, dynamic environment (startup experience highly preferred).</li> <li>Strong operational mindset, with a habit of documenting decisions and sharing context.</li> </ul><p></p><h3><strong>Nice to Have</strong></h3><ul><li>Previous experience being part of the <strong>early team </strong>of a reputable company.</li></ul><p>If you\u2019re passionate about building scalable systems, solving real customer problems, and being part of a growing team making a meaningful impact, this could be the role for you.</p><p></p><p></p><p></p><p></p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "0DCCFF576F",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-06-17T15:08:25Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Senior Software Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/ECAE55064D/apply",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/rainesdev/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/03/rainesdev_logo.jpeg",
+            "name": "RainesDev",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://www.rainesdev.com"
+          },
+          "cosine_dist": 0.41911753923908435,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>We are looking for a talented <strong>Frontend Engineer</strong> to join our team and contribute to building cutting-edge, user-facing products. You will work on applications that handle and display large volumes of data efficiently while ensuring optimal performance, security, and user experience. If you have a strong foundation in modern web technologies and a passion for delivering exceptional frontend solutions, this role is for you.</p><p><strong>Requirements</strong></p><h3><strong>Responsibilities</strong></h3><ul> <li>Develop and maintain highly responsive and data-driven frontend applications using <strong>React/Redux</strong> and <strong>TypeScript</strong>.</li> <li>Build and optimize user interfaces that handle and display large datasets effectively.</li> <li>Work with REST APIs to integrate backend services seamlessly into the frontend.</li> <li>Configure secure <strong>Content Delivery Networks (CDNs)</strong>, browser caching, and implement content delivery optimizations.</li> <li>Implement <strong>server-side rendering (SSR)</strong> to improve performance and SEO.</li> <li>Ensure secure account session management for users and maintain compliance with best practices.</li> <li>Collaborate with UX/UI designers and backend engineers to create cohesive and engaging user experiences.</li> </ul><p></p><h3><strong>Qualifications</strong></h3><ul> <li><strong>Technical Expertise:</strong></li> <ul> <li>Proficiency in modern frontend frameworks and libraries such as <strong>React/Redux</strong> and <strong>TypeScript</strong>.</li> <li>Experience building user-facing products, especially those that display and interact with large volumes of data.</li> <li>Strong understanding of web optimization techniques, including configuring <strong>CDNs</strong>, browser caching, and SSR.</li> <li>Familiarity with secure account session management practices.</li> <li>Experience integrating with <strong>REST APIs</strong> to enable dynamic user experiences.</li> </ul> <li><strong>Nice-to-Have Skills:</strong></li> <ul> <li>Experience with <strong>Cornerstone JS</strong> or similar libraries for medical imaging or other specialized domains.</li> <li>Knowledge of <strong>WebAssembly (WASM)</strong> and its integration into web applications.</li> </ul> </ul><p></p><h3><strong>Preferred Qualifications</strong></h3><ul> <li>Prior experience in building scalable, secure, and data-intensive frontend applications.</li> <li>A strong understanding of frontend security best practices.</li> <li>Experience with visualization tools or libraries for rendering complex datasets.</li> </ul>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "ECAE55064D",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-06-15T10:45:46Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Frontend Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://job-boards.greenhouse.io/upboundext/jobs/5568747004",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/upbound-io",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_LYXxZmr.png",
+            "name": "UpBound",
+            "source_id": 1,
+            "twitter_handle": "upbound_io",
+            "website_url": "https://www.upbound.io/"
+          },
+          "cosine_dist": 0.42674536499090854,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>As a Staff Full Stack Engineer on Upbound Console, you\u2019ll be responsible for building the user experiences that customers of Upbound directly interact with. As the face and first touch-point for users of the product, you will be tasked with building the experience that will delight and impress them, thereby contributing meaningfully and tangibly to the overall business and product.</p>\n<p><strong>In this role, you will be\u2026</strong></p>\n<ul>\n<li>Designing and building the end user facing experiences of Upbound Console</li>\n<li>Designing and developing backend declarative, RESTful, and GraphQL APIs to retrieve application data and build dynamic visualizations and experiences</li>\n<li>Optimizing and troubleshooting Single Page Applications (SPA) across a diverse variety of environments (browsers, etc.)</li>\n<li>Reporting and fixing bugs in private and public projects</li>\n<li>Designing and authoring test plans, unit testing, and integration testing to ensure high quality code that is free of regressions</li>\n<li>Mentoring more junior members of the team and providing high quality constructive feedback on pull requests and design documents</li>\n<li>Partnering with other disciplines and roles on a shared mission, demonstrating highly effective communication and collaboration skills</li>\n<li>Supporting the full project lifecycle - discovery, analysis, architecture, design, documentation, building, migration, automation, and production-readiness</li>\n</ul>\n<p><strong>You are a good fit if you have...</strong></p>\n<ul>\n<li>Written lots of responsive and performant User Interfaces (UIs - TypeScript preferred)</li>\n<li>Developed interfaces solving for cloud computing infrastructure management or Kubernetes management concerns</li>\n<li>Designed reliable, beautiful, and delightful to use Single Page Applications (SPA) with a variety of frameworks (React is ideal)</li>\n<li>Designed and developed APIs and services that are tuned for performance, observability, security, scalability, and high reliability</li>\n<li>Written test plans and implemented test cases to keep your code to a high standard of quality, using libraries such as Jest and react-testing-library, as well as end-to-end testing frameworks like Cypress</li>\n<li>Followed CSS best practices for designing responsive user interfaces, such as Flex and Grid</li>\n<li>Managed application state with libraries such as Redux</li>\n<li>Optimized the packaging and deployment of your applications with bundling tools like Webpack</li>\n<li>Internalized how important owning the \u201cface\u201d of the product is and the effect it has on customer experience</li>\n<li>Architected and deployed highly scaled and reliable applications in multiple environments</li>\n<li>Incorporated modern operational and application delivery tools and methodologies into your production deployment workflows, like CI/CD, IaC, and GitOps</li>\n</ul>\n<p><strong>It is a plus if\u2026</strong></p>\n<ul>\n<li>You have worked in a startup and distributed/remote team before, and understand the unique challenges of a startup environment</li>\n<li>You have built or contributed to backend services written in the Go programming language</li>\n<li>You have have been responsible for deploying/managing workloads running on Kubernetes in production</li>\n<li>You have a history of speaking at technology conferences, blogging/writing technical articles, and/or contributing to a popular open source project</li>\n</ul>\n<p><span>#LI-REMOTE</span></p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "5568747004",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, California, United States",
+          "published": "2025-06-19T02:33:35Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Staff Full Stack Engineer (REMOTE)",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/45867",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/teamaden/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_Pf1LbRQ.png",
+            "name": "Aden",
+            "source_id": 52,
+            "twitter_handle": null,
+            "website_url": "https://adenhq.com/"
+          },
+          "cosine_dist": 0.4277938156262222,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>Skills:</b> Vue.js, MySQL, Node.js, React, React Native, Linux, Next.js, MongoDB, PostgreSQL\n<h3><strong>Overview</strong></h3>\n<p>Aden is an AI-native, multi-agent ERP platform designed for operations leaders to unify their business systems, streamline processes, and automate mission-critical workflows and tasks. Highly customizable and rapidly deployable, Aden enhances operational performance and expands team capacity through declarative tooling, services, and intelligent AI agents.</p>\n<p>Currently, Aden helps over 100 operationally-focused businesses, including supply chain control towers of major global corporations, IT departments of major financial institutions, and other high-impact companies, elevate their efficiency, automate workflows, and scale beyond manual operations.</p>\n<p>As an engineer, you'll work on a variety of products and problems all across our company. You'll generate great product ideas, as well as architect, implement, and release them.</p>\n<p>We love engineers owning projects, from start to finish. For example, new features often start off as customer ideas. So it could be your responsibility to talk to the customer and scope out what a solution might look like, in addition to actually building it, testing it, documenting it, and iterating on it with the customer.</p>\n<h3><strong>Qualification</strong></h3>\n<ul>\n<li>BS or Master's degree in Computer Science</li>\n<li>1-3 years of experience in Frontend Development</li>\n<li>You are passionate about technology and thrive in a dynamic environment with a focus on creative innovation over absolute perfection</li>\n<li>Architecting, building, and maintaining web applications</li>\n<li>Proficient in modern web client-side technologies and frameworks (Experience with Vue.js is preferred)</li>\n<li>Excellent communication skills in verbal and written English</li>\n</ul>\n<p>### <strong>Necessary Skills</strong>\n* HTML, CSS\n* Modern JavaScript Framework (Experience with Vue.js is preferred)\n* Experience with SSR is a must\n* SEO Optimization\n* Webpack\n* API Design\n* Database (MySQL, MongoDB, etc.)</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "45867",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA, US",
+          "published": "2025-05-26T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "175000",
+          "salary_min": "75000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Software Development Engineer (Product) - Vue.js, Vuex, Node.js",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.ashbyhq.com/factory/7db3e048-8e2f-48e9-9794-da30c8a4c7c9",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/factory-hq/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_b5cZMXQ.png",
+            "name": "Factory",
+            "source_id": 13,
+            "twitter_handle": null,
+            "website_url": "https://factory.ai"
+          },
+          "cosine_dist": 0.4300073005096462,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Factory is seeking talented frontend engineers to help build out the human-AI interaction patterns that define our core platform, enabling our enterprise customers to seamlessly collaborate with advanced AI systems.</p><p></p><h2><strong>What you will do and achieve:</strong></h2><ul><li><p>Collaborate with product designers and backend engineers to create elegant, high-impact user-facing features from within a modern React and TypeScript codebase.</p></li><li><p>Develop intuitive and engaging user interfaces that deliver significant value to users, ensuring smooth functionality and a beautiful design.</p></li><li><p>Design, build, and maintain key platform features from the ground up, focusing on scalability, performance, and an exceptional user experience.</p></li><li><p>Innovate on novel AI-native human-computer interaction patterns and build the future\u00a0of interfaces for developing software.</p></li><li><p>Oversee the entirety of your features from concept to deployment and beyond, ensuring ongoing excellence and improvement.</p><p></p></li></ul><h2><strong>Qualifications:</strong></h2><ul><li><p>A strong technical background with a degree in Computer Science, Engineering, or a related field, coupled with 3+ years of experience in frontend development roles.</p></li><li><p>Proficiency in a diverse set of programming languages and frameworks, including but not limited to TypeScript, React, Next.js, Redux, CSS, Styled Component and Tailwind.</p></li><li><p>4+ years experience building a highly scalable consumer grade web application with React or similar framework.</p></li><li><p><strong>The team goes into the office 5 days a week in San Francisco (walking distance to Caltrain).</strong></p></li></ul>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "7db3e048-8e2f-48e9-9794-da30c8a4c7c9",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco, CA",
+          "published": "2025-04-09T06:28:39Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Frontend Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://www.workatastartup.com/jobs/71655",
+          "cities": [
+            {
+              "asciiname": "San Francisco",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5391959,
+              "latitude": "37.77493",
+              "longitude": "-122.41942",
+              "name": "San Francisco",
+              "population": 864816,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": "https://github.com/mintlify",
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/mintlify/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_1rMnGB3.png",
+            "name": "Mintlify",
+            "source_id": 52,
+            "twitter_handle": "mintlify",
+            "website_url": "https://mintlify.com/"
+          },
+          "cosine_dist": 0.43044598897348885,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<b>Skills:</b> Next.js, CSS, HTML, React\n<h1>Why Mintlify?</h1>\n<p>We're on a mission to empower builders.</p>\n<ul>\n<li>\n<p><strong>Massive reach:</strong> Our docs platform serves 70 million+ developers every year and powers documentation for 8,000+ companies, including Anthropic, Cursor, Windsurf, Scale AI, X, and over 20 % of the last YC batch.</p>\n</li>\n<li>\n<p><strong>Small team, huge impact:</strong> We\u2019re only <strong>20 people</strong> today, backed by <strong>$18.5 million</strong> in funding, each new hire shapes the company\u2019s trajectory.</p>\n</li>\n<li>\n<p><strong>Culture of</strong> <a href=\"https://mattrickard.com/hire-slope-not-intercept\"><strong>slope over y-intercept</strong></a> <strong>:</strong> We value learning velocity, grit, and unapologetically unique personalities.</p>\n</li>\n</ul>\n<p>We grew in value faster than headcount and we\u2019re looking to align the two in the coming year.</p>\n<h1>Who is an engineer at Mintlify?</h1>\n<p>Engineers at Mintlify appreciate a high degree of ownership, are passionate about a tasteful user experience and come to work ready to contribute to a small-but-mighty team.\u00a0</p>\n<p>Small Team. Big Dreams.</p>\n<p>You\u2019ll have daily stand ups and plenty of heads down builder time. We believe in the power of strong teams to drive change - and have created an environment where the best ideas win and we can acknowledge when we\u2019re wrong.</p>\n<h1>Joining the team</h1>\n<p>We\u2019ll learn where your strengths lie and put you in position. You\u2019ll jump into new territory and learn something new. You\u2019ll own projects and features. You\u2019ll ship.\u00a0</p>\n<p>Move Fast. Big Swings.</p>\n<h1>About this role</h1>\n<p>Our ideal candidate bridges the gap between design and development: crafting beautiful, responsive interfaces while maintaining excellent code quality and performance.</p>\n<h1><strong>Requirements:</strong></h1>\n<ul>\n<li>\n<p>You've built and deployed Next.js applications in production environments</p>\n</li>\n<li>\n<p>You've got a good looking portfolio. No broken links!</p>\n</li>\n<li>\n<p>You excel at creating component-based design systems</p>\n</li>\n<li>\n<p>Strong eye for design, typography, spacing, and visual hierarchy</p>\n</li>\n</ul>\n<h1>Nice to have:</h1>\n<ul>\n<li>\n<p>Familiarity with UI/UX design tools (Figma, Adobe XD)</p>\n</li>\n<li>\n<p>Experience with testing frameworks (Jest, React Testing Library)</p>\n</li>\n</ul>\n<h1>Company Benefits:</h1>\n<p>Competitive compensation and equity <strong>|</strong> Flexible work culture</p>\n<p>20 days paid time off every year <strong>|</strong> Health, dental, vision</p>\n<p>401k or RRSP <strong>|</strong> Free lunch and dinners</p>\n<p>$420/mo. wellness stipend <strong>|</strong> Annual team offsite</p>",
+          "enrichments": {},
+          "experience_level": null,
+          "expired": null,
+          "ext_id": "71655",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "San Francisco",
+          "published": "2025-06-28T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "200000",
+          "salary_min": "150000",
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Design Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 7,
+  "has_assertions": true,
+  "filters_tested": [
+    "city_name",
+    "company_type_id",
+    "country_code",
+    "exclude_expired",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "filters_json": [
+    {
+      "name": "city_name",
+      "operator": "eq",
+      "value": "San Francisco"
+    },
+    {
+      "name": "company_type_id",
+      "operator": "",
+      "value": "1"
+    },
+    {
+      "name": "country_code",
+      "operator": "eq",
+      "value": "US"
+    },
+    {
+      "name": "exclude_expired",
+      "operator": "",
+      "value": true
+    },
+    {
+      "name": "include_agencies",
+      "operator": "eq",
+      "value": false
+    },
+    {
+      "name": "page_size",
+      "operator": "",
+      "value": 2
+    },
+    {
+      "name": "vec_text",
+      "operator": "contains",
+      "value": "React Developer Position"
+    }
+  ],
+  "quality_score": 3,
+  "reasoning": "The results include relevant job postings for React developers, but several listings are remote positions that do not align with the user's query for San Francisco startups. Additionally, there are no classification issues detected, but the presence of remote jobs dilutes the relevance of the results.",
+  "character_count": 42,
+  "processed_at": "2025-08-24T20:04:54.751748"
+}

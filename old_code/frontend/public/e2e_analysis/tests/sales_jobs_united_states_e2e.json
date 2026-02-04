@@ -1,0 +1,2181 @@
+{
+  "collection_name": "sales_jobs_united_states_e2e",
+  "user_input": "give me a list of every sales jobs in the united states",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 5
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://nationwide-sw-careers.careerplug.com/jobs/3062158",
+          "cities": [
+            {
+              "asciiname": "Gretna",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4326575,
+              "latitude": "29.91465",
+              "longitude": "-90.05396",
+              "name": "Gretna",
+              "population": 17880,
+              "state": {
+                "asciiname": "Louisiana",
+                "code": "LA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4331987,
+                "name": "Louisiana"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/nsw-amg/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_ocCdZGW.png",
+            "name": "Nationwide Southwest",
+            "source_id": 62,
+            "twitter_handle": null,
+            "website_url": "https://nationwidesouthwest.com/"
+          },
+          "cosine_dist": 0.3744295261083057,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<i></i>\n<span>Responsive recruiter</span>\n\n\n\n<strong>Benefits:</strong>\n<ul>\n<li>401(k) matching</li>\n<li>Bonus based on performance</li>\n<li>Competitive salary</li>\n<li>Employee discounts</li>\n<li>Opportunity for advancement</li>\n<li>Paid time off</li>\n</ul>\n\n\n<strong>Benefits/Perks</strong><ul>\n<li>Paid Training</li>\n<li>Competitive Base\u00a0 Pay with Incentives</li>\n<li>Career Advancement</li>\n</ul><strong>Job Summary</strong>The <strong>Sales Consultant</strong> is directly responsible for securing new business and managing relationships with new &amp; existing customers. They will be responsible for meeting or exceeding sales goals. They must be continuously learning all products, services, and marketing promotions.\u00a0\u00a0<strong>Responsibilities</strong><ul>\n<li>Responsible for achieving goals/objectives\u00a0</li>\n<li>Generates quotes/invoices</li>\n<li>Assist customers in financing their purchases.</li>\n<li>Meets with customers at each stage of the sales process to close the sale, answer questions and provide follow-up information</li>\n<li>Uses all available resources (Referrals, Route Leads, Phone Day, Cold Calls, etc.) and maintains an ongoing prospecting activity and system to identify and contact new prospects for expanding the prospect base within the assigned territory.</li>\n<li>Assist in showroom display and maintenance. .</li>\n</ul><strong>Qualifications</strong><ul>\n<li>Preferred 1-3 years of experience in retail sales with an emphasis on new customer acquisition.\u00a0</li>\n<li>Willingness to work hard, and demonstrate perseverance, determination, and self-discipline.</li>\n<li>Previous experience with Retail Sales is preferred, however relevant sales experience will be considered for this opportunity.</li>\n</ul>\n\n\n          Compensation: $35,000.00 - $50,000.00 per year\n        \n<br/><br/><br/> \n<p>Our company is dedicated to serving our customers and our community. Our team is chosen for their knowledge, experience, training, efficiency and courtesy. If you want to be part of our home-grown culture and winning team, please apply today!</p>\n\n<br/>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "3062158",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Gretna, LA, US",
+          "published": "2025-08-11T15:14:15Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "50000",
+          "states": [
+            {
+              "asciiname": "Louisiana",
+              "code": "LA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4331987,
+              "name": "Louisiana"
+            }
+          ],
+          "title": "Sales Consultant",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://johnsonbrothers.wd5.myworkdayjobs.com/en-US/JohnsonBrothers/job/Houston-TX/Sales-Consultant_R-250616-1035",
+          "cities": [
+            {
+              "asciiname": "Houston",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4699066,
+              "latitude": "29.76328",
+              "longitude": "-95.36327",
+              "name": "Houston",
+              "population": 2304580,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/johnson-brothers-",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_gfWthNN.png",
+            "name": "Johnson Brothers",
+            "source_id": 14,
+            "twitter_handle": null,
+            "website_url": "https://www.johnsonbrothers.com/"
+          },
+          "cosine_dist": 0.38842494326989263,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "The Sales Consultant position services retail stores. General responsibilities comprise of the proper management of an established sales territory including selling, servicing, merchandising, administration and ensuring up-to-date accounts receivable.<p></p><p><b>Job Description:</b></p><p></p><p><b><span>Position Duties:</span></b></p><p><b>Territory Management:</b></p><ul><li>Ensure consistent customer contact</li><li>Properly plan and execute sales initiatives</li><li>Handle all customer related issues in a prompt and friendly manner</li></ul><p></p><p><b>Selling:</b></p><ul><li>Full understanding of products and pricing schedules</li><li>Make effective sales presentations</li><li>Achieve assigned company objectives and successfully grow business</li><li>Identify and nurture new accounts</li></ul><p></p><p><b>Merchandising:</b></p><ul><li>Use all available POS to enhance selling efforts</li><li>Focus on merchandising basics such as display size and location, shelf position and standards, cold boxes, counters, windows and anywhere else consumers can be impacted\u00a0</li></ul><p></p><p><b>Servicing:</b></p><ul><li>Follow necessary steps when making sales calls</li><li>Perform reliable inventory checks and communicate properly to minimize order mistakes\u00a0</li><li>Properly rotate products on shelves, cold boxes, displays, etc.\u00a0</li></ul><p></p><p><b>Administration:</b></p><ul><li>Adhere to all company policies and procedures</li><li>Handle all paperwork issues in a proper and timely manner</li></ul><p></p><p><b><span>Position Qualifications: </span></b></p><ul><li>BA/BS college degree or related industry experience</li><li>Prior route sales experience (highly preferred)</li><li>Excellent verbal and written communication skills</li><li>Goals and results driven</li><li>Valid driver\u2019s license with an acceptable driving record</li><li>Reliable transportation and proof of insurance</li><li>Local candidates preferred (no relocation package)</li></ul><p></p><p>Johnson Brothers is an equal opportunity employer.</p><p></p><p><b>Worker Sub-Type:</b></p>Regular<p></p><p><b>Time Type:</b></p>Full time",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "R-250616-1035",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Houston, TX, United States",
+          "published": "2025-08-13T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Sales Consultant",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://johnsonbrothers.wd5.myworkdayjobs.com/en-US/JohnsonBrothers/job/Dallas-TX/Sales-Consultant_R-250616-1039",
+          "cities": [
+            {
+              "asciiname": "Irving",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4700168,
+              "latitude": "32.81402",
+              "longitude": "-96.94889",
+              "name": "Irving",
+              "population": 236607,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/johnson-brothers-",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_gfWthNN.png",
+            "name": "Johnson Brothers",
+            "source_id": 14,
+            "twitter_handle": null,
+            "website_url": "https://www.johnsonbrothers.com/"
+          },
+          "cosine_dist": 0.3885718911567154,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "The Sales Consultant position services retail stores. General responsibilities comprise of the proper management of an established sales territory including selling, servicing, merchandising, administration and ensuring up-to-date accounts receivable.<p></p><p><b>Job Description:</b></p><p></p><p><b><span>Position Duties:</span></b></p><p><b>Territory Management:</b></p><ul><li>Ensure consistent customer contact</li><li>Properly plan and execute sales initiatives</li><li>Handle all customer related issues in a prompt and friendly manner</li></ul><p></p><p><b>Selling:</b></p><ul><li>Full understanding of products and pricing schedules</li><li>Make effective sales presentations</li><li>Achieve assigned company objectives and successfully grow business</li><li>Identify and nurture new accounts</li></ul><p></p><p><b>Merchandising:</b></p><ul><li>Use all available POS to enhance selling efforts</li><li>Focus on merchandising basics such as display size and location, shelf position and standards, cold boxes, counters, windows and anywhere else consumers can be impacted\u00a0</li></ul><p></p><p><b>Servicing:</b></p><ul><li>Follow necessary steps when making sales calls</li><li>Perform reliable inventory checks and communicate properly to minimize order mistakes\u00a0</li><li>Properly rotate products on shelves, cold boxes, displays, etc.\u00a0</li></ul><p></p><p><b>Administration:</b></p><ul><li>Adhere to all company policies and procedures</li><li>Handle all paperwork issues in a proper and timely manner</li></ul><p></p><p><b><span>Position Qualifications: </span></b></p><ul><li>BA/BS college degree or related industry experience</li><li>Prior route sales experience (highly preferred)</li><li>Excellent verbal and written communication skills</li><li>Goals and results driven</li><li>Valid driver\u2019s license with an acceptable driving record</li><li>Reliable transportation and proof of insurance</li><li>Local candidates preferred (no relocation package)</li></ul><p></p><p>Johnson Brothers is an equal opportunity employer.</p><p></p><p><b>Worker Sub-Type:</b></p>Regular<p></p><p><b>Time Type:</b></p>Full time",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "R-250616-1039",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Irving, TX, United States",
+          "published": "2025-08-13T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Sales Consultant",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/191B6455D7/apply",
+          "cities": [
+            {
+              "asciiname": "Tampa",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4174757,
+              "latitude": "27.94752",
+              "longitude": "-82.45843",
+              "name": "Tampa",
+              "population": 384959,
+              "state": {
+                "asciiname": "Florida",
+                "code": "FL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4155751,
+                "name": "Florida"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/city-wide-facility-solutions/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/12/city_wide_maintenance_logo.jpeg",
+            "name": "City Wide Facility Solutions",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://gocitywide.com/"
+          },
+          "cosine_dist": 0.3929798029421403,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>The <strong>Sales Executive</strong> is responsible for new business development in a highly productive, sales-driven environment. You will be responsible for the full sales cycle, from lead generation to close. Working closely with the operations and sales team, the <strong>Sales Executive</strong> will establish and nurture mutually profitable business relationships with clients. </p><p></p><p><strong>Responsibilities</strong></p><ul> <li>Identify and qualify potential clients, leads and referrals resulting in (# or $) sales per month.</li> <li>Initiate the sales process by scheduling appointments, understand account requirements, and make initial presentations.</li> <li>Closes sales by building rapport with potential accounts, explaining our service capabilities, overcoming objections, and preparing contacts.</li> <li>Conduct a minimum of 20 hours prospecting each week.\u00a0</li> <li>Utilize and manage customer relationship management system (CRM) to maintain all client and lead information.\u00a0</li> <li>Maintain and manage your Hot 25 list in the CRM.</li> <li>Maintain a positive work atmosphere by behaving and communicating in a manner so that you get along with Clients, co-workers, and supervisors.</li> <li>Other duties as assigned.</li> </ul><p><strong>Requirements</strong></p><p></p><ul> <li>High School diploma required, Bachelor\u2019s Degree highly preferred.</li> <li>Two to three year prior history working in a B2B sales environment, and track record <br/>of success.\u00a0</li> <li>\u201cHunter\u201d sales acumen; goal driven and self-motivated.</li> <li>Prior sales training certificate, e.g., Sandler President Club, Dale Carnegie, etc., preferred.</li> <li>Strong written and oral communication, and interpersonal skills required.\u00a0</li> <li>Demonstrated analytical, negotiating, problem-solving skills and highly detail-orientation (ability to follow-up).</li> <li>Problem-Solving skills \u2013 ability to find a solution for or to deal proactively with work-related.</li> <li>Valid driver\u2019s license and clean driving record.</li> <li>Proficient in Microsoft Office (Word, Excel, etc.).</li> <li>Strong knowledge of CRM systems, or SFDC.</li> </ul><p><strong>Benefits</strong></p><p><strong>City Wide Facility Solutions</strong> has a national sales network with a strong tradition of mentorship and coaching. This position fits a defined sales career path within our company. We offer a competitive compensation package with guaranteed base salary and potential for uncapped commissions. Benefits include medical, dental and vision coverage, supplemental insurance programs, and 401K.</p><p><strong>About City Wide Facility Solutions</strong></p><p>City Wide Facility Solutions is a national organization with a 50-year tradition of sales excellence in Kansas City. City Wide works with businesses large and small to find building maintenance solutions that save them time. This successful model has expanded into over 35 markets nationwide through a successful franchising program, creating a supportive network of high-level sales professionals.</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "191B6455D7",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Tampa, Florida, United States",
+          "published": "2025-08-06T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Florida",
+              "code": "FL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155751,
+              "name": "Florida"
+            }
+          ],
+          "title": "Sales Executive",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3395719",
+          "cities": [
+            {
+              "asciiname": "Auburn",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4917712,
+              "latitude": "41.36699",
+              "longitude": "-85.05886",
+              "name": "Auburn",
+              "population": 12979,
+              "state": {
+                "asciiname": "Indiana",
+                "code": "IN",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4921868,
+                "name": "Indiana"
+              },
+              "timezone": "America/Indiana/Indianapolis"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/team-quality-services/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/10/team_quality_services_logo.jpeg",
+            "name": "Team Quality Services",
+            "source_id": 30,
+            "twitter_handle": null,
+            "website_url": "https://teamqualityservices.com/"
+          },
+          "cosine_dist": 0.39529980524935415,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Description</p><p><u><strong>About the Role:</strong></u></p><p>This role is responsible for growing both our revenue and customer base. This is an intense, fast-paced position that will work alongside a high-performing and collaborative sales team. Team members will focus on qualifying and closing leads from various sources, driving pipeline velocity to ultimately achieve revenue generation. Individuals in this role must be competitive, team-oriented, and comfortable making cold calls. The ideal candidate should be hungry to learn, grow, and challenge his/herself.</p><p><br/></p><p>\u00a0\u00a0</p><p><u><strong>Requirements:</strong></u></p><p>This position involves calling, qualifying, quoting, and closing leads that come from various sources. This individual must be energetic, well-spoken, and eager to close deals and increase revenue. The ideal candidate should be comfortable talking to new people and should be comfortable with technology. Automotive and/or sales experience is a plus.</p><p><br/></p><p><em><strong>In addition, successful candidates will:</strong></em></p><ul><li>Perform outgoing cold calls daily</li><li>Develop &amp; prospect new customers</li><li>Qualify and close incoming leads from sales, marketing, and operations</li><li>Possess excellent listening, negotiating and presentation skills</li><li>Ensure orders are successfully transitioned Operations</li><li>Record activities in real-time in the CRM</li><li>Be self-motivated with keen attention to detail</li></ul><p><u><strong>Compensation</strong></u></p><p>Base salary starting at $50,000 annually.\u00a0</p><p><br/></p><p><u><strong>Work Location</strong></u></p><p>This position works out of the Team Quality Services corporate office in downtown Auburn, Indiana. <strong>This is </strong><u><strong>not</strong></u><strong> a remote or work-from-home role.</strong></p><p><br/></p><p><u><strong>Education:</strong></u></p><p><strong>Required</strong></p><p>High school diploma or GED</p><p><br/></p><p><strong>Preferred</strong></p><p>Bachelor's degree in business, sales, or marketing</p>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "3395719",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Auburn, IN, US",
+          "published": "2025-07-23T18:23:01Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "50000",
+          "states": [
+            {
+              "asciiname": "Indiana",
+              "code": "IN",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4921868,
+              "name": "Indiana"
+            }
+          ],
+          "title": "Sales Specialist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/E9A49E0EF8/apply",
+          "cities": [
+            {
+              "asciiname": "Cicero",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4888015,
+              "latitude": "41.84559",
+              "longitude": "-87.75394",
+              "name": "Cicero",
+              "population": 83886,
+              "state": {
+                "asciiname": "Illinois",
+                "code": "IL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4896861,
+                "name": "Illinois"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/city-wide-facility-solutions/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/12/city_wide_maintenance_logo.jpeg",
+            "name": "City Wide Facility Solutions",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://gocitywide.com/"
+          },
+          "cosine_dist": 0.3958365816815961,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Objective</h3><p>The\u00a0Sales Executive is responsible for new business development in a highly productive, sales-driven environment. You will be responsible for the full sales cycle, from lead generation to close. Working closely with the operations and sales team, the Sales Executive will establish and nurture mutually profitable business relationships with clients. This position offers a base salary plus the opportunity to earn additional commissions based on your performance. </p><h3>Essential functions</h3><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Identify and qualify potential clients, leads and referrals.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Initiate the sales process by scheduling appointments, understand account requirements, and make initial presentations.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Closes sales by building rapport with potential accounts, explaining our service capabilities, overcoming objections, and preparing contacts.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Conduct a minimum of 20 hours prospecting each week. </p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Utilize and manage customer relationship management system (CRM) to maintain all client and lead information. </p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Maintain and manage your Top 100/Hot 25 list in the CRM.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Maintain a positive work atmosphere by behaving and communicating in a manner so that you get along with Clients, co-workers, and supervisors.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Other duties as assigned.</p><p><strong>Requirements</strong></p><ul> <li>High School diploma required, Bachelor's Degree highly preferred. </li> <li>2-3 year prior history working in a B2B sales environment, and track record of success.</li> <li>\"Hunter\" sales acumen; goal driven and self-motivated.</li> <li>Strong written and oral communication, and interpersonal skills required.</li> <li>Demonstrated analytical, negotiating, problem-solving skills and highly detail orientation (ability to follow up)</li> <li>Valid driver's license and clean driving record</li> <li>Proficient in Microsoft Office (Work, Excel, etc.)</li> <li>Strong knowledge of CRM systems</li> </ul><p><strong>Benefits</strong></p><ul> <li>Health Care Plan (Medical, Dental &amp; Vision)</li> <li>Retirement Plan (401k with Company Match)</li> <li>Paid Time Off (Vacation, Sick &amp; Holidays)</li> <li>Top Performer Incentive Trip (Company Paid)</li> <li>Quarterly Team Outings </li> </ul>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "E9A49E0EF8",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Cicero, Illinois, United States",
+          "published": "2025-08-18T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Illinois",
+              "code": "IL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4896861,
+              "name": "Illinois"
+            }
+          ],
+          "title": "Sales Executive",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://nationwide-sw-careers.careerplug.com/jobs/2483524",
+          "cities": [
+            {
+              "asciiname": "Lake Charles",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4330236,
+              "latitude": "30.21309",
+              "longitude": "-93.20440",
+              "name": "Lake Charles",
+              "population": 76070,
+              "state": {
+                "asciiname": "Louisiana",
+                "code": "LA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4331987,
+                "name": "Louisiana"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/nsw-amg/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_ocCdZGW.png",
+            "name": "Nationwide Southwest",
+            "source_id": 62,
+            "twitter_handle": null,
+            "website_url": "https://nationwidesouthwest.com/"
+          },
+          "cosine_dist": 0.4003286039623235,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<strong>Benefits:</strong>\n<ul>\n<li>Simple IRA matching</li>\n<li>Bonus based on performance</li>\n<li>Competitive salary</li>\n<li>Employee discounts</li>\n<li>Health insurance</li>\n<li>Paid time off</li>\n<li>Training &amp; development</li>\n</ul>\n\n\n<strong>Benefits/Perks</strong><br/><ul>\n<li>Competitive Pay</li>\n<li>Career Advancement</li>\n</ul><strong>Job Summary</strong>The <strong>Sales Consultant</strong> is directly responsible for securing new business and managing relationships with new &amp; existing customers. They will be responsible for meeting or exceeding sales goals and maintaining and updating a prospecting system. They must be continuously learning all products, services, and marketing promotions.\u00a0\u00a0<strong>Responsibilities</strong><ul>\n<li>Responsible for achieving goals/objectives\u00a0</li>\n<li>Manages or oversees the management of client/customer accounts</li>\n<li>Generates quotes/invoices</li>\n<li>Plans, organizes and promotes sales/marketing programs</li>\n<li>Meets with customers at each stage of the sales process to close the sale, answer questions and provide follow-up instruction and technical assistance for all aspects of our product and service offerings.</li>\n<li>Uses all available resources (Referrals, Route Leads, Phone Day, Cold Calls, etc.) and maintains an ongoing prospecting activity and system to identify and contact new prospects for expanding the prospect base within the assigned territory.</li>\n<li>Utilize and update our contact relationship management (CRM) tools.</li>\n</ul><strong>Qualifications</strong><br/><ul>\n<li>Willingness to work hard, and demonstrate perseverance, determination, and self-discipline.</li>\n<li>Previous experience with Retail Sales is preferred, however relevant sales experience will be considered for this opportunity.</li>\n</ul>\n\n\n          Compensation: $40,000.00 - $80,000.00 per year\n        \n<br/><br/><br/> \n<p>Our company is dedicated to serving our customers and our community. Our team is chosen for their knowledge, experience, training, efficiency and courtesy. If you want to be part of our home-grown culture and winning team, please apply today!</p>\n\n<br/>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "2483524",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Lake Charles, LA, US",
+          "published": "2025-08-19T17:09:35Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "80000",
+          "states": [
+            {
+              "asciiname": "Louisiana",
+              "code": "LA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4331987,
+              "name": "Louisiana"
+            }
+          ],
+          "title": "Sales Consultant",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.smartrecruiters.com/AlphabeInsightInc/744000075149185-sales-assistant",
+          "cities": [
+            {
+              "asciiname": "Orlando",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4167147,
+              "latitude": "28.53834",
+              "longitude": "-81.37924",
+              "name": "Orlando",
+              "population": 307573,
+              "state": {
+                "asciiname": "Florida",
+                "code": "FL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4155751,
+                "name": "Florida"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/sharp-contra/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/09/socialsparkevent_logo.jpeg",
+            "name": "SharpContra",
+            "source_id": 11,
+            "twitter_handle": null,
+            "website_url": "https://www.sharpcontra.com/"
+          },
+          "cosine_dist": 0.40368251975893676,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Company Description</h3><p>About Us</p><p>At Messa Sync, we help brands communicate with clarity and impact. We\u2019re a results-driven communications and branding partner that blends strategy, storytelling, and design to deliver measurable outcomes. Our team values collaboration, curiosity, and continuous improvement\u2014because great ideas become even better when we build them together.</p><h3>Job Description</h3><p><strong>Job Description:</strong><br/>\nWe are seeking a motivated and detail-oriented Sales Assistant to join our growing team. The Sales Assistant will support the sales department in achieving targets by managing administrative tasks, coordinating with clients, and ensuring smooth operations. This role is ideal for someone who thrives in a fast-paced environment and is passionate about delivering exceptional customer service.</p><p><strong>Responsibilities:</strong></p><ul><li><p>Assist the sales team in preparing proposals, contracts, and presentations.</p></li><li><p>Coordinate schedules, meetings, and follow-ups with clients.</p></li><li><p>Maintain accurate records of sales activities and client interactions.</p></li><li><p>Respond to client inquiries promptly and professionally.</p></li><li><p>Support in tracking sales performance and generating reports.</p></li><li><p>Collaborate with other departments to ensure customer satisfaction.</p></li></ul><p>\u00a0</p><h3>Qualifications</h3><p><strong>Qualifications:</strong></p><ul><li><p>High school diploma or equivalent; Bachelor\u2019s degree in Business or related field preferred.</p></li><li><p>Previous experience in sales support, administration, or customer service is a plus.</p></li><li><p>Strong organizational and multitasking abilities.</p></li><li><p>Excellent written and verbal communication skills.</p></li><li><p>Proficiency in Microsoft Office Suite (Word, Excel, PowerPoint).</p></li><li><p>Ability to work independently and as part of a team.</p></li></ul><p>\u00a0</p><h3>Additional Information</h3><p><strong>Benefits:</strong></p><ul><li><p>Competitive salary ($57,000 \u2013 $65,000 per year).</p></li><li><p>Opportunities for professional growth and career advancement.</p></li><li><p>Supportive and collaborative work environment.</p></li><li><p>Comprehensive health, dental, and vision insurance.</p></li><li><p>Paid time off and company holidays.</p></li></ul><p>\u00a0</p><p>\u00a0</p>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "744000075149185",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Orlando, FL, United States",
+          "published": "2025-08-08T04:15:20Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "65000",
+          "salary_min": "57000",
+          "states": [
+            {
+              "asciiname": "Florida",
+              "code": "FL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155751,
+              "name": "Florida"
+            }
+          ],
+          "title": "Sales Assistant",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/1862366",
+          "cities": [
+            {
+              "asciiname": "Los Gatos",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5368518,
+              "latitude": "37.22661",
+              "longitude": "-121.97468",
+              "name": "Los Gatos",
+              "population": 30705,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/pricefamilydealerships/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_QPcFL1A.png",
+            "name": "Price Family Dealerships",
+            "source_id": 30,
+            "twitter_handle": null,
+            "website_url": "https://www.pricefamilydealerships.com/"
+          },
+          "cosine_dist": 0.4045930460879559,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Description</p><p><strong>Duties and Responsibilities:</strong></p><ul><li>Answer leads\u00a0</li><li>Do follow ups with clients that are interested in a vehicle</li><li>Set up appointments for customers</li><li>Help out arranging the lot and make it presentable.</li><li>Input client info in the system</li><li>Set up a test drive for clients\u00a0</li><li>Go over the feature of the vehicle\u00a0</li><li>Present products and provide information for clients\u00a0</li><li>Sign purchasing paperwork\u00a0</li><li>Deliver vehicle\u00a0</li><li>Do an after sale follow up call to address if the client has any concern or questions\u00a0</li><li>Attends product and sales training courses as requested by sales manager.</li><li>Keeps up-to-date on new products and services within the industry.</li><li>Conducts business in an ethical and professional manner.</li><li>Attends sales meetings.</li><li>Maintains professional appearance.</li></ul><p><br/></p><p>Requirements</p><p><strong>Qualifications:</strong></p><ul><li>Must be able to pass background check.</li><li>Must have good driving record.</li><li>Must have driver\u2019s license.</li><li>Must have basic knowledge of Computer systems.</li></ul><p><strong>Language Skills</strong></p><ul><li>Ability to read and comprehend simple instructions, short correspondence, and memos. Ability to write simple correspondence. Ability to effectively present information in one-on-one and small group situations to customers, clients and other employees of the organization.</li><li>Ability to read and interpret documents such as safety rules, operating and maintenance instructions and procedure manuals. Ability to write routine reports and correspondence. Ability to speak effectively before groups of customers or employees of organization.</li><li>Ability to read, analyze and interpret general business periodicals, professional journals, technical procedures or governmental regulations. Ability to write reports, business correspondence and procedure manuals. Ability to effectively present information and respond to questions from groups of managers, clients, customers and the general public.</li><li>Ability to read, analyze and interpret common scientific and technical journals, financial reports and legal documents. Ability to respond to common inquiries or complaints from customers, regulatory agencies or members of the business community. Ability to write speeches and articles for publication that conform to prescribed style and format. Ability to effectively present information to top management, public groups and/or boards of directors.</li></ul><p><strong>Working Conditions:</strong></p><ul><li>Must be able to work in an outside environment.</li><li>Must be able to drive Vehicles small and big.</li><li>May have to work in a noisy environment and in inclement weather conditions.</li><li>Must be able to work flexible schedule (opening shifts closing shifts and holydays)</li></ul><p><br/></p><p><br/></p><p><br/></p><p><br/></p>",
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "1862366",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Los Gatos, CA, US",
+          "published": "2025-08-21T01:40:28Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Salesperson",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/9A4B9C3860/apply",
+          "cities": [
+            {
+              "asciiname": "Sarasota",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4172131,
+              "latitude": "27.33643",
+              "longitude": "-82.53065",
+              "name": "Sarasota",
+              "population": 55118,
+              "state": {
+                "asciiname": "Florida",
+                "code": "FL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4155751,
+                "name": "Florida"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/city-wide-facility-solutions/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/12/city_wide_maintenance_logo.jpeg",
+            "name": "City Wide Facility Solutions",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://gocitywide.com/"
+          },
+          "cosine_dist": 0.4055701079569185,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>The <strong>Sales Executive</strong> is responsible for new business development in a highly productive, sales-driven environment. You will be responsible for the full sales cycle, from lead generation to close. The Sales Executive (SE) will sell and develop a base of clients and grow them month over month. The SE will pass other leads, including Janitorial Services, to the appropriate sales representative.</p><p></p><p><strong>Responsibilities</strong></p><ul> <li>Identify and qualify potential clients, leads and referrals resulting in (# or $) sales per month.</li> <li>Initiate the sales process by scheduling appointments, understand account requirements, and make initial presentations.</li> <li>Closes sales by building rapport with potential accounts, explaining our service capabilities, overcoming objections, and preparing contacts.</li> <li>Conduct a minimum of 20 hours prospecting each week.\u00a0</li> <li>Utilize and manage customer relationship management system (CRM) to maintain all client and lead information.\u00a0</li> <li>Maintain and manage your Hot 25 list in the CRM.</li> <li>Maintain a positive work atmosphere by behaving and communicating in a manner so that you get along with Clients, co-workers, and supervisors.</li> <li>Other duties as assigned.</li> </ul><p><strong>Requirements</strong></p><p></p><ul> <li>High School diploma required, Bachelor\u2019s Degree highly preferred.</li> <li>Two to three year prior history working in a B2B sales environment, and track record <br/>of success.\u00a0</li> <li>\u201cHunter\u201d sales acumen; goal driven and self-motivated.</li> <li>Prior sales training certificate, e.g., Sandler President Club, Dale Carnegie, etc., preferred.</li> <li>Strong written and oral communication, and interpersonal skills required.\u00a0</li> <li>Demonstrated analytical, negotiating, problem-solving skills and highly detail-orientation (ability to follow-up).</li> <li>Problem-Solving skills \u2013 ability to find a solution for or to deal proactively with work-related.</li> <li>Valid driver\u2019s license and clean driving record.</li> <li>Proficient in Microsoft Office (Word, Excel, etc.).</li> <li>Strong knowledge of CRM systems, or SFDC.</li> </ul><p><strong>Benefits</strong></p><p><strong>City Wide Facility Solutions</strong> has a national sales network with a strong tradition of mentorship and coaching. This position fits a defined sales career path within our company. We offer a competitive compensation package with guaranteed base salary and potential for uncapped commissions. Benefits include medical, dental and vision coverage, supplemental insurance programs, and 401K.</p><p><strong>About City Wide Facility Solutions</strong></p><p>City Wide Facility Solutions is a national organization with a 50-year tradition of sales excellence in Kansas City. City Wide works with businesses large and small to find building maintenance solutions that save them time. This successful model has expanded into over 35 markets nationwide through a successful franchising program, creating a supportive network of high-level sales professionals.</p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "9A4B9C3860",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Sarasota, Florida, United States",
+          "published": "2025-08-14T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Florida",
+              "code": "FL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155751,
+              "name": "Florida"
+            }
+          ],
+          "title": "Sales Executive",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 5,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://nationwide-sw-careers.careerplug.com/jobs/3062158",
+          "cities": [
+            {
+              "asciiname": "Gretna",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4326575,
+              "latitude": "29.91465",
+              "longitude": "-90.05396",
+              "name": "Gretna",
+              "population": 17880,
+              "state": {
+                "asciiname": "Louisiana",
+                "code": "LA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4331987,
+                "name": "Louisiana"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/nsw-amg/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_ocCdZGW.png",
+            "name": "Nationwide Southwest",
+            "source_id": 62,
+            "twitter_handle": null,
+            "website_url": "https://nationwidesouthwest.com/"
+          },
+          "cosine_dist": 0.3744295261083057,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<i></i>\n<span>Responsive recruiter</span>\n\n\n\n<strong>Benefits:</strong>\n<ul>\n<li>401(k) matching</li>\n<li>Bonus based on performance</li>\n<li>Competitive salary</li>\n<li>Employee discounts</li>\n<li>Opportunity for advancement</li>\n<li>Paid time off</li>\n</ul>\n\n\n<strong>Benefits/Perks</strong><ul>\n<li>Paid Training</li>\n<li>Competitive Base\u00a0 Pay with Incentives</li>\n<li>Career Advancement</li>\n</ul><strong>Job Summary</strong>The <strong>Sales Consultant</strong> is directly responsible for securing new business and managing relationships with new &amp; existing customers. They will be responsible for meeting or exceeding sales goals. They must be continuously learning all products, services, and marketing promotions.\u00a0\u00a0<strong>Responsibilities</strong><ul>\n<li>Responsible for achieving goals/objectives\u00a0</li>\n<li>Generates quotes/invoices</li>\n<li>Assist customers in financing their purchases.</li>\n<li>Meets with customers at each stage of the sales process to close the sale, answer questions and provide follow-up information</li>\n<li>Uses all available resources (Referrals, Route Leads, Phone Day, Cold Calls, etc.) and maintains an ongoing prospecting activity and system to identify and contact new prospects for expanding the prospect base within the assigned territory.</li>\n<li>Assist in showroom display and maintenance. .</li>\n</ul><strong>Qualifications</strong><ul>\n<li>Preferred 1-3 years of experience in retail sales with an emphasis on new customer acquisition.\u00a0</li>\n<li>Willingness to work hard, and demonstrate perseverance, determination, and self-discipline.</li>\n<li>Previous experience with Retail Sales is preferred, however relevant sales experience will be considered for this opportunity.</li>\n</ul>\n\n\n          Compensation: $35,000.00 - $50,000.00 per year\n        \n<br/><br/><br/> \n<p>Our company is dedicated to serving our customers and our community. Our team is chosen for their knowledge, experience, training, efficiency and courtesy. If you want to be part of our home-grown culture and winning team, please apply today!</p>\n\n<br/>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "3062158",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Gretna, LA, US",
+          "published": "2025-08-11T15:14:15Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "50000",
+          "states": [
+            {
+              "asciiname": "Louisiana",
+              "code": "LA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4331987,
+              "name": "Louisiana"
+            }
+          ],
+          "title": "Sales Consultant",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://johnsonbrothers.wd5.myworkdayjobs.com/en-US/JohnsonBrothers/job/Houston-TX/Sales-Consultant_R-250616-1035",
+          "cities": [
+            {
+              "asciiname": "Houston",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4699066,
+              "latitude": "29.76328",
+              "longitude": "-95.36327",
+              "name": "Houston",
+              "population": 2304580,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/johnson-brothers-",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_gfWthNN.png",
+            "name": "Johnson Brothers",
+            "source_id": 14,
+            "twitter_handle": null,
+            "website_url": "https://www.johnsonbrothers.com/"
+          },
+          "cosine_dist": 0.38842494326989263,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "The Sales Consultant position services retail stores. General responsibilities comprise of the proper management of an established sales territory including selling, servicing, merchandising, administration and ensuring up-to-date accounts receivable.<p></p><p><b>Job Description:</b></p><p></p><p><b><span>Position Duties:</span></b></p><p><b>Territory Management:</b></p><ul><li>Ensure consistent customer contact</li><li>Properly plan and execute sales initiatives</li><li>Handle all customer related issues in a prompt and friendly manner</li></ul><p></p><p><b>Selling:</b></p><ul><li>Full understanding of products and pricing schedules</li><li>Make effective sales presentations</li><li>Achieve assigned company objectives and successfully grow business</li><li>Identify and nurture new accounts</li></ul><p></p><p><b>Merchandising:</b></p><ul><li>Use all available POS to enhance selling efforts</li><li>Focus on merchandising basics such as display size and location, shelf position and standards, cold boxes, counters, windows and anywhere else consumers can be impacted\u00a0</li></ul><p></p><p><b>Servicing:</b></p><ul><li>Follow necessary steps when making sales calls</li><li>Perform reliable inventory checks and communicate properly to minimize order mistakes\u00a0</li><li>Properly rotate products on shelves, cold boxes, displays, etc.\u00a0</li></ul><p></p><p><b>Administration:</b></p><ul><li>Adhere to all company policies and procedures</li><li>Handle all paperwork issues in a proper and timely manner</li></ul><p></p><p><b><span>Position Qualifications: </span></b></p><ul><li>BA/BS college degree or related industry experience</li><li>Prior route sales experience (highly preferred)</li><li>Excellent verbal and written communication skills</li><li>Goals and results driven</li><li>Valid driver\u2019s license with an acceptable driving record</li><li>Reliable transportation and proof of insurance</li><li>Local candidates preferred (no relocation package)</li></ul><p></p><p>Johnson Brothers is an equal opportunity employer.</p><p></p><p><b>Worker Sub-Type:</b></p>Regular<p></p><p><b>Time Type:</b></p>Full time",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "R-250616-1035",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Houston, TX, United States",
+          "published": "2025-08-13T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Sales Consultant",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://johnsonbrothers.wd5.myworkdayjobs.com/en-US/JohnsonBrothers/job/Dallas-TX/Sales-Consultant_R-250616-1039",
+          "cities": [
+            {
+              "asciiname": "Irving",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4700168,
+              "latitude": "32.81402",
+              "longitude": "-96.94889",
+              "name": "Irving",
+              "population": 236607,
+              "state": {
+                "asciiname": "Texas",
+                "code": "TX",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4736286,
+                "name": "Texas"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/johnson-brothers-",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_gfWthNN.png",
+            "name": "Johnson Brothers",
+            "source_id": 14,
+            "twitter_handle": null,
+            "website_url": "https://www.johnsonbrothers.com/"
+          },
+          "cosine_dist": 0.3885718911567154,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "The Sales Consultant position services retail stores. General responsibilities comprise of the proper management of an established sales territory including selling, servicing, merchandising, administration and ensuring up-to-date accounts receivable.<p></p><p><b>Job Description:</b></p><p></p><p><b><span>Position Duties:</span></b></p><p><b>Territory Management:</b></p><ul><li>Ensure consistent customer contact</li><li>Properly plan and execute sales initiatives</li><li>Handle all customer related issues in a prompt and friendly manner</li></ul><p></p><p><b>Selling:</b></p><ul><li>Full understanding of products and pricing schedules</li><li>Make effective sales presentations</li><li>Achieve assigned company objectives and successfully grow business</li><li>Identify and nurture new accounts</li></ul><p></p><p><b>Merchandising:</b></p><ul><li>Use all available POS to enhance selling efforts</li><li>Focus on merchandising basics such as display size and location, shelf position and standards, cold boxes, counters, windows and anywhere else consumers can be impacted\u00a0</li></ul><p></p><p><b>Servicing:</b></p><ul><li>Follow necessary steps when making sales calls</li><li>Perform reliable inventory checks and communicate properly to minimize order mistakes\u00a0</li><li>Properly rotate products on shelves, cold boxes, displays, etc.\u00a0</li></ul><p></p><p><b>Administration:</b></p><ul><li>Adhere to all company policies and procedures</li><li>Handle all paperwork issues in a proper and timely manner</li></ul><p></p><p><b><span>Position Qualifications: </span></b></p><ul><li>BA/BS college degree or related industry experience</li><li>Prior route sales experience (highly preferred)</li><li>Excellent verbal and written communication skills</li><li>Goals and results driven</li><li>Valid driver\u2019s license with an acceptable driving record</li><li>Reliable transportation and proof of insurance</li><li>Local candidates preferred (no relocation package)</li></ul><p></p><p>Johnson Brothers is an equal opportunity employer.</p><p></p><p><b>Worker Sub-Type:</b></p>Regular<p></p><p><b>Time Type:</b></p>Full time",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "R-250616-1039",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Irving, TX, United States",
+          "published": "2025-08-13T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Texas",
+              "code": "TX",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4736286,
+              "name": "Texas"
+            }
+          ],
+          "title": "Sales Consultant",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/191B6455D7/apply",
+          "cities": [
+            {
+              "asciiname": "Tampa",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4174757,
+              "latitude": "27.94752",
+              "longitude": "-82.45843",
+              "name": "Tampa",
+              "population": 384959,
+              "state": {
+                "asciiname": "Florida",
+                "code": "FL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4155751,
+                "name": "Florida"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/city-wide-facility-solutions/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/12/city_wide_maintenance_logo.jpeg",
+            "name": "City Wide Facility Solutions",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://gocitywide.com/"
+          },
+          "cosine_dist": 0.3929798029421403,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>The <strong>Sales Executive</strong> is responsible for new business development in a highly productive, sales-driven environment. You will be responsible for the full sales cycle, from lead generation to close. Working closely with the operations and sales team, the <strong>Sales Executive</strong> will establish and nurture mutually profitable business relationships with clients. </p><p></p><p><strong>Responsibilities</strong></p><ul> <li>Identify and qualify potential clients, leads and referrals resulting in (# or $) sales per month.</li> <li>Initiate the sales process by scheduling appointments, understand account requirements, and make initial presentations.</li> <li>Closes sales by building rapport with potential accounts, explaining our service capabilities, overcoming objections, and preparing contacts.</li> <li>Conduct a minimum of 20 hours prospecting each week.\u00a0</li> <li>Utilize and manage customer relationship management system (CRM) to maintain all client and lead information.\u00a0</li> <li>Maintain and manage your Hot 25 list in the CRM.</li> <li>Maintain a positive work atmosphere by behaving and communicating in a manner so that you get along with Clients, co-workers, and supervisors.</li> <li>Other duties as assigned.</li> </ul><p><strong>Requirements</strong></p><p></p><ul> <li>High School diploma required, Bachelor\u2019s Degree highly preferred.</li> <li>Two to three year prior history working in a B2B sales environment, and track record <br/>of success.\u00a0</li> <li>\u201cHunter\u201d sales acumen; goal driven and self-motivated.</li> <li>Prior sales training certificate, e.g., Sandler President Club, Dale Carnegie, etc., preferred.</li> <li>Strong written and oral communication, and interpersonal skills required.\u00a0</li> <li>Demonstrated analytical, negotiating, problem-solving skills and highly detail-orientation (ability to follow-up).</li> <li>Problem-Solving skills \u2013 ability to find a solution for or to deal proactively with work-related.</li> <li>Valid driver\u2019s license and clean driving record.</li> <li>Proficient in Microsoft Office (Word, Excel, etc.).</li> <li>Strong knowledge of CRM systems, or SFDC.</li> </ul><p><strong>Benefits</strong></p><p><strong>City Wide Facility Solutions</strong> has a national sales network with a strong tradition of mentorship and coaching. This position fits a defined sales career path within our company. We offer a competitive compensation package with guaranteed base salary and potential for uncapped commissions. Benefits include medical, dental and vision coverage, supplemental insurance programs, and 401K.</p><p><strong>About City Wide Facility Solutions</strong></p><p>City Wide Facility Solutions is a national organization with a 50-year tradition of sales excellence in Kansas City. City Wide works with businesses large and small to find building maintenance solutions that save them time. This successful model has expanded into over 35 markets nationwide through a successful franchising program, creating a supportive network of high-level sales professionals.</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "191B6455D7",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Tampa, Florida, United States",
+          "published": "2025-08-06T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Florida",
+              "code": "FL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155751,
+              "name": "Florida"
+            }
+          ],
+          "title": "Sales Executive",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3395719",
+          "cities": [
+            {
+              "asciiname": "Auburn",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4917712,
+              "latitude": "41.36699",
+              "longitude": "-85.05886",
+              "name": "Auburn",
+              "population": 12979,
+              "state": {
+                "asciiname": "Indiana",
+                "code": "IN",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4921868,
+                "name": "Indiana"
+              },
+              "timezone": "America/Indiana/Indianapolis"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/team-quality-services/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/10/team_quality_services_logo.jpeg",
+            "name": "Team Quality Services",
+            "source_id": 30,
+            "twitter_handle": null,
+            "website_url": "https://teamqualityservices.com/"
+          },
+          "cosine_dist": 0.39529980524935415,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Description</p><p><u><strong>About the Role:</strong></u></p><p>This role is responsible for growing both our revenue and customer base. This is an intense, fast-paced position that will work alongside a high-performing and collaborative sales team. Team members will focus on qualifying and closing leads from various sources, driving pipeline velocity to ultimately achieve revenue generation. Individuals in this role must be competitive, team-oriented, and comfortable making cold calls. The ideal candidate should be hungry to learn, grow, and challenge his/herself.</p><p><br/></p><p>\u00a0\u00a0</p><p><u><strong>Requirements:</strong></u></p><p>This position involves calling, qualifying, quoting, and closing leads that come from various sources. This individual must be energetic, well-spoken, and eager to close deals and increase revenue. The ideal candidate should be comfortable talking to new people and should be comfortable with technology. Automotive and/or sales experience is a plus.</p><p><br/></p><p><em><strong>In addition, successful candidates will:</strong></em></p><ul><li>Perform outgoing cold calls daily</li><li>Develop &amp; prospect new customers</li><li>Qualify and close incoming leads from sales, marketing, and operations</li><li>Possess excellent listening, negotiating and presentation skills</li><li>Ensure orders are successfully transitioned Operations</li><li>Record activities in real-time in the CRM</li><li>Be self-motivated with keen attention to detail</li></ul><p><u><strong>Compensation</strong></u></p><p>Base salary starting at $50,000 annually.\u00a0</p><p><br/></p><p><u><strong>Work Location</strong></u></p><p>This position works out of the Team Quality Services corporate office in downtown Auburn, Indiana. <strong>This is </strong><u><strong>not</strong></u><strong> a remote or work-from-home role.</strong></p><p><br/></p><p><u><strong>Education:</strong></u></p><p><strong>Required</strong></p><p>High school diploma or GED</p><p><br/></p><p><strong>Preferred</strong></p><p>Bachelor's degree in business, sales, or marketing</p>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "3395719",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Auburn, IN, US",
+          "published": "2025-07-23T18:23:01Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "50000",
+          "states": [
+            {
+              "asciiname": "Indiana",
+              "code": "IN",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4921868,
+              "name": "Indiana"
+            }
+          ],
+          "title": "Sales Specialist",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/E9A49E0EF8/apply",
+          "cities": [
+            {
+              "asciiname": "Cicero",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4888015,
+              "latitude": "41.84559",
+              "longitude": "-87.75394",
+              "name": "Cicero",
+              "population": 83886,
+              "state": {
+                "asciiname": "Illinois",
+                "code": "IL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4896861,
+                "name": "Illinois"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/city-wide-facility-solutions/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/12/city_wide_maintenance_logo.jpeg",
+            "name": "City Wide Facility Solutions",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://gocitywide.com/"
+          },
+          "cosine_dist": 0.3958365816815961,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Objective</h3><p>The\u00a0Sales Executive is responsible for new business development in a highly productive, sales-driven environment. You will be responsible for the full sales cycle, from lead generation to close. Working closely with the operations and sales team, the Sales Executive will establish and nurture mutually profitable business relationships with clients. This position offers a base salary plus the opportunity to earn additional commissions based on your performance. </p><h3>Essential functions</h3><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Identify and qualify potential clients, leads and referrals.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Initiate the sales process by scheduling appointments, understand account requirements, and make initial presentations.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Closes sales by building rapport with potential accounts, explaining our service capabilities, overcoming objections, and preparing contacts.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Conduct a minimum of 20 hours prospecting each week. </p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Utilize and manage customer relationship management system (CRM) to maintain all client and lead information. </p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Maintain and manage your Top 100/Hot 25 list in the CRM.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Maintain a positive work atmosphere by behaving and communicating in a manner so that you get along with Clients, co-workers, and supervisors.</p><p>\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Other duties as assigned.</p><p><strong>Requirements</strong></p><ul> <li>High School diploma required, Bachelor's Degree highly preferred. </li> <li>2-3 year prior history working in a B2B sales environment, and track record of success.</li> <li>\"Hunter\" sales acumen; goal driven and self-motivated.</li> <li>Strong written and oral communication, and interpersonal skills required.</li> <li>Demonstrated analytical, negotiating, problem-solving skills and highly detail orientation (ability to follow up)</li> <li>Valid driver's license and clean driving record</li> <li>Proficient in Microsoft Office (Work, Excel, etc.)</li> <li>Strong knowledge of CRM systems</li> </ul><p><strong>Benefits</strong></p><ul> <li>Health Care Plan (Medical, Dental &amp; Vision)</li> <li>Retirement Plan (401k with Company Match)</li> <li>Paid Time Off (Vacation, Sick &amp; Holidays)</li> <li>Top Performer Incentive Trip (Company Paid)</li> <li>Quarterly Team Outings </li> </ul>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "E9A49E0EF8",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Cicero, Illinois, United States",
+          "published": "2025-08-18T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Illinois",
+              "code": "IL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4896861,
+              "name": "Illinois"
+            }
+          ],
+          "title": "Sales Executive",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://nationwide-sw-careers.careerplug.com/jobs/2483524",
+          "cities": [
+            {
+              "asciiname": "Lake Charles",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4330236,
+              "latitude": "30.21309",
+              "longitude": "-93.20440",
+              "name": "Lake Charles",
+              "population": 76070,
+              "state": {
+                "asciiname": "Louisiana",
+                "code": "LA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4331987,
+                "name": "Louisiana"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/nsw-amg/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/06/logo_img_ocCdZGW.png",
+            "name": "Nationwide Southwest",
+            "source_id": 62,
+            "twitter_handle": null,
+            "website_url": "https://nationwidesouthwest.com/"
+          },
+          "cosine_dist": 0.4003286039623235,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<strong>Benefits:</strong>\n<ul>\n<li>Simple IRA matching</li>\n<li>Bonus based on performance</li>\n<li>Competitive salary</li>\n<li>Employee discounts</li>\n<li>Health insurance</li>\n<li>Paid time off</li>\n<li>Training &amp; development</li>\n</ul>\n\n\n<strong>Benefits/Perks</strong><br/><ul>\n<li>Competitive Pay</li>\n<li>Career Advancement</li>\n</ul><strong>Job Summary</strong>The <strong>Sales Consultant</strong> is directly responsible for securing new business and managing relationships with new &amp; existing customers. They will be responsible for meeting or exceeding sales goals and maintaining and updating a prospecting system. They must be continuously learning all products, services, and marketing promotions.\u00a0\u00a0<strong>Responsibilities</strong><ul>\n<li>Responsible for achieving goals/objectives\u00a0</li>\n<li>Manages or oversees the management of client/customer accounts</li>\n<li>Generates quotes/invoices</li>\n<li>Plans, organizes and promotes sales/marketing programs</li>\n<li>Meets with customers at each stage of the sales process to close the sale, answer questions and provide follow-up instruction and technical assistance for all aspects of our product and service offerings.</li>\n<li>Uses all available resources (Referrals, Route Leads, Phone Day, Cold Calls, etc.) and maintains an ongoing prospecting activity and system to identify and contact new prospects for expanding the prospect base within the assigned territory.</li>\n<li>Utilize and update our contact relationship management (CRM) tools.</li>\n</ul><strong>Qualifications</strong><br/><ul>\n<li>Willingness to work hard, and demonstrate perseverance, determination, and self-discipline.</li>\n<li>Previous experience with Retail Sales is preferred, however relevant sales experience will be considered for this opportunity.</li>\n</ul>\n\n\n          Compensation: $40,000.00 - $80,000.00 per year\n        \n<br/><br/><br/> \n<p>Our company is dedicated to serving our customers and our community. Our team is chosen for their knowledge, experience, training, efficiency and courtesy. If you want to be part of our home-grown culture and winning team, please apply today!</p>\n\n<br/>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "2483524",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Lake Charles, LA, US",
+          "published": "2025-08-19T17:09:35Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": "80000",
+          "states": [
+            {
+              "asciiname": "Louisiana",
+              "code": "LA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4331987,
+              "name": "Louisiana"
+            }
+          ],
+          "title": "Sales Consultant",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.smartrecruiters.com/AlphabeInsightInc/744000075149185-sales-assistant",
+          "cities": [
+            {
+              "asciiname": "Orlando",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4167147,
+              "latitude": "28.53834",
+              "longitude": "-81.37924",
+              "name": "Orlando",
+              "population": 307573,
+              "state": {
+                "asciiname": "Florida",
+                "code": "FL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4155751,
+                "name": "Florida"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/sharp-contra/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/09/socialsparkevent_logo.jpeg",
+            "name": "SharpContra",
+            "source_id": 11,
+            "twitter_handle": null,
+            "website_url": "https://www.sharpcontra.com/"
+          },
+          "cosine_dist": 0.40368251975893676,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h3>Company Description</h3><p>About Us</p><p>At Messa Sync, we help brands communicate with clarity and impact. We\u2019re a results-driven communications and branding partner that blends strategy, storytelling, and design to deliver measurable outcomes. Our team values collaboration, curiosity, and continuous improvement\u2014because great ideas become even better when we build them together.</p><h3>Job Description</h3><p><strong>Job Description:</strong><br/>\nWe are seeking a motivated and detail-oriented Sales Assistant to join our growing team. The Sales Assistant will support the sales department in achieving targets by managing administrative tasks, coordinating with clients, and ensuring smooth operations. This role is ideal for someone who thrives in a fast-paced environment and is passionate about delivering exceptional customer service.</p><p><strong>Responsibilities:</strong></p><ul><li><p>Assist the sales team in preparing proposals, contracts, and presentations.</p></li><li><p>Coordinate schedules, meetings, and follow-ups with clients.</p></li><li><p>Maintain accurate records of sales activities and client interactions.</p></li><li><p>Respond to client inquiries promptly and professionally.</p></li><li><p>Support in tracking sales performance and generating reports.</p></li><li><p>Collaborate with other departments to ensure customer satisfaction.</p></li></ul><p>\u00a0</p><h3>Qualifications</h3><p><strong>Qualifications:</strong></p><ul><li><p>High school diploma or equivalent; Bachelor\u2019s degree in Business or related field preferred.</p></li><li><p>Previous experience in sales support, administration, or customer service is a plus.</p></li><li><p>Strong organizational and multitasking abilities.</p></li><li><p>Excellent written and verbal communication skills.</p></li><li><p>Proficiency in Microsoft Office Suite (Word, Excel, PowerPoint).</p></li><li><p>Ability to work independently and as part of a team.</p></li></ul><p>\u00a0</p><h3>Additional Information</h3><p><strong>Benefits:</strong></p><ul><li><p>Competitive salary ($57,000 \u2013 $65,000 per year).</p></li><li><p>Opportunities for professional growth and career advancement.</p></li><li><p>Supportive and collaborative work environment.</p></li><li><p>Comprehensive health, dental, and vision insurance.</p></li><li><p>Paid time off and company holidays.</p></li></ul><p>\u00a0</p><p>\u00a0</p>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "744000075149185",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Orlando, FL, United States",
+          "published": "2025-08-08T04:15:20Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "65000",
+          "salary_min": "57000",
+          "states": [
+            {
+              "asciiname": "Florida",
+              "code": "FL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155751,
+              "name": "Florida"
+            }
+          ],
+          "title": "Sales Assistant",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/1862366",
+          "cities": [
+            {
+              "asciiname": "Los Gatos",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5368518,
+              "latitude": "37.22661",
+              "longitude": "-121.97468",
+              "name": "Los Gatos",
+              "population": 30705,
+              "state": {
+                "asciiname": "California",
+                "code": "CA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5332921,
+                "name": "California"
+              },
+              "timezone": "America/Los_Angeles"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/pricefamilydealerships/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_QPcFL1A.png",
+            "name": "Price Family Dealerships",
+            "source_id": 30,
+            "twitter_handle": null,
+            "website_url": "https://www.pricefamilydealerships.com/"
+          },
+          "cosine_dist": 0.4045930460879559,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>Description</p><p><strong>Duties and Responsibilities:</strong></p><ul><li>Answer leads\u00a0</li><li>Do follow ups with clients that are interested in a vehicle</li><li>Set up appointments for customers</li><li>Help out arranging the lot and make it presentable.</li><li>Input client info in the system</li><li>Set up a test drive for clients\u00a0</li><li>Go over the feature of the vehicle\u00a0</li><li>Present products and provide information for clients\u00a0</li><li>Sign purchasing paperwork\u00a0</li><li>Deliver vehicle\u00a0</li><li>Do an after sale follow up call to address if the client has any concern or questions\u00a0</li><li>Attends product and sales training courses as requested by sales manager.</li><li>Keeps up-to-date on new products and services within the industry.</li><li>Conducts business in an ethical and professional manner.</li><li>Attends sales meetings.</li><li>Maintains professional appearance.</li></ul><p><br/></p><p>Requirements</p><p><strong>Qualifications:</strong></p><ul><li>Must be able to pass background check.</li><li>Must have good driving record.</li><li>Must have driver\u2019s license.</li><li>Must have basic knowledge of Computer systems.</li></ul><p><strong>Language Skills</strong></p><ul><li>Ability to read and comprehend simple instructions, short correspondence, and memos. Ability to write simple correspondence. Ability to effectively present information in one-on-one and small group situations to customers, clients and other employees of the organization.</li><li>Ability to read and interpret documents such as safety rules, operating and maintenance instructions and procedure manuals. Ability to write routine reports and correspondence. Ability to speak effectively before groups of customers or employees of organization.</li><li>Ability to read, analyze and interpret general business periodicals, professional journals, technical procedures or governmental regulations. Ability to write reports, business correspondence and procedure manuals. Ability to effectively present information and respond to questions from groups of managers, clients, customers and the general public.</li><li>Ability to read, analyze and interpret common scientific and technical journals, financial reports and legal documents. Ability to respond to common inquiries or complaints from customers, regulatory agencies or members of the business community. Ability to write speeches and articles for publication that conform to prescribed style and format. Ability to effectively present information to top management, public groups and/or boards of directors.</li></ul><p><strong>Working Conditions:</strong></p><ul><li>Must be able to work in an outside environment.</li><li>Must be able to drive Vehicles small and big.</li><li>May have to work in a noisy environment and in inclement weather conditions.</li><li>Must be able to work flexible schedule (opening shifts closing shifts and holydays)</li></ul><p><br/></p><p><br/></p><p><br/></p><p><br/></p>",
+          "enrichments": {},
+          "experience_level": "EN",
+          "expired": null,
+          "ext_id": "1862366",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Los Gatos, CA, US",
+          "published": "2025-08-21T01:40:28Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "California",
+              "code": "CA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5332921,
+              "name": "California"
+            }
+          ],
+          "title": "Salesperson",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://apply.workable.com/j/9A4B9C3860/apply",
+          "cities": [
+            {
+              "asciiname": "Sarasota",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4172131,
+              "latitude": "27.33643",
+              "longitude": "-82.53065",
+              "name": "Sarasota",
+              "population": 55118,
+              "state": {
+                "asciiname": "Florida",
+                "code": "FL",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4155751,
+                "name": "Florida"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/city-wide-facility-solutions/",
+            "logo": "https://jobdataapi.com/media/company/logo/24/12/city_wide_maintenance_logo.jpeg",
+            "name": "City Wide Facility Solutions",
+            "source_id": 4,
+            "twitter_handle": null,
+            "website_url": "https://gocitywide.com/"
+          },
+          "cosine_dist": 0.4055701079569185,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p>The <strong>Sales Executive</strong> is responsible for new business development in a highly productive, sales-driven environment. You will be responsible for the full sales cycle, from lead generation to close. The Sales Executive (SE) will sell and develop a base of clients and grow them month over month. The SE will pass other leads, including Janitorial Services, to the appropriate sales representative.</p><p></p><p><strong>Responsibilities</strong></p><ul> <li>Identify and qualify potential clients, leads and referrals resulting in (# or $) sales per month.</li> <li>Initiate the sales process by scheduling appointments, understand account requirements, and make initial presentations.</li> <li>Closes sales by building rapport with potential accounts, explaining our service capabilities, overcoming objections, and preparing contacts.</li> <li>Conduct a minimum of 20 hours prospecting each week.\u00a0</li> <li>Utilize and manage customer relationship management system (CRM) to maintain all client and lead information.\u00a0</li> <li>Maintain and manage your Hot 25 list in the CRM.</li> <li>Maintain a positive work atmosphere by behaving and communicating in a manner so that you get along with Clients, co-workers, and supervisors.</li> <li>Other duties as assigned.</li> </ul><p><strong>Requirements</strong></p><p></p><ul> <li>High School diploma required, Bachelor\u2019s Degree highly preferred.</li> <li>Two to three year prior history working in a B2B sales environment, and track record <br/>of success.\u00a0</li> <li>\u201cHunter\u201d sales acumen; goal driven and self-motivated.</li> <li>Prior sales training certificate, e.g., Sandler President Club, Dale Carnegie, etc., preferred.</li> <li>Strong written and oral communication, and interpersonal skills required.\u00a0</li> <li>Demonstrated analytical, negotiating, problem-solving skills and highly detail-orientation (ability to follow-up).</li> <li>Problem-Solving skills \u2013 ability to find a solution for or to deal proactively with work-related.</li> <li>Valid driver\u2019s license and clean driving record.</li> <li>Proficient in Microsoft Office (Word, Excel, etc.).</li> <li>Strong knowledge of CRM systems, or SFDC.</li> </ul><p><strong>Benefits</strong></p><p><strong>City Wide Facility Solutions</strong> has a national sales network with a strong tradition of mentorship and coaching. This position fits a defined sales career path within our company. We offer a competitive compensation package with guaranteed base salary and potential for uncapped commissions. Benefits include medical, dental and vision coverage, supplemental insurance programs, and 401K.</p><p><strong>About City Wide Facility Solutions</strong></p><p>City Wide Facility Solutions is a national organization with a 50-year tradition of sales excellence in Kansas City. City Wide works with businesses large and small to find building maintenance solutions that save them time. This successful model has expanded into over 35 markets nationwide through a successful franchising program, creating a supportive network of high-level sales professionals.</p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "9A4B9C3860",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Sarasota, Florida, United States",
+          "published": "2025-08-14T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Florida",
+              "code": "FL",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4155751,
+              "name": "Florida"
+            }
+          ],
+          "title": "Sales Executive",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "030_post_tasks__run_wait_result__define_enrichments.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/define-enrichments/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 7,
+  "has_assertions": true,
+  "filters_tested": [
+    "country_code",
+    "exclude_expired",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "filters_json": [
+    {
+      "name": "country_code",
+      "operator": "eq",
+      "value": "US"
+    },
+    {
+      "name": "exclude_expired",
+      "operator": "",
+      "value": true
+    },
+    {
+      "name": "include_agencies",
+      "operator": "eq",
+      "value": false
+    },
+    {
+      "name": "page_size",
+      "operator": "",
+      "value": 2
+    },
+    {
+      "name": "vec_text",
+      "operator": "contains",
+      "value": "Sales Job"
+    }
+  ],
+  "quality_score": 4,
+  "reasoning": "The results are relevant to the user's query for sales jobs in the United States, with a good variety of positions listed. However, there is a lack of remote work options indicated, which could be a minor gap in the filtering process.",
+  "character_count": 55,
+  "processed_at": "2025-08-24T04:07:01.432206"
+}

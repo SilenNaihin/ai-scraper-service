@@ -1,0 +1,1939 @@
+{
+  "collection_name": "redica_find_jobs_related_e2e",
+  "user_input": "Find job openings where the title matches with what redica.com does - quality and regulatory intelligence, compliance, pharmaceutical quality assurance, medical device regulatory affairs, FDA compliance, GxP compliance, vendor quality management, inspection preparation, regulatory surveillance, and life sciences quality systems. Target companies posting these roles as potential clients who might need redica.com's Quality and Regulatory Intelligence platform services.",
+  "test_flow": [
+    {
+      "file": "010_post_data_feeds.json",
+      "method": "POST",
+      "url": "/data-feeds/",
+      "status_code": 201,
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "015_post_tasks__run_wait_result__text_to_filters.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/text-to-filters/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 5
+    },
+    {
+      "file": "017_post_tasks__run_wait_result__update_data_feed_data.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/update-data-feed-data/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://integralife.wd1.myworkdayjobs.com/en-US/Careers/job/US-NJ-Plainsboro-105-Facility/QC-Inspector-I--2nd-Shift_JR-3587",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/integra-lifesciences/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_dHS1MaN.png",
+            "name": "Integra LifeSciences",
+            "source_id": 14,
+            "twitter_handle": "integra_life",
+            "website_url": "https://www.integralife.com/"
+          },
+          "cosine_dist": 0.33739598942363824,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span>Changing lives. Building Careers.</span><br/>\u00a0</p><p><span><span>Joining us is a chance to do important work that creates change and shapes the future of healthcare. Thinking differently is what we do best. To us, change equals opportunity. Every day, </span></span><span><span>our colleagues are challenging what\u2019s possible and making headway to innovate new treatment pathways to advance patient outcomes and set new standards of care.</span></span></p><h2>SUMMARY DESCRIPTION</h2><h2>The <b>Quality Inspector I </b>will be responsible for performing quality assurance inspections on purchased components, manufactured sub-assemblies and final product. The Quality Inspector will perform all duties in accordance to the requirements of overall corporate policies, FDA regulations, ISO 9001, ISO 13485, the medical device directive, and the other applicable regulatory agencies. Expectations are to be familiar with and able to measure critical dimensions.</h2><h2></h2><h2>The shift for this role is 2nd shift (10 hours) Monday to Thursday</h2><p></p><h2>ESSENTIAL DUTIES AND RESPONSIBILITIES</h2><h2>To perform this job successfully, an individual must be able to perform each essential duty satisfactorily.</h2><ul><li><h2>Perform inspection by using a variety of inspection measuring and test equipment to determine acceptance or rejection of material or parts.</h2></li><li><h2>Perform first article, incoming/receiving, and in-process inspections of materials or parts; determine acceptance or rejection after inspection and/or testing of materials, parts, and/or equipment.</h2></li><li><h2>Interpret and work within the guideline of drawings, specifications, charts, procedures, and other data to determine acceptance or rejection of materials.</h2></li><li><h2>Read and interpret sampling pan as per the American national standard institute (ANSI)</h2></li><li><h2>Assist in the review and disposition of non-conforming material and customer returned material, including rework, scrap, and return to vendor.</h2></li><li><h2>Maintain accurate and current inspection and/or testing records such as nit not limited to Material Certifications, Inspection/Test Results and reports, Certificates of Conformance, Rejection reports/tags, as required by applicable procedure and/or specification.</h2></li><li><h2>Coordinate and inform other departments of inspection and/or testing status in support of production and project goals and initiatives.</h2></li><li><h2>Promote and participate in continuous improvement initiatives.</h2></li><li><h2>Responsible for the maintenance of appropriate conditions of all quarantine locations.</h2></li><li><h2>Maintain the QC inspection areas in an orderly fashion conducive to carrying out safe and efficient inspections and procedures.</h2></li><li><h2>Inspection requirements include training and working in classified clean rooms as necessary to perform in process inspections.</h2></li><li><h2>Maintain records of inspection and all testing performed on the appropriate test records.</h2></li><li><h2>Perform line clearances and quality reviews in manufacturing, labeling, or other assigned areas during manufacturing activities.</h2></li><li><h2>Identify and implement opportunities for continuous improvement, including document revisions in order to maintain accurate SOPs.</h2></li><li><h2>Provide quality support to various departments as needed, e.g. engineering, product development, etc.)</h2></li><li><h2>Assist in training new associates according to the Quality System Regulations and company SOPs as applicable.</h2></li><li><h2>May also perform other related duties, responsibilities, and special projects as assigned.</h2></li></ul><h2></h2><h2></h2><h2>DESIRED MINIMUM QUALIFICATIONS</h2><h2>The requirements listed below are representative of the knowledge, skill, and/or ability required for this position.</h2><ul><li><h2>Associate degree in science is preferred.</h2></li><li><h2>3-7 years of relevant GMP/GLP experience specific to incoming, line clearance, in-process, and finished goods inspections in pharmaceutical or medical device industry.</h2></li><li><h2>QA experience in the medical device industry preferred.</h2></li><li><h2>Must have strong written and verbal communication skills.</h2></li><li><h2>Strong organizational skills, self-directed, strong problem solving and interpersonal skills.</h2></li><li><h2>Knowledge of CAPA, Validations, Change Control, preferred.</h2></li><li><h2>Working knowledge of ISO 13485, 21CFR820 FDA QSR, and cGMP.</h2></li><li><h2>Knowledgeable in Microsoft Office Suite (Word, Excel, PowerPoint, Outlook) preferred.</h2></li><li><h2>Ability to define problems, collect data, establish facts and draw valid conclusions</h2></li><li><h2>Ability to work effectively in a cross functional environment</h2></li><li><h2>Ability to integrate quality objectives across multiple functions</h2></li><li><h2>Attention to detail, strong time management are essential</h2></li><li><h2>Must be able to work independently with minimal supervision.</h2></li></ul><h2></h2><h2></h2><h2>PHYSICAL REQUIREMENTS</h2><h2>The employee may be required to periodically lift and/or move up to 25lbs.</h2><p><span>Integra LifeSciences is an equal opportunity employer, and is committed to providing equal employment opportunities to all qualified applicants and employees regardless of race, marital status, color, religion, sex, age, national origin, sexual orientation, physical or mental disability, or protected veteran status.</span><br/><br/><span>This site is governed solely by applicable U.S. laws and governmental regulations. If you'd like more information on your rights under the law, please see the following notices:</span><br/><a href=\"https://www.eeoc.gov\" rel=\"noopener noreferrer\" target=\"_blank\">EEO Is the Law</a><span> | </span><a href=\"https://www.eeoc.gov/eeoc/publications/ada_veterans_employers.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">EOE including Disability/Protected Veterans</a><br/><br/><span>Integra LifeSciences is committed to provide qualified applicants and employees who are disabled veterans or individuals with disabilities with needed reasonable accommodations in accordance with the </span><a href=\"https://www.eeoc.gov/eeoc/publications/fs-ada.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">ADA</a><span>. If you have difficulty using our online system due to a disability and need an accommodation, please email us at </span><span><span>careers@integralife.com.</span></span></p><p></p><p></p><p><span><u>Unsolicited Agency Submission</u></span></p><p></p><p>Integra LifeSciences does not accept unsolicited assistance from search firms for employment opportunities. All CVs/resumes submitted by search firms to any employee at our company without a valid written search agreement in place for this position will be deemed the sole property of our company. No fee will be paid in the event a candidate is hired by our company as a result of an agency referral where no pre-existing agreement is in place. A formal written agreement is required before engaging any agency, and it must be executed and authorized by the Vice President, Talent Acquisition. Where agency agreements are in place, introductions (the initial sharing of a candidate\u2019s name, resume, or background) are position-specific and may only occur within the scope of that approved agreement. Please, no phone calls or emails.</p><p><a href=\"https://player.vimeo.com/video/265760526\" rel=\"noopener noreferrer\" target=\"_blank\">Integra - Employer Branding from Integra LifeSciences on Vimeo</a></p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "JR-3587",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "US-NJ-Plainsboro-105-Facility, United States",
+          "published": "2025-08-19T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New Jersey",
+              "code": "NJ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5101760,
+              "name": "New Jersey"
+            }
+          ],
+          "title": "QC Inspector I, 2nd Shift",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://integralife.wd1.myworkdayjobs.com/en-US/Careers/job/US-NJ-Plainsboro-105-Facility/Quality-Control-Inspection-Supervisor_JR-4459",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/integra-lifesciences/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_dHS1MaN.png",
+            "name": "Integra LifeSciences",
+            "source_id": 14,
+            "twitter_handle": "integra_life",
+            "website_url": "https://www.integralife.com/"
+          },
+          "cosine_dist": 0.33902264991368425,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span>Changing lives. Building Careers.</span><br/>\u00a0</p><p><span><span>Joining us is a chance to do important work that creates change and shapes the future of healthcare. Thinking differently is what we do best. To us, change equals opportunity. Every day, </span></span><span><span>our colleagues are challenging what\u2019s possible and making headway to innovate new treatment pathways to advance patient outcomes and set new standards of care.</span></span></p><p>The <b>Quality Control Inspector Supervisor </b>will be overseeing the quality control inspection activities to ensure the safety, efficacy, and quality of the company\u2019s medical devices. This role is expected to provide technical and supervisory leadership and mentoring to the quality control inspectors and provides support to management. This job is expected to work onsite. Must have working knowledge of U.S. Food and Drug Administration regulations, ISO 13485, and other applicable regulatory agencies.</p><p></p><p><b>ESSENTIAL DUTIES AND RESPONSIBILITIES</b></p><p></p><p>To perform this job successfully, an individual must be able to perform each essential duty satisfactorily.</p><ul><li>Oversee all activities related to quality control inspection, including product inspection, incoming material inspection, and management of quarantined materials.</li><li>Perform scheduling and delegation of duties for the quality control inspection team.</li><li>Coordinates production activities with Operations teams and schedules QC personnel to support these activities across weekend shifts.</li><li>Communicate with operations to ensure the priorities needed for production are covered.</li><li>Responsible for reviewing and approving QC results, including incoming and in-process inspections.</li><li>Reports any non-conformances in a timely manner.</li><li>Author and/or support non-conformance and CAPA investigations as required.</li><li>Author or revise Standard Operating Procedures (SOPs).</li><li>Participates in FDA inspections, ISO certifications, surveillance audits, and customer audits.</li><li>Interpret and work within the guidelines of drawings, specifications, charts, procedures, and other data to determine product or material acceptance.</li><li>Maintain GMP documentation and adhere to Good Documentation Practices.</li><li>Read and interpret sampling plan as per the American National Standard Institute (ANSI).</li><li>Oversees physical and electronic quarantine locations.</li><li>Provides staff with leadership, support, and mentoring. Conducts performance reviews for lab personnel, holds regular team meetings, and provides training to junior staff as needed.</li><li>May also perform other related duties, responsibilities, and special projects as assigned.</li></ul><p></p><p></p><p><b>DESIRED MINIMUM QUALIFICATIONS</b></p><ul><li>Bachelor\u2019s degree or higher in Science, Engineering, or related fields is desired.</li><li>7+ years of relevant GMP/GLP laboratory experience in regulated industry, with supervisory and/or project leadership experience.</li><li>Must have strong written and verbal communication skills. Must be able to effectively present at staff and department meetings.</li><li>Knowledge of MS Office Suite</li><li>Knowledge of Oracle R12 and/or Agile PLM preferred.</li></ul><p></p><p><b>PHYSICAL REQUIREMENTS</b></p><p>The physical requirements listed in this section include, but are not limited, to the motor/physical abilities and skills require of this position in order to successfully undertake the essential duties and responsibilities of this position. In accordance with the Americans with Disabilities Act (ADA), reasonable accommodations may be made to empower individuals with disabilities to undertake the essential duties and responsibilities of the position.</p><p></p><p>While undertaking the essential duties and responsibilities of the position, the employee must speak and write in English. \u00a0The employee is required to go to all areas of the company, including the manufacturing cleanrooms. The employee may be required to periodically lift and/or move up to 25lbs. The employee requires visual acuity and color perception adequate to perform job duties. Eyesight correctable to 20/25 to detect the presence of defined defect classifications in/on product/materials.</p><p><span>Integra LifeSciences is an equal opportunity employer, and is committed to providing equal employment opportunities to all qualified applicants and employees regardless of race, marital status, color, religion, sex, age, national origin, sexual orientation, physical or mental disability, or protected veteran status.</span><br/><br/><span>This site is governed solely by applicable U.S. laws and governmental regulations. If you'd like more information on your rights under the law, please see the following notices:</span><br/><a href=\"https://www.eeoc.gov\" rel=\"noopener noreferrer\" target=\"_blank\">EEO Is the Law</a><span> | </span><a href=\"https://www.eeoc.gov/eeoc/publications/ada_veterans_employers.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">EOE including Disability/Protected Veterans</a><br/><br/><span>Integra LifeSciences is committed to provide qualified applicants and employees who are disabled veterans or individuals with disabilities with needed reasonable accommodations in accordance with the </span><a href=\"https://www.eeoc.gov/eeoc/publications/fs-ada.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">ADA</a><span>. If you have difficulty using our online system due to a disability and need an accommodation, please email us at </span><span><span><span><span>careers@integralife.com.</span></span></span></span></p><p><a href=\"https://player.vimeo.com/video/265760526\" rel=\"noopener noreferrer\" target=\"_blank\">Integra - Employer Branding from Integra LifeSciences on Vimeo</a></p>",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "JR-4459",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "US-NJ-Plainsboro-105-Facility, United States",
+          "published": "2025-06-13T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New Jersey",
+              "code": "NJ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5101760,
+              "name": "New Jersey"
+            }
+          ],
+          "title": "Quality Control Inspection Supervisor",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/prwt/CANDIDATEPORTAL/jobs/1726",
+          "cities": [
+            {
+              "asciiname": "West Point",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4450753,
+              "latitude": "33.60762",
+              "longitude": "-88.65033",
+              "name": "West Point",
+              "population": 10990,
+              "state": {
+                "asciiname": "Mississippi",
+                "code": "MS",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4436296,
+                "name": "Mississippi"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/prwt_services_inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_Miv1Zjw.png",
+            "name": "PRWT Services, Inc",
+            "source_id": 58,
+            "twitter_handle": "PRWTServicesInc",
+            "website_url": "https://www.prwt.com/"
+          },
+          "cosine_dist": 0.34473173010996205,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "As one of the nation\u2019s premier minority-owned companies, we are a high performance provider of business process solutions, facilities management and infrastructure support services to government and commercial markets.<br/><br/><br/>SUMMARY<br/>   The Quality Compliance Coordinator will be responsible for supporting training, documentation, and communication efforts related to Quality Compliance. The Quality Compliance Coordinator will be familiar with and have a background in quality compliance, strong organizational skills, and excellent communication abilities with previous GMP, GxP or cGxP experience.<br/><br/>ESSENTIAL DUTIES AND RESPONSIBILITIES include the following.<br/><br/><br/>GMP Quality:<br/>\u00b7    Track manage and report compliance related activities in collaboration with the Quality Organization (e.g. training, compliance, audit response preparation, SOP periodic reviews, investigations, CAPAs).<br/>\u00b7    Author and/or facilitate investigations and assist in identifying appropriate corrective and preventative actions (CAPAs).<br/>\u00b7    Coordinate inspection activities and assist areas in maintaining a state of inspection readiness.<br/>\u00b7    Coordinate resolution of compliance issues in collaboration with functional areas.<br/><br/>Documentation:<br/>\u00b7    Administer the SOPs and supporting documentation (e.g. Forms. Job Aids, SOP deviations).  (Provide draft template, keep tracking database up to date, make docs effective or inactive).<br/>\u00b7    Author/review/contribute to SOPs to ensure compliance commitments are appropriately incorporated and timelines are met.<br/>\u00b7    Assure adherence to Records Management and other Documentation system requirements.<br/><br/>Training:<br/>\u00b7    Coordinate, development and maintain learning plans and assure consistency across the Organization.<br/>\u00b7    Administer the training system (request training materials to be uploaded in the system, make and verify employee, curricula, and job position data changes in learning system, run reports.<br/>\u00b7    Monitor that functional area employees have attended mandatory/relevant training and advise management of training compliance status and related training issues.<br/>\u00b7    Other duties as assigned.<br/><br/> EDUCATION and/or EXPERIENCE<br/>   \u2022 Associate Degree with 3yrs or more related QA field experience \u2013 Preferred or Bachelor\u2019s Degree with 2yrs or more related QA field experience - Preferred<br/>   \u2022 Experience with GxP, cGxP training and documentation compliance<br/>   \u2022 Experience in quality, clinical development, and/or clinical supplies<br/>   \u2022 Ability to interpret policies and compliance requirements<br/>   \u2022 Demonstrated critical thinking, analytical and problem-solving skills.<br/>   \u2022 Ability to maintain high level of confidentiality and exercise discretion.<br/><br/><br/>We proactively offer employment and advancement opportunities for individuals from all backgrounds. By engaging in a diverse workforce and using a diverse groups of suppliers, we position ourselves to successfully compete in a 21st Century global economy.",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "1726",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "West Point, PA, US",
+          "published": "2025-05-09T08:28:17Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Mississippi",
+              "code": "MS",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4436296,
+              "name": "Mississippi"
+            },
+            {
+              "asciiname": "Pennsylvania",
+              "code": "PA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254927,
+              "name": "Pennsylvania"
+            }
+          ],
+          "title": "Quality Compliance Coordinator",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/prwt/CANDIDATEPORTAL/jobs/1595",
+          "cities": [
+            {
+              "asciiname": "Rahway",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5103055,
+              "latitude": "40.60816",
+              "longitude": "-74.27765",
+              "name": "Rahway",
+              "population": 29508,
+              "state": {
+                "asciiname": "New Jersey",
+                "code": "NJ",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5101760,
+                "name": "New Jersey"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/prwt_services_inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_Miv1Zjw.png",
+            "name": "PRWT Services, Inc",
+            "source_id": 58,
+            "twitter_handle": "PRWTServicesInc",
+            "website_url": "https://www.prwt.com/"
+          },
+          "cosine_dist": 0.34473173010996205,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "As one of the nation\u2019s premier minority-owned companies, we are a high performance provider of business process solutions, facilities management and infrastructure support services to government and commercial markets.<br/><br/><br/>SUMMARY<br/>   The Quality Compliance Coordinator will be responsible for supporting training, documentation, and communication efforts related to Quality Compliance. The Quality Compliance Coordinator will be familiar with and have a background in quality compliance, strong organizational skills, and excellent communication abilities with previous GMP, GxP or cGxP experience.<br/><br/>ESSENTIAL DUTIES AND RESPONSIBILITIES include the following.<br/><br/><br/>GMP Quality:<br/>\u00b7    Track manage and report compliance related activities in collaboration with the Quality Organization (e.g. training, compliance, audit response preparation, SOP periodic reviews, investigations, CAPAs).<br/>\u00b7    Author and/or facilitate investigations and assist in identifying appropriate corrective and preventative actions (CAPAs).<br/>\u00b7    Coordinate inspection activities and assist areas in maintaining a state of inspection readiness.<br/>\u00b7    Coordinate resolution of compliance issues in collaboration with functional areas.<br/><br/>Documentation:<br/>\u00b7    Administer the SOPs and supporting documentation (e.g. Forms. Job Aids, SOP deviations).  (Provide draft template, keep tracking database up to date, make docs effective or inactive).<br/>\u00b7    Author/review/contribute to SOPs to ensure compliance commitments are appropriately incorporated and timelines are met.<br/>\u00b7    Assure adherence to Records Management and other Documentation system requirements.<br/><br/>Training:<br/>\u00b7    Coordinate, development and maintain learning plans and assure consistency across the Organization.<br/>\u00b7    Administer the training system (request training materials to be uploaded in the system, make and verify employee, curricula, and job position data changes in learning system, run reports.<br/>\u00b7    Monitor that functional area employees have attended mandatory/relevant training and advise management of training compliance status and related training issues.<br/>\u00b7    Other duties as assigned.<br/><br/> EDUCATION and/or EXPERIENCE<br/>   \u2022 Associate Degree with 3yrs or more related QA field experience \u2013 Preferred or Bachelor\u2019s Degree with 2yrs or more related QA field experience - Preferred<br/>   \u2022 Experience with GxP, cGxP training and documentation compliance<br/>   \u2022 Experience in quality, clinical development, and/or clinical supplies<br/>   \u2022 Ability to interpret policies and compliance requirements<br/>   \u2022 Demonstrated critical thinking, analytical and problem-solving skills.<br/>   \u2022 Ability to maintain high level of confidentiality and exercise discretion.<br/><br/><br/>We proactively offer employment and advancement opportunities for individuals from all backgrounds. By engaging in a diverse workforce and using a diverse groups of suppliers, we position ourselves to successfully compete in a 21st Century global economy.",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "1595",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Rahway, NJ, US",
+          "published": "2025-05-09T08:28:17Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New Jersey",
+              "code": "NJ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5101760,
+              "name": "New Jersey"
+            }
+          ],
+          "title": "Quality Compliance Coordinator",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/prwt/CANDIDATEPORTAL/jobs/422",
+          "cities": [
+            {
+              "asciiname": "Rahway",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5103055,
+              "latitude": "40.60816",
+              "longitude": "-74.27765",
+              "name": "Rahway",
+              "population": 29508,
+              "state": {
+                "asciiname": "New Jersey",
+                "code": "NJ",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5101760,
+                "name": "New Jersey"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/prwt_services_inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_Miv1Zjw.png",
+            "name": "PRWT Services, Inc",
+            "source_id": 58,
+            "twitter_handle": "PRWTServicesInc",
+            "website_url": "https://www.prwt.com/"
+          },
+          "cosine_dist": 0.3456686708576725,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "As one of the nation\u2019s premier minority-owned companies, we are a high performance provider of business process solutions, facilities management and infrastructure support services to government and commercial markets.<br/><br/>SUMMARY<br/>   The Quality Compliance Coordinator will be responsible for supporting training, documentation, and communication efforts related to Quality Compliance. The Quality Compliance Coordinator will be familiar with and have a background in quality compliance, strong organizational skills, and excellent communication abilities with previous GMP, GxP or cGxP experience.<br/><br/>ESSENTIAL DUTIES AND RESPONSIBILITIES include the following.<br/><br/><br/>GMP Quality:<br/>\u00b7    Track manage and report compliance related activities in collaboration with the Quality Organization (e.g. training, compliance, audit response preparation, SOP periodic reviews, investigations, CAPAs).<br/>\u00b7    Author and/or facilitate investigations and assist in identifying appropriate corrective and preventative actions (CAPAs).<br/>\u00b7    Coordinate inspection activities and assist areas in maintaining a state of inspection readiness.<br/>\u00b7    Coordinate resolution of compliance issues in collaboration with functional areas.<br/><br/>Documentation:<br/>\u00b7    Administer the SOPs and supporting documentation (e.g. Forms. Job Aids, SOP deviations).  (Provide draft template, keep tracking database up to date, make docs effective or inactive).<br/>\u00b7    Author/review/contribute to SOPs to ensure compliance commitments are appropriately incorporated and timelines are met.<br/>\u00b7    Assure adherence to Records Management and other Documentation system requirements.<br/><br/>Training:<br/>\u00b7    Coordinate, development and maintain learning plans and assure consistency across the Organization.<br/>\u00b7    Administer the training system (request training materials to be uploaded in the system, make and verify employee, curricula, and job position data changes in learning system, run reports.<br/>\u00b7    Monitor that functional area employees have attended mandatory/relevant training and advise management of training compliance status and related training issues.<br/>\u00b7    Other duties as assigned.<br/><br/> EDUCATION and/or EXPERIENCE<br/>   \u2022 Associate Degree with 3yrs or more related QA field experience \u2013 Preferred or Bachelor\u2019s Degree with 2yrs or more related QA field experience - Preferred<br/>   \u2022 Experience with GxP, cGxP training and documentation compliance<br/>   \u2022 Experience in quality, clinical development, and/or clinical supplies<br/>   \u2022 Ability to interpret policies and compliance requirements<br/>   \u2022 Demonstrated critical thinking, analytical and problem-solving skills.<br/>   \u2022 Ability to maintain high level of confidentiality and exercise discretion.<br/><br/><br/>We proactively offer employment and advancement opportunities for individuals from all backgrounds. By engaging in a diverse workforce and using a diverse groups of suppliers, we position ourselves to successfully compete in a 21st Century global economy.",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "422",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Rahway, NJ, US",
+          "published": "2025-05-09T08:28:15Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New Jersey",
+              "code": "NJ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5101760,
+              "name": "New Jersey"
+            }
+          ],
+          "title": "Quality Compliance Coordinator",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Lawrence-MA-USA/Sr-Software-Quality-Engineer_R0190254-1",
+          "cities": [
+            {
+              "asciiname": "Lawrence",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4941720,
+              "latitude": "42.70704",
+              "longitude": "-71.16311",
+              "name": "Lawrence",
+              "population": 80231,
+              "state": {
+                "asciiname": "Massachusetts",
+                "code": "MA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254926,
+                "name": "Massachusetts"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/fresenius-se/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_pA6cK0s.png",
+            "name": "Fresenius Group",
+            "source_id": 14,
+            "twitter_handle": "Fresenius",
+            "website_url": "https://www.fresenius.com/"
+          },
+          "cosine_dist": 0.3551480185174304,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span><span>Position Location Details - Upon agreement between you and your supervisor, you are entitled to a flexible arrangement where you will be able to split your time between working from the office and working remotely.</span></span></p><p><u><b>PURPOSE AND SCOPE</b></u></p><p>Act as a Quality Business Partner for Software as a Medical Device and Non-medical software device engineering teams to ensure compliant products, engineering teams are supported with a value-added mindset, and Post Market Surveillance activities are performed, and actions derived</p><p></p><p><u><b>PRINCIPAL DUTIES AND RESPONSIBILITIES</b></u></p><p>\u00b7 Works as part of software development team on new product development or on design changes to ensure product quality and minimize risk to users and patients as well as regulatory and corporate SOP compliance.</p><p>\u00b7 Reviews and approves design control deliverables along the product development process as well as design changes</p><p>\u00b7 Partners with and/or guide software project teams to ensure that software systems are compliant with procedures and Regulations such as 21CFR 820.30, IEC62304:2016 amd.1, IEC81001-5-1, as well as FDA and MDCG guidance.</p><p>\u00b7 Responsible for the planning and implementation of risk management, the creation and updating of the risk analysis while complying with the relevant standards</p><p>\u00b7 Responsible for the specification of risk reduction measures (requirement management)</p><p>\u00b7 Ensuring that all activities relating to risk management are carried out in accordance with the risk management plan.</p><p>\u00b7 This position is also a cybersecurity and data privacy Subject Matter Expert for global PD products</p><p>\u00b7 Assessing the acceptability of cybersecurity residual risks</p><p>\u00b7 Involvement in the planning of the product roadmap for the implementation of appropriate cybersecurity measures</p><p>\u00b7 Evaluation of events (post-market surveillance) within the scope of complaints/incidents and vulnerability management coordination of product related cybersecurity activities</p><p>\u00b7 Involvement in the definition of policies, SOPs and guidelines for cybersecurity and data privacy</p><p>\u00b7 Compiles, maintains, and evolves approved project deliverables.</p><p>\u00b7 Communicates project and compliance issues to Quality Systems management and provide solutions to potential risks.</p><p>\u00b7 Develops and project manages internal and external regulatory audits/inspections by presenting and defending software projects and documentation during audits and inspections as the Subject Matter Expert.</p><p>\u00b7 Follows all policies, guidelines, and SOPs as required.</p><p>\u00b7 Works on problems of diverse scope where analysis of data requires evaluation of identifiable factors. Demonstrates good judgment in selecting methods and techniques for obtaining solutions.</p><p>\u00b7 Networks with senior internal and external personnel in own area of expertise.</p><p>\u00b7 May escalate issues to supervisor/manager for resolution, as deemed necessary.</p><p>\u00b7 Reviews and complies with the Code of Business Conduct and all applicable company policies and procedures, local, state, and federal laws and regulations.</p><p>\u00b7 Assists with various duties and projects as assigned by a direct supervisor.</p><p>\u00b7 Additional responsibilities may include focus on one or more departments or locations. See applicable addendum for department or location specific functions.</p><p></p><p><u><b>PHYSICAL DEMANDS AND WORKING CONDITIONS</b></u></p><p>\u00b7 The physical demands and work environment characteristics described here are representative of those an employee encounters while performing the essential functions of this job. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.</p><p>\u00b7 Extended computer-based work in an office environment.</p><p></p><p><u><b>EDUCATION</b></u></p><p>\u00b7 Bachelor\u2019s Degree required in Computer Science, Software Engineering, or related field; Advanced Degree desirable.</p><p></p><p><u><b>EXPERIENCE AND REQUIRED SKILLS</b></u></p><p>\u00b7 Solid experience in software engineering, information technology, or software quality assurance in a regulated environment; Understanding of Agile methodology desired but not required.</p><p>\u00b7 Thorough understanding of FDA Quality System regulations in relation to software development and validation or strong motivation to learn.</p><p>\u00b7 Extensive experience with one or more of the following highly desirable: SAP, PTC, WindChill, Pilgrim.</p><p>\u00b7 Excellent verbal and written communication skills.</p><p>\u00b7 Excellent team work and interpersonal skills.</p><p>\u00b7 Very strong analytical and problem solving skills.</p><p>\u00b7 Excellent attention to detail, resourceful, self-reliant, self-motivated and confident.</p><p></p>EOE, disability/veterans",
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "R0190254",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Lawrence, MA, United States",
+          "published": "2025-04-23T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Massachusetts",
+              "code": "MA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254926,
+              "name": "Massachusetts"
+            }
+          ],
+          "title": "Sr. Software Quality Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://integralife.wd1.myworkdayjobs.com/en-US/Careers/job/US-NJ-Plainsboro-105-Facility/Specialist--Quality-Compliance_JR-4439-1",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/integra-lifesciences/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_dHS1MaN.png",
+            "name": "Integra LifeSciences",
+            "source_id": 14,
+            "twitter_handle": "integra_life",
+            "website_url": "https://www.integralife.com/"
+          },
+          "cosine_dist": 0.35520560202148477,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span>Changing lives. Building Careers.</span><br/>\u00a0</p><p><span><span>Joining us is a chance to do important work that creates change and shapes the future of healthcare. Thinking differently is what we do best. To us, change equals opportunity. Every day, </span></span><span><span>our colleagues are challenging what\u2019s possible and making headway to innovate new treatment pathways to advance patient outcomes and set new standards of care.</span></span></p><p>The <b>Quality Compliance Specialist</b> will provide quality compliance support to the Collagen Manufacturing Center (CMC) Plant. This function shall participate in the development, review and/or approval of various Quality System Documentation to ensure that the development, manufacture and distribution of medical products are in compliance with company policies and procedures, US. Food and Drug Administration Regulations, ISO 9001, ISO 13485:2016 Standard, European Medical Device Directives, Canadian Medical Device Regulations, and other applicable regulatory agencies. Experience with assessing quality suppliers and purchasing specifications is a plus.</p><p></p><p></p><p><b>ESSENTIAL DUTIES AND RESPONSIBILITIES</b></p><p></p><p>To perform this job successfully, an individual must be able to perform each essential duty satisfactorily.</p><p></p><ul><li>Review and approve quality documents requiring QA oversight (e.g., IOPQ and validation protocols, Engineering Change Orders (ECO), deviations, OOS/OOT reports, DHR, Supplier Quality Assessments, Supplier Corrective Action Reports (SCAR), alert and action reports, purchasing specifications, etc.)</li><li>Prepare and compile metrics for Quality Management Reviews</li><li>Serve as the quality compliance representative for project teams<ul><li>Participate on new product development project teams as quality compliance representative</li><li>Support investigation of complaints, nonconforming raw materials, in-process product or finished goods as necessary</li><li>Provide guidance for Product Development, Operations and Engineering teams on project development activities to ensure they conform to internal SOPs</li></ul></li></ul><ul><li>Identify and implement opportunities for continuous improvement, including document revisions in order to maintain accurate SOPs.</li><li>Review product and process changes for impact on existing notification requirements, for conformance with Design Control regulations and standards, and internal Standard Operating Procedures</li></ul><ul><li>Provide support in FDA inspections, ISO audits and customer audits at the CMC facility</li></ul><p></p><p><b>DESIRED MINIMUM QUALIFICATIONS</b></p><p>The requirements listed below are representative of the knowledge, skill, and/or ability required for this position.</p><p></p><ul><li>Bachelor\u2019s degree or higher in scientific, or related field.</li><li><span>3- 5 years experience in Quality</span>.</li><li>Excellent oral, written and presentation communication skills are required.</li><li>High degree of attention to details and organization skills are required</li><li>Must possess a team-focused attitude</li><li>Demonstrated computer skills.</li><li>Ability to work independently.</li></ul><p><span>Integra LifeSciences is an equal opportunity employer, and is committed to providing equal employment opportunities to all qualified applicants and employees regardless of race, marital status, color, religion, sex, age, national origin, sexual orientation, physical or mental disability, or protected veteran status.</span><br/><br/><span>This site is governed solely by applicable U.S. laws and governmental regulations. If you'd like more information on your rights under the law, please see the following notices:</span><br/><a href=\"https://www.eeoc.gov\" rel=\"noopener noreferrer\" target=\"_blank\">EEO Is the Law</a><span> | </span><a href=\"https://www.eeoc.gov/eeoc/publications/ada_veterans_employers.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">EOE including Disability/Protected Veterans</a><br/><br/><span>Integra LifeSciences is committed to provide qualified applicants and employees who are disabled veterans or individuals with disabilities with needed reasonable accommodations in accordance with the </span><a href=\"https://www.eeoc.gov/eeoc/publications/fs-ada.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">ADA</a><span>. If you have difficulty using our online system due to a disability and need an accommodation, please email us at </span><span><span><span><span>careers@integralife.com.</span></span></span></span></p><p><a href=\"https://player.vimeo.com/video/265760526\" rel=\"noopener noreferrer\" target=\"_blank\">Integra - Employer Branding from Integra LifeSciences on Vimeo</a></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "JR-4439",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "US-NJ-Plainsboro-105-Facility, United States",
+          "published": "2025-07-18T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New Jersey",
+              "code": "NJ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5101760,
+              "name": "New Jersey"
+            }
+          ],
+          "title": "Specialist, Quality Compliance",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://integralife.wd1.myworkdayjobs.com/en-US/Careers/job/US-NJ-Plainsboro-105-Facility/Quality-Control-Inspector-I---1st-shift_JR-4366",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/integra-lifesciences/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_dHS1MaN.png",
+            "name": "Integra LifeSciences",
+            "source_id": 14,
+            "twitter_handle": "integra_life",
+            "website_url": "https://www.integralife.com/"
+          },
+          "cosine_dist": 0.3568400494266645,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span>Changing lives. Building Careers.</span><br/>\u00a0</p><p><span><span>Joining us is a chance to do important work that creates change and shapes the future of healthcare. Thinking differently is what we do best. To us, change equals opportunity. Every day, </span></span><span><span>our colleagues are challenging what\u2019s possible and making headway to innovate new treatment pathways to advance patient outcomes and set new standards of care.</span></span></p><p>The <b>Quality Inspector I </b>will be responsible for performing quality assurance inspections on purchased components, manufactured sub-assemblies and final product. The Quality Inspector will perform all duties in accordance to the requirements of overall corporate policies, FDA regulations, ISO 9001, ISO 13485, the medical device directive, and the other applicable regulatory agencies. Expectations are to be familiar with and able to measure critical dimensions.</p><p></p><p>ESSENTIAL DUTIES AND RESPONSIBILITIES</p><p>To perform this job successfully, an individual must be able to perform each essential duty satisfactorily.</p><p>\u2022 Perform inspection by using a variety of inspection measuring and test equipment to determine acceptance or rejection of material or parts.</p><p>\u2022 Perform first article, incoming/receiving, and in-process inspections of materials or parts; determine acceptance or rejection after inspection and/or testing of materials, parts, and/or equipment.</p><p>\u2022 Interpret and work within the guideline of drawings, specifications, charts, procedures, and other data to determine acceptance or rejection of materials.</p><p>\u2022 Read and interpret sampling pan as per the American national standard institute (ANSI)</p><p>\u2022 Assist in the review and disposition of non-conforming material and customer returned material, including rework, scrap, and return to vendor.</p><p>\u2022 Maintain accurate and current inspection and/or testing records such as nit not limited to Material Certifications, Inspection/Test Results and reports, Certificates of Conformance, Rejection reports/tags, as required by applicable procedure and/or specification.</p><p>\u2022 Maintain the QC inspection areas in an orderly fashion conducive to carrying out safe and efficient inspections and procedures.</p><p>\u2022 Inspection requirements include training and working in classified clean rooms as necessary to perform in process inspections.</p><p>\u2022 Maintain records of inspection and all testing performed on the appropriate test records.</p><p>\u2022 Perform line clearances and quality reviews in manufacturing, labeling, or other assigned areas during manufacturing activities.</p><p>\u2022 Assist in training new associates according to the Quality System Regulations and company SOPs as applicable.</p><p>\u2022 May also perform other related duties, responsibilities, and special projects as assigned.</p><p></p><p>DESIRED MINIMUM QUALIFICATIONS</p><p>The requirements listed below are representative of the knowledge, skill, and/or ability required for this position.</p><p>\u2022 High School Diploma.</p><p>\u2022 1-2 years of relevant GMP/GLP experience specific to incoming, line clearance, in-process, and finished goods inspections in pharmaceutical or medical device industry.</p><p>\u2022 QA experience in the medical device industry preferred. \u2022 Strong organizational skills, self-directed, strong problem solving and interpersonal skills.</p><p>\u2022 Working knowledge of ISO 13485, 21CFR820 FDA QSR, and cGMP preferred.</p><p>\u2022 Knowledgeable in Microsoft Office Suite (Word, Excel, PowerPoint, Outlook) preferred.</p><p>\u2022 Ability to define problems, collect data, establish facts and draw valid conclusions.</p><p>\u2022 Ability to work effectively in a cross functional environment.</p><p>\u2022 Ability to integrate quality objectives across multiple functions.</p><p>\u2022 Attention to detail and strong time management are essential.</p><p>\u2022 Must be able to work independently with minimal supervision.</p><p></p><p>PHYSICAL REQUIREMENTS</p><p>The employee may be required to periodically lift and/or move up to 25lbs.</p><p><span>Integra LifeSciences is an equal opportunity employer, and is committed to providing equal employment opportunities to all qualified applicants and employees regardless of race, marital status, color, religion, sex, age, national origin, sexual orientation, physical or mental disability, or protected veteran status.</span><br/><br/><span>This site is governed solely by applicable U.S. laws and governmental regulations. If you'd like more information on your rights under the law, please see the following notices:</span><br/><a href=\"https://www.eeoc.gov\" rel=\"noopener noreferrer\" target=\"_blank\">EEO Is the Law</a><span> | </span><a href=\"https://www.eeoc.gov/eeoc/publications/ada_veterans_employers.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">EOE including Disability/Protected Veterans</a><br/><br/><span>Integra LifeSciences is committed to provide qualified applicants and employees who are disabled veterans or individuals with disabilities with needed reasonable accommodations in accordance with the </span><a href=\"https://www.eeoc.gov/eeoc/publications/fs-ada.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">ADA</a><span>. If you have difficulty using our online system due to a disability and need an accommodation, please email us at </span><span><span><span><span>careers@integralife.com</span></span></span></span><span> or call us at 855-936-2666.</span></p><p><a href=\"https://player.vimeo.com/video/265760526\" rel=\"noopener noreferrer\" target=\"_blank\">Integra - Employer Branding from Integra LifeSciences on Vimeo</a></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "JR-4366",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "US-NJ-Plainsboro-105-Facility, United States",
+          "published": "2025-04-23T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New Jersey",
+              "code": "NJ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5101760,
+              "name": "New Jersey"
+            }
+          ],
+          "title": "Quality Control Inspector I - 1st shift",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://eduu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/766",
+          "cities": [
+            {
+              "asciiname": "Bristol",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5282835,
+              "latitude": "41.67176",
+              "longitude": "-72.94927",
+              "name": "Bristol",
+              "population": 60452,
+              "state": {
+                "asciiname": "Connecticut",
+                "code": "CT",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4831725,
+                "name": "Connecticut"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/icu-medical/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_BMfLhkC.png",
+            "name": "ICU Medical",
+            "source_id": 24,
+            "twitter_handle": "ICU_Medical",
+            "website_url": "https://www.icumed.com/"
+          },
+          "cosine_dist": 0.3571075008787553,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Position Summary</strong></p>\n<p>The Quality Supervisor will supervise and coordinate the functional activities of QA non-exempt personnel, to oversee inspection, testing, disposition, and control of components, materials, subassemblies, final product, returned product, and documentation retention. The Quality Supervisor will support manufacturing operations and engineering in the objective of producing a quality product in a timely, efficient and economical manner.\u00a0 They maintain and ensure manufacturing and QA conformance to internal specifications and to GMP regulatory requirements. This position will write, implement, and enforce standard operating procedures and safety rules.\u00a0They will also provide timely response and decisions regarding product defects based on analysis with support of manufacturing engineers and quality assurance engineers. Supports improved customer service, both internally and externally. Reviews and summarizes data, gathers information and material, and writes reports.\u00a0 Reviews and approves procedures and specifications.</p>\n<p><strong>Essential Duties &amp; Responsibilities</strong></p>\n<ul>\n<li>Participates with peers and subordinates in achieving objectives of quality, timely delivery of inspection, planned cost and personnel development</li>\n<li>Provides direct supervision and guidance to quality team</li>\n<li>Oversee and coordinate quality inspection activities to ensure that products meet quality requirements\u00a0</li>\n<li>Meet corporate quality metrics and hold leads / inspectors accountable</li>\n<li>Maintain MFG and QA cGMP and ISO compliance\u00a0</li>\n<li>Investigate root cause of product quality issues and administer corrective action activity to correct and prevent quality defects\u00a0</li>\n<li>Staff and Maintain inspection personnel, which includes hiring, disciplinary action, promotions etc.\u00a0</li>\n<li>Write, revise, review, and approve document changes</li>\n<li>Administrate NLR systems and procedures</li>\n<li>Review work order documentation for completeness and accuracy as well as disposition raw materials, components, sub-assemblies and finished product used in the manufacturing of product.</li>\n<li>Work on special projects as they arise</li>\n</ul>\n<p><strong>Knowledge, Skills &amp; Qualifications</strong></p>\n<ul>\n<li>Familiarity with cGMP, FDA, and guidelines governing the manufacture and release of medical devices.</li>\n<li>Familiar with ASTM and ISO 9001 Standards</li>\n<li>Familiarity with GD&amp;T as well as measurement techniques using CMM or similar.</li>\n<li>Strong verbal and written communication skills \u00a0</li>\n<li>Ability to supervise and manage projects and subordinates</li>\n<li>Excellent organizational skills</li>\n<li>Able to work in a fast paced environment and respond quickly to changing priorities\u00a0</li>\n<li>Able to multitask while working on long term projects, and be able to work well under pressure</li>\n</ul>\n<p><strong>Education and Experience\u00a0</strong></p>\n<ul>\n<li>High School diploma or equivalent</li>\n<li>3+ years of supervisory experience preferred</li>\n<li>Associates degree preferred</li>\n<li>Minimum 5 years of quality assurance experience in a related field, preferably medical device</li>\n</ul>\n<p><strong>Physical Requirements and Work Environment</strong></p>\n<ul>\n<li>This is largely a sedentary role; however, some filing is required. This would require the ability to lift files, open filing cabinets and bend or stand on a stool as necessary.\u00a0</li>\n<li>This job operates in a professional office environment. This role routinely uses standard office equipment such as computers, phones, photocopiers, filing cabinets and fax machines.</li>\n<li>Typically requires travel less than 5% of the time</li>\n</ul>\n<p></p>\n<p>ICU Medical has consistently provided you with clinical innovations that help solve real-world challenges.</p>\n<p>With the acquisition of Hospira Infusion Systems in 2017 and Smiths Medical in 2022, we are now a global market leader with a complete line of clinically-essential IV therapy and high-value critical care products for hospital, alternate site, and home care settings.</p>\n<p>We're ready to bring you consistent quality, innovation, and value in more areas than ever. Our focus allows us to bring you:</p>\n<ul>\n<li>Dedicated and non-dedicated IV sets and needlefree connectors clinically proven to provide an effective barrier against bacterial transfer and colonization.</li>\n<li>The industry\u2019s broadest IV smart pump offering covering large volume, pain management, and ambulatory needs.</li>\n<li>IV medication safety software providing full IV-EHR interoperability with the highest customer satisfaction and compatibility with more EHR systems than any other company.</li>\n<li>Significant US IV solutions manufacturing and supply capabilities.</li>\n</ul>\n<p><b>ICU Medical EEO Statement:</b></p>\n<p>ICU Medical is committed to being an Equal Opportunity Employer. We ensure that all qualified applicants receive fair consideration for employment regardless of race, color, nationality or national origin, ethnicity, sex, gender, religion or belief, marital or civil partnership status, sexual orientation, pregnancy or maternity, age, disability, or protected veteran status.\u00a0</p>\n<p>If you are an individual with a disability and need reasonable accommodation to participate in the employment selection process, please contact us at humanresources@icumed.com. We are committed to providing equal access and opportunities for all candidates.</p>\n\n<p><span><a href=\"https://www.icumed.com/media/lwkcbbam/icu-medical-eeo-policy-statement-2025.pdf\" rel=\"nofollow\" target=\"_blank\">ICU Medical EEO Policy Statement</a></span></p>\n<p><a href=\"https://www.icumed.com/media/0mrnh211/know_your_right_2023-2.pdf\" rel=\"nofollow\" target=\"_blank\"><span>Know Your Rights: Workplace Discrimination is Illegal Poster</span></a><span></span></p>\n<p><a href=\"https://www.icumed.com/media/1qwexl5a/icu-medical-job-applicant-privacy-notice-october-2024.pdf\" rel=\"nofollow\" target=\"_blank\"><span>ICU Medical CCPA Notice to Job Applicants</span></a></p>",
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "766",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Bristol, CT, United States",
+          "published": "2025-08-15T20:07:05Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Connecticut",
+              "code": "CT",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4831725,
+              "name": "Connecticut"
+            }
+          ],
+          "title": "Supervisor, Quality",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers.nitto.com/Avecia/job/Avecia-Milford%2C-MA-Director%2C-Site-Head-of-Quality-Assurance-Ohio/1235393801/",
+          "cities": [
+            {
+              "asciiname": "Milford",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4518307,
+              "latitude": "39.17534",
+              "longitude": "-84.29438",
+              "name": "Milford",
+              "population": 6876,
+              "state": {
+                "asciiname": "Ohio",
+                "code": "OH",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5165418,
+                "name": "Ohio"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/nittodenko-corporation/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_MYelixR.png",
+            "name": "Nitto Denko Corp.",
+            "source_id": 18,
+            "twitter_handle": null,
+            "website_url": "https://www.nitto.com/"
+          },
+          "cosine_dist": 0.3574313188786161,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2><b>About this opportunity :</b></h2>\n<p>\u00a0</p>\n<p>As the Site Head of Quality Assurance, you will report to the VP of Quality and Regulatory Affairs. The role is responsible for leading and managing all QA functions at the Cincinnati site to ensure compliance with regulatory standards, internal quality policies, and customer expectations. This role plays a critical leadership function in establishing and maintaining a robust Quality Management System (QMS), driving continuous improvement, and supporting regulatory inspections and client audits.\u00a0</p>\n<p>\u00a0</p>\n<p><strong>Key Job Responsibilities:\u00a0</strong></p>\n<p>\u00a0</p>\n<ul>\n<li>Lead the Quality Assurance function across the manufacturing site with a focus on compliance, operational excellence, and customer satisfaction.\u00a0</li>\n<li>Develop and implement QA strategies aligned with corporate quality objectives and regulatory expectations.\u00a0</li>\n<li>Provide effective oversight of critical quality systems. Ensure timely completion of GMP staff training, thorough deviation/OOS investigations leading to root cause identification and effective CAPA, implementation of timely and effective changes, on-time material/in-process control/product testing, and lot disposition.\u00a0</li>\n<li>Develop and present in site Quality Council and QMR quality metrics to monitor and analyze key parameters for quality compliance, operational quality, and continuous improvement.</li>\n<li>Act as a quality representative on the site\u2019s leadership team and contribute to cross-functional decision-making.\u00a0</li>\n<li>Ensure site adherence to ICH, and global regulatory cGMP requirements (FDA, EMA, MHRA, etc.).</li>\n<li>Maintain readiness for inspections. Serve as the primary QA contact for regulatory inspections and client audits. Lead audit responses and CAPA implementation.\u00a0</li>\n<li>Oversee supplier management, internal audit, Gemba Walk program, and Manufacturing QA activities to ensure site compliance.</li>\n<li>Collaborate with clients on QA-related matters, including product quality, audits, quality agreements, and investigations.</li>\n<li>Build and maintain strong relationships with client quality counterparts.</li>\n<li>Lead, mentor, and develop the QA team to ensure capability, performance, and career growth.</li>\n<li>Foster a quality culture that emphasizes integrity, compliance, collaboration, and continuous improvement.\u00a0</li>\n</ul>\n<p>\u00a0</p>\n<p><strong>Required Skills/Abilities:\u00a0</strong></p>\n<p>\u00a0</p>\n<ul>\n<li>Advanced scientific degree in Pharmacy, Chemistry, Biotechnology, or related life sciences discipline preferred, or bachelor's degree with significant relevant experience.\u00a0</li>\n<li>Minimum of 12-15 years of experience in the pharmaceutical or biotech industry, with experience in CDMO preferred. At least 10 years of quality assurance experience, including a minimum of 5 years in a management role with direct site-level quality responsibility.\u00a0</li>\n<li>Preferred experience in hosting regulatory inspections and supporting product PPQ and commercialization.\u00a0</li>\n<li>Deep understanding of international regulations such as FDA 21CFR, EU EudraLex Vol 4, USP, EP, JP.\u00a0</li>\n<li>Strong knowledge and experience implementing/enforcing ICH Q guidelines, and regulatory guidance documents related to process and computerized system validation.\u00a0</li>\n<li>Strong critical thinking and decision-making skills.\u00a0</li>\n<li>Excellent organizational, planning, and communication skills.\u00a0</li>\n<li>Effective time management skills to support rapid business growth.\u00a0</li>\n<li>Ability to lead, motivate, coach, and train team members and non-quality personnel effectively.\u00a0</li>\n<li>Must be able to effectively interact with subordinates, customers, regulatory agencies, and peers to resolve problems and establish procedures.\u00a0</li>\n</ul>\n<p>\u00a0</p>\n<p>The annualized salary range for this position is $171,800.00 - $210,100.00.</p>",
+          "experience_level": "EX",
+          "expired": null,
+          "ext_id": "1235393801",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Avecia: Milford, MA, Ohio, US",
+          "published": "2025-08-11T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "210100",
+          "salary_min": "171800",
+          "states": [
+            {
+              "asciiname": "Ohio",
+              "code": "OH",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5165418,
+              "name": "Ohio"
+            }
+          ],
+          "title": "Director, Site Head of Quality Assurance",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "020_get_data_feeds.json",
+      "method": "GET",
+      "url": "/data-feeds/{{step_010.json_output.id}}/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1,
+      "filters_applied": 5,
+      "results_count": 10,
+      "data": [
+        {
+          "application_url": "https://integralife.wd1.myworkdayjobs.com/en-US/Careers/job/US-NJ-Plainsboro-105-Facility/QC-Inspector-I--2nd-Shift_JR-3587",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/integra-lifesciences/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_dHS1MaN.png",
+            "name": "Integra LifeSciences",
+            "source_id": 14,
+            "twitter_handle": "integra_life",
+            "website_url": "https://www.integralife.com/"
+          },
+          "cosine_dist": 0.33739598942363824,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span>Changing lives. Building Careers.</span><br/>\u00a0</p><p><span><span>Joining us is a chance to do important work that creates change and shapes the future of healthcare. Thinking differently is what we do best. To us, change equals opportunity. Every day, </span></span><span><span>our colleagues are challenging what\u2019s possible and making headway to innovate new treatment pathways to advance patient outcomes and set new standards of care.</span></span></p><h2>SUMMARY DESCRIPTION</h2><h2>The <b>Quality Inspector I </b>will be responsible for performing quality assurance inspections on purchased components, manufactured sub-assemblies and final product. The Quality Inspector will perform all duties in accordance to the requirements of overall corporate policies, FDA regulations, ISO 9001, ISO 13485, the medical device directive, and the other applicable regulatory agencies. Expectations are to be familiar with and able to measure critical dimensions.</h2><h2></h2><h2>The shift for this role is 2nd shift (10 hours) Monday to Thursday</h2><p></p><h2>ESSENTIAL DUTIES AND RESPONSIBILITIES</h2><h2>To perform this job successfully, an individual must be able to perform each essential duty satisfactorily.</h2><ul><li><h2>Perform inspection by using a variety of inspection measuring and test equipment to determine acceptance or rejection of material or parts.</h2></li><li><h2>Perform first article, incoming/receiving, and in-process inspections of materials or parts; determine acceptance or rejection after inspection and/or testing of materials, parts, and/or equipment.</h2></li><li><h2>Interpret and work within the guideline of drawings, specifications, charts, procedures, and other data to determine acceptance or rejection of materials.</h2></li><li><h2>Read and interpret sampling pan as per the American national standard institute (ANSI)</h2></li><li><h2>Assist in the review and disposition of non-conforming material and customer returned material, including rework, scrap, and return to vendor.</h2></li><li><h2>Maintain accurate and current inspection and/or testing records such as nit not limited to Material Certifications, Inspection/Test Results and reports, Certificates of Conformance, Rejection reports/tags, as required by applicable procedure and/or specification.</h2></li><li><h2>Coordinate and inform other departments of inspection and/or testing status in support of production and project goals and initiatives.</h2></li><li><h2>Promote and participate in continuous improvement initiatives.</h2></li><li><h2>Responsible for the maintenance of appropriate conditions of all quarantine locations.</h2></li><li><h2>Maintain the QC inspection areas in an orderly fashion conducive to carrying out safe and efficient inspections and procedures.</h2></li><li><h2>Inspection requirements include training and working in classified clean rooms as necessary to perform in process inspections.</h2></li><li><h2>Maintain records of inspection and all testing performed on the appropriate test records.</h2></li><li><h2>Perform line clearances and quality reviews in manufacturing, labeling, or other assigned areas during manufacturing activities.</h2></li><li><h2>Identify and implement opportunities for continuous improvement, including document revisions in order to maintain accurate SOPs.</h2></li><li><h2>Provide quality support to various departments as needed, e.g. engineering, product development, etc.)</h2></li><li><h2>Assist in training new associates according to the Quality System Regulations and company SOPs as applicable.</h2></li><li><h2>May also perform other related duties, responsibilities, and special projects as assigned.</h2></li></ul><h2></h2><h2></h2><h2>DESIRED MINIMUM QUALIFICATIONS</h2><h2>The requirements listed below are representative of the knowledge, skill, and/or ability required for this position.</h2><ul><li><h2>Associate degree in science is preferred.</h2></li><li><h2>3-7 years of relevant GMP/GLP experience specific to incoming, line clearance, in-process, and finished goods inspections in pharmaceutical or medical device industry.</h2></li><li><h2>QA experience in the medical device industry preferred.</h2></li><li><h2>Must have strong written and verbal communication skills.</h2></li><li><h2>Strong organizational skills, self-directed, strong problem solving and interpersonal skills.</h2></li><li><h2>Knowledge of CAPA, Validations, Change Control, preferred.</h2></li><li><h2>Working knowledge of ISO 13485, 21CFR820 FDA QSR, and cGMP.</h2></li><li><h2>Knowledgeable in Microsoft Office Suite (Word, Excel, PowerPoint, Outlook) preferred.</h2></li><li><h2>Ability to define problems, collect data, establish facts and draw valid conclusions</h2></li><li><h2>Ability to work effectively in a cross functional environment</h2></li><li><h2>Ability to integrate quality objectives across multiple functions</h2></li><li><h2>Attention to detail, strong time management are essential</h2></li><li><h2>Must be able to work independently with minimal supervision.</h2></li></ul><h2></h2><h2></h2><h2>PHYSICAL REQUIREMENTS</h2><h2>The employee may be required to periodically lift and/or move up to 25lbs.</h2><p><span>Integra LifeSciences is an equal opportunity employer, and is committed to providing equal employment opportunities to all qualified applicants and employees regardless of race, marital status, color, religion, sex, age, national origin, sexual orientation, physical or mental disability, or protected veteran status.</span><br/><br/><span>This site is governed solely by applicable U.S. laws and governmental regulations. If you'd like more information on your rights under the law, please see the following notices:</span><br/><a href=\"https://www.eeoc.gov\" rel=\"noopener noreferrer\" target=\"_blank\">EEO Is the Law</a><span> | </span><a href=\"https://www.eeoc.gov/eeoc/publications/ada_veterans_employers.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">EOE including Disability/Protected Veterans</a><br/><br/><span>Integra LifeSciences is committed to provide qualified applicants and employees who are disabled veterans or individuals with disabilities with needed reasonable accommodations in accordance with the </span><a href=\"https://www.eeoc.gov/eeoc/publications/fs-ada.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">ADA</a><span>. If you have difficulty using our online system due to a disability and need an accommodation, please email us at </span><span><span>careers@integralife.com.</span></span></p><p></p><p></p><p><span><u>Unsolicited Agency Submission</u></span></p><p></p><p>Integra LifeSciences does not accept unsolicited assistance from search firms for employment opportunities. All CVs/resumes submitted by search firms to any employee at our company without a valid written search agreement in place for this position will be deemed the sole property of our company. No fee will be paid in the event a candidate is hired by our company as a result of an agency referral where no pre-existing agreement is in place. A formal written agreement is required before engaging any agency, and it must be executed and authorized by the Vice President, Talent Acquisition. Where agency agreements are in place, introductions (the initial sharing of a candidate\u2019s name, resume, or background) are position-specific and may only occur within the scope of that approved agreement. Please, no phone calls or emails.</p><p><a href=\"https://player.vimeo.com/video/265760526\" rel=\"noopener noreferrer\" target=\"_blank\">Integra - Employer Branding from Integra LifeSciences on Vimeo</a></p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "JR-3587",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "US-NJ-Plainsboro-105-Facility, United States",
+          "published": "2025-08-19T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New Jersey",
+              "code": "NJ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5101760,
+              "name": "New Jersey"
+            }
+          ],
+          "title": "QC Inspector I, 2nd Shift",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://integralife.wd1.myworkdayjobs.com/en-US/Careers/job/US-NJ-Plainsboro-105-Facility/Quality-Control-Inspection-Supervisor_JR-4459",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/integra-lifesciences/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_dHS1MaN.png",
+            "name": "Integra LifeSciences",
+            "source_id": 14,
+            "twitter_handle": "integra_life",
+            "website_url": "https://www.integralife.com/"
+          },
+          "cosine_dist": 0.33902264991368425,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span>Changing lives. Building Careers.</span><br/>\u00a0</p><p><span><span>Joining us is a chance to do important work that creates change and shapes the future of healthcare. Thinking differently is what we do best. To us, change equals opportunity. Every day, </span></span><span><span>our colleagues are challenging what\u2019s possible and making headway to innovate new treatment pathways to advance patient outcomes and set new standards of care.</span></span></p><p>The <b>Quality Control Inspector Supervisor </b>will be overseeing the quality control inspection activities to ensure the safety, efficacy, and quality of the company\u2019s medical devices. This role is expected to provide technical and supervisory leadership and mentoring to the quality control inspectors and provides support to management. This job is expected to work onsite. Must have working knowledge of U.S. Food and Drug Administration regulations, ISO 13485, and other applicable regulatory agencies.</p><p></p><p><b>ESSENTIAL DUTIES AND RESPONSIBILITIES</b></p><p></p><p>To perform this job successfully, an individual must be able to perform each essential duty satisfactorily.</p><ul><li>Oversee all activities related to quality control inspection, including product inspection, incoming material inspection, and management of quarantined materials.</li><li>Perform scheduling and delegation of duties for the quality control inspection team.</li><li>Coordinates production activities with Operations teams and schedules QC personnel to support these activities across weekend shifts.</li><li>Communicate with operations to ensure the priorities needed for production are covered.</li><li>Responsible for reviewing and approving QC results, including incoming and in-process inspections.</li><li>Reports any non-conformances in a timely manner.</li><li>Author and/or support non-conformance and CAPA investigations as required.</li><li>Author or revise Standard Operating Procedures (SOPs).</li><li>Participates in FDA inspections, ISO certifications, surveillance audits, and customer audits.</li><li>Interpret and work within the guidelines of drawings, specifications, charts, procedures, and other data to determine product or material acceptance.</li><li>Maintain GMP documentation and adhere to Good Documentation Practices.</li><li>Read and interpret sampling plan as per the American National Standard Institute (ANSI).</li><li>Oversees physical and electronic quarantine locations.</li><li>Provides staff with leadership, support, and mentoring. Conducts performance reviews for lab personnel, holds regular team meetings, and provides training to junior staff as needed.</li><li>May also perform other related duties, responsibilities, and special projects as assigned.</li></ul><p></p><p></p><p><b>DESIRED MINIMUM QUALIFICATIONS</b></p><ul><li>Bachelor\u2019s degree or higher in Science, Engineering, or related fields is desired.</li><li>7+ years of relevant GMP/GLP laboratory experience in regulated industry, with supervisory and/or project leadership experience.</li><li>Must have strong written and verbal communication skills. Must be able to effectively present at staff and department meetings.</li><li>Knowledge of MS Office Suite</li><li>Knowledge of Oracle R12 and/or Agile PLM preferred.</li></ul><p></p><p><b>PHYSICAL REQUIREMENTS</b></p><p>The physical requirements listed in this section include, but are not limited, to the motor/physical abilities and skills require of this position in order to successfully undertake the essential duties and responsibilities of this position. In accordance with the Americans with Disabilities Act (ADA), reasonable accommodations may be made to empower individuals with disabilities to undertake the essential duties and responsibilities of the position.</p><p></p><p>While undertaking the essential duties and responsibilities of the position, the employee must speak and write in English. \u00a0The employee is required to go to all areas of the company, including the manufacturing cleanrooms. The employee may be required to periodically lift and/or move up to 25lbs. The employee requires visual acuity and color perception adequate to perform job duties. Eyesight correctable to 20/25 to detect the presence of defined defect classifications in/on product/materials.</p><p><span>Integra LifeSciences is an equal opportunity employer, and is committed to providing equal employment opportunities to all qualified applicants and employees regardless of race, marital status, color, religion, sex, age, national origin, sexual orientation, physical or mental disability, or protected veteran status.</span><br/><br/><span>This site is governed solely by applicable U.S. laws and governmental regulations. If you'd like more information on your rights under the law, please see the following notices:</span><br/><a href=\"https://www.eeoc.gov\" rel=\"noopener noreferrer\" target=\"_blank\">EEO Is the Law</a><span> | </span><a href=\"https://www.eeoc.gov/eeoc/publications/ada_veterans_employers.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">EOE including Disability/Protected Veterans</a><br/><br/><span>Integra LifeSciences is committed to provide qualified applicants and employees who are disabled veterans or individuals with disabilities with needed reasonable accommodations in accordance with the </span><a href=\"https://www.eeoc.gov/eeoc/publications/fs-ada.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">ADA</a><span>. If you have difficulty using our online system due to a disability and need an accommodation, please email us at </span><span><span><span><span>careers@integralife.com.</span></span></span></span></p><p><a href=\"https://player.vimeo.com/video/265760526\" rel=\"noopener noreferrer\" target=\"_blank\">Integra - Employer Branding from Integra LifeSciences on Vimeo</a></p>",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "JR-4459",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "US-NJ-Plainsboro-105-Facility, United States",
+          "published": "2025-06-13T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New Jersey",
+              "code": "NJ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5101760,
+              "name": "New Jersey"
+            }
+          ],
+          "title": "Quality Control Inspection Supervisor",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/prwt/CANDIDATEPORTAL/jobs/1726",
+          "cities": [
+            {
+              "asciiname": "West Point",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4450753,
+              "latitude": "33.60762",
+              "longitude": "-88.65033",
+              "name": "West Point",
+              "population": 10990,
+              "state": {
+                "asciiname": "Mississippi",
+                "code": "MS",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4436296,
+                "name": "Mississippi"
+              },
+              "timezone": "America/Chicago"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/prwt_services_inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_Miv1Zjw.png",
+            "name": "PRWT Services, Inc",
+            "source_id": 58,
+            "twitter_handle": "PRWTServicesInc",
+            "website_url": "https://www.prwt.com/"
+          },
+          "cosine_dist": 0.34473173010996205,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "As one of the nation\u2019s premier minority-owned companies, we are a high performance provider of business process solutions, facilities management and infrastructure support services to government and commercial markets.<br/><br/><br/>SUMMARY<br/>   The Quality Compliance Coordinator will be responsible for supporting training, documentation, and communication efforts related to Quality Compliance. The Quality Compliance Coordinator will be familiar with and have a background in quality compliance, strong organizational skills, and excellent communication abilities with previous GMP, GxP or cGxP experience.<br/><br/>ESSENTIAL DUTIES AND RESPONSIBILITIES include the following.<br/><br/><br/>GMP Quality:<br/>\u00b7    Track manage and report compliance related activities in collaboration with the Quality Organization (e.g. training, compliance, audit response preparation, SOP periodic reviews, investigations, CAPAs).<br/>\u00b7    Author and/or facilitate investigations and assist in identifying appropriate corrective and preventative actions (CAPAs).<br/>\u00b7    Coordinate inspection activities and assist areas in maintaining a state of inspection readiness.<br/>\u00b7    Coordinate resolution of compliance issues in collaboration with functional areas.<br/><br/>Documentation:<br/>\u00b7    Administer the SOPs and supporting documentation (e.g. Forms. Job Aids, SOP deviations).  (Provide draft template, keep tracking database up to date, make docs effective or inactive).<br/>\u00b7    Author/review/contribute to SOPs to ensure compliance commitments are appropriately incorporated and timelines are met.<br/>\u00b7    Assure adherence to Records Management and other Documentation system requirements.<br/><br/>Training:<br/>\u00b7    Coordinate, development and maintain learning plans and assure consistency across the Organization.<br/>\u00b7    Administer the training system (request training materials to be uploaded in the system, make and verify employee, curricula, and job position data changes in learning system, run reports.<br/>\u00b7    Monitor that functional area employees have attended mandatory/relevant training and advise management of training compliance status and related training issues.<br/>\u00b7    Other duties as assigned.<br/><br/> EDUCATION and/or EXPERIENCE<br/>   \u2022 Associate Degree with 3yrs or more related QA field experience \u2013 Preferred or Bachelor\u2019s Degree with 2yrs or more related QA field experience - Preferred<br/>   \u2022 Experience with GxP, cGxP training and documentation compliance<br/>   \u2022 Experience in quality, clinical development, and/or clinical supplies<br/>   \u2022 Ability to interpret policies and compliance requirements<br/>   \u2022 Demonstrated critical thinking, analytical and problem-solving skills.<br/>   \u2022 Ability to maintain high level of confidentiality and exercise discretion.<br/><br/><br/>We proactively offer employment and advancement opportunities for individuals from all backgrounds. By engaging in a diverse workforce and using a diverse groups of suppliers, we position ourselves to successfully compete in a 21st Century global economy.",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "1726",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "West Point, PA, US",
+          "published": "2025-05-09T08:28:17Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Mississippi",
+              "code": "MS",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4436296,
+              "name": "Mississippi"
+            },
+            {
+              "asciiname": "Pennsylvania",
+              "code": "PA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254927,
+              "name": "Pennsylvania"
+            }
+          ],
+          "title": "Quality Compliance Coordinator",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/prwt/CANDIDATEPORTAL/jobs/1595",
+          "cities": [
+            {
+              "asciiname": "Rahway",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5103055,
+              "latitude": "40.60816",
+              "longitude": "-74.27765",
+              "name": "Rahway",
+              "population": 29508,
+              "state": {
+                "asciiname": "New Jersey",
+                "code": "NJ",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5101760,
+                "name": "New Jersey"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/prwt_services_inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_Miv1Zjw.png",
+            "name": "PRWT Services, Inc",
+            "source_id": 58,
+            "twitter_handle": "PRWTServicesInc",
+            "website_url": "https://www.prwt.com/"
+          },
+          "cosine_dist": 0.34473173010996205,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "As one of the nation\u2019s premier minority-owned companies, we are a high performance provider of business process solutions, facilities management and infrastructure support services to government and commercial markets.<br/><br/><br/>SUMMARY<br/>   The Quality Compliance Coordinator will be responsible for supporting training, documentation, and communication efforts related to Quality Compliance. The Quality Compliance Coordinator will be familiar with and have a background in quality compliance, strong organizational skills, and excellent communication abilities with previous GMP, GxP or cGxP experience.<br/><br/>ESSENTIAL DUTIES AND RESPONSIBILITIES include the following.<br/><br/><br/>GMP Quality:<br/>\u00b7    Track manage and report compliance related activities in collaboration with the Quality Organization (e.g. training, compliance, audit response preparation, SOP periodic reviews, investigations, CAPAs).<br/>\u00b7    Author and/or facilitate investigations and assist in identifying appropriate corrective and preventative actions (CAPAs).<br/>\u00b7    Coordinate inspection activities and assist areas in maintaining a state of inspection readiness.<br/>\u00b7    Coordinate resolution of compliance issues in collaboration with functional areas.<br/><br/>Documentation:<br/>\u00b7    Administer the SOPs and supporting documentation (e.g. Forms. Job Aids, SOP deviations).  (Provide draft template, keep tracking database up to date, make docs effective or inactive).<br/>\u00b7    Author/review/contribute to SOPs to ensure compliance commitments are appropriately incorporated and timelines are met.<br/>\u00b7    Assure adherence to Records Management and other Documentation system requirements.<br/><br/>Training:<br/>\u00b7    Coordinate, development and maintain learning plans and assure consistency across the Organization.<br/>\u00b7    Administer the training system (request training materials to be uploaded in the system, make and verify employee, curricula, and job position data changes in learning system, run reports.<br/>\u00b7    Monitor that functional area employees have attended mandatory/relevant training and advise management of training compliance status and related training issues.<br/>\u00b7    Other duties as assigned.<br/><br/> EDUCATION and/or EXPERIENCE<br/>   \u2022 Associate Degree with 3yrs or more related QA field experience \u2013 Preferred or Bachelor\u2019s Degree with 2yrs or more related QA field experience - Preferred<br/>   \u2022 Experience with GxP, cGxP training and documentation compliance<br/>   \u2022 Experience in quality, clinical development, and/or clinical supplies<br/>   \u2022 Ability to interpret policies and compliance requirements<br/>   \u2022 Demonstrated critical thinking, analytical and problem-solving skills.<br/>   \u2022 Ability to maintain high level of confidentiality and exercise discretion.<br/><br/><br/>We proactively offer employment and advancement opportunities for individuals from all backgrounds. By engaging in a diverse workforce and using a diverse groups of suppliers, we position ourselves to successfully compete in a 21st Century global economy.",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "1595",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Rahway, NJ, US",
+          "published": "2025-05-09T08:28:17Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New Jersey",
+              "code": "NJ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5101760,
+              "name": "New Jersey"
+            }
+          ],
+          "title": "Quality Compliance Coordinator",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://jobs.dayforcehcm.com/en-US/prwt/CANDIDATEPORTAL/jobs/422",
+          "cities": [
+            {
+              "asciiname": "Rahway",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5103055,
+              "latitude": "40.60816",
+              "longitude": "-74.27765",
+              "name": "Rahway",
+              "population": 29508,
+              "state": {
+                "asciiname": "New Jersey",
+                "code": "NJ",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5101760,
+                "name": "New Jersey"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/prwt_services_inc/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/05/logo_img_Miv1Zjw.png",
+            "name": "PRWT Services, Inc",
+            "source_id": 58,
+            "twitter_handle": "PRWTServicesInc",
+            "website_url": "https://www.prwt.com/"
+          },
+          "cosine_dist": 0.3456686708576725,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "As one of the nation\u2019s premier minority-owned companies, we are a high performance provider of business process solutions, facilities management and infrastructure support services to government and commercial markets.<br/><br/>SUMMARY<br/>   The Quality Compliance Coordinator will be responsible for supporting training, documentation, and communication efforts related to Quality Compliance. The Quality Compliance Coordinator will be familiar with and have a background in quality compliance, strong organizational skills, and excellent communication abilities with previous GMP, GxP or cGxP experience.<br/><br/>ESSENTIAL DUTIES AND RESPONSIBILITIES include the following.<br/><br/><br/>GMP Quality:<br/>\u00b7    Track manage and report compliance related activities in collaboration with the Quality Organization (e.g. training, compliance, audit response preparation, SOP periodic reviews, investigations, CAPAs).<br/>\u00b7    Author and/or facilitate investigations and assist in identifying appropriate corrective and preventative actions (CAPAs).<br/>\u00b7    Coordinate inspection activities and assist areas in maintaining a state of inspection readiness.<br/>\u00b7    Coordinate resolution of compliance issues in collaboration with functional areas.<br/><br/>Documentation:<br/>\u00b7    Administer the SOPs and supporting documentation (e.g. Forms. Job Aids, SOP deviations).  (Provide draft template, keep tracking database up to date, make docs effective or inactive).<br/>\u00b7    Author/review/contribute to SOPs to ensure compliance commitments are appropriately incorporated and timelines are met.<br/>\u00b7    Assure adherence to Records Management and other Documentation system requirements.<br/><br/>Training:<br/>\u00b7    Coordinate, development and maintain learning plans and assure consistency across the Organization.<br/>\u00b7    Administer the training system (request training materials to be uploaded in the system, make and verify employee, curricula, and job position data changes in learning system, run reports.<br/>\u00b7    Monitor that functional area employees have attended mandatory/relevant training and advise management of training compliance status and related training issues.<br/>\u00b7    Other duties as assigned.<br/><br/> EDUCATION and/or EXPERIENCE<br/>   \u2022 Associate Degree with 3yrs or more related QA field experience \u2013 Preferred or Bachelor\u2019s Degree with 2yrs or more related QA field experience - Preferred<br/>   \u2022 Experience with GxP, cGxP training and documentation compliance<br/>   \u2022 Experience in quality, clinical development, and/or clinical supplies<br/>   \u2022 Ability to interpret policies and compliance requirements<br/>   \u2022 Demonstrated critical thinking, analytical and problem-solving skills.<br/>   \u2022 Ability to maintain high level of confidentiality and exercise discretion.<br/><br/><br/>We proactively offer employment and advancement opportunities for individuals from all backgrounds. By engaging in a diverse workforce and using a diverse groups of suppliers, we position ourselves to successfully compete in a 21st Century global economy.",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "422",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Rahway, NJ, US",
+          "published": "2025-05-09T08:28:15Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New Jersey",
+              "code": "NJ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5101760,
+              "name": "New Jersey"
+            }
+          ],
+          "title": "Quality Compliance Coordinator",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Lawrence-MA-USA/Sr-Software-Quality-Engineer_R0190254-1",
+          "cities": [
+            {
+              "asciiname": "Lawrence",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4941720,
+              "latitude": "42.70704",
+              "longitude": "-71.16311",
+              "name": "Lawrence",
+              "population": 80231,
+              "state": {
+                "asciiname": "Massachusetts",
+                "code": "MA",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 6254926,
+                "name": "Massachusetts"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/fresenius-se/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_pA6cK0s.png",
+            "name": "Fresenius Group",
+            "source_id": 14,
+            "twitter_handle": "Fresenius",
+            "website_url": "https://www.fresenius.com/"
+          },
+          "cosine_dist": 0.3551480185174304,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span><span>Position Location Details - Upon agreement between you and your supervisor, you are entitled to a flexible arrangement where you will be able to split your time between working from the office and working remotely.</span></span></p><p><u><b>PURPOSE AND SCOPE</b></u></p><p>Act as a Quality Business Partner for Software as a Medical Device and Non-medical software device engineering teams to ensure compliant products, engineering teams are supported with a value-added mindset, and Post Market Surveillance activities are performed, and actions derived</p><p></p><p><u><b>PRINCIPAL DUTIES AND RESPONSIBILITIES</b></u></p><p>\u00b7 Works as part of software development team on new product development or on design changes to ensure product quality and minimize risk to users and patients as well as regulatory and corporate SOP compliance.</p><p>\u00b7 Reviews and approves design control deliverables along the product development process as well as design changes</p><p>\u00b7 Partners with and/or guide software project teams to ensure that software systems are compliant with procedures and Regulations such as 21CFR 820.30, IEC62304:2016 amd.1, IEC81001-5-1, as well as FDA and MDCG guidance.</p><p>\u00b7 Responsible for the planning and implementation of risk management, the creation and updating of the risk analysis while complying with the relevant standards</p><p>\u00b7 Responsible for the specification of risk reduction measures (requirement management)</p><p>\u00b7 Ensuring that all activities relating to risk management are carried out in accordance with the risk management plan.</p><p>\u00b7 This position is also a cybersecurity and data privacy Subject Matter Expert for global PD products</p><p>\u00b7 Assessing the acceptability of cybersecurity residual risks</p><p>\u00b7 Involvement in the planning of the product roadmap for the implementation of appropriate cybersecurity measures</p><p>\u00b7 Evaluation of events (post-market surveillance) within the scope of complaints/incidents and vulnerability management coordination of product related cybersecurity activities</p><p>\u00b7 Involvement in the definition of policies, SOPs and guidelines for cybersecurity and data privacy</p><p>\u00b7 Compiles, maintains, and evolves approved project deliverables.</p><p>\u00b7 Communicates project and compliance issues to Quality Systems management and provide solutions to potential risks.</p><p>\u00b7 Develops and project manages internal and external regulatory audits/inspections by presenting and defending software projects and documentation during audits and inspections as the Subject Matter Expert.</p><p>\u00b7 Follows all policies, guidelines, and SOPs as required.</p><p>\u00b7 Works on problems of diverse scope where analysis of data requires evaluation of identifiable factors. Demonstrates good judgment in selecting methods and techniques for obtaining solutions.</p><p>\u00b7 Networks with senior internal and external personnel in own area of expertise.</p><p>\u00b7 May escalate issues to supervisor/manager for resolution, as deemed necessary.</p><p>\u00b7 Reviews and complies with the Code of Business Conduct and all applicable company policies and procedures, local, state, and federal laws and regulations.</p><p>\u00b7 Assists with various duties and projects as assigned by a direct supervisor.</p><p>\u00b7 Additional responsibilities may include focus on one or more departments or locations. See applicable addendum for department or location specific functions.</p><p></p><p><u><b>PHYSICAL DEMANDS AND WORKING CONDITIONS</b></u></p><p>\u00b7 The physical demands and work environment characteristics described here are representative of those an employee encounters while performing the essential functions of this job. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.</p><p>\u00b7 Extended computer-based work in an office environment.</p><p></p><p><u><b>EDUCATION</b></u></p><p>\u00b7 Bachelor\u2019s Degree required in Computer Science, Software Engineering, or related field; Advanced Degree desirable.</p><p></p><p><u><b>EXPERIENCE AND REQUIRED SKILLS</b></u></p><p>\u00b7 Solid experience in software engineering, information technology, or software quality assurance in a regulated environment; Understanding of Agile methodology desired but not required.</p><p>\u00b7 Thorough understanding of FDA Quality System regulations in relation to software development and validation or strong motivation to learn.</p><p>\u00b7 Extensive experience with one or more of the following highly desirable: SAP, PTC, WindChill, Pilgrim.</p><p>\u00b7 Excellent verbal and written communication skills.</p><p>\u00b7 Excellent team work and interpersonal skills.</p><p>\u00b7 Very strong analytical and problem solving skills.</p><p>\u00b7 Excellent attention to detail, resourceful, self-reliant, self-motivated and confident.</p><p></p>EOE, disability/veterans",
+          "enrichments": {},
+          "experience_level": "SE",
+          "expired": null,
+          "ext_id": "R0190254",
+          "has_remote": true,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Lawrence, MA, United States",
+          "published": "2025-04-23T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Massachusetts",
+              "code": "MA",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 6254926,
+              "name": "Massachusetts"
+            }
+          ],
+          "title": "Sr. Software Quality Engineer",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://integralife.wd1.myworkdayjobs.com/en-US/Careers/job/US-NJ-Plainsboro-105-Facility/Specialist--Quality-Compliance_JR-4439-1",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/integra-lifesciences/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_dHS1MaN.png",
+            "name": "Integra LifeSciences",
+            "source_id": 14,
+            "twitter_handle": "integra_life",
+            "website_url": "https://www.integralife.com/"
+          },
+          "cosine_dist": 0.35520560202148477,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span>Changing lives. Building Careers.</span><br/>\u00a0</p><p><span><span>Joining us is a chance to do important work that creates change and shapes the future of healthcare. Thinking differently is what we do best. To us, change equals opportunity. Every day, </span></span><span><span>our colleagues are challenging what\u2019s possible and making headway to innovate new treatment pathways to advance patient outcomes and set new standards of care.</span></span></p><p>The <b>Quality Compliance Specialist</b> will provide quality compliance support to the Collagen Manufacturing Center (CMC) Plant. This function shall participate in the development, review and/or approval of various Quality System Documentation to ensure that the development, manufacture and distribution of medical products are in compliance with company policies and procedures, US. Food and Drug Administration Regulations, ISO 9001, ISO 13485:2016 Standard, European Medical Device Directives, Canadian Medical Device Regulations, and other applicable regulatory agencies. Experience with assessing quality suppliers and purchasing specifications is a plus.</p><p></p><p></p><p><b>ESSENTIAL DUTIES AND RESPONSIBILITIES</b></p><p></p><p>To perform this job successfully, an individual must be able to perform each essential duty satisfactorily.</p><p></p><ul><li>Review and approve quality documents requiring QA oversight (e.g., IOPQ and validation protocols, Engineering Change Orders (ECO), deviations, OOS/OOT reports, DHR, Supplier Quality Assessments, Supplier Corrective Action Reports (SCAR), alert and action reports, purchasing specifications, etc.)</li><li>Prepare and compile metrics for Quality Management Reviews</li><li>Serve as the quality compliance representative for project teams<ul><li>Participate on new product development project teams as quality compliance representative</li><li>Support investigation of complaints, nonconforming raw materials, in-process product or finished goods as necessary</li><li>Provide guidance for Product Development, Operations and Engineering teams on project development activities to ensure they conform to internal SOPs</li></ul></li></ul><ul><li>Identify and implement opportunities for continuous improvement, including document revisions in order to maintain accurate SOPs.</li><li>Review product and process changes for impact on existing notification requirements, for conformance with Design Control regulations and standards, and internal Standard Operating Procedures</li></ul><ul><li>Provide support in FDA inspections, ISO audits and customer audits at the CMC facility</li></ul><p></p><p><b>DESIRED MINIMUM QUALIFICATIONS</b></p><p>The requirements listed below are representative of the knowledge, skill, and/or ability required for this position.</p><p></p><ul><li>Bachelor\u2019s degree or higher in scientific, or related field.</li><li><span>3- 5 years experience in Quality</span>.</li><li>Excellent oral, written and presentation communication skills are required.</li><li>High degree of attention to details and organization skills are required</li><li>Must possess a team-focused attitude</li><li>Demonstrated computer skills.</li><li>Ability to work independently.</li></ul><p><span>Integra LifeSciences is an equal opportunity employer, and is committed to providing equal employment opportunities to all qualified applicants and employees regardless of race, marital status, color, religion, sex, age, national origin, sexual orientation, physical or mental disability, or protected veteran status.</span><br/><br/><span>This site is governed solely by applicable U.S. laws and governmental regulations. If you'd like more information on your rights under the law, please see the following notices:</span><br/><a href=\"https://www.eeoc.gov\" rel=\"noopener noreferrer\" target=\"_blank\">EEO Is the Law</a><span> | </span><a href=\"https://www.eeoc.gov/eeoc/publications/ada_veterans_employers.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">EOE including Disability/Protected Veterans</a><br/><br/><span>Integra LifeSciences is committed to provide qualified applicants and employees who are disabled veterans or individuals with disabilities with needed reasonable accommodations in accordance with the </span><a href=\"https://www.eeoc.gov/eeoc/publications/fs-ada.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">ADA</a><span>. If you have difficulty using our online system due to a disability and need an accommodation, please email us at </span><span><span><span><span>careers@integralife.com.</span></span></span></span></p><p><a href=\"https://player.vimeo.com/video/265760526\" rel=\"noopener noreferrer\" target=\"_blank\">Integra - Employer Branding from Integra LifeSciences on Vimeo</a></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "JR-4439",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "US-NJ-Plainsboro-105-Facility, United States",
+          "published": "2025-07-18T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New Jersey",
+              "code": "NJ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5101760,
+              "name": "New Jersey"
+            }
+          ],
+          "title": "Specialist, Quality Compliance",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://integralife.wd1.myworkdayjobs.com/en-US/Careers/job/US-NJ-Plainsboro-105-Facility/Quality-Control-Inspector-I---1st-shift_JR-4366",
+          "cities": [],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/integra-lifesciences/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_dHS1MaN.png",
+            "name": "Integra LifeSciences",
+            "source_id": 14,
+            "twitter_handle": "integra_life",
+            "website_url": "https://www.integralife.com/"
+          },
+          "cosine_dist": 0.3568400494266645,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><span>Changing lives. Building Careers.</span><br/>\u00a0</p><p><span><span>Joining us is a chance to do important work that creates change and shapes the future of healthcare. Thinking differently is what we do best. To us, change equals opportunity. Every day, </span></span><span><span>our colleagues are challenging what\u2019s possible and making headway to innovate new treatment pathways to advance patient outcomes and set new standards of care.</span></span></p><p>The <b>Quality Inspector I </b>will be responsible for performing quality assurance inspections on purchased components, manufactured sub-assemblies and final product. The Quality Inspector will perform all duties in accordance to the requirements of overall corporate policies, FDA regulations, ISO 9001, ISO 13485, the medical device directive, and the other applicable regulatory agencies. Expectations are to be familiar with and able to measure critical dimensions.</p><p></p><p>ESSENTIAL DUTIES AND RESPONSIBILITIES</p><p>To perform this job successfully, an individual must be able to perform each essential duty satisfactorily.</p><p>\u2022 Perform inspection by using a variety of inspection measuring and test equipment to determine acceptance or rejection of material or parts.</p><p>\u2022 Perform first article, incoming/receiving, and in-process inspections of materials or parts; determine acceptance or rejection after inspection and/or testing of materials, parts, and/or equipment.</p><p>\u2022 Interpret and work within the guideline of drawings, specifications, charts, procedures, and other data to determine acceptance or rejection of materials.</p><p>\u2022 Read and interpret sampling pan as per the American national standard institute (ANSI)</p><p>\u2022 Assist in the review and disposition of non-conforming material and customer returned material, including rework, scrap, and return to vendor.</p><p>\u2022 Maintain accurate and current inspection and/or testing records such as nit not limited to Material Certifications, Inspection/Test Results and reports, Certificates of Conformance, Rejection reports/tags, as required by applicable procedure and/or specification.</p><p>\u2022 Maintain the QC inspection areas in an orderly fashion conducive to carrying out safe and efficient inspections and procedures.</p><p>\u2022 Inspection requirements include training and working in classified clean rooms as necessary to perform in process inspections.</p><p>\u2022 Maintain records of inspection and all testing performed on the appropriate test records.</p><p>\u2022 Perform line clearances and quality reviews in manufacturing, labeling, or other assigned areas during manufacturing activities.</p><p>\u2022 Assist in training new associates according to the Quality System Regulations and company SOPs as applicable.</p><p>\u2022 May also perform other related duties, responsibilities, and special projects as assigned.</p><p></p><p>DESIRED MINIMUM QUALIFICATIONS</p><p>The requirements listed below are representative of the knowledge, skill, and/or ability required for this position.</p><p>\u2022 High School Diploma.</p><p>\u2022 1-2 years of relevant GMP/GLP experience specific to incoming, line clearance, in-process, and finished goods inspections in pharmaceutical or medical device industry.</p><p>\u2022 QA experience in the medical device industry preferred. \u2022 Strong organizational skills, self-directed, strong problem solving and interpersonal skills.</p><p>\u2022 Working knowledge of ISO 13485, 21CFR820 FDA QSR, and cGMP preferred.</p><p>\u2022 Knowledgeable in Microsoft Office Suite (Word, Excel, PowerPoint, Outlook) preferred.</p><p>\u2022 Ability to define problems, collect data, establish facts and draw valid conclusions.</p><p>\u2022 Ability to work effectively in a cross functional environment.</p><p>\u2022 Ability to integrate quality objectives across multiple functions.</p><p>\u2022 Attention to detail and strong time management are essential.</p><p>\u2022 Must be able to work independently with minimal supervision.</p><p></p><p>PHYSICAL REQUIREMENTS</p><p>The employee may be required to periodically lift and/or move up to 25lbs.</p><p><span>Integra LifeSciences is an equal opportunity employer, and is committed to providing equal employment opportunities to all qualified applicants and employees regardless of race, marital status, color, religion, sex, age, national origin, sexual orientation, physical or mental disability, or protected veteran status.</span><br/><br/><span>This site is governed solely by applicable U.S. laws and governmental regulations. If you'd like more information on your rights under the law, please see the following notices:</span><br/><a href=\"https://www.eeoc.gov\" rel=\"noopener noreferrer\" target=\"_blank\">EEO Is the Law</a><span> | </span><a href=\"https://www.eeoc.gov/eeoc/publications/ada_veterans_employers.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">EOE including Disability/Protected Veterans</a><br/><br/><span>Integra LifeSciences is committed to provide qualified applicants and employees who are disabled veterans or individuals with disabilities with needed reasonable accommodations in accordance with the </span><a href=\"https://www.eeoc.gov/eeoc/publications/fs-ada.cfm\" rel=\"noopener noreferrer\" target=\"_blank\">ADA</a><span>. If you have difficulty using our online system due to a disability and need an accommodation, please email us at </span><span><span><span><span>careers@integralife.com</span></span></span></span><span> or call us at 855-936-2666.</span></p><p><a href=\"https://player.vimeo.com/video/265760526\" rel=\"noopener noreferrer\" target=\"_blank\">Integra - Employer Branding from Integra LifeSciences on Vimeo</a></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "JR-4366",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "US-NJ-Plainsboro-105-Facility, United States",
+          "published": "2025-04-23T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": null,
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "New Jersey",
+              "code": "NJ",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5101760,
+              "name": "New Jersey"
+            }
+          ],
+          "title": "Quality Control Inspector I - 1st shift",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://eduu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/766",
+          "cities": [
+            {
+              "asciiname": "Bristol",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5282835,
+              "latitude": "41.67176",
+              "longitude": "-72.94927",
+              "name": "Bristol",
+              "population": 60452,
+              "state": {
+                "asciiname": "Connecticut",
+                "code": "CT",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 4831725,
+                "name": "Connecticut"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/icu-medical/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_BMfLhkC.png",
+            "name": "ICU Medical",
+            "source_id": 24,
+            "twitter_handle": "ICU_Medical",
+            "website_url": "https://www.icumed.com/"
+          },
+          "cosine_dist": 0.3571075008787553,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<p><strong>Position Summary</strong></p>\n<p>The Quality Supervisor will supervise and coordinate the functional activities of QA non-exempt personnel, to oversee inspection, testing, disposition, and control of components, materials, subassemblies, final product, returned product, and documentation retention. The Quality Supervisor will support manufacturing operations and engineering in the objective of producing a quality product in a timely, efficient and economical manner.\u00a0 They maintain and ensure manufacturing and QA conformance to internal specifications and to GMP regulatory requirements. This position will write, implement, and enforce standard operating procedures and safety rules.\u00a0They will also provide timely response and decisions regarding product defects based on analysis with support of manufacturing engineers and quality assurance engineers. Supports improved customer service, both internally and externally. Reviews and summarizes data, gathers information and material, and writes reports.\u00a0 Reviews and approves procedures and specifications.</p>\n<p><strong>Essential Duties &amp; Responsibilities</strong></p>\n<ul>\n<li>Participates with peers and subordinates in achieving objectives of quality, timely delivery of inspection, planned cost and personnel development</li>\n<li>Provides direct supervision and guidance to quality team</li>\n<li>Oversee and coordinate quality inspection activities to ensure that products meet quality requirements\u00a0</li>\n<li>Meet corporate quality metrics and hold leads / inspectors accountable</li>\n<li>Maintain MFG and QA cGMP and ISO compliance\u00a0</li>\n<li>Investigate root cause of product quality issues and administer corrective action activity to correct and prevent quality defects\u00a0</li>\n<li>Staff and Maintain inspection personnel, which includes hiring, disciplinary action, promotions etc.\u00a0</li>\n<li>Write, revise, review, and approve document changes</li>\n<li>Administrate NLR systems and procedures</li>\n<li>Review work order documentation for completeness and accuracy as well as disposition raw materials, components, sub-assemblies and finished product used in the manufacturing of product.</li>\n<li>Work on special projects as they arise</li>\n</ul>\n<p><strong>Knowledge, Skills &amp; Qualifications</strong></p>\n<ul>\n<li>Familiarity with cGMP, FDA, and guidelines governing the manufacture and release of medical devices.</li>\n<li>Familiar with ASTM and ISO 9001 Standards</li>\n<li>Familiarity with GD&amp;T as well as measurement techniques using CMM or similar.</li>\n<li>Strong verbal and written communication skills \u00a0</li>\n<li>Ability to supervise and manage projects and subordinates</li>\n<li>Excellent organizational skills</li>\n<li>Able to work in a fast paced environment and respond quickly to changing priorities\u00a0</li>\n<li>Able to multitask while working on long term projects, and be able to work well under pressure</li>\n</ul>\n<p><strong>Education and Experience\u00a0</strong></p>\n<ul>\n<li>High School diploma or equivalent</li>\n<li>3+ years of supervisory experience preferred</li>\n<li>Associates degree preferred</li>\n<li>Minimum 5 years of quality assurance experience in a related field, preferably medical device</li>\n</ul>\n<p><strong>Physical Requirements and Work Environment</strong></p>\n<ul>\n<li>This is largely a sedentary role; however, some filing is required. This would require the ability to lift files, open filing cabinets and bend or stand on a stool as necessary.\u00a0</li>\n<li>This job operates in a professional office environment. This role routinely uses standard office equipment such as computers, phones, photocopiers, filing cabinets and fax machines.</li>\n<li>Typically requires travel less than 5% of the time</li>\n</ul>\n<p></p>\n<p>ICU Medical has consistently provided you with clinical innovations that help solve real-world challenges.</p>\n<p>With the acquisition of Hospira Infusion Systems in 2017 and Smiths Medical in 2022, we are now a global market leader with a complete line of clinically-essential IV therapy and high-value critical care products for hospital, alternate site, and home care settings.</p>\n<p>We're ready to bring you consistent quality, innovation, and value in more areas than ever. Our focus allows us to bring you:</p>\n<ul>\n<li>Dedicated and non-dedicated IV sets and needlefree connectors clinically proven to provide an effective barrier against bacterial transfer and colonization.</li>\n<li>The industry\u2019s broadest IV smart pump offering covering large volume, pain management, and ambulatory needs.</li>\n<li>IV medication safety software providing full IV-EHR interoperability with the highest customer satisfaction and compatibility with more EHR systems than any other company.</li>\n<li>Significant US IV solutions manufacturing and supply capabilities.</li>\n</ul>\n<p><b>ICU Medical EEO Statement:</b></p>\n<p>ICU Medical is committed to being an Equal Opportunity Employer. We ensure that all qualified applicants receive fair consideration for employment regardless of race, color, nationality or national origin, ethnicity, sex, gender, religion or belief, marital or civil partnership status, sexual orientation, pregnancy or maternity, age, disability, or protected veteran status.\u00a0</p>\n<p>If you are an individual with a disability and need reasonable accommodation to participate in the employment selection process, please contact us at humanresources@icumed.com. We are committed to providing equal access and opportunities for all candidates.</p>\n\n<p><span><a href=\"https://www.icumed.com/media/lwkcbbam/icu-medical-eeo-policy-statement-2025.pdf\" rel=\"nofollow\" target=\"_blank\">ICU Medical EEO Policy Statement</a></span></p>\n<p><a href=\"https://www.icumed.com/media/0mrnh211/know_your_right_2023-2.pdf\" rel=\"nofollow\" target=\"_blank\"><span>Know Your Rights: Workplace Discrimination is Illegal Poster</span></a><span></span></p>\n<p><a href=\"https://www.icumed.com/media/1qwexl5a/icu-medical-job-applicant-privacy-notice-october-2024.pdf\" rel=\"nofollow\" target=\"_blank\"><span>ICU Medical CCPA Notice to Job Applicants</span></a></p>",
+          "enrichments": {},
+          "experience_level": "MI",
+          "expired": null,
+          "ext_id": "766",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Bristol, CT, United States",
+          "published": "2025-08-15T20:07:05Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": null,
+          "salary_min": null,
+          "states": [
+            {
+              "asciiname": "Connecticut",
+              "code": "CT",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4831725,
+              "name": "Connecticut"
+            }
+          ],
+          "title": "Supervisor, Quality",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        },
+        {
+          "application_url": "https://careers.nitto.com/Avecia/job/Avecia-Milford%2C-MA-Director%2C-Site-Head-of-Quality-Assurance-Ohio/1235393801/",
+          "cities": [
+            {
+              "asciiname": "Milford",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 4518307,
+              "latitude": "39.17534",
+              "longitude": "-84.29438",
+              "name": "Milford",
+              "population": 6876,
+              "state": {
+                "asciiname": "Ohio",
+                "code": "OH",
+                "country": {
+                  "code": "US",
+                  "id": "{{MASKED}}",
+                  "name": "United States",
+                  "region": {
+                    "id": "{{MASKED}}",
+                    "name": "North America"
+                  }
+                },
+                "geonameid": 5165418,
+                "name": "Ohio"
+              },
+              "timezone": "America/New_York"
+            }
+          ],
+          "company": {
+            "github_url": null,
+            "id": "{{MASKED}}",
+            "is_agency": false,
+            "linkedin_url": "https://www.linkedin.com/company/nittodenko-corporation/",
+            "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_MYelixR.png",
+            "name": "Nitto Denko Corp.",
+            "source_id": 18,
+            "twitter_handle": null,
+            "website_url": "https://www.nitto.com/"
+          },
+          "cosine_dist": 0.3574313188786161,
+          "countries": [
+            {
+              "code": "US",
+              "id": "{{MASKED}}",
+              "name": "United States",
+              "region": {
+                "id": "{{MASKED}}",
+                "name": "North America"
+              }
+            }
+          ],
+          "description": "<h2><b>About this opportunity :</b></h2>\n<p>\u00a0</p>\n<p>As the Site Head of Quality Assurance, you will report to the VP of Quality and Regulatory Affairs. The role is responsible for leading and managing all QA functions at the Cincinnati site to ensure compliance with regulatory standards, internal quality policies, and customer expectations. This role plays a critical leadership function in establishing and maintaining a robust Quality Management System (QMS), driving continuous improvement, and supporting regulatory inspections and client audits.\u00a0</p>\n<p>\u00a0</p>\n<p><strong>Key Job Responsibilities:\u00a0</strong></p>\n<p>\u00a0</p>\n<ul>\n<li>Lead the Quality Assurance function across the manufacturing site with a focus on compliance, operational excellence, and customer satisfaction.\u00a0</li>\n<li>Develop and implement QA strategies aligned with corporate quality objectives and regulatory expectations.\u00a0</li>\n<li>Provide effective oversight of critical quality systems. Ensure timely completion of GMP staff training, thorough deviation/OOS investigations leading to root cause identification and effective CAPA, implementation of timely and effective changes, on-time material/in-process control/product testing, and lot disposition.\u00a0</li>\n<li>Develop and present in site Quality Council and QMR quality metrics to monitor and analyze key parameters for quality compliance, operational quality, and continuous improvement.</li>\n<li>Act as a quality representative on the site\u2019s leadership team and contribute to cross-functional decision-making.\u00a0</li>\n<li>Ensure site adherence to ICH, and global regulatory cGMP requirements (FDA, EMA, MHRA, etc.).</li>\n<li>Maintain readiness for inspections. Serve as the primary QA contact for regulatory inspections and client audits. Lead audit responses and CAPA implementation.\u00a0</li>\n<li>Oversee supplier management, internal audit, Gemba Walk program, and Manufacturing QA activities to ensure site compliance.</li>\n<li>Collaborate with clients on QA-related matters, including product quality, audits, quality agreements, and investigations.</li>\n<li>Build and maintain strong relationships with client quality counterparts.</li>\n<li>Lead, mentor, and develop the QA team to ensure capability, performance, and career growth.</li>\n<li>Foster a quality culture that emphasizes integrity, compliance, collaboration, and continuous improvement.\u00a0</li>\n</ul>\n<p>\u00a0</p>\n<p><strong>Required Skills/Abilities:\u00a0</strong></p>\n<p>\u00a0</p>\n<ul>\n<li>Advanced scientific degree in Pharmacy, Chemistry, Biotechnology, or related life sciences discipline preferred, or bachelor's degree with significant relevant experience.\u00a0</li>\n<li>Minimum of 12-15 years of experience in the pharmaceutical or biotech industry, with experience in CDMO preferred. At least 10 years of quality assurance experience, including a minimum of 5 years in a management role with direct site-level quality responsibility.\u00a0</li>\n<li>Preferred experience in hosting regulatory inspections and supporting product PPQ and commercialization.\u00a0</li>\n<li>Deep understanding of international regulations such as FDA 21CFR, EU EudraLex Vol 4, USP, EP, JP.\u00a0</li>\n<li>Strong knowledge and experience implementing/enforcing ICH Q guidelines, and regulatory guidance documents related to process and computerized system validation.\u00a0</li>\n<li>Strong critical thinking and decision-making skills.\u00a0</li>\n<li>Excellent organizational, planning, and communication skills.\u00a0</li>\n<li>Effective time management skills to support rapid business growth.\u00a0</li>\n<li>Ability to lead, motivate, coach, and train team members and non-quality personnel effectively.\u00a0</li>\n<li>Must be able to effectively interact with subordinates, customers, regulatory agencies, and peers to resolve problems and establish procedures.\u00a0</li>\n</ul>\n<p>\u00a0</p>\n<p>The annualized salary range for this position is $171,800.00 - $210,100.00.</p>",
+          "enrichments": {},
+          "experience_level": "EX",
+          "expired": null,
+          "ext_id": "1235393801",
+          "has_remote": false,
+          "id": "{{MASKED}}",
+          "language": "en",
+          "location": "Avecia: Milford, MA, Ohio, US",
+          "published": "2025-08-11T00:00:00Z",
+          "regions": [
+            {
+              "id": "{{MASKED}}",
+              "name": "North America"
+            }
+          ],
+          "salary_currency": "USD",
+          "salary_max": "210100",
+          "salary_min": "171800",
+          "states": [
+            {
+              "asciiname": "Ohio",
+              "code": "OH",
+              "country": {
+                "code": "US",
+                "id": "{{MASKED}}",
+                "name": "United States",
+                "region": {
+                  "id": "{{MASKED}}",
+                  "name": "North America"
+                }
+              },
+              "geonameid": 5165418,
+              "name": "Ohio"
+            }
+          ],
+          "title": "Director, Site Head of Quality Assurance",
+          "types": [
+            {
+              "id": "{{MASKED}}",
+              "name": "Full Time"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "030_post_tasks__run_wait_result__define_enrichments.json",
+      "method": "POST",
+      "url": "/tasks/run-wait-result/define-enrichments/",
+      "status_code": 200,
+      "has_assertions": true,
+      "assertion_count": 1
+    },
+    {
+      "file": "config.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    },
+    {
+      "file": "result.json",
+      "method": "",
+      "url": "",
+      "status_code": "",
+      "has_assertions": false,
+      "assertion_count": 0
+    }
+  ],
+  "total_steps": 7,
+  "has_assertions": true,
+  "filters_tested": [
+    "country_code",
+    "exclude_expired",
+    "include_agencies",
+    "page_size",
+    "vec_text"
+  ],
+  "enrichments_tested": [],
+  "filters_json": [
+    {
+      "name": "country_code",
+      "operator": "eq",
+      "value": "US"
+    },
+    {
+      "name": "exclude_expired",
+      "operator": "",
+      "value": true
+    },
+    {
+      "name": "include_agencies",
+      "operator": "eq",
+      "value": false
+    },
+    {
+      "name": "page_size",
+      "operator": "",
+      "value": 2
+    },
+    {
+      "name": "vec_text",
+      "operator": "contains",
+      "value": "Quality and Regulatory Intelligence Position AND Compliance Position AND Pharmaceutical Quality Assurance Position AND Medical Device Regulatory Affairs Position AND FDA Compliance Position AND GxP Compliance Position AND Vendor Quality Management Position AND Inspection Preparation Position AND Regulatory Surveillance Position AND Life Sciences Quality Systems Position"
+    }
+  ],
+  "quality_score": 4,
+  "reasoning": "The job results are relevant to the user's query regarding quality and regulatory intelligence roles, with multiple positions related to quality compliance. However, there are minor gaps in the diversity of job titles and companies, which could be improved to better align with the user's specific needs.",
+  "character_count": 471,
+  "processed_at": "2025-08-24T04:06:48.211336"
+}

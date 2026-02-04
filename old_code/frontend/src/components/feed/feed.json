@@ -1,0 +1,292 @@
+{
+  "id": "20",
+  "message": "Data feed results retrieved successfully",
+  "data": [
+    {
+      "id": 25533007,
+      "ext_id": "210655356",
+      "company": {
+        "id": 24089,
+        "source_id": 24,
+        "name": "JPMorgan Chase & Co.",
+        "logo": "https://jobdataapi.com/media/company/logo/24/04/jpmorganchase_logo.jpeg",
+        "website_url": "https://www.jpmorganchase.com/",
+        "linkedin_url": "https://www.linkedin.com/company/jpmorganchase/",
+        "twitter_handle": null,
+        "github_url": null,
+        "is_agency": false
+      },
+      "title": "Business Relationship Manager I- Officer",
+      "location": "New York, NY, United States",
+      "types": [
+        {
+          "id": 1,
+          "name": "Full Time"
+        }
+      ],
+      "cities": [
+        {
+          "geonameid": 5128581,
+          "asciiname": "New York City",
+          "name": "New York City",
+          "country": {
+            "id": 238,
+            "code": "US",
+            "name": "United States",
+            "region": {
+              "id": 5,
+              "name": "North America"
+            }
+          },
+          "state": {
+            "geonameid": 5128638,
+            "code": "NY",
+            "asciiname": "New York",
+            "name": "New York",
+            "country": {
+              "id": 238,
+              "code": "US",
+              "name": "United States",
+              "region": {
+                "id": 5,
+                "name": "North America"
+              }
+            }
+          },
+          "timezone": "America/New_York",
+          "latitude": "40.71427",
+          "longitude": "-74.00597",
+          "population": 8804190
+        }
+      ],
+      "states": [
+        {
+          "geonameid": 5128638,
+          "code": "NY",
+          "asciiname": "New York",
+          "name": "New York",
+          "country": {
+            "id": 238,
+            "code": "US",
+            "name": "United States",
+            "region": {
+              "id": 5,
+              "name": "North America"
+            }
+          }
+        }
+      ],
+      "countries": [
+        {
+          "id": 238,
+          "code": "US",
+          "name": "United States",
+          "region": {
+            "id": 5,
+            "name": "North America"
+          }
+        }
+      ],
+      "regions": [
+        {
+          "id": 5,
+          "name": "North America"
+        }
+      ],
+      "has_remote": false,
+      "published": "2025-08-08T13:44:30Z",
+      "expired": null,
+      "description": "<p>If you are customer focused, enjoy building relationships and providing financial advice to your clients, a role as a Business Relationship Manager is for you. </p>\n<p>As a Business Relationship Manager I (BRM) in Business Banking, you'll be helping to improve the lives of our clients and the well-being of their businesses through financial solutions, education, and advice. You will manage a portfolio of new and existing business clients by building relationships and providing financial advice with a focus on client experience and risk management.</p>\n<p><b>Job Responsibilities</b></p>\n<ul>\n<li>Acquire, manage, and retain a portfolio of 70 – 90 business clients with annual revenue of $1 - $5 million for your assigned branches; provide business deposit and cash management solutions and manage business credit opportunities up to approximately $500,000</li>\n<li>Deliver an outstanding experience to Chase business clients by providing comprehensive and customized business banking solutions tailored to the financial needs and circumstances of their businesses</li>\n<li>Use knowledge of business, finance, banking, credit, and risk management to identify, recommend, and promote solutions that best serve the client and ensure the profitability of the portfolio</li>\n<li>Regularly conduct in-person calls with prospects, centers of influence (COIs), and existing clients at their places of business. Follow a disciplined relationship development process by identifying steps/strategies necessary to effectively maintain and build relationships. Regularly review processes and strategies with manager, making adjustments as needed</li>\n<li>Identify and pursue potential new business clients, looking for ways to cultivate long-term, primary banking relationships</li>\n<li>Identify the personal financial goals and needs of business clients; build collaborative relationships with partners across lines of business (Chase Wealth Management, Home Lending, Branch Teams) to connect clients with specialists who can help meet their financial needs</li>\n<li>Provide leadership by actively supporting your assigned branches and protect the firm by following sound risk management protocols and adhering to regulatory requirements</li>\n</ul>\n<p><b>Required qualifications,</b><b> capabilities, and skills</b><b></b></p>\n<ul>\n<li>Minimum of 1 year experience in a Business Banking Relationship Management role or related business lending experience</li>\n<li>General business experience and knowledge of business credit, understanding of core business products and services with understanding of general business practices and how business needs vary by industry/market</li>\n<li>Strong communication skills with individuals at all levels, internally and externally with the ability to build relationships with clients and internal partners</li>\n<li>Balance needs of clients with associated risks and interests of the firm and recognize an issue or problem and determine when to escalate or handle independently</li>\n<li>Determine and balance priorities on a daily basis to achieve business objectives with demonstrated ability to own problems on clients’ behalf and follow through with commitment</li>\n<li>Highly proficient in MS Office tools including Outlook, Excel, Word, and PowerPoint</li>\n</ul>\n<p><b>Preferred qualifications,</b><b> capabilities, and skills</b><b></b></p>\n<ul>\n<li>Bachelor’s degree in Finance or related field or equivalent work experience</li>\n<li>Strong current business network</li>\n</ul>\n<ul>\n</ul>\n<p></p>\n<p>Chase is a leading financial services firm, helping nearly half of America’s households and small businesses achieve their financial goals through a broad range of financial products. Our mission is to create engaged, lifelong relationships and put our customers at the heart of everything we do. We also help small businesses, nonprofits and cities grow, delivering solutions to solve all their financial needs. </p>\n<p><span></span></p>\n<p></p>\n<p>We offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions.  We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process. </p>\n<p><span></span></p>\n<p></p>\n<p>We recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants’ and employees’ religious practices and beliefs, as well as mental health or physical disability needs. Visit our <a href=\"https://careers.jpmorgan.com/us/en/how-we-hire/faqs\" rel=\"nofollow\" target=\"_blank\">FAQs</a> for more information about requesting an accommodation.</p>\n<p><span></span></p>\n<p></p>\n<p>Equal Opportunity Employer/Disability/Veterans</p>",
+      "experience_level": "MI",
+      "application_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210655356",
+      "language": "en",
+      "salary_min": "500000",
+      "salary_max": null,
+      "salary_currency": "USD"
+    },
+    {
+      "id": 25518273,
+      "ext_id": "1060152149239626",
+      "company": {
+        "id": 25601,
+        "source_id": 27,
+        "name": "Meta",
+        "logo": "https://jobdataapi.com/media/company/logo/25/07/logo_img_iex6JnF.png",
+        "website_url": "https://www.meta.com/",
+        "linkedin_url": "https://www.linkedin.com/company/meta/",
+        "twitter_handle": "Meta",
+        "github_url": "https://github.com/facebook",
+        "is_agency": false
+      },
+      "title": "Capacity Planning Director",
+      "location": "Remote, US",
+      "types": [
+        {
+          "id": 1,
+          "name": "Full Time"
+        }
+      ],
+      "cities": [],
+      "states": [],
+      "countries": [
+        {
+          "id": 238,
+          "code": "US",
+          "name": "United States",
+          "region": {
+            "id": 5,
+            "name": "North America"
+          }
+        }
+      ],
+      "regions": [
+        {
+          "id": 5,
+          "name": "North America"
+        }
+      ],
+      "has_remote": true,
+      "published": "2025-08-08T11:20:26Z",
+      "expired": null,
+      "description": "Meta is seeking an experienced Capacity Engineer to lead strategic capacity engineering initiatives that will enable Meta's ambitious infrastructure scaling goals. <br/><br/>You will drive discipline-wide impact across Infrastructure and company-wide initiatives, serving as the subject matter expert for data center capacity engineering. You will be responsible for developing and executing strategies that maximize optionality while minimizing costs, working upstream to understand evolving business requirements, and creating solution sets that enable Meta's leadership in AI and core product infrastructure.<br/><br/>This role is critical to executing Meta's data center strategy and requires deep technical expertise in Capacity as well as the ability to strategically influence partners.Capacity Planning Director Responsibilities<ul><li>Lead development and execution of data center supply strategies supporting Meta's growth trajectory through 2030</li><li>Work upstream with Product, AI Research, and Infrastructure teams to understand evolving capacity requirements for GenAI, core products, and emerging technologies</li><li>Drive implementation of key strategies across the broader infrastructure orgs</li><li>Partner with Site Development, Energy, and Construction teams to establish strategic pipeline of data center sites with sustainable power solutions over the long term</li><li>Lead the Data Center Meta Capacity Planning (MCP) processes, providing strategic input to quarterly reviews with company leadership</li><li>Lead efficiency programs focused on improving utilization, reducing waste, and maximizing return on infrastructure investments</li><li>Establish and maintain cross-functional partnerships with key stakeholders including Network Engineering, Hardware Engineering, Finance, and Product teams</li><li>Drive requirement gathering processes that translate business needs into concrete capacity and infrastructure roadmaps</li><li>Lead strategic initiatives to improve demand forecasting accuracy and capacity modeling capabilities</li><li>Design and implement strategies that maximize optionality while minimizing financial risk across Meta's global data center portfolio</li><li>Create scenario planning models and decision frameworks for capacity investments under uncertainty</li><li>Serve as technical authority on data center capacity planning methodologies, tools, and best practices across the Infrastructure organization</li><li>Drive development and continuous improvement of next-generation capacity management software tools and automation systems to support hyperscale operations</li></ul>Minimum Qualifications<ul><li>Bachelor's degree in Computer Science, Computer Engineering, relevant technical field, or equivalent practical experience</li><li>10+ years of experience in infrastructure capacity engineering, production engineering,  data center operations, or related technical domains</li><li>Advanced degree in Engineering, Computer Science, or equivalent technical field</li><li>Proven expertise in large-scale infrastructure planning with demonstrated impact on multi-billion dollar infrastructure portfolios</li><li>Deep understanding of data center technologies including power systems, cooling, networking, and server hardware</li><li>Experience with capacity modeling, demand forecasting, and resource optimization at hyperscale</li><li>Proficiency in data analysis tools including SQL, Python, R, or similar programming languages</li><li>Track record of driving discipline-wide initiatives with measurable business impact</li><li>Demonstrated ability to operate independently in ambiguous, high-impact areas and create solutions from nothing</li><li>Experience leading cross-functional teams and influencing without direct authority across multiple organizations</li><li>Exceptional communication skills with ability to engage effectively with senior leadership, technical teams, and external partners</li><li>Proven track record of building trusted relationships across organizations and externally with senior-level peers and leaders</li><li>Experience mentoring and developing other engineers within and outside the immediate organization</li></ul>Preferred Qualifications<ul><li>Experience with AI/ML infrastructure planning and large-scale GPU cluster deployments</li><li>Background in hyperscale data center operations</li><li>Knowledge of infrastructure automation</li><li>Understanding of network architecture and distributed systems at hyperscale</li></ul> For those who live in or expect to work from California if hired for this position, please click <a href=\"https://scontent-sjc3-1.xx.fbcdn.net/v/t39.2365-6/457477312_480861821467896_777041002100550877_n.pdf?_nc_cat=110&amp;ccb=1-7&amp;_nc_sid=e280be&amp;_nc_ohc=FvjmZjtvXp4Q7kNvwENu6CH&amp;_nc_oc=AdlpIM7WhdXJS0yGRjpEA3UeDj7QByY8krgafkg5rd9ZHtOZtD0fqwNV1Z418nEbLDE&amp;_nc_zt=14&amp;_nc_ht=scontent-sjc3-1.xx&amp;_nc_gid=UJP88QUC7ZzcmLsN-tW6qA&amp;oh=00_AfWJZDyqIXuLP4ZGDQXMVIvLsLWvH_W8pM8IXx9qjwqI0g&amp;oe=68B01A2B\" target=\"_blank\">here</a> for additional information. About Meta Meta builds technologies that help people connect, find communities, and grow businesses. When Facebook launched in 2004, it changed the way people connect. Apps like Messenger, Instagram and WhatsApp further empowered billions around the world. Now, Meta is moving beyond 2D screens toward immersive experiences like augmented and virtual reality to help build the next evolution in social technology. People who choose to build their careers by building with us at Meta help shape a future that will take us beyond what digital connection makes possible today—beyond the constraints of screens, the limits of distance, and even the rules of physics. <br>$342,000/year to $403,000/year + bonus + equity + benefits<br><br>Individual compensation is determined by skills, qualifications, experience, and location. Compensation details listed in this posting reflect the base hourly rate, monthly rate, or annual salary only, and do not include bonus, equity or sales incentives, if applicable. In addition to base compensation, Meta offers benefits. Learn more about <a ajaxify=\"\" href=\"https://www.metacareers.com/benefits\">benefits</a> at Meta. </br></br><br><br/> Equal Employment Opportunity  Meta is proud to be an Equal Employment Opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. You may view our Equal Employment Opportunity notice <a ajaxify=\"\" href=\"https://www.metacareers.com/profile/footer_link/redirect/?page=equal_opportunity_policy\">here</a>.  Meta is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, fill out the <a ajaxify=\"\" href=\"https://www.metacareers.com/accommodations_request\" target=\"_blank\"><u>Accommodations request form</u></a>. </br></br>",
+      "experience_level": "EX",
+      "application_url": "https://www.metacareers.com/jobs/1060152149239626/",
+      "language": "en",
+      "salary_min": "342000",
+      "salary_max": "403000",
+      "salary_currency": "USD"
+    },
+    {
+      "id": 25505509,
+      "ext_id": "14648262",
+      "company": {
+        "id": 70032,
+        "source_id": 20,
+        "name": "EWOR GmbH",
+        "logo": "https://jobdataapi.com/media/company/logo/25/04/logo_img_zskfvov.png",
+        "website_url": "https://ewor.com",
+        "linkedin_url": "https://www.linkedin.com/company/ewor/",
+        "twitter_handle": null,
+        "github_url": null,
+        "is_agency": false
+      },
+      "title": "Transport Co-Founder / CRO (100 % remote) (m/f/d)",
+      "location": "Dallas, United States",
+      "types": [
+        {
+          "id": 6,
+          "name": "Contract"
+        }
+      ],
+      "cities": [
+        {
+          "geonameid": 4684888,
+          "asciiname": "Dallas",
+          "name": "Dallas",
+          "country": {
+            "id": 238,
+            "code": "US",
+            "name": "United States",
+            "region": {
+              "id": 5,
+              "name": "North America"
+            }
+          },
+          "state": {
+            "geonameid": 4736286,
+            "code": "TX",
+            "asciiname": "Texas",
+            "name": "Texas",
+            "country": {
+              "id": 238,
+              "code": "US",
+              "name": "United States",
+              "region": {
+                "id": 5,
+                "name": "North America"
+              }
+            }
+          },
+          "timezone": "America/Chicago",
+          "latitude": "32.78306",
+          "longitude": "-96.80667",
+          "population": 1300092
+        }
+      ],
+      "states": [
+        {
+          "geonameid": 4736286,
+          "code": "TX",
+          "asciiname": "Texas",
+          "name": "Texas",
+          "country": {
+            "id": 238,
+            "code": "US",
+            "name": "United States",
+            "region": {
+              "id": 5,
+              "name": "North America"
+            }
+          }
+        }
+      ],
+      "countries": [
+        {
+          "id": 238,
+          "code": "US",
+          "name": "United States",
+          "region": {
+            "id": 5,
+            "name": "North America"
+          }
+        }
+      ],
+      "regions": [
+        {
+          "id": 5,
+          "name": "North America"
+        }
+      ],
+      "has_remote": true,
+      "published": "2025-08-08T08:37:29Z",
+      "expired": null,
+      "description": "<p>We are looking to hire ambitious entrepreneurs to start and scale their own startups.</p>\n<p>We are serial entrepreneurs, for example <a href=\"https://www.linkedin.com/in/paul1/\" rel=\"noopener nofollow\" target=\"_blank\">Paul Müller</a> (founder Adjust, €1.2B exit) and <a href=\"https://www.linkedin.com/in/pettermade/\" rel=\"noopener nofollow\" target=\"_blank\">Petter Made</a> (founder SumUp, €8B) who are eager to support outlier personalities and serial entrepreneurs to build €1B+ companies.</p>\n<p>We offer:</p>\n<ul>\n<li>A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to <strong>€500k</strong> in funding.</li>\n<li><strong>Community</strong>: Access to the top 0.1% of founders, peers and investors</li>\n<li><strong>Personal Development</strong>: Weekly coaching with unicorn-founders</li>\n<li><strong>Funding</strong>: Support in securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise &gt; €2M after our Grand Pitch)</li>\n<li><strong>Talent</strong>: Hiring support through our network (over 50,000 professionals)</li>\n<li><strong>Distribution</strong>: Support in reaching product-market-fit and building up a sales force / marketing machine</li>\n</ul>\n<p>Highlighting just one of many success stories, one of our fellows set a record for Europe’s largest pre-seed round by a first-time founder, securing a €12M pre-seed investment.</p>\n<h2 id=\"tasks\">Tasks</h2>\n<ul>\n<li>You will build, and run your own startup in fields such as Transport</li>\n<li>You will embark on an extensive personal development journey crafted by unicorn founders and follow a fully customised programme enhancing your goal, time, and energy management</li>\n<li>You will receive support in hiring through our network to over 50,000 professionals and advice as well as best practices from serial entrepreneurs</li>\n<li>You will receive coaching in making your startup “investible”, i.e. ready to raise millions in funding</li>\n<li>You will iterate your product with us until having reached product-market-fit and receive support in building up a sales force or creating a marketing empire respectively</li>\n</ul>\n<h2 id=\"requirements\">Requirements</h2>\n<ul>\n<li>Based in Europe or the Americas or open to relocate</li>\n<li>Willingness to take full responsibility for your own startup and scale it to €100M+ in revenues</li>\n<li>Excellent communication skills and English language</li>\n</ul>\n<p>Join us and build a €1B+ company with us!</p>",
+      "experience_level": "EN",
+      "application_url": "https://join.com/companies/ewor/14648262-transport-co-founder-cro-100-remote-m-f-d",
+      "language": "en",
+      "salary_min": "500000",
+      "salary_max": null,
+      "salary_currency": "EUR"
+    }
+  ],
+  "filters": [
+    {
+      "name": "min_salary",
+      "value": 400000,
+      "operator": "gte"
+    },
+    {
+      "name": "page_size",
+      "value": 3,
+      "operator": ""
+    },
+    {
+      "name": "exclude_expired",
+      "value": true,
+      "operator": ""
+    },
+    {
+      "name": "country_code",
+      "value": "US",
+      "operator": "eq"
+    }
+  ],
+  "pagination": {
+    "count": 4212,
+    "next": "https://jobdataapi.com/api/jobs/?country_code=US&exclude_expired=True&min_salary=400000&page=2&page_size=3",
+    "previous": null,
+    "page": 1,
+    "page_size": 2,
+    "total_pages": 1404
+  }
+}
