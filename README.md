@@ -11,7 +11,7 @@ likely-actionable contacts a hiring firm can use.
 
 Building production-ready agentic systems is hard. There are plenty of tutorials showing how to make a chatbot or a simple RAG pipeline, but very few resources cover the messy reality of shipping autonomous systems that handle real-world data at scale.
 
-This project is an open-source release of production code we built at [Endflow](https://endflow.ai) during the first half of 2025. We're sharing it because we learned a lot building these systems, and the lessons were hard to find elsewhere. Rather than let this code sit in a private repo, we cleaned it up as a reference implementation that demonstrates:
+This project is an open-source release of production code we built at [Endflow](https://endflow.com) during the first half of 2025. We're sharing it because we learned a lot building these systems, and the lessons were hard to find elsewhere. Rather than let this code sit in a private repo, we cleaned it up as a reference implementation that demonstrates:
 
 - **How to build systems that actually ship** - Not toy demos, but code patterns that handle edge cases, failures, and the chaos of real-world data
 - **The full pipeline, not just pieces** - From natural language input to structured output, including all the glue code that tutorials skip
